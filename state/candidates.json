@@ -1,0 +1,245 @@
+{
+ "stand": "2026-12-19 07:27 UTC",
+ "aufgabe": "EIL",
+ "heute_produziert": 0,
+ "feeds_ok": 14,
+ "feeds_fehler": 0,
+ "meldungen": 821,
+ "kandidaten": [
+  {
+   "company": "Nvidia",
+   "score": 33.8,
+   "urgency": "EIL",
+   "sources": 62,
+   "keywords": [
+    "fuehrungswechsel",
+    "justiz",
+    "kurssprung",
+    "kurssturz",
+    "politik",
+    "rueckkehr",
+    "zahlen"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Nvidia Aktie: Trump meldet Einigung bei Exportstreit",
+     "p": "AktienCheck.de",
+     "h": 0.3
+    },
+    {
+     "t": "Die indonesische Tochtergesellschaft von Megaspeed steht im Verdacht, Nvidia-Chips im Wert von Milliarden Dollar nach China geschmuggelt zu ",
+     "p": "Vietnam.vn",
+     "h": 0.4
+    },
+    {
+     "t": "Nvidia GeForce RTX 3070 Ti: Resteverwertung statt Auferstehung",
+     "p": "WinFuture",
+     "h": 0.4
+    },
+    {
+     "t": "NVIDIA explodiert: Diese Entwicklung elektrisiert die Anleger",
+     "p": "wallstreetONLINE",
+     "h": 0.5
+    },
+    {
+     "t": "Nvidia Aktie: Streit um Megaspeed",
+     "p": "Börse Express",
+     "h": 1.8
+    }
+   ]
+  },
+  {
+   "company": "Amazon",
+   "score": 27.4,
+   "urgency": "EIL",
+   "sources": 48,
+   "keywords": [
+    "fuehrungswechsel",
+    "rueckkehr",
+    "uebernahme"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Diese Heizdecke ist Testsieger, Amazon verkauft sie zum halben Preis",
+     "p": "n-tv.de",
+     "h": 0.2
+    },
+    {
+     "t": "New York verabschiedet Delivery Protection Act gegen Amazon",
+     "p": "aktien.news",
+     "h": 0.2
+    },
+    {
+     "t": "Amazon: Bis zu 20 Prozent Rabatt auf WOW- und RTL+ Guthabenkarten",
+     "p": "Macerkopf",
+     "h": 0.5
+    },
+    {
+     "t": "„Sicherer Ablageort“: Was dieser Amazon-Bote darunter versteht, macht sprachlos",
+     "p": "Giga",
+     "h": 0.5
+    },
+    {
+     "t": "Lego Star Wars Kampfdroide reduziert: Kult-Droide aus den Prequels zurück – jetzt mit Rabatt bei Amazon",
+     "p": "Express",
+     "h": 1.1
+    }
+   ]
+  },
+  {
+   "company": "Puma",
+   "score": 25.6,
+   "urgency": "EIL",
+   "sources": 12,
+   "keywords": [
+    "gewinnwarnung",
+    "kurssturz",
+    "zahlen"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Zalando Aktie: Puma-Warnung zieht Kurs 7,7 % nach unten",
+     "p": "AktienCheck.de",
+     "h": 0.4
+    },
+    {
+     "t": "MANTO JUVENTINO: O Segredo por Trás das Camisas Joma e Puma",
+     "p": "OneFootball",
+     "h": 1.3
+    },
+    {
+     "t": "Puma Aktienanalyse: Gewinnwarnung, Verlustjahr, Anta mit rund 30 Prozent – wo steht die Puma Aktie bei 18 Euro?",
+     "p": "AktienCheck.de",
+     "h": 13.0
+    },
+    {
+     "t": "Nike und Puma crashen – Adidas läuft davon",
+     "p": "AktienCheck.de",
+     "h": 13.7
+    },
+    {
+     "t": "Adidas- und Puma-Aktie legen zu: Nike meldet erneut Umsatzrückgang in China",
+     "p": "sharedeals.de",
+     "h": 15.3
+    }
+   ]
+  },
+  {
+   "company": "MTU Aero Engines",
+   "score": 24.8,
+   "urgency": "EIL",
+   "sources": 27,
+   "keywords": [
+    "kurssprung",
+    "kurssturz",
+    "uebernahme"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "MTU Aero Engines Aktie: Nach bestätigter Melrose-Prüfung abgesackt",
+     "p": "Finanztrends",
+     "h": 0.1
+    },
+    {
+     "t": "DAX-Analyse der Woche: Infineon +10 %, MTU stürzt 16 %",
+     "p": "AktienCheck.de",
+     "h": 0.5
+    },
+    {
+     "t": "Wie MTU Aero Engines, Infineon, adidas, Fresenius Medical Care, Hochtief und Rheinmetall für Gesprächsstoff im DAX sorgten",
+     "p": "Börse Social",
+     "h": 3.2
+    },
+    {
+     "t": "MTU Aero Engines Aktie: Griff nach Melrose wird geprüft",
+     "p": "Börse Global",
+     "h": 3.3
+    },
+    {
+     "t": "MTU-Aktie am 18.12.: Melrose-Schock drückt sie Richtung 300",
+     "p": "AktienCheck.de",
+     "h": 5.9
+    }
+   ]
+  },
+  {
+   "company": "Adidas",
+   "score": 19.0,
+   "urgency": "EIL",
+   "sources": 7,
+   "keywords": [
+    "kurssturz",
+    "zahlen"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Wie MTU Aero Engines, Infineon, adidas, Fresenius Medical Care, Hochtief und Rheinmetall für Gesprächsstoff im DAX sorgten",
+     "p": "Börse Social",
+     "h": 3.2
+    },
+    {
+     "t": "Amazon: Adidas Samba",
+     "p": "n-tv.de",
+     "h": 9.2
+    },
+    {
+     "t": "Nike und Puma crashen – Adidas läuft davon",
+     "p": "AktienCheck.de",
+     "h": 13.7
+    },
+    {
+     "t": "Adidas- und Puma-Aktie legen zu: Nike meldet erneut Umsatzrückgang in China",
+     "p": "sharedeals.de",
+     "h": 15.3
+    },
+    {
+     "t": "Adidas, Puma und NIKE: die Kurse kollabieren - doch diese Aktie liefert eine geniale Einstiegschance",
+     "p": "Börse Online",
+     "h": 16.0
+    }
+   ]
+  },
+  {
+   "company": "AMD",
+   "score": 16.2,
+   "urgency": "EIL",
+   "sources": 6,
+   "keywords": [
+    "rueckkehr"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "AltSign+ARMOR: Pathway verspricht 20–37% mehr Tempo auf NVIDIA- und AMD-GPUs",
+     "p": "BornCity",
+     "h": 11.3
+    },
+    {
+     "t": "Pathway meldet schnellere Matrixmultiplikation auf vorhandenen NVIDIA- und AMD-GPUs",
+     "p": "Unite.AI",
+     "h": 15.1
+    },
+    {
+     "t": "Nvidia and AMD Shares Fall on Micron Warning On Data Center Limits",
+     "p": "TradingView",
+     "h": 18.2
+    },
+    {
+     "t": "AMD Aktie Prognose: Analysten sehen im Schnitt rund 646 Dollar bei 507 – wie viel KI-Hoffnung steckt nach dem 11-Prozent-Sprung im Kurs?",
+     "p": "AktienCheck.de",
+     "h": 18.9
+    },
+    {
+     "t": "AMD Stock Falls 6% as Wedbush Raises Target to $600: What the Disconnect Means for Investors",
+     "p": "WEEX",
+     "h": 20.5
+    }
+   ]
+  }
+ ]
+}
