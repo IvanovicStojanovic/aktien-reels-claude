@@ -1,57 +1,17 @@
 {
- "stand": "2026-12-19 13:29 UTC",
+ "stand": "2026-12-19 17:51 UTC",
  "aufgabe": "EIL",
  "heute_produziert": 1,
  "feeds_ok": 14,
  "feeds_fehler": 0,
- "meldungen": 751,
+ "meldungen": 597,
  "kandidaten": [
   {
-   "company": "Amazon",
-   "score": 27.4,
-   "urgency": "EIL",
-   "sources": 45,
-   "keywords": [
-    "fuehrungswechsel",
-    "rueckkehr",
-    "uebernahme"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Amazon schmeißt beliebte XXL-Heißluftfritteuse günstig raus: Heißer Deal?",
-     "p": "n-tv.de",
-     "h": 0.1
-    },
-    {
-     "t": "Amazon-Sale am 19. und 20. Dezember: Bis zu 50 Prozent Rabatt auf Elektronik",
-     "p": "BornCity",
-     "h": 0.6
-    },
-    {
-     "t": "Amazon Aktie: Milliarden-Deal für die Rechenzentren",
-     "p": "Börse Express",
-     "h": 0.6
-    },
-    {
-     "t": "Fire TV Stick 4K ist bei Amazon günstiger als zum Black Friday",
-     "p": "CHIP",
-     "h": 0.9
-    },
-    {
-     "t": "Amazon: Pudel-Panik",
-     "p": "n-tv.de",
-     "h": 1.8
-    }
-   ]
-  },
-  {
    "company": "MTU Aero Engines",
-   "score": 25.4,
+   "score": 22.6,
    "urgency": "EIL",
-   "sources": 28,
+   "sources": 19,
    "keywords": [
-    "kurssprung",
     "kurssturz",
     "uebernahme",
     "zahlen"
@@ -59,162 +19,140 @@
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Dax setzt Erholung fort – MTU-Aktie gerät deutlich unter Druck",
+     "p": "Dosya Haber",
+     "h": 4.8
+    },
+    {
      "t": "Gewinner und Verlierer der Woche: Chips vorn, MTU stürzt",
      "p": "AktienCheck.de",
-     "h": 1.5
+     "h": 5.8
     },
     {
      "t": "Melrose-Pläne, vorsichtiger Ausblick, Rüstungsflaute: Warum MTU, Heidelberg Materials und Rheinmetall die DAX-Woche verlieren",
      "p": "AktienCheck.de",
-     "h": 1.5
+     "h": 5.8
     },
     {
      "t": "MTU Aero Engines Aktie: Höheres Melrose-Gebot mit Partner erwogen",
      "p": "Börse Express",
-     "h": 3.2
+     "h": 7.5
     },
     {
      "t": "MTU Aero Engines-Aktie: Konzern prüft mögliches Angebot für Melrose",
      "p": "AD HOC NEWS",
-     "h": 3.4
-    },
-    {
-     "t": "MTU Aero Engines Aktie: Nach bestätigter Melrose-Prüfung abgesackt",
-     "p": "Finanztrends",
-     "h": 5.3
+     "h": 7.8
     }
    ]
   },
   {
    "company": "Stellantis",
-   "score": 21.5,
+   "score": 20.6,
    "urgency": "EIL",
-   "sources": 18,
+   "sources": 15,
    "keywords": [
-    "kapital",
     "kurssturz"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Stellantis Aktie: Reuters hört von Zusatz-Stopp in Poissy",
+     "p": "Börse Express",
+     "h": 2.0
+    },
+    {
      "t": "Stellantis hebt US-Preise ab Januar um mindestens zwei Prozent an",
      "p": "aktien.news",
-     "h": 1.9
+     "h": 6.3
     },
     {
      "t": "Stellantis Aktie: Zulieferer-Sorgen kosten 13,4 Prozent",
      "p": "AktienCheck.de",
-     "h": 3.3
+     "h": 7.7
     },
     {
      "t": "Stellantis-Aktie verliert 14,56 Prozent in der Woche",
      "p": "AD HOC NEWS",
-     "h": 3.4
+     "h": 7.8
     },
     {
      "t": "Stellantis Aktie: Entschädigung für Takata-Fahrer steht",
      "p": "Börse Global",
-     "h": 4.3
-    },
-    {
-     "t": "Stellantis Aktie: Zusagen von 2024 kommen auf den Tisch",
-     "p": "Finanztrends",
-     "h": 9.3
+     "h": 8.6
     }
    ]
   },
   {
-   "company": "Volkswagen",
-   "score": 22.0,
+   "company": "Deutsche Bank",
+   "score": 20.6,
    "urgency": "HEUTE",
-   "sources": 21,
-   "keywords": [
-    "justiz",
-    "kapital",
-    "rueckruf_streik_hack"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Weihnachtsbrief enthüllt drastische Pläne bei VW – \"Schwierige Entscheidungen gehören dazu\"",
-     "p": "News38",
-     "h": 0.3
-    },
-    {
-     "t": "VW-Chef hielt Cupra für verrückt: Heute ist die Marke ein Erfolg",
-     "p": "Deutsche Wirtschaftsnachrichten",
-     "h": 2.0
-    },
-    {
-     "t": "Volkswagen: Ratingagentur Moody’s blickt düster in die Zukunft",
-     "p": "Spiegel",
-     "h": 2.3
-    },
-    {
-     "t": "Wie die VW-Krise Beschäftigten auch eine Chance bieten kann",
-     "p": "tagesschau.de",
-     "h": 3.6,
-     "u": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html"
-    },
-    {
-     "t": "Volkswagen Aktie: Vorstand will Sparziele vorziehen!",
-     "p": "Börse Express",
-     "h": 3.6
-    }
-   ]
-  },
-  {
-   "company": "Palantir",
-   "score": 19.2,
-   "urgency": "HEUTE",
-   "sources": 19,
-   "keywords": [
-    "kurssprung",
-    "zahlen"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Palantir durchbricht Handle-Einstieg: Steht der nächste massive Anstieg bevor?",
-     "p": "aktien.news",
-     "h": 0.6
-    },
-    {
-     "t": "SAP Aktie: Palantir packt beim Datenumzug mit an",
-     "p": "Börse Express",
-     "h": 1.6
-    },
-    {
-     "t": "Palantir-Aktie: Pentagon wählt drei Anbieter für Drohnen-Software",
-     "p": "AD HOC NEWS",
-     "h": 1.6
-    },
-    {
-     "t": "Palantir Aktie: SIPRI zählt 67 % Rüstungsplus!",
-     "p": "Börse Express",
-     "h": 2.3
-    },
-    {
-     "t": "“Customers Own the Model, but Palantir Still Owns the Factory.” That Keeps Its Pricing Power Intact",
-     "p": "TIKR.com",
-     "h": 4.9
-    }
-   ]
-  },
-  {
-   "company": "Boeing",
-   "score": 10.2,
-   "urgency": "WOCHE",
-   "sources": 1,
+   "sources": 10,
    "keywords": [
     "uebernahme"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Boeing Aktie: Vietjet übernimmt bestellte Flugzeuge",
+     "t": "Value-Momentum-Test vor dem Jahresende: Deutsche Bank fällt durch, Bayer, Daimler Truck und Continental bleiben – nur noch drei DAX-Werte be",
      "p": "AktienCheck.de",
-     "h": 11.5
+     "h": 1.4
+    },
+    {
+     "t": "Deutsche Bank prognostiziert: Wenn das passiert, geht es an der Börse noch weiter nach unten",
+     "p": "Börse Online",
+     "h": 1.9
+    },
+    {
+     "t": "Deutsche Bank Aktie: KfW übernimmt die Garantie!",
+     "p": "Börse Express",
+     "h": 3.5
+    },
+    {
+     "t": "Deutsche Bank Aktie News: Deutsche Bank am Freitagvormittag nahe Nulllinie",
+     "p": "Finanzen.net",
+     "h": 4.0
+    },
+    {
+     "t": "Deutsche Bank stuft Nestlé hoch und Danone herab",
+     "p": "aktien.news",
+     "h": 6.4
+    }
+   ]
+  },
+  {
+   "company": "Palantir",
+   "score": 17.6,
+   "urgency": "HEUTE",
+   "sources": 14,
+   "keywords": [
+    "kurssprung"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Palantir-Aktie: Rekord-Meldung!",
+     "p": "Börse Express",
+     "h": 3.0
+    },
+    {
+     "t": "Palantir Aktie: JPMorgans Cyber-Favorit für 2027!",
+     "p": "Finanztrends",
+     "h": 3.6
+    },
+    {
+     "t": "Palantir durchbricht Handle-Einstieg: Steht der nächste massive Anstieg bevor?",
+     "p": "aktien.news",
+     "h": 5.0
+    },
+    {
+     "t": "SAP Aktie: Palantir packt beim Datenumzug mit an",
+     "p": "Börse Express",
+     "h": 5.9
+    },
+    {
+     "t": "Palantir-Aktie: Pentagon wählt drei Anbieter für Drohnen-Software",
+     "p": "AD HOC NEWS",
+     "h": 6.0
     }
    ]
   }
