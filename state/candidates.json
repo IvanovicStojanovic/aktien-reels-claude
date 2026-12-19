@@ -1,16 +1,60 @@
 {
- "stand": "2026-12-19 17:51 UTC",
+ "stand": "2026-12-19 21:04 UTC",
  "aufgabe": "EIL",
  "heute_produziert": 1,
  "feeds_ok": 14,
  "feeds_fehler": 0,
- "meldungen": 597,
+ "meldungen": 677,
  "kandidaten": [
   {
-   "company": "MTU Aero Engines",
-   "score": 22.6,
+   "company": "Nvidia",
+   "score": 34.7,
    "urgency": "EIL",
-   "sources": 19,
+   "sources": 52,
+   "keywords": [
+    "fuehrungswechsel",
+    "justiz",
+    "kapital",
+    "kurssprung",
+    "kurssturz",
+    "politik",
+    "rueckkehr",
+    "zahlen"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Nvidia Aktie: Cloud-Kunden sollen geprüft werden!",
+     "p": "Börse Express",
+     "h": 0.4
+    },
+    {
+     "t": "Nvidia’s Margin Beats Leaned on Provision Releases. In Three of Four Quarters It “Would Have Missed the Midpoint,” WSJ Says",
+     "p": "TIKR.com",
+     "h": 1.4
+    },
+    {
+     "t": "Jensen Huang: Vermögen und NVIDIA-Anteile erklärt",
+     "p": "NeoTeo",
+     "h": 1.5
+    },
+    {
+     "t": "Booker kritisiert Nvidia-Antwort zu Huangs Rückkehr an die Spitze",
+     "p": "NeoTeo",
+     "h": 2.3
+    },
+    {
+     "t": "Berkshire hält keine Nvidia-Aktie: Was CEO Greg Abel stattdessen sagt",
+     "p": "aktien.news",
+     "h": 2.4
+    }
+   ]
+  },
+  {
+   "company": "MTU Aero Engines",
+   "score": 23.6,
+   "urgency": "EIL",
+   "sources": 18,
    "keywords": [
     "kurssturz",
     "uebernahme",
@@ -19,29 +63,29 @@
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Melrose Takeover Race: MTU's Interest Puts Financing Under the Microscope",
+     "p": "AD HOC NEWS",
+     "h": 0.5
+    },
+    {
+     "t": "MTU Aero Engines Aktie: Advent und Bain mischen mit!",
+     "p": "Kapitalmarktexperten",
+     "h": 0.9
+    },
+    {
      "t": "Dax setzt Erholung fort – MTU-Aktie gerät deutlich unter Druck",
      "p": "Dosya Haber",
-     "h": 4.8
+     "h": 8.0
     },
     {
      "t": "Gewinner und Verlierer der Woche: Chips vorn, MTU stürzt",
      "p": "AktienCheck.de",
-     "h": 5.8
+     "h": 9.0
     },
     {
      "t": "Melrose-Pläne, vorsichtiger Ausblick, Rüstungsflaute: Warum MTU, Heidelberg Materials und Rheinmetall die DAX-Woche verlieren",
      "p": "AktienCheck.de",
-     "h": 5.8
-    },
-    {
-     "t": "MTU Aero Engines Aktie: Höheres Melrose-Gebot mit Partner erwogen",
-     "p": "Börse Express",
-     "h": 7.5
-    },
-    {
-     "t": "MTU Aero Engines-Aktie: Konzern prüft mögliches Angebot für Melrose",
-     "p": "AD HOC NEWS",
-     "h": 7.8
+     "h": 9.0
     }
    ]
   },
@@ -49,44 +93,44 @@
    "company": "Stellantis",
    "score": 20.6,
    "urgency": "EIL",
-   "sources": 15,
+   "sources": 13,
    "keywords": [
     "kurssturz"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Stellantis Aktie: Reuters meldet Zahlungsaufschub!",
+     "p": "Börse Global",
+     "h": 2.2
+    },
+    {
+     "t": "Absturz bei Stellantis: Anleger fürchten jetzt noch tiefere Kurse",
+     "p": "wallstreetONLINE",
+     "h": 3.1
+    },
+    {
      "t": "Stellantis Aktie: Reuters hört von Zusatz-Stopp in Poissy",
      "p": "Börse Express",
-     "h": 2.0
+     "h": 5.2
     },
     {
      "t": "Stellantis hebt US-Preise ab Januar um mindestens zwei Prozent an",
      "p": "aktien.news",
-     "h": 6.3
+     "h": 9.5
     },
     {
      "t": "Stellantis Aktie: Zulieferer-Sorgen kosten 13,4 Prozent",
      "p": "AktienCheck.de",
-     "h": 7.7
-    },
-    {
-     "t": "Stellantis-Aktie verliert 14,56 Prozent in der Woche",
-     "p": "AD HOC NEWS",
-     "h": 7.8
-    },
-    {
-     "t": "Stellantis Aktie: Entschädigung für Takata-Fahrer steht",
-     "p": "Börse Global",
-     "h": 8.6
+     "h": 10.9
     }
    ]
   },
   {
    "company": "Deutsche Bank",
-   "score": 20.6,
+   "score": 19.6,
    "urgency": "HEUTE",
-   "sources": 10,
+   "sources": 8,
    "keywords": [
     "uebernahme"
    ],
@@ -95,27 +139,27 @@
     {
      "t": "Value-Momentum-Test vor dem Jahresende: Deutsche Bank fällt durch, Bayer, Daimler Truck und Continental bleiben – nur noch drei DAX-Werte be",
      "p": "AktienCheck.de",
-     "h": 1.4
+     "h": 4.6
     },
     {
      "t": "Deutsche Bank prognostiziert: Wenn das passiert, geht es an der Börse noch weiter nach unten",
      "p": "Börse Online",
-     "h": 1.9
+     "h": 5.1
     },
     {
      "t": "Deutsche Bank Aktie: KfW übernimmt die Garantie!",
      "p": "Börse Express",
-     "h": 3.5
+     "h": 6.8
     },
     {
      "t": "Deutsche Bank Aktie News: Deutsche Bank am Freitagvormittag nahe Nulllinie",
      "p": "Finanzen.net",
-     "h": 4.0
+     "h": 7.2
     },
     {
      "t": "Deutsche Bank stuft Nestlé hoch und Danone herab",
      "p": "aktien.news",
-     "h": 6.4
+     "h": 9.6
     }
    ]
   },
@@ -123,36 +167,63 @@
    "company": "Palantir",
    "score": 17.6,
    "urgency": "HEUTE",
-   "sources": 14,
+   "sources": 11,
    "keywords": [
     "kurssprung"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Palantir-Aktie: Rekord-Meldung!",
-     "p": "Börse Express",
-     "h": 3.0
-    },
-    {
      "t": "Palantir Aktie: JPMorgans Cyber-Favorit für 2027!",
      "p": "Finanztrends",
-     "h": 3.6
+     "h": 5.9
+    },
+    {
+     "t": "Palantir-Aktie: Rekord-Meldung!",
+     "p": "Börse Express",
+     "h": 6.3
     },
     {
      "t": "Palantir durchbricht Handle-Einstieg: Steht der nächste massive Anstieg bevor?",
      "p": "aktien.news",
-     "h": 5.0
+     "h": 8.2
     },
     {
      "t": "SAP Aktie: Palantir packt beim Datenumzug mit an",
      "p": "Börse Express",
-     "h": 5.9
+     "h": 9.1
     },
     {
      "t": "Palantir-Aktie: Pentagon wählt drei Anbieter für Drohnen-Software",
      "p": "AD HOC NEWS",
-     "h": 6.0
+     "h": 9.2
+    }
+   ]
+  },
+  {
+   "company": "Amazon",
+   "score": 14.6,
+   "urgency": "HEUTE",
+   "sources": 3,
+   "keywords": [
+    "uebernahme"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Amazon Aktie: Nvidia gewährt 364 Tage Zahlungsfrist für KI-Chips",
+     "p": "FinanceFeeds",
+     "h": 2.8
+    },
+    {
+     "t": "The Pentagon Reportedly Wants a $50 Billion Compute Infusion. Amazon, Microsoft and Oracle Are First in Line",
+     "p": "TIKR.com",
+     "h": 5.0
+    },
+    {
+     "t": "Santander Aktie: Amazon startet Ratenkauf in Irland!",
+     "p": "Börse Express",
+     "h": 17.5
     }
    ]
   }
