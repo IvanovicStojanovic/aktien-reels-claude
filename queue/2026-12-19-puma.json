@@ -1,0 +1,260 @@
+{
+ "id": "2026-12-19-puma",
+ "company": "Puma",
+ "urgency": "WOCHE",
+ "intern": "Beobachten: Turnaround noch nicht sichtbar, Cashflow besser",
+ "caption": "Puma macht im dritten Quartal währungsbereinigt 6,3 Prozent weniger Umsatz und rutscht operativ ins Minus.\n\nLaut Puma belastet die Nahost-Krise die Nachfrage, und Puma hat unrentable Geschäfte mit Mass Merchants reduziert. Lichtblicke: Asien/Pazifik wächst währungsbereinigt um 10,0 Prozent, der freie Cashflow liegt bei 92,0 Millionen Euro.\n\nBereits Wende oder noch Durststrecke? Schreib es in die Kommentare.\n\nQuellen: Puma Pressemitteilung zum dritten Quartal 2026, retail-news.de, cash.ch.\nKeine Anlageberatung. Mit KI erstellt.\n\n#puma #aktien #börse #sportartikel #finanzen #quartalszahlen",
+ "facts": [
+  {
+   "text": "Puma erzielte im dritten Quartal 2026 einen Umsatz von 1.776,2 Millionen Euro (Vorjahresquartal 1.870,1 Millionen Euro); währungsbereinigt ein Rückgang um 6,3 Prozent.",
+   "sources": [
+    {
+     "url": "https://about.puma.com/en/taxonomy/term/177",
+     "tier": "A"
+    },
+    {
+     "url": "https://retail-news.de/puma-quartalszahlen-q3-2026-umsatz-verlust/",
+     "tier": "B"
+    },
+    {
+     "url": "https://ms-aktuell.de/welt/puma-quartalszahlen-30-10-2026/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Das EBIT von Puma lag im dritten Quartal 2026 bei minus 11,4 Millionen Euro, nach plus 16,2 Millionen Euro im Vorjahresquartal.",
+   "sources": [
+    {
+     "url": "https://about.puma.com/en/taxonomy/term/177",
+     "tier": "A"
+    },
+    {
+     "url": "https://retail-news.de/puma-quartalszahlen-q3-2026-umsatz-verlust/",
+     "tier": "B"
+    },
+    {
+     "url": "https://goldesel.de/aktien/news/puma-aktie-umsatz-sinkt-ebit-fallt-ins-minus-jahresprognose-enger",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Der Umsatz von Puma in Asien/Pazifik stieg im dritten Quartal 2026 währungsbereinigt um 10,0 Prozent auf 394,6 Millionen Euro.",
+   "sources": [
+    {
+     "url": "https://about.puma.com/en/taxonomy/term/177",
+     "tier": "A"
+    },
+    {
+     "url": "https://goldesel.de/aktien/news/puma-aktie-umsatz-sinkt-ebit-fallt-ins-minus-jahresprognose-enger",
+     "tier": "B"
+    },
+    {
+     "url": "https://retail-news.de/puma-quartalszahlen-q3-2026-umsatz-verlust/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Der freie Cashflow von Puma lag im dritten Quartal 2026 bei 92,0 Millionen Euro (Vorjahresquartal minus 43,0 Millionen Euro).",
+   "sources": [
+    {
+     "url": "https://about.puma.com/en/taxonomy/term/177",
+     "tier": "A"
+    },
+    {
+     "url": "https://sgbonline.com/pumas-q3-sales-slump-6-percent-on-weakness-in-north-america-and-emea/",
+     "tier": "B"
+    },
+    {
+     "url": "https://finimize.com/content/pumas-q3-sales-fell-but-its-margins-improved",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Puma erwartet für das Gesamtjahr 2026 ein EBIT zwischen minus 80 und minus 130 Millionen Euro und weiterhin einen währungsbereinigten Umsatzrückgang im niedrigen bis mittleren einstelligen Prozentbereich.",
+   "sources": [
+    {
+     "url": "https://about.puma.com/en/taxonomy/term/177",
+     "tier": "A"
+    },
+    {
+     "url": "https://retail-news.de/puma-quartalszahlen-q3-2026-umsatz-verlust/",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.cash.ch/news/puma-sieht-trotz-anhaltendem-umsatzminus-fortschritte-aktie-gefragt-981166",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Puma belastet die anhaltende Nahost-Krise die Konsumnachfrage vor allem in der Region EMEA und in Nordamerika.",
+   "sources": [
+    {
+     "url": "https://about.puma.com/en/taxonomy/term/177",
+     "tier": "A"
+    },
+    {
+     "url": "https://sgbonline.com/pumas-q3-sales-slump-6-percent-on-weakness-in-north-america-and-emea/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Puma hat das Unternehmen unrentable Geschäfte mit Mass Merchants reduziert.",
+   "sources": [
+    {
+     "url": "https://about.puma.com/en/taxonomy/term/177",
+     "tier": "A"
+    },
+    {
+     "url": "https://sgbonline.com/pumas-q3-sales-slump-6-percent-on-weakness-in-north-america-and-emea/",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Puma · Quartalszahlen",
+  "max_seconds": 55,
+  "scenes": [
+   {
+    "type": "bignumber",
+    "label": "Puma: Umsatz im dritten Quartal 2026, währungsbereinigt",
+    "value": "−6,3 %",
+    "value_color": "red",
+    "pills": [
+     {
+      "text": "EBIT: −11,4 Mio. €",
+      "color": "red",
+      "stage": 1
+     }
+    ],
+    "source": "Quelle: Puma, Pressemitteilung zum dritten Quartal 2026",
+    "beats": [
+     {
+      "say": "Puma hat im dritten Quartal währungsbereinigt 6,3 Prozent weniger Umsatz gemacht.",
+      "stage": 0
+     },
+     {
+      "say": "Das operative Ergebnis fiel von plus 16,2 Millionen Euro auf minus 11,4 Millionen Euro.",
+      "stage": 1
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Warum?",
+    "cards": [
+     {
+      "big": "Nahost-Krise",
+      "small": "Laut Puma: belastet die Nachfrage in EMEA und Nordamerika",
+      "color": "amber",
+      "stage": 0
+     },
+     {
+      "big": "Weniger Mass Merchants",
+      "small": "Laut Puma: unrentable Geschäfte reduziert",
+      "color": "teal",
+      "stage": 1
+     }
+    ],
+    "source": "Quelle: Puma, Pressemitteilung zum dritten Quartal 2026",
+    "beats": [
+     {
+      "say": "Laut Puma belastet die Nahost-Krise die Nachfrage, vor allem in der Region EMEA und in Nordamerika.",
+      "stage": 0
+     },
+     {
+      "say": "Außerdem hat Puma laut eigener Mitteilung unrentable Geschäfte mit Mass Merchants reduziert.",
+      "stage": 1
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Lichtblicke",
+    "cards": [
+     {
+      "big": "+10,0 %",
+      "small": "Asien/Pazifik, währungsbereinigt",
+      "color": "green",
+      "stage": 0
+     },
+     {
+      "big": "92,0 Mio. €",
+      "small": "Freier Cashflow (Vorjahr −43,0 Mio. €)",
+      "color": "green",
+      "stage": 1
+     }
+    ],
+    "source": "Quelle: Puma, Pressemitteilung zum dritten Quartal 2026",
+    "beats": [
+     {
+      "say": "In Asien und im Pazifikraum wuchs der Umsatz währungsbereinigt um 10,0 Prozent.",
+      "stage": 0
+     },
+     {
+      "say": "Und der freie Cashflow lag bei 92,0 Millionen Euro, nach minus 43,0 Millionen Euro im Vorjahr.",
+      "stage": 1
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Prognose 2026",
+    "cards": [
+     {
+      "big": "−80 bis −130 Mio. €",
+      "small": "EBIT 2026",
+      "color": "red",
+      "stage": 0
+     },
+     {
+      "big": "niedriger bis mittlerer einstelliger Rückgang",
+      "small": "Umsatz, währungsbereinigt",
+      "color": "amber",
+      "stage": 1
+     }
+    ],
+    "source": "Quelle: Puma, Pressemitteilung zum dritten Quartal 2026",
+    "beats": [
+     {
+      "say": "Für das Gesamtjahr erwartet Puma ein EBIT zwischen minus 80 und minus 130 Millionen Euro.",
+      "stage": 0
+     },
+     {
+      "say": "Beim Umsatz erwartet Puma weiter einen währungsbereinigten Rückgang im niedrigen bis mittleren einstelligen Prozentbereich.",
+      "stage": 1
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Bereits Wende oder noch Durststrecke?",
+    "sub": "Schreib es in die Kommentare.",
+    "lines": [
+     "Quellen: Puma, retail-news.de, cash.ch.",
+     "Keine Anlageberatung. Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Bereits Wende oder noch Durststrecke? Schreib es in die Kommentare.",
+      "stage": 0
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "probleme": [],
+  "agent": "unabhaengig",
+  "lauf": "Vorpruefung (2 Probleme, behoben) + Nachpruefung ok"
+ }
+}
