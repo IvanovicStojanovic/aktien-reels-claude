@@ -1,0 +1,138 @@
+#!/usr/bin/env python3
+"""Pruefer ohne KI: prueft ein Queue-Element, bevor Stimme und Video entstehen.
+
+  python3 engine/check.py queue/2026-12-18-bmw.json
+
+Regeln: jede Zahl im Video und in der Caption muss in einem belegten Fakt stehen; jeder Fakt
+braucht Quellen von mindestens 2 Domains, Zahlen-Fakten mindestens eine Primaerquelle (tier A);
+keine Kauf-/Verkaufssprache; Laenge; Hinweis "Keine Anlageberatung".
+Exit 0 = bestanden, 1 = Fehler (Bericht als JSON).
+"""
+import json
+import os
+import re
+import sys
+from urllib.parse import urlparse
+
+BLOCK = [r"kaufempfehlung", r"verkaufsempfehlung", r"jetzt (?:kaufen|verkaufen|einsteigen|zuschlagen)",
+         r"kaufen oder verkaufen", r"unterbewertet", r"überbewertet", r"kursziel", r"geheimtipp",
+         r"schnäppchen", r"rakete", r"\bchancen?\b", r"\bcrash", r"nicht verpassen", r"garantiert",
+         r"\bver(?:doppel|zehnfach)"]
+WARN = [r"\bkaufen\b", r"\bverkaufen\b", r"\bwird (?:steigen|fallen)\b", r"\bkursprognose\b"]
+NUM = re.compile(r"\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?")
+KEYS = ("label", "value", "sub", "title", "text", "big", "small", "say")
+TYPES = {"bignumber", "bars", "cards", "question"}
+WPS = 2.9
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def factcheck_required(item):
+    """config.json "faktencheck": "alle" (Probephase) oder "eil" (nur Eilmeldungen) oder "aus"."""
+    try:
+        mode = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8")).get("faktencheck", "alle")
+    except Exception:
+        mode = "alle"
+    return mode == "alle" or (mode == "eil" and item.get("urgency") == "EIL")
+
+
+def numbers(text):
+    out = []
+    for m in NUM.finditer(text):
+        s = m.group()
+        if re.match(r"\.\s*(?:Quartal|Halbjahr|Mal|Platz)", text[m.end():]):
+            continue  # Ordnungszahl wie "3. Quartal"
+        n = float(s.replace(".", "").replace(",", "."))
+        if s.isdigit() and 1990 <= n <= 2040:
+            continue  # Jahreszahl
+        out.append((s, round(n, 6)))
+    return out
+
+
+def domain(url):
+    d = urlparse(url or "").netloc.lower()
+    return d[4:] if d.startswith("www.") else d
+
+
+def visible_texts(item):
+    texts = [("Caption", ln) for ln in item.get("caption", "").splitlines()
+             if not ln.strip().lower().startswith("quellen")]
+    for i, sc in enumerate(item["spec"]["scenes"], 1):
+        where = f"Szene {i}"
+        texts += [(where, sc[k]) for k in KEYS if isinstance(sc.get(k), str)]
+        for lst in ("pills", "rows", "cards", "beats"):
+            for el in sc.get(lst, []):
+                texts += [(where, el[k]) for k in KEYS if isinstance(el.get(k), str)]
+        texts += [(where, ln) for ln in sc.get("lines", []) if not ln.lower().startswith("quellen")]
+    return texts
+
+
+def run(item):
+    errors, warns = [], []
+    for f in ("id", "company", "caption", "facts", "spec"):
+        if f not in item:
+            errors.append(f"Feld fehlt: {f}")
+    if errors:
+        return {"ok": False, "errors": errors, "warnings": warns}
+
+    pool = set()
+    for i, fact in enumerate(item["facts"], 1):
+        srcs = fact.get("sources", [])
+        short = fact.get("text", "")[:70]
+        doms = {domain(s.get("url")) for s in srcs} - {""}
+        if len(doms) < 2:
+            errors.append(f"Fakt {i}: Quellen von weniger als 2 Domains ({short})")
+        einordnung = fact.get("kind") == "einordnung"
+        if not einordnung and not any(s.get("tier") == "A" for s in srcs):
+            errors.append(f"Fakt {i}: keine Primärquelle (tier A) ({short})")
+        if not einordnung:  # nur Zahlen mit Primaerbeleg zaehlen
+            pool.update(n for _, n in numbers(fact.get("text", "")))
+
+    for where, t in visible_texts(item):
+        low = t.lower()
+        for p in BLOCK:
+            m = re.search(p, low)
+            if m:
+                errors.append(f"{where}: verbotene Formulierung '{m.group()}'")
+        for p in WARN:
+            m = re.search(p, low)
+            if m:
+                warns.append(f"{where}: bitte prüfen '{m.group()}'")
+        for s, n in numbers(t):
+            if n not in pool:
+                errors.append(f"{where}: Zahl '{s}' steht in keinem belegten Fakt")
+
+    scenes = item["spec"].get("scenes", [])
+    for i, sc in enumerate(scenes, 1):
+        if sc.get("type") not in TYPES:
+            errors.append(f"Szene {i}: unbekannter Typ {sc.get('type')}")
+        if not sc.get("beats"):
+            errors.append(f"Szene {i}: keine Sprechtexte (beats)")
+    beats = [b for sc in scenes for b in sc.get("beats", [])]
+    est = sum(len(b.get("say", "").split()) for b in beats) / WPS + 0.25 * len(beats)
+    limit = item["spec"].get("max_seconds", 70)
+    if est > limit + 3:
+        errors.append(f"Zu lang: ca. {est:.0f} s (Grenze {limit} s)")
+
+    if factcheck_required(item) and not (item.get("faktencheck") or {}).get("ok"):
+        errors.append("Unabhängiger Faktencheck fehlt oder nicht bestanden")
+
+    cap = item["caption"]
+    if "keine anlageberatung" not in cap.lower():
+        errors.append("Caption: Hinweis 'Keine Anlageberatung' fehlt")
+    if len(cap) > 2200:
+        errors.append("Caption länger als 2200 Zeichen")
+    if cap.count("#") > 10:
+        warns.append("mehr als 10 Hashtags")
+
+    return {"ok": not errors, "errors": list(dict.fromkeys(errors)),
+            "warnings": list(dict.fromkeys(warns)), "sekunden_geschaetzt": round(est)}
+
+
+def main():
+    rep = run(json.load(open(sys.argv[1], encoding="utf-8")))
+    print(json.dumps(rep, ensure_ascii=False, indent=1))
+    return 0 if rep["ok"] else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

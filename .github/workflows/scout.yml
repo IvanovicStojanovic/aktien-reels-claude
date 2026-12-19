@@ -1,0 +1,23 @@
+name: Scout
+on:
+  schedule:
+    - cron: "*/30 5-20 * * *"   # alle 30 Minuten, 6:00 bis 21:30 Uhr (Winterzeit)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Nachrichten scannen
+        run: python engine/scout.py
+      - name: Kandidaten speichern
+        run: bash engine/commit_state.sh "Scout - Kandidaten aktualisiert"

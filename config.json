@@ -1,0 +1,331 @@
+{
+ "faktencheck": "alle",
+ "min_score": 10,
+ "eil_min_sources": 3,
+ "cooldown_days": 14,
+ "max_age_hours": 48,
+ "top_n": 6,
+ "frische_stunden": 12,
+ "skip_hours": 12,
+ "max_pro_tag": 4,
+ "fueller_ab_stunde": 16,
+ "nachsuche": 5,
+ "interest": [
+  "BMW",
+  "Mercedes-Benz",
+  "Volkswagen",
+  "Porsche",
+  "Nvidia",
+  "Tesla"
+ ],
+ "rss": [
+  "https://www.tagesschau.de/wirtschaft/index~rss2.xml"
+ ],
+ "google_news_de": [
+  "Aktie Chef Rücktritt",
+  "Gewinnwarnung Aktie",
+  "Prognose gesenkt Aktie",
+  "Aktie bricht ein",
+  "Übernahme Milliarden Aktie",
+  "Ad-hoc Aktie",
+  "Aktie Rekordhoch",
+  "Quartalszahlen Aktie Überraschung"
+ ],
+ "google_news_en": [
+  "CEO resigns shares",
+  "stock plunges",
+  "profit warning shares",
+  "takeover bid billion",
+  "shares surge record"
+ ],
+ "keywords": [
+  {
+   "name": "fuehrungswechsel",
+   "weight": 5,
+   "eil": true,
+   "pattern": "rücktritt|tritt zurück|zurückgetreten|abgesetzt|entlassen|gefeuert|resign|steps down|stepped down|ousted|fired"
+  },
+  {
+   "name": "rueckkehr",
+   "weight": 4,
+   "eil": true,
+   "pattern": "kehrt zurück|rückkehr|reinstated|returns as ceo"
+  },
+  {
+   "name": "gewinnwarnung",
+   "weight": 5,
+   "eil": true,
+   "pattern": "gewinnwarnung|prognose gesenkt|senkt prognose|senkt.{0,20}prognose|kappt.{0,20}prognose|profit warning|cuts (?:guidance|outlook|forecast)"
+  },
+  {
+   "name": "insolvenz",
+   "weight": 5,
+   "eil": true,
+   "pattern": "insolvenz|pleite|bankrott|bankruptcy|chapter 11"
+  },
+  {
+   "name": "kurssturz",
+   "weight": 4,
+   "eil": true,
+   "pattern": "bricht ein|stürzt ab|kurssturz|absturz|einbruch|plunge|tumble|sinks|crash"
+  },
+  {
+   "name": "kurssprung",
+   "weight": 3,
+   "pattern": "springt|schießt|rekordhoch|allzeithoch|soar|surge|record high|jump"
+  },
+  {
+   "name": "uebernahme",
+   "weight": 4,
+   "pattern": "übernahme|übernimmt|fusion|takeover|acquisition|acquire|merger"
+  },
+  {
+   "name": "justiz",
+   "weight": 3,
+   "pattern": "razzia|ermittlung|anklage|klage|anhörung|untersuchung|lawsuit|investigation|probe|hearing|subpoena"
+  },
+  {
+   "name": "politik",
+   "weight": 2,
+   "pattern": "zoll|zölle|exportkontroll|sanktion|tariff|export control|sanction"
+  },
+  {
+   "name": "rueckruf_streik_hack",
+   "weight": 2.5,
+   "pattern": "rückruf|streik|cyberangriff|hackerangriff|recall|strike|cyberattack"
+  },
+  {
+   "name": "kapital",
+   "weight": 1.5,
+   "pattern": "aktienrückkauf|rückkauf|dividende|kapitalerhöhung|buyback|dividend"
+  },
+  {
+   "name": "zahlen",
+   "weight": 1,
+   "pattern": "quartal|zahlen|bilanz|umsatz|gewinn|earnings|results|revenue"
+  }
+ ],
+ "companies": {
+  "Adidas": [
+   "Adidas"
+  ],
+  "Airbus": [
+   "Airbus"
+  ],
+  "Allianz": [
+   "Allianz"
+  ],
+  "BASF": [
+   "BASF"
+  ],
+  "Bayer": [
+   "Bayer"
+  ],
+  "Beiersdorf": [
+   "Beiersdorf"
+  ],
+  "BMW": [
+   "BMW",
+   "Bayerische Motoren Werke"
+  ],
+  "Brenntag": [
+   "Brenntag"
+  ],
+  "Commerzbank": [
+   "Commerzbank"
+  ],
+  "Continental": [
+   "Continental"
+  ],
+  "Daimler Truck": [
+   "Daimler Truck"
+  ],
+  "Deutsche Bank": [
+   "Deutsche Bank"
+  ],
+  "Deutsche Börse": [
+   "Deutsche Börse"
+  ],
+  "DHL Group": [
+   "DHL"
+  ],
+  "Deutsche Telekom": [
+   "Deutsche Telekom",
+   "Telekom"
+  ],
+  "E.ON": [
+   "E.ON",
+   "Eon"
+  ],
+  "Fresenius": [
+   "Fresenius"
+  ],
+  "Hannover Rück": [
+   "Hannover Rück"
+  ],
+  "Heidelberg Materials": [
+   "Heidelberg Materials"
+  ],
+  "Henkel": [
+   "Henkel"
+  ],
+  "Infineon": [
+   "Infineon"
+  ],
+  "Mercedes-Benz": [
+   "Mercedes-Benz",
+   "Mercedes"
+  ],
+  "Merck": [
+   "Merck"
+  ],
+  "MTU Aero Engines": [
+   "MTU"
+  ],
+  "Münchener Rück": [
+   "Münchener Rück",
+   "Munich Re"
+  ],
+  "Porsche": [
+   "Porsche"
+  ],
+  "Qiagen": [
+   "Qiagen"
+  ],
+  "Rheinmetall": [
+   "Rheinmetall"
+  ],
+  "RWE": [
+   "RWE"
+  ],
+  "SAP": [
+   "SAP"
+  ],
+  "Siemens": [
+   "Siemens"
+  ],
+  "Siemens Energy": [
+   "Siemens Energy"
+  ],
+  "Siemens Healthineers": [
+   "Siemens Healthineers"
+  ],
+  "Symrise": [
+   "Symrise"
+  ],
+  "Volkswagen": [
+   "Volkswagen",
+   "VW"
+  ],
+  "Vonovia": [
+   "Vonovia"
+  ],
+  "Zalando": [
+   "Zalando"
+  ],
+  "Lufthansa": [
+   "Lufthansa"
+  ],
+  "Puma": [
+   "Puma"
+  ],
+  "Hensoldt": [
+   "Hensoldt"
+  ],
+  "Renk": [
+   "Renk"
+  ],
+  "Thyssenkrupp": [
+   "Thyssenkrupp",
+   "ThyssenKrupp"
+  ],
+  "Nvidia": [
+   "Nvidia"
+  ],
+  "Apple": [
+   "Apple"
+  ],
+  "Microsoft": [
+   "Microsoft"
+  ],
+  "Alphabet": [
+   "Alphabet",
+   "Google"
+  ],
+  "Amazon": [
+   "Amazon"
+  ],
+  "Meta": [
+   "Meta Platforms",
+   "Meta"
+  ],
+  "Tesla": [
+   "Tesla"
+  ],
+  "Broadcom": [
+   "Broadcom"
+  ],
+  "AMD": [
+   "AMD"
+  ],
+  "Intel": [
+   "Intel"
+  ],
+  "TSMC": [
+   "TSMC"
+  ],
+  "ASML": [
+   "ASML"
+  ],
+  "Netflix": [
+   "Netflix"
+  ],
+  "Oracle": [
+   "Oracle"
+  ],
+  "Palantir": [
+   "Palantir"
+  ],
+  "OpenAI": [
+   "OpenAI"
+  ],
+  "Boeing": [
+   "Boeing"
+  ],
+  "Ferrari": [
+   "Ferrari"
+  ],
+  "Stellantis": [
+   "Stellantis"
+  ],
+  "Renault": [
+   "Renault"
+  ],
+  "Toyota": [
+   "Toyota"
+  ],
+  "BYD": [
+   "BYD"
+  ],
+  "Xiaomi": [
+   "Xiaomi"
+  ],
+  "Novo Nordisk": [
+   "Novo Nordisk"
+  ],
+  "Nestlé": [
+   "Nestlé",
+   "Nestle"
+  ],
+  "LVMH": [
+   "LVMH"
+  ],
+  "JPMorgan": [
+   "JPMorgan",
+   "JP Morgan"
+  ],
+  "Berkshire Hathaway": [
+   "Berkshire"
+  ]
+ }
+}

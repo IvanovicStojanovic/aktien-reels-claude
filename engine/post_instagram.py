@@ -1,0 +1,92 @@
+#!/usr/bin/env python3
+"""Reel ueber die offizielle Instagram-Schnittstelle posten.
+
+Umgebung (GitHub Secrets/Variablen):
+  IG_USER_ID, IG_ACCESS_TOKEN    Pflicht
+  IG_LOGIN_TYPE=facebook         Standard: Facebook Login, Video wird direkt hochgeladen
+  IG_LOGIN_TYPE=instagram        ohne Facebook-Seite; braucht VIDEO_URL (oeffentliche Adresse des Videos)
+  GRAPH_VERSION=v25.0            API-Version
+  IG_AI_LABEL=1                  Reel als KI-erstellt kennzeichnen
+
+  python3 engine/post_instagram.py out/<id>/reel.mp4 out/<id>/caption.txt [--dry-run]
+"""
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+
+
+def _req(method, url, data=None, headers=None, body=None, timeout=120):
+    h = dict(headers or {})
+    if data is not None:
+        body = urllib.parse.urlencode(data).encode()
+        h["Content-Type"] = "application/x-www-form-urlencoded"
+    req = urllib.request.Request(url, data=body, headers=h, method=method)
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return json.loads(r.read() or b"{}")
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"{method} {url.split('?')[0]} -> {e.code}: "
+                           f"{e.read().decode(errors='replace')[:400]}") from None
+
+
+def post_reel(video, caption, dry=False):
+    ig, tok = os.environ.get("IG_USER_ID"), os.environ.get("IG_ACCESS_TOKEN")
+    mode = os.environ.get("IG_LOGIN_TYPE", "facebook")
+    ver = os.environ.get("GRAPH_VERSION", "v25.0")
+    host = "https://graph.facebook.com" if mode == "facebook" else "https://graph.instagram.com"
+    params = {"media_type": "REELS", "caption": caption, "share_to_feed": "true"}
+    if os.environ.get("IG_AI_LABEL", "1") == "1":
+        params["is_ai_generated"] = "true"
+    if mode == "facebook":
+        params["upload_type"] = "resumable"
+    else:
+        params["video_url"] = os.environ.get("VIDEO_URL", "")
+
+    if dry:
+        print(f"[Trockenlauf] POST {host}/{ver}/<IG_USER_ID>/media {sorted(params)}")
+        print(f"[Trockenlauf] Upload {os.path.getsize(video)} Bytes, Status abfragen, media_publish")
+        return "trockenlauf"
+    if not ig or not tok:
+        raise RuntimeError("IG_USER_ID oder IG_ACCESS_TOKEN fehlt (GitHub Secrets)")
+    if mode != "facebook" and not params["video_url"]:
+        raise RuntimeError("IG_LOGIN_TYPE=instagram braucht VIDEO_URL")
+
+    auth = {"Authorization": f"Bearer {tok}"}
+    try:
+        c = _req("POST", f"{host}/{ver}/{ig}/media", params, auth)
+    except RuntimeError as e:
+        if "is_ai_generated" not in str(e):
+            raise
+        params.pop("is_ai_generated")  # aeltere API ohne KI-Kennzeichnung
+        c = _req("POST", f"{host}/{ver}/{ig}/media", params, auth)
+    cid = c["id"]
+
+    if mode == "facebook":
+        up = c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{ver}/{cid}"
+        with open(video, "rb") as f:
+            data = f.read()
+        _req("POST", up, headers={"Authorization": f"OAuth {tok}", "offset": "0",
+                                  "file_size": str(len(data))}, body=data, timeout=600)
+
+    for _ in range(60):  # bis zu 10 Minuten Verarbeitung
+        st = _req("GET", f"{host}/{ver}/{cid}?fields=status_code,status", headers=auth)
+        code = st.get("status_code")
+        if code == "FINISHED":
+            break
+        if code in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Instagram-Verarbeitung fehlgeschlagen: {st}")
+        time.sleep(10)
+    else:
+        raise RuntimeError("Instagram-Verarbeitung dauert zu lange")
+
+    return _req("POST", f"{host}/{ver}/{ig}/media_publish", {"creation_id": cid}, auth)["id"]
+
+
+if __name__ == "__main__":
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    cap = open(args[1], encoding="utf-8").read()
+    print(post_reel(args[0], cap, dry="--dry-run" in sys.argv))

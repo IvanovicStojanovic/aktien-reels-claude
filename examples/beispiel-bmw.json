@@ -1,0 +1,293 @@
+{
+ "id": "2026-12-18-bmw-test",
+ "company": "BMW",
+ "urgency": "WOCHE",
+ "intern": "Beobachten: niedrige Bewertung, aber Marge nahe null und China schwach",
+ "caption": "BMW rechnet 2026 im Autogeschäft mit einer Marge von fast null. Warum? China, Zölle und ein teurer Umbau. Was denkst du: teurer Übergang oder erst der Anfang?\n\nQuellen: BMW Group Quartalsmitteilung Q3 2026, BMW-Pressemitteilung 13.10.2026, Mercedes-Benz und Volkswagen Q3-Berichte, Börsen-Zeitung.\nKeine Anlageberatung. Mit KI erstellt.\n\n#bmw #aktien #autoindustrie #börse #wirtschaft #finanzen",
+ "facts": [
+  {
+   "text": "BMW-Prognose 2026, Segment Automobile: EBIT-Marge −0,5 % bis 0,5 %, also ungefähr 0 % (bisher 1 % bis 3 %); Struktur- und Portfoliomaßnahmen belasten die Marge.",
+   "sources": [
+    {
+     "url": "https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/ir/downloads/en/2026/q3/BMW_Q3-2026-EN.pdf",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.just-auto.com/news/bmw-group-trims-2026-outlook/",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.boersen-zeitung.de/unternehmen-branchen/umbau-drueckt-rendite-bmw-kappt-erneut-die-prognose",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "BMW-Auslieferungen in China im 3. Quartal 2026: −24,8 %.",
+   "sources": [
+    {
+     "url": "https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/ir/downloads/en/2026/q3/BMW_Q3-2026-EN.pdf",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.electrive.net/2026/10/13/bmw-q3-2026-mehr-elektroautos/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "BMW-Auslieferungen im 3. Quartal 2026 in Europa und den USA im Plus.",
+   "sources": [
+    {
+     "url": "https://newsroom.bmwgroup.com/global/de/bmw-group-im-dritten-quartal-mit-wachstum-in-europa-und-usa",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.electrive.net/2026/10/13/bmw-q3-2026-mehr-elektroautos/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Börsen-Zeitung leiden deutsche Hersteller in China unter einem schrumpfenden Markt; bei E-Autos bevorzugen Kunden heimische Anbieter.",
+   "sources": [
+    {
+     "url": "https://www.boersen-zeitung.de/unternehmen-branchen/china-vermasselt-auch-bmw-das-geschaeft",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/china-krise-zieht-bmw-beim-absatz-ins-minus-4338104",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Erhöhte Zölle belasten die EBIT-Marge im Segment Automobile 2026 mit rund 1,25 Prozentpunkten.",
+   "sources": [
+    {
+     "url": "https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/ir/downloads/en/2026/q3/BMW_Q3-2026-EN.pdf",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.elektroauto-news.net/news/warum-bmw-trotz-hoher-nachfrage-prognose-senkt",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Börsen-Zeitung und just-auto zieht BMW den Umbau vor: Stellenabbau im Management, ältere Modelle laufen früher aus, wegen starker Nachfrage nach der Neuen Klasse.",
+   "sources": [
+    {
+     "url": "https://www.boersen-zeitung.de/unternehmen-branchen/schnellerer-umbau-belastet-bmw",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.just-auto.com/news/bmw-group-trims-2026-outlook/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Mercedes-Benz Cars: bereinigtes EBIT im 3. Quartal 2026 560 Mio. € nach 1.139 Mio. € (−51 %).",
+   "sources": [
+    {
+     "url": "https://group.mercedes-benz.com/dokumente/investoren/berichte/zwischenberichte/q3/mercedes-benz-zwischenbericht-q3-2026.pdf",
+     "tier": "A"
+    },
+    {
+     "url": "https://jesmb.de/36882/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Volkswagen Konzern, Januar bis September 2026: operatives Ergebnis 71 Mio. €; vor Sondereffekten 8,8 Mrd. €.",
+   "sources": [
+    {
+     "url": "https://www.volkswagen-group.com/de/finanzkennzahlen-18842",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.volkswagen-group.com/de/pressemitteilungen/volkswagen-group-neunmonats-ergebnis-unterstreicht-sofortigen-handlungsdruck-20799",
+     "tier": "A"
+    },
+    {
+     "url": "https://web.de/magazine/auto/vw-druck-98-gewinn-januar-september-2026-42890714",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "BMW Group · Zahlen 2026",
+  "max_seconds": 65,
+  "scenes": [
+   {
+    "type": "bignumber",
+    "label": "Marge im BMW-Autogeschäft, Prognose 2026",
+    "value": "≈ 0 %",
+    "value_color": "amber",
+    "pills": [
+     {
+      "text": "−0,5 bis +0,5 %",
+      "color": "white",
+      "stage": 1
+     }
+    ],
+    "source": "Quelle: BMW Quartalsmitteilung zum 30.9.2026",
+    "beats": [
+     {
+      "say": "BMW rechnet 2026 im Autogeschäft mit einer Marge von ungefähr null.",
+      "stage": 0
+     },
+     {
+      "say": "Wie kann das sein?",
+      "stage": 1
+     }
+    ]
+   },
+   {
+    "type": "bignumber",
+    "label": "BMW-Auslieferungen in China, 3. Quartal 2026",
+    "value": "−24,8 %",
+    "value_color": "red",
+    "pills": [
+     {
+      "text": "Europa im Plus",
+      "color": "green",
+      "stage": 1
+     },
+     {
+      "text": "USA im Plus",
+      "color": "green",
+      "stage": 1
+     }
+    ],
+    "source": "Quelle: BMW Quartalsmitteilung und Pressemitteilung",
+    "beats": [
+     {
+      "say": "In China lieferte BMW im dritten Quartal 24,8 Prozent weniger Autos aus.",
+      "stage": 0
+     },
+     {
+      "say": "In Europa und den USA ging es dagegen nach oben.",
+      "stage": 1
+     },
+     {
+      "say": "Laut Börsen-Zeitung schrumpft der Markt in China, und bei E-Autos greifen viele zu heimischen Marken.",
+      "stage": 1
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Was zusätzlich belastet",
+    "cards": [
+     {
+      "big": "≈ 1,25 Punkte",
+      "small": "Margenbelastung durch Zölle 2026, laut BMW",
+      "color": "amber",
+      "stage": 0
+     },
+     {
+      "big": "Umbau",
+      "small": "Laut Börsen-Zeitung: Stellenabbau im Management, ältere Modelle laufen früher aus",
+      "color": "teal",
+      "stage": 1
+     }
+    ],
+    "source": "Quellen: BMW Quartalsmitteilung (Zölle); Börsen-Zeitung (Umbau)",
+    "beats": [
+     {
+      "say": "Dazu kommen Zölle: rund 1,25 Prozentpunkte Margenbelastung, sagt BMW.",
+      "stage": 0
+     },
+     {
+      "say": "Und laut Börsen-Zeitung zieht BMW den Umbau vor: Stellenabbau im Management, ältere Modelle laufen früher aus, weil die Neue Klasse stark gefragt ist.",
+      "stage": 1
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Prognose Marge Autogeschäft 2026",
+    "arrows": true,
+    "cards": [
+     {
+      "big": "1 bis 3 %",
+      "small": "bisherige Prognose",
+      "color": "muted",
+      "stage": 0
+     },
+     {
+      "big": "−0,5 bis +0,5 %",
+      "small": "neue Prognose",
+      "color": "red",
+      "stage": 1
+     }
+    ],
+    "source": "Quelle: BMW Quartalsmitteilung zum 30.9.2026",
+    "beats": [
+     {
+      "say": "Die Prognose lag bei 1 bis 3 Prozent.",
+      "stage": 0
+     },
+     {
+      "say": "Jetzt: minus 0,5 bis plus 0,5.",
+      "stage": 1
+     },
+     {
+      "say": "Einen großen Teil davon machen laut BMW die Umbaumaßnahmen aus.",
+      "stage": 1
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Die Konkurrenz",
+    "cards": [
+     {
+      "big": "−51 %",
+      "small": "Mercedes-Benz Cars: bereinigtes EBIT im 3. Quartal (560 statt 1.139 Mio. €)",
+      "color": "red",
+      "stage": 0
+     },
+     {
+      "big": "71 Mio. €",
+      "small": "VW: operatives Ergebnis Januar bis September (vor Sondereffekten 8,8 Mrd. €)",
+      "color": "amber",
+      "stage": 1
+     }
+    ],
+    "source": "Quelle: Mercedes-Benz und Volkswagen, Berichte zum 3. Quartal",
+    "beats": [
+     {
+      "say": "Auch die Konkurrenz kämpft: Bei Mercedes sank das bereinigte Ergebnis der Pkw-Sparte im dritten Quartal um 51 Prozent.",
+      "stage": 0
+     },
+     {
+      "say": "VW kam in neun Monaten auf 71 Millionen Euro operatives Ergebnis, vor Sondereffekten 8,8 Milliarden.",
+      "stage": 1
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Teurer Übergang oder erst der Anfang?",
+    "sub": "Schreib es in die Kommentare.",
+    "lines": [
+     "Quellen: BMW Group Quartalsmitteilung 30.09.2026, BMW-Pressemitteilung 13.10.2026, Mercedes-Benz, Volkswagen, Börsen-Zeitung.",
+     "Keine Anlageberatung. Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Teurer Übergang oder erst der Anfang? Schreib es in die Kommentare.",
+      "stage": 0
+     }
+    ]
+   }
+  ]
+ }
+}
