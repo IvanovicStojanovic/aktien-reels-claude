@@ -1,0 +1,184 @@
+{
+ "id": "2026-12-19-nvidia",
+ "company": "Nvidia",
+ "urgency": "EIL",
+ "intern": "Beobachten: politisches Risiko um China-Geschäft, Ausgang offen",
+ "caption": "Trump sagt: Der Streit um Nvidias China-Chips ist beigelegt.\n\nDahinter steckt viel Geld: Die Lizenzpflicht für den China-Chip H20 führte bei Nvidia zu einer Belastung von 4,5 Milliarden Dollar. Und in Washington gab es zuletzt Differenzen zwischen zwei Ministern über die Exportbeschränkungen.\n\nDauerhafte Einigung oder nur eine Pause? Schreib es in die Kommentare.\n\nStand: Freitag.\nQuellen: Nvidia (Quartalsmitteilung, Geschäftsbericht), Reuters, AP, Börsen-Zeitung, Tagesspiegel.\nKeine Anlageberatung. Mit KI erstellt.\n\n#nvidia #aktien #börse #chips #china #finanzen",
+ "facts": [
+  {
+   "text": "Nvidia verbuchte im ersten Quartal des Geschäftsjahres 2026 eine Belastung von 4,5 Milliarden Dollar für überschüssige Bestände und Abnahmeverpflichtungen beim China-Chip H20, nachdem die US-Regierung im April 2025 eine Lizenz für H20-Exporte nach China verlangt hatte.",
+   "sources": [
+    {
+     "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2026",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+     "tier": "A"
+    },
+    {
+     "url": "https://techcrunch.com/2025/05/28/nvidia-expects-to-lose-billions-in-revenue-due-to-h20-chip-licensing-requirements",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Nvidia konnte im ersten Quartal des Geschäftsjahres 2026 wegen der Lizenzpflicht weitere 2,5 Milliarden Dollar H20-Umsatz nicht ausliefern.",
+   "sources": [
+    {
+     "url": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Financial-Results-for-First-Quarter-Fiscal-2026/",
+     "tier": "A"
+    },
+    {
+     "url": "https://techcrunch.com/?p=3012765",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Reuters sagte Präsident Trump am Freitag, Handelsminister Lutnick und Finanzminister Bessent hätten ihre Differenzen über die Exportbeschränkungen für Nvidia-Chips nach China ausgeräumt.",
+   "sources": [
+    {
+     "url": "https://www.usnews.com/news/us/articles/2026-12-18/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute",
+     "tier": "B"
+    },
+    {
+     "url": "https://aktiencheck.de/artikel/nvidia-aktie-trump-meldet-einigung-bei-exportstreit",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut AP war Finanzminister Bessent frustriert, dass das Handelsministerium Beschränkungen für den Export bestimmter Nvidia-Chips nach China verzögerte.",
+   "sources": [
+    {
+     "url": "https://www.itv.com/news/2026-11-13/bessent-says-lutnicks-commerce-department-slow-to-restrict-megaspeed",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.aljazeera.com/economy/2026/11/17/bessent-vs-lutnick-who-is-winning-the-china-chip-debate",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Börsen-Zeitung und Tagesspiegel wirft das US-Justizministerium einem chinesischen Manager vor, im Interesse von Megaspeed Server mit Nvidia-Chips nach China umgeleitet zu haben.",
+   "sources": [
+    {
+     "url": "https://www.boersen-zeitung.de/news/bz-all-rss/unternehmen-branchen/us-justiz-wirft-chinesischem-manager-illegale-chip-umleitung-vor",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/article16383874.ece",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Nvidia · China-Chips",
+  "max_seconds": 45,
+  "scenes": [
+   {
+    "type": "bignumber",
+    "label": "Belastung für Nvidia durch H20-Auflagen",
+    "value": "4,5 Mrd. $",
+    "value_color": "red",
+    "pills": [
+     {
+      "text": "dazu 2,5 Mrd. $ nicht auslieferbar",
+      "color": "amber",
+      "stage": 1
+     }
+    ],
+    "source": "Quelle: Nvidia, Quartalsmitteilung und Geschäftsbericht",
+    "beats": [
+     {
+      "say": "Stand Freitag: Trump sagt laut Reuters, die Differenzen in seiner Regierung über die Exportbeschränkungen für Nvidia-Chips seien ausgeräumt.",
+      "stage": 0
+     },
+     {
+      "say": "Die Lizenzpflicht für den China-Chip H20 führte bei Nvidia im ersten Quartal des Geschäftsjahres 2026 zu einer Belastung von 4,5 Milliarden Dollar.",
+      "stage": 1
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Was damals passierte",
+    "cards": [
+     {
+      "big": "April 2025",
+      "small": "US-Regierung verlangt Lizenz für H20-Exporte nach China",
+      "color": "amber",
+      "stage": 0
+     },
+     {
+      "big": "2,5 Mrd. $",
+      "small": "H20-Umsatz, den Nvidia im Quartal nicht ausliefern konnte",
+      "color": "red",
+      "stage": 1
+     }
+    ],
+    "source": "Quelle: Nvidia, Mitteilung zum ersten Quartal des Geschäftsjahres 2026",
+    "beats": [
+     {
+      "say": "Im April 2025 verlangte die US-Regierung eine Lizenz für H20-Exporte nach China.",
+      "stage": 0
+     },
+     {
+      "say": "Nvidia konnte deshalb weitere 2,5 Milliarden Dollar Umsatz nicht ausliefern.",
+      "stage": 1
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Der Streit in Washington",
+    "cards": [
+     {
+      "big": "Bessent",
+      "small": "Laut AP: frustriert über verzögerte Beschränkungen des Handelsministeriums",
+      "color": "amber",
+      "stage": 0
+     },
+     {
+      "big": "Vorwurf",
+      "small": "Laut Börsen-Zeitung: US-Justiz wirft Manager Umleitung von Nvidia-Chips vor",
+      "color": "teal",
+      "stage": 1
+     }
+    ],
+    "source": "Quellen: AP, Börsen-Zeitung",
+    "beats": [
+     {
+      "say": "Zuletzt gab es Streit zwischen zwei Ministern: Finanzminister Bessent war laut AP frustriert, dass das Handelsministerium Beschränkungen für Nvidia-Chips nach China verzögerte.",
+      "stage": 0
+     },
+     {
+      "say": "Dazu wirft die US-Justiz laut Börsen-Zeitung einem chinesischen Manager vor, Server mit Nvidia-Chips im Interesse von Megaspeed nach China umgeleitet zu haben.",
+      "stage": 1
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Dauerhafte Einigung oder nur eine Pause?",
+    "sub": "Schreib es in die Kommentare.",
+    "lines": [
+     "Quellen: Nvidia, Reuters, AP, Börsen-Zeitung, Tagesspiegel.",
+     "Keine Anlageberatung. Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Dauerhafte Einigung oder nur eine Pause? Schreib es in die Kommentare.",
+      "stage": 0
+     }
+    ]
+   }
+  ]
+ }
+}
