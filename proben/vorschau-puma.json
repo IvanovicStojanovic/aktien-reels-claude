@@ -1,0 +1,270 @@
+{
+ "id": "UNGEPRUEFT-puma",
+ "company": "Puma",
+ "urgency": "WOCHE",
+ "intern": "Beobachten: Turnaround noch nicht sichtbar, Cashflow besser",
+ "caption": "Puma macht im dritten Quartal währungsbereinigt 6,3 Prozent weniger Umsatz und rutscht operativ ins Minus.\n\nLaut Puma belastet die Nahost-Krise die Nachfrage, und Puma hat unrentable Geschäfte mit Mass Merchants reduziert. Lichtblicke: Asien/Pazifik wächst währungsbereinigt um 10,0 Prozent, der freie Cashflow liegt bei 92,0 Millionen Euro.\n\nBereits Wende oder noch Durststrecke? Schreib es in die Kommentare.\n\nQuellen: Puma Pressemitteilung zum dritten Quartal 2026, retail-news.de, cash.ch.\nKeine Anlageberatung. Mit KI erstellt.\n\n#puma #aktien #börse #sportartikel #finanzen #quartalszahlen",
+ "facts": [
+  {
+   "text": "Puma erzielte im dritten Quartal 2026 einen Umsatz von 1.776,2 Millionen Euro (Vorjahresquartal 1.870,1 Millionen Euro); währungsbereinigt ein Rückgang um 6,3 Prozent.",
+   "sources": [
+    {
+     "url": "https://about.puma.com/en/taxonomy/term/177",
+     "tier": "A"
+    },
+    {
+     "url": "https://retail-news.de/puma-quartalszahlen-q3-2026-umsatz-verlust/",
+     "tier": "B"
+    },
+    {
+     "url": "https://ms-aktuell.de/welt/puma-quartalszahlen-30-10-2026/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Das EBIT von Puma lag im dritten Quartal 2026 bei minus 11,4 Millionen Euro, nach plus 16,2 Millionen Euro im Vorjahresquartal.",
+   "sources": [
+    {
+     "url": "https://about.puma.com/en/taxonomy/term/177",
+     "tier": "A"
+    },
+    {
+     "url": "https://retail-news.de/puma-quartalszahlen-q3-2026-umsatz-verlust/",
+     "tier": "B"
+    },
+    {
+     "url": "https://goldesel.de/aktien/news/puma-aktie-umsatz-sinkt-ebit-fallt-ins-minus-jahresprognose-enger",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Der Umsatz von Puma in Asien/Pazifik stieg im dritten Quartal 2026 währungsbereinigt um 10,0 Prozent auf 394,6 Millionen Euro.",
+   "sources": [
+    {
+     "url": "https://about.puma.com/en/taxonomy/term/177",
+     "tier": "A"
+    },
+    {
+     "url": "https://goldesel.de/aktien/news/puma-aktie-umsatz-sinkt-ebit-fallt-ins-minus-jahresprognose-enger",
+     "tier": "B"
+    },
+    {
+     "url": "https://retail-news.de/puma-quartalszahlen-q3-2026-umsatz-verlust/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Der freie Cashflow von Puma lag im dritten Quartal 2026 bei 92,0 Millionen Euro (Vorjahresquartal minus 43,0 Millionen Euro).",
+   "sources": [
+    {
+     "url": "https://about.puma.com/en/taxonomy/term/177",
+     "tier": "A"
+    },
+    {
+     "url": "https://sgbonline.com/pumas-q3-sales-slump-6-percent-on-weakness-in-north-america-and-emea/",
+     "tier": "B"
+    },
+    {
+     "url": "https://finimize.com/content/pumas-q3-sales-fell-but-its-margins-improved",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Puma erwartet für das Gesamtjahr 2026 ein EBIT zwischen minus 80 und minus 130 Millionen Euro und weiterhin einen währungsbereinigten Umsatzrückgang im niedrigen bis mittleren einstelligen Prozentbereich.",
+   "sources": [
+    {
+     "url": "https://about.puma.com/en/taxonomy/term/177",
+     "tier": "A"
+    },
+    {
+     "url": "https://retail-news.de/puma-quartalszahlen-q3-2026-umsatz-verlust/",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.cash.ch/news/puma-sieht-trotz-anhaltendem-umsatzminus-fortschritte-aktie-gefragt-981166",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Puma belastet die anhaltende Nahost-Krise die Konsumnachfrage vor allem in der Region EMEA und in Nordamerika.",
+   "sources": [
+    {
+     "url": "https://about.puma.com/en/taxonomy/term/177",
+     "tier": "A"
+    },
+    {
+     "url": "https://sgbonline.com/pumas-q3-sales-slump-6-percent-on-weakness-in-north-america-and-emea/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Puma hat das Unternehmen unrentable Geschäfte mit Mass Merchants reduziert.",
+   "sources": [
+    {
+     "url": "https://about.puma.com/en/taxonomy/term/177",
+     "tier": "A"
+    },
+    {
+     "url": "https://sgbonline.com/pumas-q3-sales-slump-6-percent-on-weakness-in-north-america-and-emea/",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Puma · Quartalszahlen",
+  "max_seconds": 50,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Puma-Check",
+    "accent": "red",
+    "text": "Puma operativ im *Minus*. Aber *warum*?",
+    "sub": "Schauen wir genauer hin.",
+    "beats": [
+     {
+      "say": "Puma rutscht operativ ins Minus. Aber warum? Schauen wir genauer hin.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "bignumber",
+    "label": "Operatives Ergebnis im dritten Quartal",
+    "value": "−11,4 Mio. €",
+    "value_color": "red",
+    "pills": [
+     {
+      "text": "Vorjahr: +16,2 Mio. €",
+      "color": "muted",
+      "stage": 1
+     }
+    ],
+    "source": "Quelle: Puma, Pressemitteilung zum dritten Quartal 2026",
+    "beats": [
+     {
+      "say": "Im dritten Quartal fällt Pumas operatives Ergebnis auf minus 11,4 Millionen Euro.",
+      "stage": 0
+     },
+     {
+      "say": "Im Vorjahr stand hier noch ein Plus von 16,2 Millionen Euro.",
+      "stage": 1
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Was bremst?",
+    "arrows": false,
+    "source": "Quelle: Puma, Pressemitteilung zum dritten Quartal 2026",
+    "cards": [
+     {
+      "big": "Nahost-Krise",
+      "small": "belastet die Nachfrage, laut Puma",
+      "color": "amber",
+      "stage": 0
+     },
+     {
+      "big": "Unrentable Geschäfte",
+      "small": "mit Massenhändlern reduziert, laut Puma",
+      "color": "teal",
+      "stage": 1
+     }
+    ],
+    "beats": [
+     {
+      "say": "Laut Puma belastet die Nahost-Krise die Nachfrage, vor allem in der Region EMEA und in Nordamerika.",
+      "stage": 0
+     },
+     {
+      "say": "Außerdem hat Puma laut eigener Mitteilung unrentable Geschäfte mit Massenhändlern reduziert.",
+      "stage": 1
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Was läuft gut?",
+    "arrows": false,
+    "source": "Quelle: Puma, Pressemitteilung zum dritten Quartal 2026",
+    "cards": [
+     {
+      "big": "+10,0 %",
+      "small": "Asien und Pazifik, währungsbereinigt",
+      "color": "green",
+      "stage": 0
+     },
+     {
+      "big": "92,0 Mio. €",
+      "small": "freier Cashflow",
+      "color": "green",
+      "stage": 1
+     }
+    ],
+    "beats": [
+     {
+      "say": "In Asien und im Pazifikraum wuchs der Umsatz währungsbereinigt um 10,0 Prozent.",
+      "stage": 0
+     },
+     {
+      "say": "Und der freie Cashflow lag bei 92,0 Millionen Euro, nach minus 43,0 Millionen Euro im Vorjahr.",
+      "stage": 1
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Wie geht es weiter?",
+    "arrows": false,
+    "source": "Quelle: Puma, Pressemitteilung zum dritten Quartal 2026",
+    "cards": [
+     {
+      "big": "−80 bis −130 Mio. €",
+      "small": "operatives Ergebnis 2026",
+      "color": "red",
+      "stage": 0
+     },
+     {
+      "big": "Umsatz-Rückgang",
+      "small": "währungsbereinigt, niedriger bis mittlerer einstelliger Prozentbereich",
+      "color": "amber",
+      "stage": 1
+     }
+    ],
+    "beats": [
+     {
+      "say": "Für das Gesamtjahr 2026 erwartet Puma ein operatives Ergebnis zwischen minus 80 und minus 130 Millionen Euro.",
+      "stage": 0
+     },
+     {
+      "say": "Beim Umsatz erwartet Puma einen währungsbereinigten Rückgang im niedrigen bis mittleren einstelligen Prozentbereich.",
+      "stage": 1
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Bereits Wende oder noch Durststrecke?",
+    "sub": "Schreib es in die Kommentare.",
+    "lines": [
+     "Quellen: Puma, retail-news.de, cash.ch.",
+     "Keine Anlageberatung. Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Bereits Wende oder noch Durststrecke? Schreib es in die Kommentare.",
+      "stage": 0
+     }
+    ]
+   }
+  ]
+ }
+}

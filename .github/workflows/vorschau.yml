@@ -1,0 +1,34 @@
+name: Vorschau (ungeprüft, nur ansehen)
+on:
+  workflow_dispatch:
+    inputs:
+      datei:
+        description: "Auftrag in proben/"
+        default: "proben/vorschau-puma.json"
+permissions:
+  contents: write
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+jobs:
+  vorschau:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TTS_ENGINE: ${{ vars.TTS_ENGINE || 'piper' }}
+      PIPER_VOICE: ${{ vars.PIPER_VOICE || 'de_DE-thorsten-high' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q -r requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: voices
+          key: voice-${{ env.PIPER_VOICE }}
+      - run: python engine/vorschau.py "${{ inputs.datei }}"
+      - run: bash engine/commit_state.sh "Vorschau ungeprüft ${{ github.run_number }}"
