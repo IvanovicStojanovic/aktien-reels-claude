@@ -66,6 +66,46 @@ def visible_texts(item):
     return texts
 
 
+def _norm_tokens(text):
+    t = text.lower().replace("*", "")
+    t = re.sub(r"[\u2212\u2013-](?=\d)", " minus ", t)
+    t = re.sub(r"\+(?=\d)", " plus ", t)
+    t = t.replace("%", " prozent ").replace("mio.", " millionen ").replace("mrd.", " milliarden ")
+    t = t.replace("\u20ac", " euro ").replace("$", " dollar ")
+    return re.findall(r"\d+(?:,\d+)?|[a-zäöüß]+", t)
+
+
+def _screen_texts(sc):
+    out = []
+    for k in ("label", "value", "sub", "text"):
+        if isinstance(sc.get(k), str):
+            out.append(sc[k])
+    out += [p.get("text", "") for p in sc.get("pills", [])]
+    for c in sc.get("cards", []):
+        out += [c.get("big", ""), c.get("small", "")]
+    for r in sc.get("rows", []):
+        out += [r.get("label", ""), r.get("value", ""), r.get("text", "")]
+    return out
+
+
+def match_lint(spec):
+    """Alles, was auf dem Bildschirm steht, muss im Sprechtext derselben Szene vorkommen."""
+    errs = []
+    for i, sc in enumerate(spec.get("scenes", []), 1):
+        spoken = _norm_tokens(" ".join(b.get("say", "") for b in sc.get("beats", [])))
+        for txt in _screen_texts(sc):
+            for tok in _norm_tokens(txt):
+                if tok == "plus" or (len(tok) <= 3 and not tok.isdigit()):
+                    continue
+                if tok.isdigit() or "," in tok:
+                    ok = tok in spoken
+                else:
+                    ok = any(tok[:5] == w[:5] for w in spoken)
+                if not ok:
+                    errs.append(f"Bild/Ton: Szene {i}: '{tok}' steht im Bild ('{txt}'), wird aber nicht gesprochen")
+    return errs
+
+
 def run(item):
     errors, warns = [], []
     for f in ("id", "company", "caption", "facts", "spec"):
@@ -106,6 +146,8 @@ def run(item):
         errors += ["Layout: " + m for m in render.lint_spec(item["spec"])]
     except Exception as e:  # Layoutpruefung darf den Rest nicht verhindern
         warns.append(f"Layoutprüfung nicht möglich: {e}")
+
+    errors += match_lint(item["spec"])
 
     scenes = item["spec"].get("scenes", [])
     for i, sc in enumerate(scenes, 1):
