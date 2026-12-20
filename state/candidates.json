@@ -1,16 +1,16 @@
 {
- "stand": "2026-12-19 21:04 UTC",
+ "stand": "2026-12-20 10:40 UTC",
  "aufgabe": "EIL",
- "heute_produziert": 1,
+ "heute_produziert": 0,
  "feeds_ok": 14,
  "feeds_fehler": 0,
- "meldungen": 677,
+ "meldungen": 583,
  "kandidaten": [
   {
    "company": "Nvidia",
    "score": 34.7,
    "urgency": "EIL",
-   "sources": 52,
+   "sources": 51,
    "keywords": [
     "fuehrungswechsel",
     "justiz",
@@ -24,29 +24,29 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Nvidia Aktie: Cloud-Kunden sollen geprüft werden!",
-     "p": "Börse Express",
-     "h": 0.4
+     "t": "Nvidia Aktie: US-Justiz wollte Handelsbeamten ausfragen",
+     "p": "Börse Global",
+     "h": 0.2
     },
     {
-     "t": "Nvidia’s Margin Beats Leaned on Provision Releases. In Three of Four Quarters It “Would Have Missed the Midpoint,” WSJ Says",
-     "p": "TIKR.com",
+     "t": "Aktie im Fokus: NVIDIA – Abwärtstrend intakt, Erholung möglich",
+     "p": "Broker-Test.de",
+     "h": 0.8
+    },
+    {
+     "t": "Absturz der Anlegerlieblinge: Was 2027 für Gold, Bitcoin und Nvidia bringt",
+     "p": "T-Online",
+     "h": 0.9
+    },
+    {
+     "t": "Vera-Rubin-200: Nvidia plant Leasing ab 5 US-Dollar je GPU-Stunde",
+     "p": "BornCity",
      "h": 1.4
     },
     {
-     "t": "Jensen Huang: Vermögen und NVIDIA-Anteile erklärt",
-     "p": "NeoTeo",
-     "h": 1.5
-    },
-    {
-     "t": "Booker kritisiert Nvidia-Antwort zu Huangs Rückkehr an die Spitze",
-     "p": "NeoTeo",
-     "h": 2.3
-    },
-    {
-     "t": "Berkshire hält keine Nvidia-Aktie: Was CEO Greg Abel stattdessen sagt",
-     "p": "aktien.news",
-     "h": 2.4
+     "t": "An analysis estimates Nvidia shares could reach...",
+     "p": "Pluang",
+     "h": 1.6
     }
    ]
   },
@@ -54,7 +54,7 @@
    "company": "MTU Aero Engines",
    "score": 23.6,
    "urgency": "EIL",
-   "sources": 18,
+   "sources": 16,
    "keywords": [
     "kurssturz",
     "uebernahme",
@@ -63,167 +63,180 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Melrose Takeover Race: MTU's Interest Puts Financing Under the Microscope",
-     "p": "AD HOC NEWS",
-     "h": 0.5
-    },
-    {
      "t": "MTU Aero Engines Aktie: Advent und Bain mischen mit!",
      "p": "Kapitalmarktexperten",
-     "h": 0.9
+     "h": 2.7
     },
     {
-     "t": "Dax setzt Erholung fort – MTU-Aktie gerät deutlich unter Druck",
-     "p": "Dosya Haber",
-     "h": 8.0
-    },
-    {
-     "t": "Gewinner und Verlierer der Woche: Chips vorn, MTU stürzt",
+     "t": "MTU Aktie nach dem Melrose-Schock: Übertreibung mit Haken",
      "p": "AktienCheck.de",
-     "h": 9.0
+     "h": 3.2
     },
     {
-     "t": "Melrose-Pläne, vorsichtiger Ausblick, Rüstungsflaute: Warum MTU, Heidelberg Materials und Rheinmetall die DAX-Woche verlieren",
-     "p": "AktienCheck.de",
-     "h": 9.0
+     "t": "MTU Aero Engines Weighs Bid for Melrose Amid UK Defense Concerns",
+     "p": "gadget.qoo10.co.id",
+     "h": 11.9
+    },
+    {
+     "t": "MTU Considers Takeover Bid for British Aerospace Group Melrose",
+     "p": "cwibc.co.id",
+     "h": 11.9
+    },
+    {
+     "t": "MTU Weighs Takeover Bid for UK Aerospace Group Melrose",
+     "p": "Demokratis.co.id",
+     "h": 12.3
     }
    ]
   },
   {
-   "company": "Stellantis",
-   "score": 20.6,
+   "company": "AMD",
+   "score": 21.2,
    "urgency": "EIL",
-   "sources": 13,
+   "sources": 16,
    "keywords": [
-    "kurssturz"
+    "rueckkehr",
+    "zahlen"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Stellantis Aktie: Reuters meldet Zahlungsaufschub!",
-     "p": "Börse Global",
-     "h": 2.2
+     "t": "Incus 7.8: Update bringt AMD SEV-SNP und schließt 32 Sicherheitslücken",
+     "p": "AD HOC NEWS",
+     "h": 1.3
     },
     {
-     "t": "Absturz bei Stellantis: Anleger fürchten jetzt noch tiefere Kurse",
-     "p": "wallstreetONLINE",
-     "h": 3.1
+     "t": "Booking erneuert seine Rechenzentren mit AMD EPYC 9474F der vierten Generation",
+     "p": "Foro3D",
+     "h": 3.4
     },
     {
-     "t": "Stellantis Aktie: Reuters hört von Zusatz-Stopp in Poissy",
+     "t": "AMD Software 26.12.1 WHQL: neue Profile und DXCGC-Unterstützung auf RDNA",
+     "p": "Foro3D",
+     "h": 3.4
+    },
+    {
+     "t": "AMD Medusa Point: 22 Zen-6-Kerne im Notebook, aber nur RDNA 3.5",
+     "p": "PC Games Hardware",
+     "h": 4.2
+    },
+    {
+     "t": "AMD Aktie: Analyst Sasse sieht Rechenzentren als Puffer gegen KI-Rabatte",
      "p": "Börse Express",
-     "h": 5.2
-    },
-    {
-     "t": "Stellantis hebt US-Preise ab Januar um mindestens zwei Prozent an",
-     "p": "aktien.news",
-     "h": 9.5
-    },
-    {
-     "t": "Stellantis Aktie: Zulieferer-Sorgen kosten 13,4 Prozent",
-     "p": "AktienCheck.de",
-     "h": 10.9
+     "h": 4.6
     }
    ]
   },
   {
-   "company": "Deutsche Bank",
+   "company": "Oracle",
+   "score": 23.0,
+   "urgency": "HEUTE",
+   "sources": 9,
+   "keywords": [
+    "kurssprung",
+    "uebernahme",
+    "zahlen"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Die wichtigsten Aktien-News der Woche: Amazon, Bayer, Alphabet, Nvidia, Micron, Oracle, Rheinmetall",
+     "p": "Börse Online",
+     "h": 2.7
+    },
+    {
+     "t": "Oracle Q4 FY2026: Record Revenue $19.2B, OCI Surges 93%, But Financing Risk Drives Stock Down to $142",
+     "p": "TradingKey",
+     "h": 13.1
+    },
+    {
+     "t": "Oracle Aktie: Energy Transfer lässt Project Jupiter warten",
+     "p": "Börse Express",
+     "h": 14.4
+    },
+    {
+     "t": "Cramer’s OpenAI warning sends a signal to Oracle stock investors",
+     "p": "TheStreet",
+     "h": 14.6
+    },
+    {
+     "t": "Abverkauf bei CoreWeave- und Oracle-Aktien: Steigen die Schuldenrisiken bei KI-Infrastruktur?",
+     "p": "TradingKey",
+     "h": 16.0
+    }
+   ]
+  },
+  {
+   "company": "Boeing",
    "score": 19.6,
    "urgency": "HEUTE",
-   "sources": 8,
+   "sources": 14,
    "keywords": [
     "uebernahme"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Value-Momentum-Test vor dem Jahresende: Deutsche Bank fällt durch, Bayer, Daimler Truck und Continental bleiben – nur noch drei DAX-Werte be",
-     "p": "AktienCheck.de",
-     "h": 4.6
-    },
-    {
-     "t": "Deutsche Bank prognostiziert: Wenn das passiert, geht es an der Börse noch weiter nach unten",
-     "p": "Börse Online",
-     "h": 5.1
-    },
-    {
-     "t": "Deutsche Bank Aktie: KfW übernimmt die Garantie!",
-     "p": "Börse Express",
-     "h": 6.8
-    },
-    {
-     "t": "Deutsche Bank Aktie News: Deutsche Bank am Freitagvormittag nahe Nulllinie",
-     "p": "Finanzen.net",
-     "h": 7.2
-    },
-    {
-     "t": "Deutsche Bank stuft Nestlé hoch und Danone herab",
+     "t": "Boeing: Triebwerksproblem bei der 777X bremst die Aktie aus",
      "p": "aktien.news",
-     "h": 9.6
-    }
-   ]
-  },
-  {
-   "company": "Palantir",
-   "score": 17.6,
-   "urgency": "HEUTE",
-   "sources": 11,
-   "keywords": [
-    "kurssprung"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Palantir Aktie: JPMorgans Cyber-Favorit für 2027!",
-     "p": "Finanztrends",
-     "h": 5.9
+     "h": 3.2
     },
     {
-     "t": "Palantir-Aktie: Rekord-Meldung!",
+     "t": "Vorschau: Mittendrin - Flughafen Frankfurt (38) • Eine Boeing voller Mustangs - Pferdetransport per Flugzeug",
+     "p": "ARD Mediathek",
+     "h": 5.6
+    },
+    {
+     "t": "UPS Aktie: Boeing-Order mit acht Optionen!",
      "p": "Börse Express",
-     "h": 6.3
+     "h": 6.1
     },
     {
-     "t": "Palantir durchbricht Handle-Einstieg: Steht der nächste massive Anstieg bevor?",
-     "p": "aktien.news",
-     "h": 8.2
+     "t": "Boeing Aktie: Sun PhuQuoc holt sich die 777-9!",
+     "p": "Börse Global",
+     "h": 8.3
     },
     {
-     "t": "SAP Aktie: Palantir packt beim Datenumzug mit an",
-     "p": "Börse Express",
-     "h": 9.1
-    },
-    {
-     "t": "Palantir-Aktie: Pentagon wählt drei Anbieter für Drohnen-Software",
-     "p": "AD HOC NEWS",
-     "h": 9.2
+     "t": "Ist dies das Flugzeug der Zukunft? Boeing 777X lässt Liefertermin 2027 offen",
+     "p": "Periskopi",
+     "h": 11.3
     }
    ]
   },
   {
    "company": "Amazon",
-   "score": 14.6,
+   "score": 17.0,
    "urgency": "HEUTE",
-   "sources": 3,
+   "sources": 5,
    "keywords": [
     "uebernahme"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Die wichtigsten Aktien-News der Woche: Amazon, Bayer, Alphabet, Nvidia, Micron, Oracle, Rheinmetall",
+     "p": "Börse Online",
+     "h": 2.7
+    },
+    {
+     "t": "Plentisoft: Clear Ads Publishes Guide to Prepare Amazon Main Images Ahead of 19 January 2027",
+     "p": "FinanzNachrichten.de",
+     "h": 12.2
+    },
+    {
      "t": "Amazon Aktie: Nvidia gewährt 364 Tage Zahlungsfrist für KI-Chips",
      "p": "FinanceFeeds",
-     "h": 2.8
+     "h": 16.4
     },
     {
      "t": "The Pentagon Reportedly Wants a $50 Billion Compute Infusion. Amazon, Microsoft and Oracle Are First in Line",
      "p": "TIKR.com",
-     "h": 5.0
+     "h": 18.6
     },
     {
-     "t": "Santander Aktie: Amazon startet Ratenkauf in Irland!",
+     "t": "Amazon Aktie Prognose 2027 & Kursziel",
      "p": "Börse Express",
-     "h": 17.5
+     "h": 29.4
     }
    ]
   }
