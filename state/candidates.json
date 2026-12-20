@@ -1,89 +1,52 @@
 {
- "stand": "2026-12-20 16:01 UTC",
+ "stand": "2026-12-20 20:15 UTC",
  "aufgabe": "EIL",
  "heute_produziert": 1,
- "feeds_ok": 13,
- "feeds_fehler": 1,
- "meldungen": 525,
+ "feeds_ok": 14,
+ "feeds_fehler": 0,
+ "meldungen": 545,
  "kandidaten": [
   {
    "company": "Nvidia",
-   "score": 33.5,
+   "score": 34.7,
    "urgency": "EIL",
-   "sources": 41,
+   "sources": 45,
    "keywords": [
     "fuehrungswechsel",
     "justiz",
     "kapital",
     "kurssprung",
     "kurssturz",
+    "politik",
     "rueckkehr",
     "zahlen"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Nebius Aktie: Nvidia hat am Freitag Rückenwind geliefert",
-     "p": "Börse Global",
-     "h": 0.2
+     "t": "US-Senat verabschiedet Gesetz zur Exportkontrolle angesichts der Nvidia-Bedenken",
+     "p": "MarketScreener Schweiz",
+     "h": 0.4
     },
     {
-     "t": "Nvidia: Blackwell-Preise könnten laut Jefferies um weitere 48 % fallen und profitabel bleiben",
-     "p": "Investing.com Deutsch",
-     "h": 0.5
+     "t": "US-Senat verabschiedet Gesetz zur Exportkontrolle angesichts von Bedenken wegen Nvidia",
+     "p": "TradingView",
+     "h": 0.4
     },
     {
-     "t": "Investoren-Depots 2026: Buffett vorn, Burry dreht bei Nvidia",
-     "p": "AktienCheck.de",
+     "t": "Palantir Aktie: Nvidia-Schub hat auch sie erfasst!",
+     "p": "Kapitalmarktexperten",
+     "h": 0.8
+    },
+    {
+     "t": "NVIDIA Aktie: 100-Millionen-Schekel-Zentrum für Gesundheitsforschung geplant",
+     "p": "Goldesel.de",
+     "h": 1.4
+    },
+    {
+     "t": "Nvidia unterstützt die Entwicklung eines Forschungszentrums mit Israels Sheba Medical Center",
+     "p": "MarketScreener Schweiz",
      "h": 1.7
-    },
-    {
-     "t": "Nvidia Aktie: Was 2027 über das Comeback entscheidet",
-     "p": "AktienCheck.de",
-     "h": 2.0
-    },
-    {
-     "t": "Die NVIDIA DLSS 5-Verarbeitung mit einer Stärke von 0.7 hat unter den Fans von Grand Theft Auto VI eine hitzige Debatte ausgelöst.",
-     "p": "GameGPU",
-     "h": 2.0
-    }
-   ]
-  },
-  {
-   "company": "MTU Aero Engines",
-   "score": 23.0,
-   "urgency": "EIL",
-   "sources": 18,
-   "keywords": [
-    "kurssturz",
-    "uebernahme"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "MTU prüft Gegenangebot für Melrose und könnte 8,8-Milliarden-Übernahme stören",
-     "p": "aktien.news",
-     "h": 1.2
-    },
-    {
-     "t": "Deutsche Aktien im Fokus: Melrose-Pläne kosten MTU 16 %",
-     "p": "AktienCheck.de",
-     "h": 2.7
-    },
-    {
-     "t": "DAX-Aktien vor Weihnachten: MTU stieg in 13 von 16 Jahren",
-     "p": "AktienCheck.de",
-     "h": 3.9
-    },
-    {
-     "t": "Melrose stock draws preliminary takeover interest from MTU",
-     "p": "AD HOC NEWS",
-     "h": 4.0
-    },
-    {
-     "t": "MTU lotet Milliardenkauf von britischem Rivalen aus",
-     "p": "Börsen-Zeitung",
-     "h": 4.8
     }
    ]
   },
@@ -91,7 +54,7 @@
    "company": "AMD",
    "score": 23.0,
    "urgency": "EIL",
-   "sources": 12,
+   "sources": 14,
    "keywords": [
     "kurssprung",
     "rueckkehr",
@@ -100,113 +63,149 @@
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "AMD: Ruckelnde Videos nach Update - Ärger mit Radeon-Treiber 26.12.1",
+     "p": "WinFuture",
+     "h": 0.8
+    },
+    {
+     "t": "AMD lässt ältere Radeon-Grafikkarten ohne Sicherheitsupdate",
+     "p": "TECHBOOK.de",
+     "h": 2.2
+    },
+    {
+     "t": "Ein Enthusiast hat eine Alternative zu OptiScaler vorgestellt, um FSR 4 auf älteren AMD-Grafikkarten auszuführen.",
+     "p": "GameGPU",
+     "h": 2.9
+    },
+    {
      "t": "AMD Aktie: Teuer trotz Rücksetzer",
      "p": "Kapitalmarktexperten",
-     "h": 1.2
+     "h": 3.2
     },
     {
      "t": "Der AMD Adrenalin-Treiber 26.12.1 hat die Hardware-Videobeschleunigung auf RDNA 3-Grafikkarten außer Kraft gesetzt.",
      "p": "GameGPU",
-     "h": 2.8
-    },
-    {
-     "t": "AMD führt das 763B-Flash-Modell von DeepSeek auf einem einzelnen Ryzen-Chip mit 192 GB aus",
-     "p": "news.lavx.hu",
-     "h": 3.0
-    },
-    {
-     "t": "Incus 7.8: Update bringt AMD SEV-SNP und schließt 32 Sicherheitslücken",
-     "p": "AD HOC NEWS",
-     "h": 6.7
-    },
-    {
-     "t": "Booking erneuert seine Rechenzentren mit AMD EPYC 9474F der vierten Generation",
-     "p": "Foro3D",
-     "h": 8.7
+     "h": 7.1
     }
    ]
   },
   {
-   "company": "Boeing",
+   "company": "MTU Aero Engines",
    "score": 19.6,
    "urgency": "HEUTE",
-   "sources": 12,
+   "sources": 13,
    "keywords": [
     "uebernahme"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Rauchwarnung im Frachtraum über dem Atlantik: Boeing 777 mit 309 Menschen bricht Flug ab",
-     "p": "Kreiszeitung.de",
-     "h": 4.3
+     "t": "German Aircraft-Engine Supplier MTU Aero Weighs Bid for U.K.’s Melrose",
+     "p": "WSJ",
+     "h": 3.2
     },
     {
-     "t": "Emirates investiert 5 Milliarden Dollar in die Nachrüstung der Boeing-777-Flotte mit vierfach nebeneinander angeordneter Business Class stat",
-     "p": "Avi-Go",
+     "t": "MTU prüft Gegenangebot für Melrose und könnte 8,8-Milliarden-Übernahme stören",
+     "p": "aktien.news",
      "h": 5.4
     },
     {
-     "t": "Boeing: Triebwerksproblem bei der 777X bremst die Aktie aus",
-     "p": "aktien.news",
-     "h": 8.6
+     "t": "Deutsche Aktien im Fokus: Melrose-Pläne kosten MTU 16 %",
+     "p": "AktienCheck.de",
+     "h": 6.9
     },
     {
-     "t": "Vorschau: Mittendrin - Flughafen Frankfurt (38) • Eine Boeing voller Mustangs - Pferdetransport per Flugzeug",
-     "p": "ARD Mediathek",
-     "h": 11.0
+     "t": "DAX-Aktien vor Weihnachten: MTU stieg in 13 von 16 Jahren",
+     "p": "AktienCheck.de",
+     "h": 8.1
     },
     {
-     "t": "UPS Aktie: Boeing-Order mit acht Optionen!",
-     "p": "Börse Express",
-     "h": 11.4
+     "t": "Melrose stock draws preliminary takeover interest from MTU",
+     "p": "AD HOC NEWS",
+     "h": 8.2
     }
    ]
   },
   {
-   "company": "Oracle",
-   "score": 17.4,
+   "company": "Berkshire Hathaway",
+   "score": 19.5,
    "urgency": "HEUTE",
-   "sources": 5,
+   "sources": 8,
    "keywords": [
-    "kurssprung",
-    "uebernahme",
-    "zahlen"
+    "kapital",
+    "kurssprung"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Die wichtigsten Aktien-News der Woche: Amazon, Bayer, Alphabet, Nvidia, Micron, Oracle, Rheinmetall",
-     "p": "Börse Online",
-     "h": 8.0
+     "t": "Berkshire Hathaway treibt Delta-Beteiligung mit neuen Käufen über zehn Prozent",
+     "p": "aktien.news",
+     "h": 1.6
     },
     {
-     "t": "Oracle Q4 FY2026: Record Revenue $19.2B, OCI Surges 93%, But Financing Risk Drives Stock Down to $142",
-     "p": "TradingKey",
-     "h": 18.5
-    },
-    {
-     "t": "Cramer’s OpenAI warning sends a signal to Oracle stock investors",
+     "t": "Berkshire Hathaway makes another move on airline stock down 15%",
      "p": "TheStreet",
-     "h": 19.9
+     "h": 4.0
     },
     {
-     "t": "The Pentagon Reportedly Wants a $50 Billion Compute Infusion. Amazon, Microsoft and Oracle Are First in Line",
-     "p": "TIKR.com",
-     "h": 23.9
+     "t": "Buffett's 'Sinking Prices' Playbook: Berkshire Stock Jumped Over 70% After Three Major Bottoms",
+     "p": "BigGo Finance",
+     "h": 4.8
     },
     {
-     "t": "Michael Burry sees new risk for Nvidia and Oracle stock",
-     "p": "Yahoo Finance Australia",
-     "h": 42.9
+     "t": "Statt Nvidia-Aktien zu kaufen, wählt Berkshire einen Aktienrückkauf im Wert von 9,6 Milliarden US-Dollar",
+     "p": "IDNFinancials",
+     "h": 6.3
+    },
+    {
+     "t": "Berkshire Hathaway A Aktie: Delta-Beteiligung steigt auf 10,6 Prozent",
+     "p": "Goldesel.de",
+     "h": 7.8
+    }
+   ]
+  },
+  {
+   "company": "Boeing",
+   "score": 18.6,
+   "urgency": "HEUTE",
+   "sources": 11,
+   "keywords": [
+    "uebernahme"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Vorschau: Mittendrin - Flughafen Frankfurt (38) • Eine Boeing voller Mustangs - Pferdetransport per Flugzeug",
+     "p": "ARD Mediathek",
+     "h": 7.1
+    },
+    {
+     "t": "Rauchwarnung im Frachtraum über dem Atlantik: Boeing 777 mit 309 Menschen bricht Flug ab",
+     "p": "Kreiszeitung.de",
+     "h": 8.6
+    },
+    {
+     "t": "Emirates investiert 5 Milliarden Dollar in die Nachrüstung der Boeing-777-Flotte mit vierfach nebeneinander angeordneter Business Class stat",
+     "p": "Avi-Go",
+     "h": 9.6
+    },
+    {
+     "t": "Boeing: Triebwerksproblem bei der 777X bremst die Aktie aus",
+     "p": "aktien.news",
+     "h": 12.8
+    },
+    {
+     "t": "UPS Aktie: Boeing-Order mit acht Optionen!",
+     "p": "Börse Express",
+     "h": 15.6
     }
    ]
   },
   {
    "company": "Palantir",
-   "score": 14.8,
-   "urgency": "HEUTE",
-   "sources": 6,
+   "score": 13.2,
+   "urgency": "WOCHE",
+   "sources": 3,
    "keywords": [
     "kurssprung",
     "zahlen"
@@ -214,29 +213,19 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Palantir Aktie: Kurz vorm 52-Wochen-Hoch gelandet!",
-     "p": "Börse Global",
-     "h": 6.0
-    },
-    {
-     "t": "Palantir Aktie: Bewertung trifft Wachstum",
-     "p": "Börse Express",
-     "h": 9.7
+     "t": "Palantir Aktie: Nvidia-Schub hat auch sie erfasst!",
+     "p": "Kapitalmarktexperten",
+     "h": 0.8
     },
     {
      "t": "Palantir Q2 2026: Revenue $1.935B (+93%), U.S. Commercial Surge 149%, Rule of 40 Reaches 155%, Stock Extends Breakout",
      "p": "TradingKey",
-     "h": 14.1
+     "h": 18.3
     },
     {
-     "t": "Palantir Technolo DiscOS C 2026/12 (UBS) | Kurs, Chart, Analysen | DE000UQ7ZFY6",
-     "p": "n-tv.de",
-     "h": 19.0
-    },
-    {
-     "t": "Palantir-Aktie 2030: Ist das Kursziel von $254 realistisch oder übermäßig optimistisch?",
-     "p": "TradingKey",
-     "h": 23.7
+     "t": "Palantir Aktienanalyse: Zwei Rallytage, 62 % Marge, KGV über 130 – wie viel Perfektion steckt in der Palantir Aktie?",
+     "p": "AktienCheck.de",
+     "h": 46.0
     }
    ]
   }
