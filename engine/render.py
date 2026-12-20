@@ -38,14 +38,14 @@ SUB_BOTTOM = 1560
 COL = {
     "white": (245, 247, 250),
     "muted": (148, 163, 184),
-    "teal": (45, 212, 191),
+    "teal": (255, 214, 10),
     "red": (248, 113, 113),
     "green": (74, 222, 128),
-    "amber": (251, 191, 36),
+    "amber": (255, 138, 43),
 }
-BG_TOP = (8, 12, 26)
-BG_BOT = (22, 34, 66)
-CARD = (30, 42, 74)
+BG_TOP = (9, 9, 12)
+BG_BOT = (26, 26, 34)
+CARD = (36, 36, 46)
 
 ASSETS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "fonts")
 FONT_FILES = {
@@ -398,7 +398,7 @@ def build_hook(sc, k):
             issues.append("Unterzeile zu lang")
         simg = text_img(l2, f2, COL["teal"], W)
         blocks.append(blk(simg.height, 20, lambda y, t=simg: [El(0, y, t, delay=0.9, anim="up")]))
-    hint = sc.get("hinweis", "Keine Anlageberatung · Mit KI erstellt")
+    hint = sc.get("hinweis", "")
     if hint:
         hf = font(34, "semi")
         hw = int(hf.getlength(hint)) + 70
@@ -663,7 +663,7 @@ def main():
     top, bot = np.array(BG_TOP)[None, None, :], np.array(BG_BOT)[None, None, :]
     bg = top * (1 - yy) + bot * yy
     gy, gx = np.mgrid[0:ph, 0:pw]
-    for (cx, cy, rad, rgb, amp) in ((260, 520, 620, (20, 184, 166), 0.20), (880, 1450, 720, (99, 102, 241), 0.22)):
+    for (cx, cy, rad, rgb, amp) in ((260, 520, 620, (255, 200, 0), 0.16), (880, 1450, 720, (220, 38, 38), 0.20)):
         g = np.exp(-(((gx - cx) ** 2 + (gy - cy) ** 2) / (2 * rad ** 2)))[:, :, None]
         bg = bg + g * np.array(rgb)[None, None, :] * amp * 0.55
     bg[::120, :, :] += 5
@@ -675,6 +675,12 @@ def main():
     td = ImageDraw.Draw(tag_img)
     td.rounded_rectangle((70, 22, 96, 34), radius=6, fill=COL["teal"])
     td.text((112, 28), tag.upper(), font=font(34, "bold"), fill=COL["muted"], anchor="lm")
+
+    dis_txt = "KEINE ANLAGEBERATUNG · MIT KI ERSTELLT"
+    dis_f = font(38, "xbold")
+    dis_w = int(dis_f.getlength(dis_txt)) + 80
+    dis_img = round_box(dis_w, 66, 14, (*COL["teal"], 255))
+    ImageDraw.Draw(dis_img).text((dis_w // 2, 33), dis_txt, font=dis_f, fill=(12, 12, 14), anchor="mm")
 
     # ---- Ton vorbereiten
     sfx = []
@@ -787,9 +793,10 @@ def main():
 
         # Rahmen: Tag, Fortschritt, Untertitel
         frame.paste(tag_img.convert("RGB"), (0, 290), tag_img.getchannel("A"))
+        frame.paste(dis_img.convert("RGB"), ((W - dis_w) // 2, 176), dis_img.getchannel("A"))
         d = ImageDraw.Draw(frame)
         d.rounded_rectangle((60, 262, W - 60, 268), radius=3, fill=(255, 255, 255))
-        d.rounded_rectangle((60, 262, W - 60, 268), radius=3, fill=(40, 52, 82))
+        d.rounded_rectangle((60, 262, W - 60, 268), radius=3, fill=(52, 52, 60))
         pw_ = int((W - 120) * min(1.0, tm / total))
         if pw_ > 6:
             d.rounded_rectangle((60, 262, 60 + pw_, 268), radius=3, fill=COL["teal"])
