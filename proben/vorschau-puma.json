@@ -143,7 +143,7 @@
     "value_color": "red",
     "pills": [
      {
-      "text": "Ein Jahr vorher: +16,2 Mio. €",
+      "text": "Ein Jahr davor: +16,2 Mio. €",
       "color": "muted",
       "stage": 1
      }
@@ -155,7 +155,7 @@
       "stage": 0
      },
      {
-      "say": "Ein Jahr vorher? Da stand noch ein Plus von 16,2 Millionen Euro. Das kippt ganz schön.",
+      "say": "Ein Jahr davor? Da stand noch ein Plus von 16,2 Millionen Euro. Das kippt ganz schön.",
       "stage": 1
      }
     ]
