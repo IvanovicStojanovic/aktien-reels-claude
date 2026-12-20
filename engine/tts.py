@@ -9,12 +9,50 @@ Engines (alle kostenlos):
 """
 import json
 import os
+import re
 import subprocess
 import sys
 import wave
 
 SR = 24000
 GAP = 0.18  # Pause nach jedem Satz in Sekunden
+
+
+_ONES = None
+
+
+def _de_number(token):
+    """'1.776,2' -> 'eintausendsiebenhundertsechsundsiebzig Komma zwei'."""
+    from num2words import num2words
+    head, _, tail = token.partition(",")
+    digits = head.replace(".", "")
+    if not digits:
+        return token
+    n = int(digits)
+    if not tail and not "." in head and len(digits) == 4 and 1900 <= n <= 2099:
+        words = num2words(n, lang="de", to="year")
+    else:
+        words = num2words(n, lang="de")
+    if tail:
+        words += " Komma " + " ".join(num2words(int(c), lang="de") for c in tail)
+    return words
+
+
+def sprechtext(text, dict_path=None):
+    """Macht aus Anzeigetext Sprechtext: Fachwörter, Einheiten, Zahlen ausgeschrieben."""
+    d = {}
+    path = dict_path or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                                     "assets", "aussprache.json")
+    if os.path.exists(path):
+        d = {k: v for k, v in json.load(open(path, encoding="utf-8")).items() if not k.startswith("_")}
+    for k in sorted(d, key=len, reverse=True):
+        text = re.sub(r"(?<![\w])" + re.escape(k) + r"(?![\w])", d[k], text)
+    text = text.replace("Mio.", "Millionen").replace("Mrd.", "Milliarden")
+    text = text.replace("%", " Prozent").replace("€", " Euro").replace("$", " Dollar")
+    text = re.sub(r"(?<![\w])[−–-](?=\d)", "minus ", text)
+    text = re.sub(r"\+(?=\d)", "plus ", text)
+    text = re.sub(r"\d[\d.]*(?:,\d+)?", lambda m: _de_number(m.group(0).rstrip(".")) + ("." if m.group(0).endswith(".") else ""), text)
+    return re.sub(r"\s+", " ", text).strip()
 
 
 class Piper:
@@ -27,11 +65,13 @@ class Piper:
             subprocess.check_call([sys.executable, "-m", "piper_tts.download_voices", voice,
                                    "--download-dir", voices_dir])
         self.voice = PiperVoice.load(model)
-        self.cfg = SynthesisConfig(length_scale=1.0 / speed)
+        # gleichmaessiger: weniger Zufall in Betonung und Sprechtempo
+        self.cfg = SynthesisConfig(length_scale=1.0 / speed, noise_scale=0.45, noise_w_scale=0.55,
+                                   sentence_silence=0.12)
 
     def say(self, text, path):
         with wave.open(path, "wb") as wf:
-            self.voice.synthesize_wav(text, wf, syn_config=self.cfg)
+            self.voice.synthesize_wav(sprechtext(text), wf, syn_config=self.cfg)
 
 
 class Chatterbox:

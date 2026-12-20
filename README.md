@@ -36,3 +36,16 @@ Von der Meldung bis zum fertigen Video vergeht typischerweise weniger als eine S
 
 ## Kosten
 GitHub Actions: privat 2.000 Minuten im Monat gratis. Der Scout alle 30 Minuten braucht grob 1.000 davon, die Videos einige Hundert. Wird es knapp: Scout auf stündlich stellen oder das Repo öffentlich machen (dann unbegrenzt, aber Aufträge und Entwürfe sind sichtbar). Stimme (Piper, Thorsten) und Schrift (Inter) sind frei. Instagram-Schnittstelle kostenlos.
+
+
+## Qualität des Videos (Stand Dezember 2026)
+- **Renderer v2** (`engine/render.py`): echte Animation (einfahrende Karten, hochzählende Zahlen, Zoom,
+  Fortschrittsbalken), Untertitel mit Wort-für-Wort-Hervorhebung, Text passt sich automatisch an,
+  leise Musik und Soundeffekte (`--no-music` schaltet sie ab).
+- **Layout-Prüfung** läuft im Prüfer (`check.py`) und einzeln mit `python3 engine/render.py spec.json --lint`.
+  Texte, die nicht passen, werden schon vor dem Rendern gemeldet (zum Beispiel mehr als etwa 18 Wörter pro Beat).
+- **Stimme:** `engine/tts.py` bereitet Zahlen, Einheiten und Fachwörter für die Aussprache auf.
+  Falsch gesprochene Wörter trägst du in `assets/aussprache.json` ein. Der Knopf **Stimmen testen**
+  (Actions) erzeugt dieselbe Hörprobe mit sechs Stimmen in `proben/`.
+- **Vorschau:** Nach jeder Produktion liegen `drafts/<id>_vorschau.mp4` und `drafts/<id>_bogen.jpg` im Repo,
+  zum Ansehen in der GitHub-App. Es werden nur die neuesten 8 aufbewahrt.

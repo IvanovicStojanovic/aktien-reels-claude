@@ -50,6 +50,22 @@ def remember(item, status, media_id=None):
     json.dump(hist[-500:], open(HISTORY, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
+def publish_preview(item_id, out):
+    """Kleine Vorschau und Bildbogen ins Repo (drafts/), damit man sie am Handy ansehen kann."""
+    dest = os.path.join(ROOT, "drafts")
+    os.makedirs(dest, exist_ok=True)
+    for src, name in (("reel_vorschau.mp4", f"{item_id}_vorschau.mp4"), ("reel_bogen.jpg", f"{item_id}_bogen.jpg")):
+        if os.path.exists(os.path.join(out, src)):
+            shutil.copy(os.path.join(out, src), os.path.join(dest, name))
+    # nur die neuesten 8 Vorschauen behalten, damit das Repo klein bleibt
+    old = sorted(glob.glob(os.path.join(dest, "*_vorschau.mp4")), key=os.path.getmtime)[:-8]
+    for f in old:
+        os.remove(f)
+        jpg = f.replace("_vorschau.mp4", "_bogen.jpg")
+        if os.path.exists(jpg):
+            os.remove(jpg)
+
+
 def build(item, engine):
     out = os.path.join(ROOT, "out", item["id"])
     os.makedirs(out, exist_ok=True)
@@ -60,6 +76,7 @@ def build(item, engine):
     subprocess.check_call([sys.executable, os.path.join(HERE, "render.py"), spec_path, mp4,
                            "--audio", voice, "--durations", durs, "--workdir", os.path.join(out, "_work")])
     open(os.path.join(out, "caption.txt"), "w", encoding="utf-8").write(item["caption"])
+    publish_preview(item["id"], out)
     return mp4
 
 

@@ -1,2 +1,5 @@
 pillow
+numpy
+opencv-python-headless
 piper-tts
+num2words

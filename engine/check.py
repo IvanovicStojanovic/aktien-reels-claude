@@ -101,6 +101,12 @@ def run(item):
             if n not in pool:
                 errors.append(f"{where}: Zahl '{s}' steht in keinem belegten Fakt")
 
+    try:
+        import render
+        errors += ["Layout: " + m for m in render.lint_spec(item["spec"])]
+    except Exception as e:  # Layoutpruefung darf den Rest nicht verhindern
+        warns.append(f"Layoutprüfung nicht möglich: {e}")
+
     scenes = item["spec"].get("scenes", [])
     for i, sc in enumerate(scenes, 1):
         if sc.get("type") not in TYPES:
