@@ -343,7 +343,66 @@ def build_question(sc, k):
     return blocks, issues
 
 
-BUILD = {"bignumber": build_bignumber, "cards": build_cards, "bars": build_bars, "question": build_question}
+def parse_marked(text):
+    """'Puma *rutscht ins Minus*' -> [(wort, hervorgehoben)]."""
+    out, hl = [], False
+    for tok in text.split():
+        start, end = tok.startswith("*"), tok.rstrip(",.;:!?").endswith("*") and len(tok.strip("*,.;:!?")) > 0
+        if start:
+            hl = True
+        out.append((tok.replace("*", ""), hl))
+        if end:
+            hl = False
+    return out
+
+
+def build_hook(sc, k):
+    """Einstieg: riesige Schlagzeile, Woerter schlagen nacheinander ein."""
+    issues, blocks = [], []
+    toks = parse_marked(sc["text"])
+    plain = " ".join(w for w, _ in toks)
+    f, lines, ok = fit_lines(plain, "xbold", sizes(150 * k, 64, 6), 940, 4)
+    if not ok:
+        issues.append("Schlagzeile zu lang")
+    accent = color(sc.get("accent", "red"))
+    if sc.get("kicker"):
+        kf = font(46, "xbold")
+        kw = int(kf.getlength(sc["kicker"].upper())) + 80
+        kh = 78
+        pill = round_box(kw, kh, 18, (*accent, 255))
+        ImageDraw.Draw(pill).text((kw // 2, kh // 2), sc["kicker"].upper(), font=kf, fill=(255, 255, 255), anchor="mm")
+        blocks.append(blk(kh, 34, lambda y, im=pill: [El((W - im.width) // 2, y, im, anim="slam")]))
+    lh = int(f.size * 1.08)
+
+    def make_words(y, f=f, lines=lines, lh=lh):
+        els, idx = [], 0
+        for li, ln in enumerate(lines):
+            words = ln.split()
+            space = f.getlength(" ")
+            total = sum(f.getlength(w) for w in words) + space * (len(words) - 1)
+            x = (W - total) / 2
+            for w in words:
+                hl = toks[idx][1] if idx < len(toks) else False
+                ww = int(f.getlength(w)) + 24
+                img = Image.new("RGBA", (ww, lh + 20), (0, 0, 0, 0))
+                col = accent if hl else COL["white"]
+                ImageDraw.Draw(img).text((12, asc(f) + 4), w, font=f, fill=col, anchor="ls")
+                els.append(El(int(x) - 12, y + li * lh, img, anim="slam", delay=0.08 + min(0.11, 0.8 / max(1, len(toks))) * idx, tick=False))
+                x += f.getlength(w) + space
+                idx += 1
+        return els
+    blocks.append(blk(lh * len(lines), 28, make_words))
+    if sc.get("sub"):
+        f2, l2, ok2 = fit_lines(sc["sub"], "bold", sizes(54 * k, 38), 900, 3)
+        if not ok2:
+            issues.append("Unterzeile zu lang")
+        simg = text_img(l2, f2, COL["teal"], W)
+        blocks.append(blk(simg.height, 20, lambda y, t=simg: [El(0, y, t, delay=0.9, anim="up")]))
+    return blocks, issues
+
+
+BUILD = {"bignumber": build_bignumber, "cards": build_cards, "bars": build_bars,
+         "question": build_question, "hook": build_hook}
 
 
 def layout_scene(sc):
@@ -412,7 +471,7 @@ def lint_spec(spec):
         except Exception as e:
             issues = [f"Layout nicht berechenbar: {e}"]
         probs += [f"Szene {i}: {m}" for m in issues]
-        if sc["type"] != "question":
+        if sc["type"] not in ("question", "hook"):
             for b in sc["beats"]:
                 if not sub_layout(b["say"])[2]:
                     probs.append(f"Szene {i}: Sprechtext zu lang für Untertitel ({len(b['say'].split())} Wörter)")
@@ -446,7 +505,14 @@ def make_fx(total, sfx_times, path, sr=44100):
     rng = np.random.default_rng(7)
     for st, kind in sfx_times:
         i = int(st * sr)
-        if kind == "tick":
+        if kind == "boom":
+            m = int(0.7 * sr)
+            tt = np.arange(m) / sr
+            s = 0.34 * np.sin(2 * np.pi * (58 - 18 * np.minimum(1, tt / 0.5)) * tt) * np.exp(-tt * 6.5)
+            nz = rng.normal(size=int(0.25 * sr))
+            nz = np.convolve(nz, np.ones(14) / 14, mode="same") * 2.0
+            s[:len(nz)] += 0.12 * nz * np.exp(-np.arange(len(nz)) / sr * 14)
+        elif kind == "tick":
             m = int(0.14 * sr)
             tt = np.arange(m) / sr
             s = 0.07 * np.sin(2 * np.pi * 1180 * tt) * np.exp(-tt * 38)
@@ -605,7 +671,7 @@ def main():
     # ---- Ton vorbereiten
     sfx = []
     for s in scenes:
-        sfx.append((s["start"], "whoosh"))
+        sfx.append((s["start"], "boom" if s["type"] == "hook" else "whoosh"))
         for el in s["els"]:
             if el.tick and el.reveal > s["start"] + 0.2:
                 sfx.append((el.reveal, "tick"))
@@ -683,6 +749,15 @@ def main():
             elif el.anim == "pop":
                 dy = int((1 - p) * 24)
             img = el.dyn(el_t) if el.dyn else el.img
+            if el.anim == "slam":
+                q = min(1.0, el_t / 0.18)
+                sc_ = 1.0 + 0.38 * (1 - ease(q))
+                if sc_ > 1.004:
+                    nw, nh = int(img.width * sc_), int(img.height * sc_)
+                    dx, dy = -(nw - img.width) // 2, -(nh - img.height) // 2
+                    img = img.resize((nw, nh), Image.BILINEAR)
+                put(el, min(1.0, el_t / 0.08) * out_mult, dx, dy, img)
+                continue
             put(el, p * out_mult, dx, dy, img)
         if s["src"] is not None:
             e = type("E", (), {"x": 0, "y": SRC_Y})
@@ -691,10 +766,16 @@ def main():
         # Zoom ueber die Szene
         prog = (tm - s["start"]) / max(0.1, s["end"] - s["start"])
         z = 1.0 + ZOOM * min(1.0, max(0.0, prog))
+        if s["type"] == "hook":
+            z += 0.09 * (1 - ease((tm - s["start"]) / 0.55))
         arr = np.asarray(frame)
         big = cv2.resize(arr, (int(W * z), int(H * z)), interpolation=cv2.INTER_LINEAR)
         cx, cy = (big.shape[1] - W) // 2, (big.shape[0] - H) // 2
         frame = Image.fromarray(big[cy:cy + H, cx:cx + W])
+
+        if s["type"] == "hook" and tm - s["start"] < 0.22:
+            fl = 1 - (tm - s["start"]) / 0.22
+            frame = Image.blend(frame, Image.new("RGB", (W, H), (255, 255, 255)), 0.55 * fl)
 
         # Rahmen: Tag, Fortschritt, Untertitel
         frame.paste(tag_img.convert("RGB"), (0, 290), tag_img.getchannel("A"))
@@ -705,7 +786,7 @@ def main():
         if pw_ > 6:
             d.rounded_rectangle((60, 262, 60 + pw_, 268), radius=3, fill=COL["teal"])
         beat = next((b for b in reversed(s["bs"]) if tm >= b["start"] - 1e-6), s["bs"][0])
-        if s["type"] != "question" and tm < speech_end:
+        if s["type"] not in ("question", "hook") and tm < speech_end:
             si_ = sub_at(beat, tm - beat["start"])
             frame.paste(si_.convert("RGB"), (60, SUB_BOTTOM - si_.height), si_.getchannel("A"))
 

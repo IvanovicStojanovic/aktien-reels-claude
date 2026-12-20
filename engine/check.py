@@ -20,8 +20,8 @@ BLOCK = [r"kaufempfehlung", r"verkaufsempfehlung", r"jetzt (?:kaufen|verkaufen|e
          r"\bver(?:doppel|zehnfach)"]
 WARN = [r"\bkaufen\b", r"\bverkaufen\b", r"\bwird (?:steigen|fallen)\b", r"\bkursprognose\b"]
 NUM = re.compile(r"\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?")
-KEYS = ("label", "value", "sub", "title", "text", "big", "small", "say")
-TYPES = {"bignumber", "bars", "cards", "question"}
+KEYS = ("label", "value", "sub", "title", "text", "big", "small", "say", "kicker")
+TYPES = {"bignumber", "bars", "cards", "question", "hook"}
 WPS = 2.9
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 

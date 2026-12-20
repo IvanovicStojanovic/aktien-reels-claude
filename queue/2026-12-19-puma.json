@@ -121,8 +121,21 @@
  ],
  "spec": {
   "tag": "Puma · Quartalszahlen",
-  "max_seconds": 55,
+  "max_seconds": 60,
   "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Zahlencheck",
+    "accent": "red",
+    "text": "EBIT im *Minus*. Trotzdem *92,0 Mio. €* freier Cashflow.",
+    "sub": "Wie geht das?",
+    "beats": [
+     {
+      "say": "Puma rutscht beim operativen Ergebnis ins Minus, doch der freie Cashflow liegt bei 92,0 Millionen Euro.",
+      "stage": 0
+     }
+    ]
+   },
    {
     "type": "bignumber",
     "label": "Puma: Umsatz im dritten Quartal 2026, währungsbereinigt",
@@ -253,8 +266,9 @@
  },
  "faktencheck": {
   "ok": true,
+  "geprueft": 22,
   "probleme": [],
-  "agent": "unabhaengig",
-  "lauf": "Vorpruefung (2 Probleme, behoben) + Nachpruefung ok"
+  "nicht_pruefbar": [],
+  "agent": "unabhaengig"
  }
 }
