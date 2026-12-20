@@ -5,6 +5,9 @@ on:
       datei:
         description: "Auftrag in proben/"
         default: "proben/vorschau-puma.json"
+      stimme:
+        description: "Piper-Stimme (leer = Repo-Einstellung)"
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -16,7 +19,7 @@ jobs:
     timeout-minutes: 30
     env:
       TTS_ENGINE: ${{ vars.TTS_ENGINE || 'piper' }}
-      PIPER_VOICE: ${{ vars.PIPER_VOICE || 'de_DE-thorsten-high' }}
+      PIPER_VOICE: ${{ inputs.stimme || vars.PIPER_VOICE || 'de_DE-thorsten-high' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

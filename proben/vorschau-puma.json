@@ -121,7 +121,7 @@
  ],
  "spec": {
   "tag": "Puma · Quartalszahlen",
-  "max_seconds": 50,
+  "max_seconds": 62,
   "scenes": [
    {
     "type": "hook",
@@ -131,7 +131,7 @@
     "sub": "Schauen wir genauer hin.",
     "beats": [
      {
-      "say": "Puma rutscht operativ ins Minus. Aber warum? Schauen wir genauer hin.",
+      "say": "Puma rutscht operativ ins Minus. Aber warum? Schauen wir mal genauer hin.",
       "stage": 0
      }
     ]
@@ -143,7 +143,7 @@
     "value_color": "red",
     "pills": [
      {
-      "text": "Vorjahr: +16,2 Mio. €",
+      "text": "Ein Jahr vorher: +16,2 Mio. €",
       "color": "muted",
       "stage": 1
      }
@@ -151,11 +151,11 @@
     "source": "Quelle: Puma, Pressemitteilung zum dritten Quartal 2026",
     "beats": [
      {
-      "say": "Im dritten Quartal fällt Pumas operatives Ergebnis auf minus 11,4 Millionen Euro.",
+      "say": "Im dritten Quartal rutscht das operative Ergebnis auf minus 11,4 Millionen Euro.",
       "stage": 0
      },
      {
-      "say": "Im Vorjahr stand hier noch ein Plus von 16,2 Millionen Euro.",
+      "say": "Ein Jahr vorher? Da stand noch ein Plus von 16,2 Millionen Euro. Das kippt ganz schön.",
       "stage": 1
      }
     ]
@@ -181,41 +181,48 @@
     ],
     "beats": [
      {
-      "say": "Laut Puma belastet die Nahost-Krise die Nachfrage, vor allem in der Region EMEA und in Nordamerika.",
+      "say": "Und woran liegt das? Laut Puma belastet die Nahost-Krise die Nachfrage, vor allem in der Region EMEA und in Nordamerika.",
       "stage": 0
      },
      {
-      "say": "Außerdem hat Puma laut eigener Mitteilung unrentable Geschäfte mit Massenhändlern reduziert.",
+      "say": "Dazu kommt: Laut eigener Mitteilung hat Puma unrentable Geschäfte mit Massenhändlern reduziert.",
       "stage": 1
      }
     ]
    },
    {
-    "type": "cards",
-    "title": "Was läuft gut?",
-    "arrows": false,
+    "type": "bignumber",
+    "label": "Asien und Pazifik, währungsbereinigt",
+    "value": "+10,0 %",
+    "value_color": "green",
     "source": "Quelle: Puma, Pressemitteilung zum dritten Quartal 2026",
-    "cards": [
+    "beats": [
      {
-      "big": "+10,0 %",
-      "small": "Asien und Pazifik, währungsbereinigt",
-      "color": "green",
+      "say": "Aber jetzt wird es spannend! In Asien und im Pazifikraum wuchs der Umsatz währungsbereinigt um 10,0 Prozent.",
       "stage": 0
-     },
+     }
+    ]
+   },
+   {
+    "type": "bignumber",
+    "label": "Freier Cashflow",
+    "value": "92,0 Mio. €",
+    "value_color": "green",
+    "pills": [
      {
-      "big": "92,0 Mio. €",
-      "small": "freier Cashflow",
-      "color": "green",
+      "text": "Vorjahr: −43,0 Mio. €",
+      "color": "muted",
       "stage": 1
      }
     ],
+    "source": "Quelle: Puma, Pressemitteilung zum dritten Quartal 2026",
     "beats": [
      {
-      "say": "In Asien und im Pazifikraum wuchs der Umsatz währungsbereinigt um 10,0 Prozent.",
+      "say": "Und der freie Cashflow? Der liegt bei 92,0 Millionen Euro.",
       "stage": 0
      },
      {
-      "say": "Und der freie Cashflow lag bei 92,0 Millionen Euro, nach minus 43,0 Millionen Euro im Vorjahr.",
+      "say": "Im Vorjahr waren es noch minus 43,0 Millionen Euro. Das ist ein ziemlicher Umschwung.",
       "stage": 1
      }
     ]
@@ -241,11 +248,11 @@
     ],
     "beats": [
      {
-      "say": "Für das Gesamtjahr 2026 erwartet Puma ein operatives Ergebnis zwischen minus 80 und minus 130 Millionen Euro.",
+      "say": "Und wie geht es weiter? Für das Gesamtjahr 2026 erwartet Puma ein operatives Ergebnis zwischen minus 80 und minus 130 Millionen Euro.",
       "stage": 0
      },
      {
-      "say": "Beim Umsatz erwartet Puma einen währungsbereinigten Rückgang im niedrigen bis mittleren einstelligen Prozentbereich.",
+      "say": "Beim Umsatz rechnet Puma weiter mit einem währungsbereinigten Rückgang im niedrigen bis mittleren einstelligen Prozentbereich.",
       "stage": 1
      }
     ]
@@ -260,7 +267,7 @@
     ],
     "beats": [
      {
-      "say": "Bereits Wende oder noch Durststrecke? Schreib es in die Kommentare.",
+      "say": "Bereits Wende oder noch Durststrecke? Was meinst du? Schreib es in die Kommentare. Und denk dran: Das ist keine Anlageberatung.",
       "stage": 0
      }
     ]

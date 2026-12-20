@@ -398,6 +398,14 @@ def build_hook(sc, k):
             issues.append("Unterzeile zu lang")
         simg = text_img(l2, f2, COL["teal"], W)
         blocks.append(blk(simg.height, 20, lambda y, t=simg: [El(0, y, t, delay=0.9, anim="up")]))
+    hint = sc.get("hinweis", "Keine Anlageberatung · Mit KI erstellt")
+    if hint:
+        hf = font(34, "semi")
+        hw = int(hf.getlength(hint)) + 70
+        hp = round_box(hw, 62, 31, (255, 255, 255, 30))
+        ImageDraw.Draw(hp).text((hw // 2, 31), hint, font=hf, fill=(214, 222, 236), anchor="mm")
+        blocks.append(blk(62, 0, lambda y, im=hp: [El((W - im.width) // 2, y, im, delay=0.3, anim="up")]))
+        blocks[-2]["gap"] = max(blocks[-2]["gap"], 56)
     return blocks, issues
 
 
