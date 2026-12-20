@@ -1,168 +1,128 @@
 {
- "stand": "2026-12-20 10:40 UTC",
+ "stand": "2026-12-20 16:01 UTC",
  "aufgabe": "EIL",
- "heute_produziert": 0,
- "feeds_ok": 14,
- "feeds_fehler": 0,
- "meldungen": 583,
+ "heute_produziert": 1,
+ "feeds_ok": 13,
+ "feeds_fehler": 1,
+ "meldungen": 525,
  "kandidaten": [
   {
    "company": "Nvidia",
-   "score": 34.7,
+   "score": 33.5,
    "urgency": "EIL",
-   "sources": 51,
+   "sources": 41,
    "keywords": [
     "fuehrungswechsel",
     "justiz",
     "kapital",
     "kurssprung",
     "kurssturz",
-    "politik",
     "rueckkehr",
     "zahlen"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Nvidia Aktie: US-Justiz wollte Handelsbeamten ausfragen",
+     "t": "Nebius Aktie: Nvidia hat am Freitag Rückenwind geliefert",
      "p": "Börse Global",
      "h": 0.2
     },
     {
-     "t": "Aktie im Fokus: NVIDIA – Abwärtstrend intakt, Erholung möglich",
-     "p": "Broker-Test.de",
-     "h": 0.8
+     "t": "Nvidia: Blackwell-Preise könnten laut Jefferies um weitere 48 % fallen und profitabel bleiben",
+     "p": "Investing.com Deutsch",
+     "h": 0.5
     },
     {
-     "t": "Absturz der Anlegerlieblinge: Was 2027 für Gold, Bitcoin und Nvidia bringt",
-     "p": "T-Online",
-     "h": 0.9
+     "t": "Investoren-Depots 2026: Buffett vorn, Burry dreht bei Nvidia",
+     "p": "AktienCheck.de",
+     "h": 1.7
     },
     {
-     "t": "Vera-Rubin-200: Nvidia plant Leasing ab 5 US-Dollar je GPU-Stunde",
-     "p": "BornCity",
-     "h": 1.4
+     "t": "Nvidia Aktie: Was 2027 über das Comeback entscheidet",
+     "p": "AktienCheck.de",
+     "h": 2.0
     },
     {
-     "t": "An analysis estimates Nvidia shares could reach...",
-     "p": "Pluang",
-     "h": 1.6
+     "t": "Die NVIDIA DLSS 5-Verarbeitung mit einer Stärke von 0.7 hat unter den Fans von Grand Theft Auto VI eine hitzige Debatte ausgelöst.",
+     "p": "GameGPU",
+     "h": 2.0
     }
    ]
   },
   {
    "company": "MTU Aero Engines",
-   "score": 23.6,
+   "score": 23.0,
    "urgency": "EIL",
-   "sources": 16,
+   "sources": 18,
    "keywords": [
     "kurssturz",
-    "uebernahme",
-    "zahlen"
+    "uebernahme"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "MTU Aero Engines Aktie: Advent und Bain mischen mit!",
-     "p": "Kapitalmarktexperten",
+     "t": "MTU prüft Gegenangebot für Melrose und könnte 8,8-Milliarden-Übernahme stören",
+     "p": "aktien.news",
+     "h": 1.2
+    },
+    {
+     "t": "Deutsche Aktien im Fokus: Melrose-Pläne kosten MTU 16 %",
+     "p": "AktienCheck.de",
      "h": 2.7
     },
     {
-     "t": "MTU Aktie nach dem Melrose-Schock: Übertreibung mit Haken",
+     "t": "DAX-Aktien vor Weihnachten: MTU stieg in 13 von 16 Jahren",
      "p": "AktienCheck.de",
-     "h": 3.2
+     "h": 3.9
     },
     {
-     "t": "MTU Aero Engines Weighs Bid for Melrose Amid UK Defense Concerns",
-     "p": "gadget.qoo10.co.id",
-     "h": 11.9
+     "t": "Melrose stock draws preliminary takeover interest from MTU",
+     "p": "AD HOC NEWS",
+     "h": 4.0
     },
     {
-     "t": "MTU Considers Takeover Bid for British Aerospace Group Melrose",
-     "p": "cwibc.co.id",
-     "h": 11.9
-    },
-    {
-     "t": "MTU Weighs Takeover Bid for UK Aerospace Group Melrose",
-     "p": "Demokratis.co.id",
-     "h": 12.3
+     "t": "MTU lotet Milliardenkauf von britischem Rivalen aus",
+     "p": "Börsen-Zeitung",
+     "h": 4.8
     }
    ]
   },
   {
    "company": "AMD",
-   "score": 21.2,
+   "score": 23.0,
    "urgency": "EIL",
-   "sources": 16,
+   "sources": 12,
    "keywords": [
+    "kurssprung",
     "rueckkehr",
     "zahlen"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "AMD Aktie: Teuer trotz Rücksetzer",
+     "p": "Kapitalmarktexperten",
+     "h": 1.2
+    },
+    {
+     "t": "Der AMD Adrenalin-Treiber 26.12.1 hat die Hardware-Videobeschleunigung auf RDNA 3-Grafikkarten außer Kraft gesetzt.",
+     "p": "GameGPU",
+     "h": 2.8
+    },
+    {
+     "t": "AMD führt das 763B-Flash-Modell von DeepSeek auf einem einzelnen Ryzen-Chip mit 192 GB aus",
+     "p": "news.lavx.hu",
+     "h": 3.0
+    },
+    {
      "t": "Incus 7.8: Update bringt AMD SEV-SNP und schließt 32 Sicherheitslücken",
      "p": "AD HOC NEWS",
-     "h": 1.3
+     "h": 6.7
     },
     {
      "t": "Booking erneuert seine Rechenzentren mit AMD EPYC 9474F der vierten Generation",
      "p": "Foro3D",
-     "h": 3.4
-    },
-    {
-     "t": "AMD Software 26.12.1 WHQL: neue Profile und DXCGC-Unterstützung auf RDNA",
-     "p": "Foro3D",
-     "h": 3.4
-    },
-    {
-     "t": "AMD Medusa Point: 22 Zen-6-Kerne im Notebook, aber nur RDNA 3.5",
-     "p": "PC Games Hardware",
-     "h": 4.2
-    },
-    {
-     "t": "AMD Aktie: Analyst Sasse sieht Rechenzentren als Puffer gegen KI-Rabatte",
-     "p": "Börse Express",
-     "h": 4.6
-    }
-   ]
-  },
-  {
-   "company": "Oracle",
-   "score": 23.0,
-   "urgency": "HEUTE",
-   "sources": 9,
-   "keywords": [
-    "kurssprung",
-    "uebernahme",
-    "zahlen"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Die wichtigsten Aktien-News der Woche: Amazon, Bayer, Alphabet, Nvidia, Micron, Oracle, Rheinmetall",
-     "p": "Börse Online",
-     "h": 2.7
-    },
-    {
-     "t": "Oracle Q4 FY2026: Record Revenue $19.2B, OCI Surges 93%, But Financing Risk Drives Stock Down to $142",
-     "p": "TradingKey",
-     "h": 13.1
-    },
-    {
-     "t": "Oracle Aktie: Energy Transfer lässt Project Jupiter warten",
-     "p": "Börse Express",
-     "h": 14.4
-    },
-    {
-     "t": "Cramer’s OpenAI warning sends a signal to Oracle stock investors",
-     "p": "TheStreet",
-     "h": 14.6
-    },
-    {
-     "t": "Abverkauf bei CoreWeave- und Oracle-Aktien: Steigen die Schuldenrisiken bei KI-Infrastruktur?",
-     "p": "TradingKey",
-     "h": 16.0
+     "h": 8.7
     }
    ]
   },
@@ -170,73 +130,113 @@
    "company": "Boeing",
    "score": 19.6,
    "urgency": "HEUTE",
-   "sources": 14,
+   "sources": 12,
    "keywords": [
     "uebernahme"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Rauchwarnung im Frachtraum über dem Atlantik: Boeing 777 mit 309 Menschen bricht Flug ab",
+     "p": "Kreiszeitung.de",
+     "h": 4.3
+    },
+    {
+     "t": "Emirates investiert 5 Milliarden Dollar in die Nachrüstung der Boeing-777-Flotte mit vierfach nebeneinander angeordneter Business Class stat",
+     "p": "Avi-Go",
+     "h": 5.4
+    },
+    {
      "t": "Boeing: Triebwerksproblem bei der 777X bremst die Aktie aus",
      "p": "aktien.news",
-     "h": 3.2
+     "h": 8.6
     },
     {
      "t": "Vorschau: Mittendrin - Flughafen Frankfurt (38) • Eine Boeing voller Mustangs - Pferdetransport per Flugzeug",
      "p": "ARD Mediathek",
-     "h": 5.6
+     "h": 11.0
     },
     {
      "t": "UPS Aktie: Boeing-Order mit acht Optionen!",
      "p": "Börse Express",
-     "h": 6.1
-    },
-    {
-     "t": "Boeing Aktie: Sun PhuQuoc holt sich die 777-9!",
-     "p": "Börse Global",
-     "h": 8.3
-    },
-    {
-     "t": "Ist dies das Flugzeug der Zukunft? Boeing 777X lässt Liefertermin 2027 offen",
-     "p": "Periskopi",
-     "h": 11.3
+     "h": 11.4
     }
    ]
   },
   {
-   "company": "Amazon",
-   "score": 17.0,
+   "company": "Oracle",
+   "score": 17.4,
    "urgency": "HEUTE",
    "sources": 5,
    "keywords": [
-    "uebernahme"
+    "kurssprung",
+    "uebernahme",
+    "zahlen"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
      "t": "Die wichtigsten Aktien-News der Woche: Amazon, Bayer, Alphabet, Nvidia, Micron, Oracle, Rheinmetall",
      "p": "Börse Online",
-     "h": 2.7
+     "h": 8.0
     },
     {
-     "t": "Plentisoft: Clear Ads Publishes Guide to Prepare Amazon Main Images Ahead of 19 January 2027",
-     "p": "FinanzNachrichten.de",
-     "h": 12.2
+     "t": "Oracle Q4 FY2026: Record Revenue $19.2B, OCI Surges 93%, But Financing Risk Drives Stock Down to $142",
+     "p": "TradingKey",
+     "h": 18.5
     },
     {
-     "t": "Amazon Aktie: Nvidia gewährt 364 Tage Zahlungsfrist für KI-Chips",
-     "p": "FinanceFeeds",
-     "h": 16.4
+     "t": "Cramer’s OpenAI warning sends a signal to Oracle stock investors",
+     "p": "TheStreet",
+     "h": 19.9
     },
     {
      "t": "The Pentagon Reportedly Wants a $50 Billion Compute Infusion. Amazon, Microsoft and Oracle Are First in Line",
      "p": "TIKR.com",
-     "h": 18.6
+     "h": 23.9
     },
     {
-     "t": "Amazon Aktie Prognose 2027 & Kursziel",
+     "t": "Michael Burry sees new risk for Nvidia and Oracle stock",
+     "p": "Yahoo Finance Australia",
+     "h": 42.9
+    }
+   ]
+  },
+  {
+   "company": "Palantir",
+   "score": 14.8,
+   "urgency": "HEUTE",
+   "sources": 6,
+   "keywords": [
+    "kurssprung",
+    "zahlen"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Palantir Aktie: Kurz vorm 52-Wochen-Hoch gelandet!",
+     "p": "Börse Global",
+     "h": 6.0
+    },
+    {
+     "t": "Palantir Aktie: Bewertung trifft Wachstum",
      "p": "Börse Express",
-     "h": 29.4
+     "h": 9.7
+    },
+    {
+     "t": "Palantir Q2 2026: Revenue $1.935B (+93%), U.S. Commercial Surge 149%, Rule of 40 Reaches 155%, Stock Extends Breakout",
+     "p": "TradingKey",
+     "h": 14.1
+    },
+    {
+     "t": "Palantir Technolo DiscOS C 2026/12 (UBS) | Kurs, Chart, Analysen | DE000UQ7ZFY6",
+     "p": "n-tv.de",
+     "h": 19.0
+    },
+    {
+     "t": "Palantir-Aktie 2030: Ist das Kursziel von $254 realistisch oder übermäßig optimistisch?",
+     "p": "TradingKey",
+     "h": 23.7
     }
    ]
   }
