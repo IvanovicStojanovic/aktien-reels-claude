@@ -143,7 +143,7 @@
     "value_color": "red",
     "pills": [
      {
-      "text": "Ein Jahr davor: +16,2 Mio. €",
+      "text": "Vor einem Jahr: +16,2 Mio. €",
       "color": "muted",
       "stage": 1
      }
@@ -151,11 +151,11 @@
     "source": "Quelle: Puma, Pressemitteilung zum dritten Quartal 2026",
     "beats": [
      {
-      "say": "Im dritten Quartal rutscht das operative Ergebnis auf minus 11,4 Millionen Euro.",
+      "say": "Im dritten Quartal steht beim operativen Ergebnis ein Minus von 11,4 Millionen Euro.",
       "stage": 0
      },
      {
-      "say": "Ein Jahr davor? Da stand noch ein Plus von 16,2 Millionen Euro. Das kippt ganz schön.",
+      "say": "Vor einem Jahr? Da war es noch ein Plus von 16,2. Das kippt ganz schön.",
       "stage": 1
      }
     ]
@@ -181,11 +181,11 @@
     ],
     "beats": [
      {
-      "say": "Und woran liegt das? Laut Puma belastet die Nahost-Krise die Nachfrage, vor allem in der Region EMEA und in Nordamerika.",
+      "say": "Der Grund? Laut Puma belastet die Nahost-Krise die Nachfrage, vor allem in EMEA und Nordamerika.",
       "stage": 0
      },
      {
-      "say": "Dazu kommt: Laut eigener Mitteilung hat Puma unrentable Geschäfte mit Massenhändlern reduziert.",
+      "say": "Dazu hat Puma laut eigener Mitteilung unrentable Geschäfte mit Massenhändlern reduziert.",
       "stage": 1
      }
     ]
@@ -198,7 +198,7 @@
     "source": "Quelle: Puma, Pressemitteilung zum dritten Quartal 2026",
     "beats": [
      {
-      "say": "Aber jetzt wird es spannend! In Asien und im Pazifikraum wuchs der Umsatz währungsbereinigt um 10,0 Prozent.",
+      "say": "Aber es gibt auch Positives: In Asien und im Pazifikraum wuchs der Umsatz währungsbereinigt um 10,0 Prozent.",
       "stage": 0
      }
     ]
@@ -218,12 +218,8 @@
     "source": "Quelle: Puma, Pressemitteilung zum dritten Quartal 2026",
     "beats": [
      {
-      "say": "Und der freie Cashflow? Der liegt bei 92,0 Millionen Euro.",
+      "say": "Und der freie Cashflow? Der liegt jetzt bei 92,0 Millionen Euro, nach minus 43,0 im Vorjahr.",
       "stage": 0
-     },
-     {
-      "say": "Im Vorjahr waren es noch minus 43,0 Millionen Euro. Das ist ein ziemlicher Umschwung.",
-      "stage": 1
      }
     ]
    },
@@ -248,11 +244,11 @@
     ],
     "beats": [
      {
-      "say": "Und wie geht es weiter? Für das Gesamtjahr 2026 erwartet Puma ein operatives Ergebnis zwischen minus 80 und minus 130 Millionen Euro.",
+      "say": "Und der Ausblick? Für 2026 erwartet Puma ein operatives Ergebnis zwischen minus 80 und minus 130 Millionen Euro.",
       "stage": 0
      },
      {
-      "say": "Beim Umsatz rechnet Puma weiter mit einem währungsbereinigten Rückgang im niedrigen bis mittleren einstelligen Prozentbereich.",
+      "say": "Beim Umsatz erwartet Puma einen währungsbereinigten Rückgang im niedrigen bis mittleren einstelligen Prozentbereich.",
       "stage": 1
      }
     ]
@@ -267,7 +263,7 @@
     ],
     "beats": [
      {
-      "say": "Bereits Wende oder noch Durststrecke? Was meinst du? Schreib es in die Kommentare. Und denk dran: Das ist keine Anlageberatung.",
+      "say": "Bereits Wende oder noch Durststrecke? Was meinst du? Schreib es in die Kommentare. Und das ist natürlich keine Anlageberatung.",
       "stage": 0
      }
     ]
