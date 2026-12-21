@@ -323,7 +323,10 @@
   "durch": "claude",
   "ts": "2026-12-21T19:15:44+00:00"
  },
- "post_fehler": [
-  "2026-12-21 19:31 POST https://rupload.facebook.com/ig-api-upload/v27.0/18648321001021898 -> 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
- ]
+ "gepostet": {
+  "media_id": "18014693234990963",
+  "ts": "2026-12-21T19:40:45+00:00",
+  "permalink": "https://www.instagram.com/reel/DhOQARihsdK/",
+  "timestamp": "2026-12-21T19:40:39+0000"
+ }
 }
