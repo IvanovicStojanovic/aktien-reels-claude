@@ -1,0 +1,40 @@
+name: Uploadtest
+# Prueft den Video-Upload zu Instagram in mehreren Varianten. Veroeffentlicht NICHTS.
+# Startet bei Aenderungen an proben/uploadtest.json oder von Hand.
+on:
+  push:
+    branches: [main]
+    paths: ["proben/uploadtest.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      GRAPH_VERSION: ${{ vars.GRAPH_VERSION || 'v25.0' }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: cfg
+        run: python3 -c "import json;d=json.load(open('proben/uploadtest.json'));print(f\"run_id={d['run_id']}\nartifact={d['artifact']}\nid={d['id']}\")" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          name: ${{ steps.cfg.outputs.artifact }}
+          run-id: ${{ steps.cfg.outputs.run_id }}
+          github-token: ${{ github.token }}
+          path: dl
+      - name: Upload testen
+        run: |
+          ls -lR dl | head -20
+          sudo apt-get install -y -qq ffmpeg > /dev/null || true
+          python3 engine/uploadtest.py "dl/${{ steps.cfg.outputs.id }}/reel.mp4" proben/uploadtest_bericht.txt
+      - name: Bericht speichern
+        if: always()
+        run: bash engine/commit_state.sh "Uploadtest ${{ github.run_number }}"
