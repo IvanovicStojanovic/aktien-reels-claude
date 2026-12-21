@@ -484,12 +484,12 @@ def panel_screenshot(m, w, h):
 
     def fn(t, dur):
         p = ease_io(t / max(1.0, dur))
-        z = (1.2 + 0.35 * p) if marks else (1.0 + 0.07 * p)
+        z = (1.0 + 0.25 * p) if marks else (1.0 + 0.07 * p)
         cw = sw / z
         ch = cw * h / w
         if ch > sh:
             ch, cw = sh, sh * w / h
-        x0 = min(max(0, sw / 2 + (cx - sw / 2) * (0.5 + 0.5 * p) - cw / 2), sw - cw)
+        x0 = min(max(0, sw / 2 + (cx - sw / 2) * p - cw / 2), sw - cw)
         y0 = min(max(0, cy - ch / 2), sh - ch)
         crop = arr[int(y0):int(y0 + ch), int(x0):int(x0 + cw)]
         out = cv2.resize(crop, (w, h), interpolation=cv2.INTER_AREA).astype(np.float32)
