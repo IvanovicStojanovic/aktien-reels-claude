@@ -31,7 +31,11 @@ BLOCKED_WORDS = ("captcha", "access denied", "are you a robot", "bist du ein rob
                  "jetzt abonnieren", "nur für abonnenten", "subscribe to continue", "enable javascript")
 
 
+LOG = []
+
+
 def log(msg):
+    LOG.append(msg)
     print(f"[media] {msg}", file=sys.stderr)
 
 
@@ -209,7 +213,7 @@ def photo(m, outdir, idx):
     if m.get("commons"):
         q = dict(common, titles=m["commons"] if m["commons"].startswith("File:") else "File:" + m["commons"])
     else:
-        q = dict(common, generator="search", gsrnamespace="6", gsrsearch=m.get("query", ""), gsrlimit="12")
+        q = dict(common, generator="search", gsrnamespace="6", gsrsearch=m.get("query", "") + " filetype:bitmap", gsrlimit="15")
     try:
         data = json.loads(fetch(api + urllib.parse.urlencode(q)))
     except Exception as e:
@@ -234,7 +238,7 @@ def photo(m, outdir, idx):
         lic_s = _strip((meta.get("LicenseShortName") or {}).get("value", ""))
         return {"kind": "photo", "file": path, "credit": f"Foto: {artist} · {lic_s} · Wikimedia Commons",
                 "page": ii.get("descriptionurl", ""), "focus": m.get("focus")}
-    log(f"Commons: kein freies Foto für {m.get('commons') or m.get('query')}")
+    log(f"Commons: kein freies Foto für {m.get('commons') or m.get('query')} ({len(pages)} Treffer geprüft)")
     return None
 
 
@@ -242,20 +246,25 @@ def photo(m, outdir, idx):
 def chart(m, outdir, idx):
     sym, rng = m["symbol"], m.get("range", "1y")
     pts, src = [], ""
-    try:
-        url = (f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}"
-               f"?range={rng}&interval={'1d' if rng in ('1mo', '3mo', '6mo', '1y') else '1wk'}")
-        r = json.loads(fetch(url, ua=BROWSER_UA))["chart"]["result"][0]
-        closes = r["indicators"]["quote"][0]["close"]
-        pts = [(t, c) for t, c in zip(r["timestamp"], closes) if c is not None]
-        cur = r["meta"].get("currency", "")
-        src = "Yahoo Finance"
-    except Exception as e:
-        log(f"Yahoo {sym}: {e}")
+    for host in ("query1", "query2"):
+        try:
+            url = (f"https://{host}.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}"
+                   f"?range={rng}&interval={'1d' if rng in ('1mo', '3mo', '6mo', '1y') else '1wk'}")
+            r = json.loads(fetch(url, ua="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                                          "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"))["chart"]["result"][0]
+            closes = r["indicators"]["quote"][0]["close"]
+            pts = [(t, c) for t, c in zip(r["timestamp"], closes) if c is not None]
+            cur = r["meta"].get("currency", "")
+            src = "Yahoo Finance"
+            break
+        except Exception as e:
+            log(f"Yahoo {host} {sym}: {e}")
     if len(pts) < 10:
         try:
             s2 = m.get("stooq") or sym.lower().replace(".de", ".de")
             csv = fetch(f"https://stooq.com/q/d/l/?s={urllib.parse.quote(s2)}&i=d").decode()
+            if not csv.startswith("Date"):
+                raise ValueError(csv[:120].replace("\n", " "))
             from datetime import datetime
             rows = [ln.split(",") for ln in csv.strip().splitlines()[1:]]
             days = {"1mo": 31, "3mo": 92, "6mo": 183, "1y": 366, "2y": 731, "5y": 1827}.get(rng, 366)
@@ -321,6 +330,7 @@ def resolve(spec, outdir):
         else:
             spec["scenes"][i].pop(key, None)
             report.append(f"Szene {i + 1}: {kind} fehlgeschlagen, ohne Bild")
+    report += ["  " + x for x in LOG]
     if browser:
         browser.close()
     if pw:
