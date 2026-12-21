@@ -108,7 +108,8 @@
     "text": "US-Senat stimmt für *schärfere* Chip-Exportkontrollen. Was heißt das?",
     "bg": {
      "kind": "photo",
-     "query": "United States Capitol Washington"
+     "commons": "File:United States Capitol west front edit2.jpg",
+     "query": "United States Capitol"
     },
     "beats": [
      {
@@ -278,35 +279,5 @@
     ]
    }
   ]
- },
- "medien": [
-  "Szene 2: screenshot -> screenshot",
-  "Szene 5: map -> map",
-  "Szene 1: photo fehlgeschlagen, ohne Bild",
-  "  Favicon banks.senate.gov: HTTP Error 404: Not Found",
-  "  Commons: kein freies Foto für United States Capitol Washington (0 Treffer geprüft)"
- ],
- "technik": {
-  "ok": true,
-  "fehler": [],
-  "hinweise": [
-   "Länger als Ziel: 51 s bei 45 s"
-  ],
-  "werte": {
-   "dauer": 51.2,
-   "groesse_mb": 8.4,
-   "aufloesung": "1080x1920",
-   "fps": 30.0,
-   "lautheit_lufs": -15.6,
-   "spitze_dbfs": -1.2,
-   "lange_pausen": [],
-   "schwarze_stellen": [],
-   "woerter_pro_sekunde": 2.67
-  }
- },
- "render": {
-  "run_id": "50826226993",
-  "artifact": "reels-6",
-  "ts": "2026-12-21T14:50:12+00:00"
  }
 }

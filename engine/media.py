@@ -210,35 +210,49 @@ def photo(m, outdir, idx):
     api = "https://commons.wikimedia.org/w/api.php?"
     common = {"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime",
               "iiurlwidth": "1600"}
+    import time
+    queries = []
     if m.get("commons"):
-        q = dict(common, titles=m["commons"] if m["commons"].startswith("File:") else "File:" + m["commons"])
-    else:
-        q = dict(common, generator="search", gsrnamespace="6", gsrsearch=m.get("query", "") + " filetype:bitmap", gsrlimit="15")
-    try:
-        data = json.loads(fetch(api + urllib.parse.urlencode(q)))
-    except Exception as e:
-        log(f"Commons: {e}")
-        return None
-    pages = sorted((data.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
-    for p in pages:
-        ii = (p.get("imageinfo") or [{}])[0]
-        meta = ii.get("extmetadata") or {}
-        lic = _strip((meta.get("LicenseShortName") or {}).get("value", "")).lower()
-        if ii.get("mime") not in ("image/jpeg", "image/png") or ii.get("width", 0) < 900:
-            continue
-        if not any(lic.startswith(f) for f in FREE):
-            continue
-        try:
-            path = os.path.join(outdir, f"m{idx}_photo.jpg")
-            open(path, "wb").write(fetch(ii.get("thumburl") or ii["url"], timeout=40))
-        except Exception as e:
-            log(f"Commons-Download: {e}")
-            continue
-        artist = _strip((meta.get("Artist") or {}).get("value", ""))[:60] or "Unbekannt"
-        lic_s = _strip((meta.get("LicenseShortName") or {}).get("value", ""))
-        return {"kind": "photo", "file": path, "credit": f"Foto: {artist} · {lic_s} · Wikimedia Commons",
-                "page": ii.get("descriptionurl", ""), "focus": m.get("focus")}
-    log(f"Commons: kein freies Foto für {m.get('commons') or m.get('query')} ({len(pages)} Treffer geprüft)")
+        queries.append(dict(common, titles=m["commons"] if m["commons"].startswith("File:") else "File:" + m["commons"]))
+    if m.get("query"):
+        words = m["query"].split()
+        variants = [" ".join(words), " ".join(words[:2])] if len(words) > 2 else [" ".join(words)]
+        queries += [dict(common, generator="search", gsrnamespace="6", gsrsearch=v + " filetype:bitmap", gsrlimit="15")
+                    for v in variants]
+    checked = 0
+    for q in queries:
+        pages = []
+        for attempt in range(3):
+            try:
+                data = json.loads(fetch(api + urllib.parse.urlencode(q)))
+                if data.get("error"):
+                    raise RuntimeError(str(data["error"])[:160])
+                pages = sorted((data.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
+                pages = [p for p in pages if p.get("imageinfo")]
+                break
+            except Exception as e:
+                log(f"Commons Versuch {attempt + 1}: {e}")
+                time.sleep(3 * (attempt + 1))
+        for p in pages:
+            checked += 1
+            ii = p["imageinfo"][0]
+            meta = ii.get("extmetadata") or {}
+            lic = _strip((meta.get("LicenseShortName") or {}).get("value", "")).lower()
+            if ii.get("mime") not in ("image/jpeg", "image/png") or ii.get("width", 0) < 900:
+                continue
+            if not any(lic.startswith(f) for f in FREE):
+                continue
+            try:
+                path = os.path.join(outdir, f"m{idx}_photo.jpg")
+                open(path, "wb").write(fetch(ii.get("thumburl") or ii["url"], timeout=40))
+            except Exception as e:
+                log(f"Commons-Download: {e}")
+                continue
+            artist = _strip((meta.get("Artist") or {}).get("value", ""))[:60] or "Unbekannt"
+            lic_s = _strip((meta.get("LicenseShortName") or {}).get("value", ""))
+            return {"kind": "photo", "file": path, "credit": f"Foto: {artist} · {lic_s} · Wikimedia Commons",
+                    "page": ii.get("descriptionurl", ""), "focus": m.get("focus")}
+    log(f"Commons: kein freies Foto für {m.get('commons') or m.get('query')} ({checked} Treffer geprüft)")
     return None
 
 
