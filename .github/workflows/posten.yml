@@ -1,6 +1,6 @@
 name: Posten
 # Postet nur geprüfte Entwürfe, mit genau dem Video aus dem Produktionslauf.
-# Automatisch nur mit AUTO_POST=true (plus Sichtkontrolle, Faktencheck, Tageslimit, Ruhezeit).
+# Automatisch nur mit config.json posten.automatisch=true oder AUTO_POST=true (plus Sichtkontrolle, Faktencheck, Tageslimit, Ruhezeit).
 on:
   push:
     branches: [main]

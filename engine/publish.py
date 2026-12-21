@@ -92,6 +92,11 @@ def why_not_now(now):
     return None
 
 
+def auto_an():
+    """An, wenn config.json posten.automatisch true ist oder die GitHub-Variable AUTO_POST=true."""
+    return CONFIG.get("posten", {}).get("automatisch") is True or os.environ.get("AUTO_POST", "false") == "true"
+
+
 def choose(freigeben=False, want_id=None, now=None):
     now = now or datetime.now(timezone.utc)
     items = drafts()
@@ -104,8 +109,8 @@ def choose(freigeben=False, want_id=None, now=None):
         if not ok:
             return None, ["Kein Entwurf mit bestandener technischer Kontrolle und Video"]
         return ok[0], []
-    if os.environ.get("AUTO_POST", "false") != "true":
-        return None, ["AUTO_POST ist aus: Posten nur per Freigabe"]
+    if not auto_an():
+        return None, ["Automatisches Posten ist aus: Posten nur per Freigabe"]
     block = why_not_now(now)
     if block:
         return None, [block]

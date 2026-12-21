@@ -329,6 +329,8 @@
   ]
  },
  "posten": {
+  "automatisch": true,
+  "_automatisch": "Reels mit bestandener Technik, Faktencheck und Sichtkontrolle automatisch posten (heikle Themen nie). Zum Ausschalten auf false setzen.",
   "max_pro_tag": 2,
   "min_abstand_stunden": 4,
   "ruhe_von": 22,
