@@ -287,5 +287,34 @@
     ]
    }
   ]
+ },
+ "medien": [
+  "Szene 2: screenshot -> screenshot",
+  "Szene 5: screenshot -> screenshot",
+  "Szene 1: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: Karte 1 Foto -> ok",
+  "Szene 4: Karte 2 Foto -> ok"
+ ],
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [],
+  "werte": {
+   "dauer": 40.0,
+   "groesse_mb": 9.8,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.7,
+   "spitze_dbfs": -4.4,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.52
+  }
+ },
+ "render": {
+  "run_id": "50877931020",
+  "artifact": "reels-16",
+  "ts": "2026-12-21T19:15:24+00:00"
  }
 }
