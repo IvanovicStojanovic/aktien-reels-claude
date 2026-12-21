@@ -1,0 +1,290 @@
+{
+ "id": "2026-12-21-volkswagen",
+ "company": "Volkswagen",
+ "bereich": "finanzen",
+ "urgency": "HEUTE",
+ "intern": "Interessant: Tarifstreit bei Volkswagen, verhandelt wird für gut 120.000 Beschäftigte.",
+ "experiment": {
+  "dimension": "hook",
+  "variante": "direkt",
+  "standard": "frage",
+  "anleitung": "Hook spricht den Zuschauer direkt an (\"Das betrifft dein Handy.\")"
+ },
+ "caption": "Bei VW drohen Warnstreiks. Die IG Metall hat einstimmig beschlossen, ab Anfang Januar dazu aufzurufen. Laut IG Metall und dpa fordert VW Nullrunden für 2027 und 2028 und längere Arbeitszeiten.\n\nWer hat in diesem Streit die besseren Argumente?\n\nQuellen: IG Metall, DGB, ZDFheute, dpa-AFX (boerse.de), autohaus.de\nKeine Anlageberatung. Mit KI erstellt.\n\n#vw #volkswagen #igmetall #warnstreik #wirtschaft #news #arbeit",
+ "facts": [
+  {
+   "text": "Die Tarifkommission der IG Metall für Volkswagen hat am 21. Dezember 2026 einstimmig beschlossen, ab Anfang Januar zu Warnstreiks aufzurufen. Wann und in welchem Umfang, will die IG Metall nach dem Jahreswechsel mitteilen.",
+   "sources": [
+    {
+     "url": "https://www.dgb.de/service/weiterer-service/tarifmeldungen/tarifmeldung/tarifkommission-macht-weg-fuer-warnstreiks-bei-volkswagen-frei",
+     "tier": "A"
+    },
+    {
+     "url": "https://zdfheute.de/wirtschaft/unternehmen/vw-warnstreik-108.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://boerse.de/nachrichten/ROUNDUP-VW-Tarifstreit-IG-Metall-macht-Weg-fuer-Warnstreiks-frei/38780892",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Am 31. Dezember endet die Friedenspflicht. Mit ihrem Ende werden die Arbeitsniederlegungen möglich.",
+   "sources": [
+    {
+     "url": "https://www.igmetall.de/tarif/tarifrunden/tarifrunde-volkswagen-2026",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.dgb.de/service/weiterer-service/tarifmeldungen/tarifmeldung/tarifkommission-macht-weg-fuer-warnstreiks-bei-volkswagen-frei",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Verhandelt wird für gut 120.000 Beschäftigte in Deutschland. Mehr als 120.000 Menschen fallen unter den Haustarifvertrag von Volkswagen.",
+   "sources": [
+    {
+     "url": "https://www.igmetall.de/tarif/tarifrunden/tarifrunde-volkswagen-2026",
+     "tier": "A"
+    },
+    {
+     "url": "https://boerse.de/nachrichten/ROUNDUP-VW-Tarifstreit-IG-Metall-macht-Weg-fuer-Warnstreiks-frei/38780892",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Laut IG Metall und dpa-AFX fordert VW Nullrunden für die Jahre 2027 und 2028 und will die 35-Stunden-Woche aufweichen, also die Arbeitszeit ohne Entgeltausgleich verlängern.",
+   "sources": [
+    {
+     "url": "https://www.igmetall.de/tarif/tarifrunden/tarifrunde-volkswagen-2026",
+     "tier": "A"
+    },
+    {
+     "url": "https://boerse.de/nachrichten/ROUNDUP-VW-Tarifstreit-IG-Metall-macht-Weg-fuer-Warnstreiks-frei/38780892",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut IG Metall (Thorsten Gröger): \"Es entsteht der Eindruck, dass der Vorstand nicht verhandeln, sondern diktieren will.\"",
+   "sources": [
+    {
+     "url": "https://zdfheute.de/wirtschaft/unternehmen/vw-warnstreik-108.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://boerse.de/nachrichten/ROUNDUP-VW-Tarifstreit-IG-Metall-macht-Weg-fuer-Warnstreiks-frei/38780892",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut VW-Co-Verhandlungsführer Frank Ischner: \"Nur, wenn wir wettbewerbsfähig bleiben, können wir dauerhaft Arbeitsplätze sichern.\"",
+   "sources": [
+    {
+     "url": "https://boerse.de/nachrichten/ROUNDUP-VW-Tarifstreit-IG-Metall-macht-Weg-fuer-Warnstreiks-frei/38780892",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.autohaus.de/nachrichten/autohersteller/vw-tarifstreit-eskaliert-ig-metall-macht-weg-frei-fuer-warnstreiks-3967852",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Die Verhandlungen werden am 7. Januar 2027 in Hannover fortgesetzt.",
+   "sources": [
+    {
+     "url": "https://www.igmetall.de/tarif/tarifrunden/tarifrunde-volkswagen-2026",
+     "tier": "A"
+    },
+    {
+     "url": "https://boerse.de/nachrichten/ROUNDUP-VW-Tarifstreit-IG-Metall-macht-Weg-fuer-Warnstreiks-frei/38780892",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Volkswagen · Tarifstreit",
+  "max_seconds": 55,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "VW-Check",
+    "accent": "red",
+    "text": "Bei *VW* drohen *Warnstreiks*. Was du wissen musst.",
+    "bg": {
+     "kind": "photo",
+     "query": "Volkswagen Werk Wolfsburg"
+    },
+    "beats": [
+     {
+      "say": "Bei VW drohen Warnstreiks. Hier ist, was du wissen musst.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Einstimmig beschlossen",
+    "media": {
+     "kind": "screenshot",
+     "url": "https://www.dgb.de/service/weiterer-service/tarifmeldungen/tarifmeldung/tarifkommission-macht-weg-fuer-warnstreiks-bei-volkswagen-frei",
+     "mark": "ab Anfang Januar zu Warnstreiks aufzurufen"
+    },
+    "source": "Quelle: IG Metall (via DGB)",
+    "beats": [
+     {
+      "say": "Die Tarifkommission der IG Metall hat heute einstimmig beschlossen,",
+      "stage": 0
+     },
+     {
+      "say": "ab Anfang Januar zu Warnstreiks aufzurufen. Wann und wie groß, sagt sie nach dem Jahreswechsel.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "bignumber",
+    "label": "Beschäftigte in Deutschland",
+    "value": "120.000",
+    "value_color": "amber",
+    "sub": "fallen unter den Haustarifvertrag von Volkswagen",
+    "source": "Quellen: IG Metall, dpa-AFX",
+    "beats": [
+     {
+      "say": "Verhandelt wird für gut 120.000 Beschäftigte in Deutschland.",
+      "stage": 0
+     },
+     {
+      "say": "Sie alle fallen unter den Haustarifvertrag von Volkswagen.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Was fordert VW?",
+    "cards": [
+     {
+      "big": "Nullrunden",
+      "small": "für 2027 und 2028",
+      "color": "red",
+      "stage": 0
+     },
+     {
+      "big": "Länger arbeiten",
+      "small": "35-Stunden-Woche aufgeweicht, ohne Entgeltausgleich",
+      "color": "amber",
+      "stage": 1
+     }
+    ],
+    "source": "Quellen: IG Metall, dpa-AFX",
+    "beats": [
+     {
+      "say": "Und was fordert VW? Laut IG Metall und dpa Nullrunden für 2027 und 2028.",
+      "stage": 0
+     },
+     {
+      "say": "Dazu soll die 35-Stunden-Woche aufgeweicht werden. Also länger arbeiten, ohne Entgeltausgleich.",
+      "stage": 1
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Zwei Seiten",
+    "cards": [
+     {
+      "big": "IG Metall",
+      "small": "Eindruck: Vorstand wolle diktieren statt verhandeln",
+      "color": "red",
+      "stage": 0
+     },
+     {
+      "big": "VW",
+      "small": "Nur wenn VW wettbewerbsfähig bleibt, lassen sich Arbeitsplätze dauerhaft sichern",
+      "color": "teal",
+      "stage": 1
+     }
+    ],
+    "source": "Quellen: ZDFheute, dpa-AFX, autohaus.de",
+    "beats": [
+     {
+      "say": "Die zwei Seiten: Laut IG Metall entsteht der Eindruck, der Vorstand wolle diktieren statt verhandeln.",
+      "stage": 0
+     },
+     {
+      "say": "Laut VW-Co-Verhandlungsführer Frank Ischner gilt: Nur wenn VW wettbewerbsfähig bleibt, lassen sich Arbeitsplätze dauerhaft sichern.",
+      "stage": 1
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Friedenspflicht endet",
+    "media": {
+     "kind": "screenshot",
+     "url": "https://www.igmetall.de/tarif/tarifrunden/tarifrunde-volkswagen-2026",
+     "mark": "Am 31. Dezember endet die Friedenspflicht"
+    },
+    "source": "Quelle: IG Metall",
+    "beats": [
+     {
+      "say": "Warum erst im Januar? Am 31. Dezember endet die Friedenspflicht.",
+      "stage": 0
+     },
+     {
+      "say": "Erst danach sind Warnstreiks möglich. Weiter verhandelt wird am 7. Januar in Hannover.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Wer hat recht?",
+    "sub": "Schreib es in die Kommentare.",
+    "lines": [
+     "Quellen: IG Metall, DGB, ZDFheute, dpa-AFX, autohaus.de",
+     "Stand: Montagnachmittag",
+     "Keine Anlageberatung. Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Wer hat in diesem Streit recht? Schreib es in die Kommentare. Und das ist natürlich keine Anlageberatung.",
+      "stage": 0
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "probleme": [
+   "Hinweis, blockiert nicht: Das Feld 'intern' sagt 'Deutschlands größtem Autobauer'. Das steht in keinem Fakt. Das Feld wird nicht veröffentlicht und die Aussage ist allgemein bekannt, deshalb blockiert das nicht. Sauberer wäre trotzdem 'Tarifstreit bei Volkswagen, verhandelt wird für gut 120.000 Beschäftigte.'"
+  ],
+  "agent": "unabhaengig",
+  "vorherige_runden": [
+   {
+    "ok": false,
+    "geprueft": 7,
+    "probleme": [
+     "Fakt 5 (Einordnung Gröger): Der Originalsatz lautet laut ZDFheute und dpa-AFX: \"Es entsteht der Eindruck, dass der Vorstand nicht verhandeln, sondern diktieren will.\" Im Sprechtext steht \"Laut IG Metall will der Vorstand nicht verhandeln, sondern diktieren\", auf der Karte in Anführungszeichen „Vorstand will nicht verhandeln, sondern diktieren“. Damit wird aus einem Eindruck eine feste Behauptung, und die Karte zeigt ein Zitat, das so nicht gefallen ist. Vorschlag: \"Laut IG Metall entsteht der Eindruck, der Vorstand wolle diktieren statt verhandeln\" oder die Anführungszeichen weglassen.",
+     "Fakt 6 (Einordnung Ischner): Das Originalzitat lautet laut dpa-AFX: \"Nur, wenn wir wettbewerbsfähig bleiben, können wir dauerhaft Arbeitsplätze sichern.\" Sprechtext und Karte (in Anführungszeichen) lassen \"dauerhaft\" weg, das Zitat ist also nicht wörtlich. Außerdem fehlt die Zuschreibung mit \"laut ...\": Der Sprechtext sagt nur \"VW sagt dagegen:\". Vorschlag: \"Laut VW-Verhandlungsführer Frank Ischner gilt: Nur wenn VW wettbewerbsfähig bleibt, lassen sich Arbeitsplätze dauerhaft sichern.\"",
+     "Fakt 3: Der Sprechtext \"Betroffen sind gut 120.000 Beschäftigte in Deutschland\" folgt direkt auf die Warnstreik-Szene. So klingt es, als würden 120.000 Menschen streiken oder vom Streik betroffen sein. Belegt ist nur, dass für gut 120.000 Beschäftigte verhandelt wird, die unter den Haustarifvertrag fallen (IG Metall: \"mehr als 120.000\", dpa-AFX: \"gut 120.000\"). Die Notiz im Feld \"intern\" (\"Warnstreiks ... betreffen sehr viele Menschen\") zeigt dieselbe Rahmung. Vorschlag: \"Verhandelt wird für gut 120.000 Beschäftigte in Deutschland.\"",
+     "Fakt 1 / Szene 2: Der Screenshot zeigt eine Seite von dgb.de, die Quellenzeile sagt aber \"Quelle: IG Metall\". In der Quellenliste von Caption und Abspann fehlt der DGB ganz. Entweder \"Quelle: IG Metall (via DGB)\" schreiben oder den DGB in die Quellenlisten aufnehmen."
+    ],
+    "nicht_pruefbar": [
+     "Die Markierungstexte der Screenshots (\"ab Anfang Januar zu Warnstreiks aufzurufen\" auf dgb.de, \"Am 31. Dezember endet die Friedenspflicht\" auf igmetall.de) konnte ich nicht wörtlich prüfen, weil WebFetch nur eine Zusammenfassung liefert. Inhaltlich decken die Seiten beide Aussagen ab.",
+     "Das Ischner-Zitat habe ich nur über boerse.de (dpa-AFX) geprüft, nicht zusätzlich über autohaus.de. Das Fetch-Budget hat nicht gereicht."
+    ]
+   }
+  ]
+ }
+}
