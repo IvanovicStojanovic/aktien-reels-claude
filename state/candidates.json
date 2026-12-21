@@ -1,78 +1,77 @@
 {
- "stand": "2026-12-21 08:49 UTC",
- "aufgabe": "HEUTE",
+ "stand": "2026-12-21 12:47 UTC",
+ "aufgabe": "EIL",
  "heute_produziert": 0,
  "feeds_ok": 29,
  "feeds_fehler": 0,
- "meldungen": 1530,
+ "meldungen": 1551,
  "trends": {
   "google": [
-   "geilenkirchen",
-   "kältewelle",
-   "пенсионер",
-   "ndr niedersachsen",
-   "lok-report",
-   "trauer",
-   "flughafen münchen",
-   "horoskop heute",
-   "weihnachtslieder",
-   "alice weidel"
+   "polizei",
+   "sorana cîrstea",
+   "berkshire hathaway",
+   "produktion",
+   "james vowles",
+   "flughafen",
+   "freie presse",
+   "lindt",
+   "mers",
+   "omar marmoush"
   ],
   "x": [
-   "Wochenstart",
-   "Start in die Weihnachtswoche",
    "Lesch",
    "schönen 4",
-   "#S04BMG",
-   "Broder",
    "#Tatort",
-   "Advent",
-   "Start in die Woche",
-   "Weihnachten"
+   "Weihnachten",
+   "Wochenstart",
+   "Broder",
+   "#S04BMG",
+   "Weihnachtswoche",
+   "Christmas",
+   "#frager"
   ]
  },
  "kandidaten": [
   {
    "company": "Nvidia",
-   "score": 34.7,
-   "urgency": "HEUTE",
-   "sources": 62,
+   "score": 33.8,
+   "urgency": "EIL",
+   "sources": 56,
    "keywords": [
     "fuehrungswechsel",
     "justiz",
-    "kapital",
     "kurssprung",
-    "kurssturz",
     "politik",
     "rueckkehr",
+    "uebernahme",
     "zahlen"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "NASDAQ-Titel NVIDIA-Aktie und der Senatsbeschluss zu KI-Chip-Exportkontrollen: Risiken im Überblick",
-     "p": "Finanzen.net",
+     "t": "Nvidia-Aktie: Damit hatte kaum noch jemand gerechnet!",
+     "p": "Finanztrends",
+     "h": 0.0
+    },
+    {
+     "t": "Nvidia schickt humanoide Roboter mit einem KI-Modell in fremde Wohnungen",
+     "p": "Forschung und Wissen",
+     "h": 0.2
+    },
+    {
+     "t": "Der amerikanische Senat beschliesst eine «Lex Nvidia» und erschwert den Chip-Export",
+     "p": "NZZ",
+     "h": 0.2
+    },
+    {
+     "t": "Nvidia steigerte Verkäufe in Südostasien über Kunden mit Verbindungen nach China",
+     "p": "MarketScreener Deutschland",
+     "h": 0.2
+    },
+    {
+     "t": "UBS belässt Nvidia auf 'Buy' - Ziel 170 Dollar",
+     "p": "MarketScreener Schweiz",
      "h": 0.3
-    },
-    {
-     "t": "Live aus Frankfurt, Börsenrückblick 2026, Nvidia, KI & Crazy Predictions",
-     "p": "Investing.com Deutsch",
-     "h": 0.3
-    },
-    {
-     "t": "Nvidia verliert 2,5 Billionen Dollar an Börsenwert",
-     "p": "Nau.ch",
-     "h": 0.3
-    },
-    {
-     "t": "Im Zuge von Nvidia-Affäre - US-Senat will Chip-Exporte strenger kontrollieren",
-     "p": "Deutschlandfunk",
-     "h": 0.5
-    },
-    {
-     "t": "Alles oder nichts? Warum 2027 laut Morningstar richtungsweisend für KI-Aktien wie NASDAQ-Titel NVIDIA sein wird",
-     "p": "Finanzen.net",
-     "h": 0.7
     }
    ],
    "bereich": "finanzen"
@@ -81,7 +80,7 @@
    "company": "Volkswagen",
    "score": 28.1,
    "urgency": "HEUTE",
-   "sources": 15,
+   "sources": 22,
    "keywords": [
     "gewinnwarnung",
     "rueckruf_streik_hack",
@@ -91,69 +90,70 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Ende der Friedenspflicht: IG Metall berät über Warnstreiks bei VW",
-     "p": "NDR.de",
-     "h": 0.4
+     "t": "Volkswagen: Achim Schaible wird Europa-Vertriebschef – für Deutschland wird Nachfolger gesucht",
+     "p": "Automobilwoche",
+     "h": 0.3
     },
     {
-     "t": "Volkswagen Aktie Prognose: Warnstreiks drohen, Konsens-Kursziel 95 Euro – was preist die Aktie bei 65 Euro ein?",
-     "p": "AktienCheck.de",
-     "h": 0.6
+     "t": "Volkswagen-Aktie: Unternehmen erholt sich",
+     "p": "WELT",
+     "h": 0.7
     },
     {
-     "t": "Volkswagen: Achim Schaible übernimmt Europa-Vertrieb",
-     "p": "autohaus.de",
-     "h": 0.8
-    },
-    {
-     "t": "\"Nur unter einer Bedingung\" – VW-Boss Blume spricht über Zukunft deutscher Werke",
-     "p": "News38",
-     "h": 1.0
-    },
-    {
-     "t": "Volkswagen Aktie: IG Metall prüft Warnstreiks!",
-     "p": "Kapitalmarktexperten",
+     "t": "Ökonom Schularick rät zum Verkauf von Volkswagen an China – solange der Konzern noch etwas wert ist",
+     "p": "Deutsche Wirtschaftsnachrichten",
      "h": 1.4
+    },
+    {
+     "t": "Volkswagen Aktie: Moody’s dreht den Ausblick auf negativ",
+     "p": "Börse Global",
+     "h": 2.2
+    },
+    {
+     "t": "Volkswagen passt China-Elektronik für Europa an - «Handelsblatt»",
+     "p": "upday News",
+     "h": 2.6
     }
    ],
    "bereich": "finanzen"
   },
   {
    "company": "Palantir",
-   "score": 25.0,
+   "score": 25.9,
    "urgency": "HEUTE",
-   "sources": 10,
+   "sources": 14,
    "keywords": [
     "fuehrungswechsel",
+    "kapital",
     "kurssprung",
     "zahlen"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Palantir-Aktie: Das nächste Allzeithoch!",
-     "p": "Börse Express",
-     "h": 0.1
-    },
-    {
-     "t": "Palantir Aktie: Karp gegen die Kopisten",
+     "t": "Palantir Dividende 2027: Trotz 10,6 Mrd. $ keine Zahlung",
      "p": "AktienCheck.de",
-     "h": 0.2
+     "h": 1.0
     },
     {
-     "t": "Palantir Aktie: Nvidia-Schub hat auch sie erfasst!",
-     "p": "Kapitalmarktexperten",
-     "h": 2.0
+     "t": "Peter Thiel: Porträt des Mannes hinter PayPal und Palantir",
+     "p": "AktienCheck.de",
+     "h": 1.6
     },
     {
-     "t": "Palantir Technologies Aktie: ARKK verkauft 1.000 Aktien",
-     "p": "Goldesel.de",
-     "h": 7.1
+     "t": "Palantir Aktie",
+     "p": "BörsenNEWS.de",
+     "h": 1.9
     },
     {
-     "t": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI",
-     "p": "CryptoRank",
-     "h": 8.1
+     "t": "Palantir-Chef Karp rät Mitarbeitern: Lieber unbeliebt als arm",
+     "p": "upday News",
+     "h": 1.9
+    },
+    {
+     "t": "Bundeswehr-General warnt in Palantir-Debatte vor Abhängigkeit von US-Technologie",
+     "p": "Mittelstand Nachrichten",
+     "h": 2.6
     }
    ],
    "bereich": "finanzen"
@@ -162,7 +162,7 @@
    "company": "MTU Aero Engines",
    "score": 23.0,
    "urgency": "HEUTE",
-   "sources": 16,
+   "sources": 24,
    "keywords": [
     "kurssturz",
     "uebernahme"
@@ -170,172 +170,75 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Freundlich - MTU von Melrose-Sorgen leicht erholt",
+     "t": "MTU: Synergien reichen nicht aus",
+     "p": "4investors.de",
+     "h": 0.6
+    },
+    {
+     "t": "MTU Aero Engines-Aktie: Es geht wieder stark bergauf",
+     "p": "WELT",
+     "h": 0.7
+    },
+    {
+     "t": "MTU legt wieder zu – EU-Zulassung für Eli Lilly-Pille",
+     "p": "Onvista",
+     "h": 0.8
+    },
+    {
+     "t": "GER40 heute: MTU schlägt zurück, Kurs am 21.12.2026",
+     "p": "Admirals",
+     "h": 1.1
+    },
+    {
+     "t": "MTU Aero bekundet Interesse an Melrose, mwb research bleibt bei Kaufempfehlung",
      "p": "MarketScreener Schweiz",
-     "h": 0.2
-    },
-    {
-     "t": "MTU Aero nimmt milliardenschwere Übernahme ins Visier",
-     "p": "wallstreetONLINE",
-     "h": 0.2
-    },
-    {
-     "t": "MTU Aero Engines Aktie: Melrose-Übernahme kommt auf den Tisch!",
-     "p": "Börse Express",
-     "h": 0.4
-    },
-    {
-     "t": "MTU-Aktie: Melrose-Poker um 8,8 Milliarden Pfund – Fristende am 15. Januar",
-     "p": "AktienCheck.de",
-     "h": 0.9
-    },
-    {
-     "t": "Bieterkampf nimmt Fahrt auf: Neuland für MTU: Triebwerksbauer schielt auf GKN-Mutter Melrose",
-     "p": "FinanzNachrichten.de",
-     "h": 0.9
+     "h": 1.1
     }
    ],
    "bereich": "finanzen"
   },
   {
    "company": "Deutsche Bank",
-   "score": 18.2,
+   "score": 21.2,
    "urgency": "HEUTE",
-   "sources": 6,
+   "sources": 15,
    "keywords": [
-    "uebernahme"
+    "uebernahme",
+    "zahlen"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Deutsche Bank Aktie News: Deutsche Bank am Montagvormittag mit positiven Vorzeichen",
+     "t": "Deutsche Bank Aktie: Produktbauer sollen zur Fondstochter",
+     "p": "Finanztrends",
+     "h": 0.0
+    },
+    {
+     "t": "Carnival Corporation Ltd. : Deutsche Bank Securities gibt eine neutrale Bewertung ab",
+     "p": "MarketScreener Deutschland",
+     "h": 0.7
+    },
+    {
+     "t": "Accenture plc : Deutsche Bank Securities gibt neutrale Bewertung ab",
+     "p": "MarketScreener Deutschland",
+     "h": 0.7
+    },
+    {
+     "t": "Deutsche Bank-Aktie: Zweiter Tag in Folge Gewinne",
+     "p": "WELT",
+     "h": 0.7
+    },
+    {
+     "t": "Deutsche Bank Aktie News: Deutsche Bank macht am Mittag Boden gut",
      "p": "finanzen.ch",
-     "h": 0.3
-    },
-    {
-     "t": "Deutsche Bank Aktie News: Deutsche Bank am Vormittag mit Aufschlag",
-     "p": "Finanzen.net",
-     "h": 0.4
-    },
-    {
-     "t": "Aktien: KI-Optimismus treibt breit angelegte Erholung an - Deutsche Bank",
-     "p": "www.tmgm.com",
-     "h": 0.9
-    },
-    {
-     "t": "Deutsche Bank-Aktie: GD 200 nach oben gekreuzt im Deutsche Bank-Chart",
-     "p": "Finanzen.net",
-     "h": 1.2
-    },
-    {
-     "t": "Guten Morgen aus der Redaktion: Freundlich in die Weihnachtszeit - Samsung und SK hynix vor guten Wochen? - Deutsche Bank setzt auf US-Flieg",
-     "p": "FinanzNachrichten.de",
      "h": 1.3
     }
    ],
    "bereich": "finanzen"
   },
   {
-   "company": "Tesla",
-   "score": 14.2,
-   "urgency": "HEUTE",
-   "sources": 3,
-   "keywords": [
-    "kurssprung",
-    "zahlen"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Tesla-Aktie höher: Werksleiter rechnet mit Tausenden neuen Stellen in Grünheide",
-     "p": "finanzen.at",
-     "h": 0.4
-    },
-    {
-     "t": "Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits?",
-     "p": "24/7 Wall St.",
-     "h": 18.0
-    },
-    {
-     "t": "Anthropic Joins the Nasdaq-100 Monday After “So Much Front-Running.” Tesla’s 2020 Index Debut Is the Warning",
-     "p": "TIKR.com",
-     "h": 18.2
-    },
-    {
-     "t": "Bill Ackman Owns 30 Million Uber Shares. Jim Cramer Says Avoid the Stock as Waymo and Tesla Robotaxis Close In",
-     "p": "24/7 Wall St.",
-     "h": 36.7
-    }
-   ],
-   "bereich": "finanzen"
-  },
-  {
    "bereich": "news",
-   "thema": "Sportler des Jahres: Alexander Zverev, Emma Aicher und Hockey-Team geehrt",
-   "kategorie": "Sport",
-   "score": 13.6,
-   "urgency": "WOCHE",
-   "sources": 6,
-   "trend": [
-    "X-Trend: Tag des Jahres"
-   ],
-   "heikel": null,
-   "tokens": [
-    "sportl",
-    "jahr",
-    "zverev",
-    "aich",
-    "alexand",
-    "emma",
-    "gefühl",
-    "hockey-mä"
-   ],
-   "stichworte": [
-    "Sportler",
-    "Jahres",
-    "Zverev",
-    "Aicher",
-    "Alexander",
-    "Emma"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Sportler des Jahres: Alexander Zverev und „das schönste Gefühl der Welt“",
-     "p": "sueddeutsche.de",
-     "h": 1.2,
-     "u": "https://www.sueddeutsche.de/sport/sportler-des-jahres-2026-aicher-zverev-baden-baden-gala-li.3599347"
-    },
-    {
-     "t": "Einseitige Gefühle: „Unglücklich Verliebte verlieren oft das Gefühl für die eigenen Bedürfnisse“",
-     "p": "faz.net",
-     "h": 4.1,
-     "u": "https://www.faz.net/aktuell/besser-leben/liebe/ungluecklich-verliebt-warum-koennen-manche-trotzdem-nicht-loslassen-accg-201264937.html"
-    },
-    {
-     "t": "Sportler des Jahres: Alexander Zverev, Emma Aicher und Hockey-Team geehrt",
-     "p": "spiegel.de",
-     "h": 11.0,
-     "u": "https://www.spiegel.de/sport/sportler-des-jahres-alexander-zverev-emma-aicher-und-hockey-team-geehrt-a-d2a9b33e-96e3-4d39-b1a0-1cdbcc246fae#ref=rss"
-    },
-    {
-     "t": "Zverev, Aicher und deutsche Hockey-Männer sind \"Sportler des Jahres\" 2026",
-     "p": "tagesschau.de",
-     "h": 11.7,
-     "u": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-zverev-102.html"
-    },
-    {
-     "t": "Tennis-Star und Ski-ASs: Zverev und Aicher sind Sportler des Jahres",
-     "p": "faz.net",
-     "h": 11.8,
-     "u": "https://www.faz.net/aktuell/sport/mehr-sport/alexander-zverev-und-emma-aicher-sind-deutschlands-sportler-des-jahres-201794315.html"
-    }
-   ]
-  },
-  {
-   "bereich": "news",
-   "thema": "Ukrainekarte aktuell: Ukraine drängt russische Angreifer in Kostjantyniwka zurück",
+   "thema": "Krieg gegen die Ukraine: Zugverkehr über Krimbrücke nach Angriffen beeinträchtigt",
    "kategorie": "Geopolitik",
    "score": 10.7,
    "urgency": "WOCHE",
@@ -344,40 +247,135 @@
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "tokens": [
     "ukrain",
-    "russisch",
-    "aktuell",
-    "drängt",
-    "kostjanty",
-    "tyniwka",
-    "nekart",
-    "zurück"
+    "angriff",
+    "krieg",
+    "zugverkeh",
+    "krim-brüc",
+    "beeinträc",
+    "ächtigt",
+    "krimbrück"
    ],
    "stichworte": [
     "Ukraine",
-    "russische",
-    "aktuell",
-    "drängt",
-    "Kostjantyniwka"
+    "Angriffen",
+    "Krieg",
+    "Zugverkehr",
+    "Krim-Brücke",
+    "beeinträchtigt"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Ukrainekarte aktuell: Ukraine drängt russische Angreifer in Kostjantyniwka zurück",
-     "p": "zeit.de",
-     "h": 0.4,
-     "u": "https://www.zeit.de/politik/ausland/ukraine-russland-frontverlauf-krieg-karte-aktuell"
-    },
-    {
-     "t": "Erneut gegenseitige Angriffe im russischen Krieg gegen die Ukraine",
+     "t": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
      "p": "tagesschau.de",
-     "h": 13.6,
-     "u": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704590.html"
+     "h": 0.4,
+     "u": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html"
     },
     {
-     "t": "Russische Verluste in der Ukraine: 1867 weitere Invasoren an einem Tag",
-     "p": "Ukrinform News",
-     "h": 26.0
+     "t": "Krieg in der Ukraine: Zugverkehr auf der Krim-Brücke weiterhin eingeschränkt",
+     "p": "sueddeutsche.de",
+     "h": 1.0,
+     "u": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-angriffe-rumaenien-li.3597521"
+    },
+    {
+     "t": "Krieg gegen die Ukraine: Zugverkehr über Krimbrücke nach Angriffen beeinträchtigt",
+     "p": "zeit.de",
+     "h": 1.7,
+     "u": "https://www.zeit.de/politik/ausland/2026-12/krim-bruecke-angriff-ukraine-russland-kerch-gxe"
+    },
+    {
+     "t": "Krieg gegen die Ukraine: Zugverkehr über Krimbrücke nach Angriffen beeinträchtigt",
+     "p": "DIE ZEIT",
+     "h": 1.7
+    }
+   ]
+  },
+  {
+   "company": "Meta",
+   "score": 13.5,
+   "urgency": "WOCHE",
+   "sources": 3,
+   "keywords": [
+    "kapital",
+    "kurssprung"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Söllner: 10x KI-Chance 2027! Meine 3 Favoriten + Nvidia, IonQ, Bitcoin, Bloom, Meta, AMD!",
+     "p": "Der Aktionär",
+     "h": 0.9
+    },
+    {
+     "t": "Meta Aktie Prognose 2027: Fast alle Analysten raten zum Kauf",
+     "p": "AktienCheck.de",
+     "h": 1.4
+    },
+    {
+     "t": "Meta Biomed jumps 18% on $13.2 million buyback plan",
+     "p": "Aju Press",
+     "h": 4.8
+    },
+    {
+     "t": "Neuemissionen: Meta Wolf bietet Aktien 19 % unter Kurs an",
+     "p": "AktienCheck.de",
+     "h": 22.1
+    }
+   ],
+   "bereich": "finanzen"
+  },
+  {
+   "bereich": "news",
+   "thema": "Eurostar: Bahnunternehmen meldet Datenleck bei Zulieferer – Kundendaten betroffen",
+   "kategorie": "Tech & KI",
+   "score": 10.7,
+   "urgency": "WOCHE",
+   "sources": 3,
+   "trend": [],
+   "heikel": null,
+   "tokens": [
+    "datenleck",
+    "eurostar",
+    "zuliefer",
+    "meldet",
+    "betroff",
+    "bahnunter",
+    "kundendat",
+    "endat"
+   ],
+   "stichworte": [
+    "Datenleck",
+    "Eurostar",
+    "Zulieferer",
+    "meldet",
+    "betroffen",
+    "Bahnunternehmen"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Datenlecks bei IKEA, mydealz, Yodeck, Eurostar und Native Instruments",
+     "p": "heise.de",
+     "h": 0.7,
+     "u": "https://www.heise.de/news/Datenlecks-bei-IKEA-mydealz-Yodeck-Eurostar-und-Native-Instruments-11567912.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+     "t": "Wohl keine Passwörter betroffen: Bahnbetreiber Eurostar meldet Datenleck bei Zulieferer",
+     "p": "n-tv.de",
+     "h": 6.5,
+     "u": "https://www.n-tv.de/wirtschaft/Bahnbetreiber-Eurostar-meldet-Datenleck-bei-Zulieferer-id31666649.html"
+    },
+    {
+     "t": "Eurostar: Bahnunternehmen meldet Datenleck bei Zulieferer – Kundendaten betroffen",
+     "p": "Spiegel",
+     "h": 11.7
+    },
+    {
+     "t": "Eurostar: Bahnunternehmen meldet Datenleck bei Zulieferer – Kundendaten betroffen",
+     "p": "Spiegel",
+     "h": 11.7
     }
    ]
   }
