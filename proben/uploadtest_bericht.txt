@@ -4,21 +4,24 @@ stream|codec_name=aac|profile=LC|sample_rate=96000|channels=1|r_frame_rate=0/0|b
 format|format_name=mov,mp4,m4a,3gp,3g2,mj2|duration=47.666016
 Rechte (granted): business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, pages_read_engagement, pages_show_list, public_profile
 
-== Variante A urllib wie bisher
+== Variante D Ton 48 kHz
+  Container anlegen -> 200
+  uri: https://rupload.facebook.com/ig-api-upload/v27.0/<container>
+  Upload -> 200: {"success":true,"message":"Upload Successful."}
+
+  Status nach 0 s: {"id": "18648268762021898", "status": "Finished: Media has been uploaded and it is ready to be published.", "status_code": "FINISHED", "video_status": {"uploading_phase": {"status": "complete", "bytes_transferred": 8601872}, "processing_phase": {"status": "complete"}}}
+
+== Variante E Original, Upload-Adresse mit eigener Version
   Container anlegen -> 200
   uri: https://rupload.facebook.com/ig-api-upload/v27.0/<container>
   Upload -> 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
 
-== Variante B octet-stream
+
+== Variante F Ton 48 kHz, Upload-Adresse mit eigener Version
   Container anlegen -> 200
   uri: https://rupload.facebook.com/ig-api-upload/v27.0/<container>
   Upload -> 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
 
-== Variante C curl wie in der Doku
-  Container anlegen -> 200
-  uri: https://rupload.facebook.com/ig-api-upload/v27.0/<container>
-  Upload -> 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
 
-
-Ergebnis: {"A urllib wie bisher": "Upload 400", "B octet-stream": "Upload 400", "C curl wie in der Doku": "Upload 400"}
+Ergebnis: {"D Ton 48 kHz": "Upload 200, Verarbeitung FINISHED", "E Original, Upload-Adresse mit eigener Version": "Upload 400", "F Ton 48 kHz, Upload-Adresse mit eigener Version": "Upload 400"}
 Nichts veroeffentlicht.
