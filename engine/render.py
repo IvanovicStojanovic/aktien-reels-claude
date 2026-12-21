@@ -361,7 +361,7 @@ def build_hook(sc, k):
     issues, blocks = [], []
     toks = parse_marked(sc["text"])
     plain = " ".join(w for w, _ in toks)
-    f, lines, ok = fit_lines(plain, "xbold", sizes(160 * k, 64, 6), 920, 5)
+    f, lines, ok = fit_lines(plain, "xbold", sizes(150 * k, 64, 6), 920, 4)
     if not ok:
         issues.append("Schlagzeile zu lang")
     accent = color(sc.get("accent", "red"))
