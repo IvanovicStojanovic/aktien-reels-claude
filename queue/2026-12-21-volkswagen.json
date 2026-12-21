@@ -125,7 +125,7 @@
     },
     "beats": [
      {
-      "say": "Bei VW drohen Warnstreiks. Hier ist, was du wissen musst.",
+      "say": "Bei VW drohen Warnstreiks. Was du wissen musst.",
       "stage": 0
      }
     ]
@@ -146,19 +146,6 @@
      },
      {
       "say": "ab Anfang Januar zu Warnstreiks aufzurufen.",
-      "stage": 0
-     }
-    ]
-   },
-   {
-    "type": "bignumber",
-    "label": "Beschäftigte in Deutschland",
-    "value": "120.000",
-    "value_color": "amber",
-    "source": "Quellen: IG Metall, dpa-AFX",
-    "beats": [
-     {
-      "say": "Verhandelt wird für gut 120.000 Beschäftigte in Deutschland.",
       "stage": 0
      }
     ]
@@ -236,7 +223,7 @@
       "stage": 0
      },
      {
-      "say": "Erst danach sind Warnstreiks möglich. Weiter verhandelt wird am 7. Januar in Hannover.",
+      "say": "Erst danach sind Warnstreiks möglich.",
       "stage": 0
      }
     ]
@@ -252,7 +239,7 @@
     ],
     "beats": [
      {
-      "say": "Wer hat in diesem Streit recht? Schreib es in die Kommentare. Und das ist natürlich keine Anlageberatung.",
+      "say": "Wer hat recht? Schreib es in die Kommentare. Und das ist natürlich keine Anlageberatung.",
       "stage": 0
      }
     ]
@@ -281,41 +268,5 @@
     ]
    }
   ]
- },
- "medien": [
-  "Szene 2: screenshot -> screenshot",
-  "Szene 6: screenshot -> screenshot",
-  "Szene 1: photo -> photo",
-  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 3: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A"
- ],
- "technik": {
-  "ok": true,
-  "fehler": [],
-  "hinweise": [],
-  "werte": {
-   "dauer": 51.9,
-   "groesse_mb": 9.8,
-   "aufloesung": "1080x1920",
-   "fps": 30.0,
-   "lautheit_lufs": -15.7,
-   "spitze_dbfs": -4.4,
-   "lange_pausen": [],
-   "schwarze_stellen": [],
-   "woerter_pro_sekunde": 2.6
-  }
- },
- "render": {
-  "run_id": "50837418693",
-  "artifact": "reels-10",
-  "ts": "2026-12-21T15:46:52+00:00"
- },
- "sichtkontrolle": {
-  "ok": true,
-  "probleme": [],
-  "durch": "claude",
-  "ts": "2026-12-21T15:47:12+00:00"
  }
 }
