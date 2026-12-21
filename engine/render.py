@@ -1227,7 +1227,7 @@ def main():
         filt = ["[1:a][2:a]amix=inputs=2:normalize=0:duration=longest[aout]"]
     if filt:
         cmd += ["-filter_complex", ";".join(filt), "-map", "0:v", "-map", "[aout]",
-                "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.3f}"]
+                "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-t", f"{total:.3f}"]
     else:
         cmd += ["-an"]
     cmd += ["-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",

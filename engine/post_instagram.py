@@ -12,6 +12,7 @@ Umgebung (GitHub Secrets/Variablen):
 """
 import json
 import os
+import subprocess
 import sys
 import time
 import urllib.error
@@ -34,6 +35,25 @@ def _req(method, url, data=None, headers=None, body=None, timeout=120):
     except urllib.error.HTTPError as e:
         raise RuntimeError(f"{method} {url.split('?')[0]} -> {e.code}: "
                            f"{e.read().decode(errors='replace')[:400]}") from None
+
+
+def instagram_ton(video):
+    """Instagram lehnt Ton ueber 48 kHz beim Upload ab ("Request processing failed").
+    Bei Bedarf nur die Tonspur neu kodieren, das Bild bleibt unveraendert."""
+    try:
+        sr = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries",
+                             "stream=sample_rate", "-of", "default=nw=1:nk=1", video],
+                            capture_output=True, text=True, check=True).stdout.strip()
+    except (OSError, subprocess.CalledProcessError):
+        print("Hinweis: ffprobe fehlt, Tonspur ungeprueft")
+        return video
+    if not sr or int(sr) <= 48000:
+        return video
+    fixed = os.path.splitext(video)[0] + "_ig.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-c:v", "copy", "-c:a", "aac",
+                    "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", fixed], check=True)
+    print(f"Tonspur von {sr} Hz auf 48000 Hz umgewandelt")
+    return fixed
 
 
 def post_reel(video, caption, dry=False):
@@ -69,6 +89,7 @@ def post_reel(video, caption, dry=False):
     cid = c["id"]
 
     if mode == "facebook":
+        video = instagram_ton(video)
         up = c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{ver}/{cid}"
         with open(video, "rb") as f:
             data = f.read()
