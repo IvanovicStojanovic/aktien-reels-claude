@@ -281,8 +281,18 @@ def main():
                                        company_rx=lambda t: bool(match_companies(t, comps)))
         if cap:
             ncands = [c for c in ncands if c["urgency"] == "EIL"]
-        order = {"EIL": 0, "HEUTE": 1, "WOCHE": 2}
-        cands = sorted(cands + ncands, key=lambda x: (order[x["urgency"]], -x["score"]))[: cfg.get("top_n_gesamt", 8)]
+        # Abwechslung: je Dringlichkeit Finanzen und News im Wechsel, beginnend mit dem Bereich,
+        # der zuletzt nicht dran war (Punktzahlen der Bereiche sind nicht vergleichbar)
+        last = next((h.get("bereich", "finanzen") for h in reversed(history)
+                     if h.get("status") in WORK_STATUS), "finanzen")
+        first, second = ("news", "finanzen") if last == "finanzen" else ("finanzen", "news")
+        merged = []
+        for u in ("EIL", "HEUTE", "WOCHE"):
+            a_ = [c for c in cands + ncands if c["urgency"] == u and c.get("bereich") == first]
+            b_ = [c for c in cands + ncands if c["urgency"] == u and c.get("bereich") == second]
+            for k in range(max(len(a_), len(b_))):
+                merged += a_[k:k + 1] + b_[k:k + 1]
+        cands = merged[: cfg.get("top_n_gesamt", 8)]
 
     urg = {c["urgency"] for c in cands}
     if "EIL" in urg:

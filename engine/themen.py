@@ -182,6 +182,9 @@ def score_clusters(items, cfg, now, history, kws, trends_g, trends_x, company_rx
             if now - t < hold:
                 recent.append((t, set(h["tokens"])))
 
+    excl = _rx(nc.get("ausschluss_titel", ""))
+    if excl:  # Sammelmeldungen, Liveblogs, Podcasts, Wetter: kein eigenes Thema
+        items = [i for i in items if not excl.search(i["title"].strip())]
     out = []
     for c in cluster(items, now, max_age):
         g = c["items"]
