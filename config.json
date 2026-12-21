@@ -329,7 +329,7 @@
   ]
  },
  "posten": {
-  "max_pro_tag": 1,
+  "max_pro_tag": 2,
   "min_abstand_stunden": 4,
   "ruhe_von": 22,
   "ruhe_bis": 7,
@@ -338,7 +338,7 @@
    "HEUTE": 36,
    "WOCHE": 120
   },
-  "_hinweis": "Aufwärmphase: 1 Post pro Tag. Nach 2 Wochen auf 2 bis 3 erhöhen."
+  "_hinweis": "2 Posts pro Tag (Ivan, 21.12.2026). Mindestens 4 Stunden Abstand, Ruhe 22 bis 7 Uhr."
  },
  "vergleich_konten": [],
  "_vergleich_hinweis": "Instagram-Nutzernamen großer Finanz-Seiten (Creator- oder Business-Konten) für den Wochenvergleich, ohne @",
@@ -431,5 +431,49 @@
   "bbc.co.uk",
   "deutschlandfunk.de"
  ],
- "_agenturen_hinweis": "Für Fakten mit kind 'ereignis': mindestens 2 verschiedene dieser Redaktionen ersetzen die Primärquelle."
+ "_agenturen_hinweis": "Für Fakten mit kind 'ereignis': mindestens 2 verschiedene dieser Redaktionen ersetzen die Primärquelle.",
+ "neugier": {
+  "_hinweis": "Anteil der Reels, die bewusst etwas Neues probieren. Pro Experiment nur eine Sache ändern. Siehe engine/neugier.py und state/experimente.md.",
+  "anteil_start": 0.4,
+  "anteil_min": 0.2,
+  "posts_bis_min": 40,
+  "min_posts_pro_variante": 3,
+  "dimensionen": {
+   "hook": {
+    "name": "Hook-Art",
+    "standard": "frage",
+    "varianten": {
+     "frage": "Hook als Geschichte oder Frage (\"Puma im Minus. Aber warum?\")",
+     "zahl": "Hook startet mit der stärksten Zahl groß im Bild (\"18 Monate.\")",
+     "schockfakt": "Hook als knappe, überraschende Feststellung ohne Frage",
+     "direkt": "Hook spricht den Zuschauer direkt an (\"Das betrifft dein Handy.\")"
+    }
+   },
+   "laenge": {
+    "name": "Länge",
+    "standard": "normal",
+    "varianten": {
+     "normal": "45 bis 50 Sekunden",
+     "kurz": "25 bis 35 Sekunden, nur Hook, Kernfakt, eine Einordnung, Frage"
+    }
+   },
+   "bildmix": {
+    "name": "Bildmaterial",
+    "standard": "gemischt",
+    "varianten": {
+     "gemischt": "Screenshot, Foto, Karte oder Kurs gemischt",
+     "screenshots": "Möglichst viele echte Screenshots der Quellen mit Markierung",
+     "fotos": "Möglichst viele echte Fotos (Commons) als Hintergrund und Bildtafel"
+    }
+   },
+   "schluss": {
+    "name": "Schluss",
+    "standard": "frage",
+    "varianten": {
+     "frage": "Endet mit einer offenen Frage an die Zuschauer",
+     "ausblick": "Endet mit einem konkreten Ausblick (was als Nächstes passiert, mit Datum)"
+    }
+   }
+  }
+ }
 }

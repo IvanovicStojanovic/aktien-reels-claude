@@ -28,6 +28,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Zahlen holen
         run: python3 engine/insights.py
+      - name: Experimente auswerten
+        run: python3 engine/neugier.py auswertung > /dev/null
       - name: Wochenbericht
         run: |
           if [ "${{ inputs.bericht }}" = "true" ]; then python3 engine/wochenbericht.py

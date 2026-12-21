@@ -19,7 +19,8 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 - "vorher" klingt schlecht ("davor", "vor einem Jahr" nehmen).
 
 ## Test dieser Woche (immer nur eine Sache)
-- Noch keiner. Erster Test, sobald 3 Posts Zahlen haben.
+- Neugier-Modus aktiv (seit 21.12.2026): vor jedem Skript `python3 engine/neugier.py vorschlag --id <id>` ausführen und das Ergebnis als Feld "experiment" übernehmen. Auswertung in state/experimente.md.
 
 ## Verlauf
 - 2026-12-21: Datei angelegt.
+- 2026-12-21: 2 Posts pro Tag, Neugier-Modus eingeführt (Ivan).
