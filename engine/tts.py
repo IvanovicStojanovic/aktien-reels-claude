@@ -88,6 +88,31 @@ class Chatterbox:
         self.ta.save(path, wav, self.model.sr)
 
 
+class Azure:
+    """Microsoft-Neural-Stimme ueber Azure Speech (offiziell, Gratiskontingent 500.000 Zeichen/Monat).
+    Braucht AZURE_SPEECH_KEY und AZURE_SPEECH_REGION (GitHub Secrets)."""
+
+    def __init__(self, voice, rate):
+        self.key = os.environ.get("AZURE_SPEECH_KEY", "").strip()
+        self.region = os.environ.get("AZURE_SPEECH_REGION", "westeurope").strip()
+        if not self.key:
+            raise RuntimeError("TTS_ENGINE=azure braucht das Secret AZURE_SPEECH_KEY")
+        self.voice, self.rate = voice, rate
+
+    def say(self, text, path):
+        import html
+        import urllib.request
+        ssml = ("<speak version='1.0' xml:lang='de-DE' xmlns:mstts='https://www.w3.org/2001/mstts'>"
+                f"<voice name='{self.voice}'><mstts:silence type='Sentenceboundary' value='150ms'/>"
+                f"<prosody rate='{self.rate}'>{html.escape(sprechtext(text))}</prosody></voice></speak>")
+        req = urllib.request.Request(
+            f"https://{self.region}.tts.speech.microsoft.com/cognitiveservices/v1", data=ssml.encode(),
+            headers={"Ocp-Apim-Subscription-Key": self.key, "Content-Type": "application/ssml+xml",
+                     "X-Microsoft-OutputFormat": "riff-24khz-16bit-mono-pcm", "User-Agent": "aktien-reels"})
+        with urllib.request.urlopen(req, timeout=60) as r, open(path, "wb") as f:
+            f.write(r.read())
+
+
 class Silence:
     def say(self, text, path):
         n = int(SR * (len(text.split()) / 2.9 + 0.2))
@@ -100,7 +125,13 @@ class Silence:
 
 def make_engine(name, voice="de_DE-thorsten-high", voices_dir="voices", ref=None):
     if name == "piper":
-        return Piper(voice, voices_dir, speed=float(os.environ.get("PIPER_SPEED", "1.18")))
+        eng = Piper(voice, voices_dir, speed=float(os.environ.get("PIPER_SPEED", "1.18")))
+        # Betonung: hoeher = lebendiger (Piper-Standard 0.667 / 0.8)
+        eng.cfg.noise_scale = float(os.environ.get("PIPER_NOISE", "0.45"))
+        eng.cfg.noise_w_scale = float(os.environ.get("PIPER_NOISE_W", "0.55"))
+        return eng
+    if name == "azure":
+        return Azure(os.environ.get("AZURE_VOICE", "de-DE-ConradNeural"), os.environ.get("AZURE_RATE", "+15%"))
     if name == "chatterbox":
         return Chatterbox(ref)
     if name == "silence":

@@ -17,6 +17,12 @@ jobs:
       TTS_ENGINE: ${{ vars.TTS_ENGINE || 'piper' }}
       PIPER_VOICE: ${{ vars.PIPER_VOICE || 'de_DE-thorsten-high' }}
       PIPER_SPEED: ${{ vars.PIPER_SPEED || '1.18' }}
+      PIPER_NOISE: ${{ vars.PIPER_NOISE || '0.45' }}
+      PIPER_NOISE_W: ${{ vars.PIPER_NOISE_W || '0.55' }}
+      AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+      AZURE_SPEECH_REGION: ${{ vars.AZURE_SPEECH_REGION || 'westeurope' }}
+      AZURE_VOICE: ${{ vars.AZURE_VOICE || 'de-DE-ConradNeural' }}
+      AZURE_RATE: ${{ vars.AZURE_RATE || '+15%' }}
       VOICE_REF: assets/meine_stimme.wav
     steps:
       - uses: actions/checkout@v4
