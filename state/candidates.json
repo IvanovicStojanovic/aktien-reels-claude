@@ -1,10 +1,10 @@
 {
- "stand": "2026-12-21 08:48 UTC",
+ "stand": "2026-12-21 08:49 UTC",
  "aufgabe": "HEUTE",
  "heute_produziert": 0,
- "feeds_ok": 28,
- "feeds_fehler": 1,
- "meldungen": 1508,
+ "feeds_ok": 29,
+ "feeds_fehler": 0,
+ "meldungen": 1530,
  "trends": {
   "google": [
    "geilenkirchen",
@@ -36,7 +36,7 @@
    "company": "Nvidia",
    "score": 34.7,
    "urgency": "HEUTE",
-   "sources": 61,
+   "sources": 62,
    "keywords": [
     "fuehrungswechsel",
     "justiz",
@@ -108,7 +108,7 @@
     {
      "t": "\"Nur unter einer Bedingung\" – VW-Boss Blume spricht über Zukunft deutscher Werke",
      "p": "News38",
-     "h": 0.9
+     "h": 1.0
     },
     {
      "t": "Volkswagen Aktie: IG Metall prüft Warnstreiks!",
@@ -131,6 +131,11 @@
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Palantir-Aktie: Das nächste Allzeithoch!",
+     "p": "Börse Express",
+     "h": 0.1
+    },
+    {
      "t": "Palantir Aktie: Karp gegen die Kopisten",
      "p": "AktienCheck.de",
      "h": 0.2
@@ -149,11 +154,6 @@
      "t": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI",
      "p": "CryptoRank",
      "h": 8.1
-    },
-    {
-     "t": "Die Palantir-Aktie (PLTR) könnte trotz des Zuschlags für das Drohnen-KI-Projekt des Pentagons um 30 % überbewertet sein",
-     "p": "Simply Wall St",
-     "h": 10.7
     }
    ],
    "bereich": "finanzen"
@@ -162,7 +162,7 @@
    "company": "MTU Aero Engines",
    "score": 23.0,
    "urgency": "HEUTE",
-   "sources": 13,
+   "sources": 16,
    "keywords": [
     "kurssturz",
     "uebernahme"
@@ -254,7 +254,7 @@
     {
      "t": "Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits?",
      "p": "24/7 Wall St.",
-     "h": 17.9
+     "h": 18.0
     },
     {
      "t": "Anthropic Joins the Nasdaq-100 Monday After “So Much Front-Running.” Tesla’s 2020 Index Debut Is the Warning",
@@ -268,6 +268,118 @@
     }
    ],
    "bereich": "finanzen"
+  },
+  {
+   "bereich": "news",
+   "thema": "Sportler des Jahres: Alexander Zverev, Emma Aicher und Hockey-Team geehrt",
+   "kategorie": "Sport",
+   "score": 13.6,
+   "urgency": "WOCHE",
+   "sources": 6,
+   "trend": [
+    "X-Trend: Tag des Jahres"
+   ],
+   "heikel": null,
+   "tokens": [
+    "sportl",
+    "jahr",
+    "zverev",
+    "aich",
+    "alexand",
+    "emma",
+    "gefühl",
+    "hockey-mä"
+   ],
+   "stichworte": [
+    "Sportler",
+    "Jahres",
+    "Zverev",
+    "Aicher",
+    "Alexander",
+    "Emma"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Sportler des Jahres: Alexander Zverev und „das schönste Gefühl der Welt“",
+     "p": "sueddeutsche.de",
+     "h": 1.2,
+     "u": "https://www.sueddeutsche.de/sport/sportler-des-jahres-2026-aicher-zverev-baden-baden-gala-li.3599347"
+    },
+    {
+     "t": "Einseitige Gefühle: „Unglücklich Verliebte verlieren oft das Gefühl für die eigenen Bedürfnisse“",
+     "p": "faz.net",
+     "h": 4.1,
+     "u": "https://www.faz.net/aktuell/besser-leben/liebe/ungluecklich-verliebt-warum-koennen-manche-trotzdem-nicht-loslassen-accg-201264937.html"
+    },
+    {
+     "t": "Sportler des Jahres: Alexander Zverev, Emma Aicher und Hockey-Team geehrt",
+     "p": "spiegel.de",
+     "h": 11.0,
+     "u": "https://www.spiegel.de/sport/sportler-des-jahres-alexander-zverev-emma-aicher-und-hockey-team-geehrt-a-d2a9b33e-96e3-4d39-b1a0-1cdbcc246fae#ref=rss"
+    },
+    {
+     "t": "Zverev, Aicher und deutsche Hockey-Männer sind \"Sportler des Jahres\" 2026",
+     "p": "tagesschau.de",
+     "h": 11.7,
+     "u": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-zverev-102.html"
+    },
+    {
+     "t": "Tennis-Star und Ski-ASs: Zverev und Aicher sind Sportler des Jahres",
+     "p": "faz.net",
+     "h": 11.8,
+     "u": "https://www.faz.net/aktuell/sport/mehr-sport/alexander-zverev-und-emma-aicher-sind-deutschlands-sportler-des-jahres-201794315.html"
+    }
+   ]
+  },
+  {
+   "bereich": "news",
+   "thema": "Ukrainekarte aktuell: Ukraine drängt russische Angreifer in Kostjantyniwka zurück",
+   "kategorie": "Geopolitik",
+   "score": 10.7,
+   "urgency": "WOCHE",
+   "sources": 3,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "tokens": [
+    "ukrain",
+    "russisch",
+    "aktuell",
+    "drängt",
+    "kostjanty",
+    "tyniwka",
+    "nekart",
+    "zurück"
+   ],
+   "stichworte": [
+    "Ukraine",
+    "russische",
+    "aktuell",
+    "drängt",
+    "Kostjantyniwka"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Ukrainekarte aktuell: Ukraine drängt russische Angreifer in Kostjantyniwka zurück",
+     "p": "zeit.de",
+     "h": 0.4,
+     "u": "https://www.zeit.de/politik/ausland/ukraine-russland-frontverlauf-krieg-karte-aktuell"
+    },
+    {
+     "t": "Erneut gegenseitige Angriffe im russischen Krieg gegen die Ukraine",
+     "p": "tagesschau.de",
+     "h": 13.6,
+     "u": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704590.html"
+    },
+    {
+     "t": "Russische Verluste in der Ukraine: 1867 weitere Invasoren an einem Tag",
+     "p": "Ukrinform News",
+     "h": 26.0
+    }
+   ]
   }
  ]
 }
