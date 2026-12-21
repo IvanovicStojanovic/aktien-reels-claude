@@ -1,82 +1,40 @@
 {
- "stand": "2026-12-21 15:33 UTC",
+ "stand": "2026-12-21 21:35 UTC",
  "aufgabe": "HEUTE",
- "heute_produziert": 1,
+ "heute_produziert": 2,
  "feeds_ok": 29,
  "feeds_fehler": 0,
- "meldungen": 1467,
+ "meldungen": 1422,
  "trends": {
   "google": [
-   "was zu tage tritt netflix",
-   "charlie manby",
-   "reutlingen",
-   "überschwemmung",
-   "offener immobilienfonds",
-   "al riyadh – al-hilal",
-   "kofi amoako",
-   "miloš vučević",
-   "warnstreik",
-   "christian prokop"
+   "luke humphries",
+   "russland ukraine",
+   "caspar david friedrich",
+   "kätzchen",
+   "alti üstü istanbul",
+   "bradley brooks",
+   "spacex",
+   "eisenbahn",
+   "saddam hussein",
+   "guterres"
   ],
   "x": [
+   "#bauersuchtfrau",
    "Lesch",
-   "schönen 4",
+   "#dasperfektedinner",
    "Weihnachten",
-   "Broder",
-   "Wochenstart",
-   "#S04BMG",
-   "Weihnachtswoche",
+   "Kirche",
+   "Happy Yalda",
+   "Opus 5.6",
    "Christmas",
-   "#frager",
-   "schönen sonntag"
+   "Martin Schindler",
+   "Wochenstart"
   ]
  },
  "kandidaten": [
   {
-   "company": "Volkswagen",
-   "score": 28.1,
-   "urgency": "HEUTE",
-   "sources": 48,
-   "keywords": [
-    "gewinnwarnung",
-    "rueckruf_streik_hack",
-    "uebernahme",
-    "zahlen"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "IG Metall will zum Jahresanfang zu Warnstreiks bei VW aufrufen",
-     "p": "tagesschau.de",
-     "h": 0.1,
-     "u": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html"
-    },
-    {
-     "t": "Arbeitskampf bei VW: IG Metall ruft zu Warnstreiks 2027 auf",
-     "p": "ZDFheute",
-     "h": 0.1
-    },
-    {
-     "t": "Arbeitnehmer machen Weg für Warnstreiks bei Volkswagen frei",
-     "p": "MarketScreener Schweiz",
-     "h": 0.4
-    },
-    {
-     "t": "Volkswagen (VW) vz Aktie News: Volkswagen (VW) vz zeigt sich am Montagnachmittag gestärkt",
-     "p": "Finanzen.net",
-     "h": 0.4
-    },
-    {
-     "t": "VW kritisiert angekündigte Warnstreiks als 'unangemessen'",
-     "p": "finanzen.at",
-     "h": 0.4
-    }
-   ],
-   "bereich": "finanzen"
-  },
-  {
    "bereich": "news",
-   "thema": "Flughafen Rostock-Laage: Gericht ordnet Insolvenzverfahren an",
+   "thema": "Ziviler Flugbetrieb eingestellt: Flughafen Rostock-Laage ist insolvent - Frau des Windparkbetrügers Holt invol",
    "kategorie": "Auto & Mobilität",
    "score": 15.2,
    "urgency": "HEUTE",
@@ -86,19 +44,18 @@
    "tokens": [
     "rostock-l",
     "flughaf",
-    "insolvenz",
     "rfahr",
-    "ordnet",
-    "gericht",
-    "flugbetri",
-    "eingestel"
+    "insolvenz",
+    "frau",
+    "estellt",
+    "betrieb",
+    "windparkb"
    ],
    "stichworte": [
     "Rostock-Laage",
     "Flughafen",
     "Insolvenzverfahren",
-    "ordnet",
-    "Gericht"
+    "Frau"
    ],
    "keywords": [
     "insolvenz"
@@ -106,26 +63,27 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Ziviler Flugbetrieb eingestellt: Flughafen Rostock-Laage ist insolvent - Frau des Windparkbetrügers Holt involviert?",
-     "p": "n-tv.de",
-     "h": 0.8,
-     "u": "https://www.n-tv.de/wirtschaft/Flughafen-Rostock-Laage-ist-insolvent-Frau-des-Windparkbetruegers-Holt-involviert-id31668671.html"
-    },
-    {
      "t": "Insolvenzverfahren für Flughafen Rostock-Laage angeordnet",
      "p": "tagesschau.de",
-     "h": 1.4,
+     "h": 1.9,
      "u": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/flughafen-rostock-laage-gericht-ordnet-insolvenzverfahren-an,flughafen-558.html"
     },
     {
-     "t": "Flughafen Rostock-Laage: Gericht ordnet Insolvenzverfahren an",
-     "p": "NDR.de",
-     "h": 1.4
+     "t": "Mecklenburg-Vorpommern: Flughafen Rostock-Laage muss durch vorläufiges Insolvenzverfahren",
+     "p": "spiegel.de",
+     "h": 3.9,
+     "u": "https://www.spiegel.de/wirtschaft/unternehmen/mecklenburg-vorpommern-flughafen-rostock-laage-muss-durch-vorlaeufiges-insolvenzverfahren-a-a19df261-6be5-40bf-aff5-0776036d04ed#ref=rss"
     },
     {
-     "t": "Flughafen Rostock-Laage: Gericht ordnet Insolvenzverfahren an",
-     "p": "NDR.de",
-     "h": 1.4
+     "t": "Ziviler Flugbetrieb eingestellt: Flughafen Rostock-Laage ist insolvent - Frau des Windparkbetrügers Holt involviert?",
+     "p": "n-tv.de",
+     "h": 6.8,
+     "u": "https://www.n-tv.de/wirtschaft/Flughafen-Rostock-Laage-ist-insolvent-Frau-des-Windparkbetruegers-Holt-involviert-id31668671.html"
+    },
+    {
+     "t": "Ziviler Flugbetrieb eingestellt: Flughafen Rostock-Laage ist insolvent - Frau des Windparkbetrügers Holt involviert?",
+     "p": "n-tv.de",
+     "h": 6.8
     }
    ]
   },
@@ -133,7 +91,7 @@
    "company": "Palantir",
    "score": 25.9,
    "urgency": "HEUTE",
-   "sources": 15,
+   "sources": 19,
    "keywords": [
     "fuehrungswechsel",
     "kapital",
@@ -143,101 +101,38 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Palantir Technologies im Aufwind: Effizienzoffensive und JPMorgan-Lob treiben Kurs",
-     "p": "Investing.com Deutsch",
-     "h": 0.6
+     "t": "Militär-Software: Nato-Befehlshaber wirbt für europäische Alternative zu Palantir",
+     "p": "Table.Briefings",
+     "h": 1.6
     },
     {
-     "t": "Palantir Dividende 2027: Trotz 10,6 Mrd. $ keine Zahlung",
-     "p": "AktienCheck.de",
-     "h": 3.7
+     "t": "Palantir-Aktie bei 191,76 Euro – 0,06 % gefallen",
+     "p": "IT Journal",
+     "h": 3.8
     },
     {
-     "t": "Palantir Technologies Aktie: ARKK verkauft 1.000 Aktien",
-     "p": "Goldesel.de",
+     "t": "Palantir-Aktie: HUD setzt auf KI-System für Fördermittel",
+     "p": "AD HOC NEWS",
      "h": 4.1
     },
     {
-     "t": "Peter Thiel: Porträt des Mannes hinter PayPal und Palantir",
-     "p": "AktienCheck.de",
-     "h": 4.4
+     "t": "Palantir-Aktie: Damit konnte ja niemand rechnen!",
+     "p": "Börse Express",
+     "h": 4.3
     },
     {
-     "t": "Palantir Aktie",
-     "p": "BörsenNEWS.de",
-     "h": 4.7
+     "t": "Table.Briefings-Podcast „Unmanned“: Nato-Befehlshaber Vandier fordert europäisches Äquivalent zu Palantir",
+     "p": "Table.Briefings",
+     "h": 4.6
     }
    ],
    "bereich": "finanzen"
   },
   {
-   "bereich": "news",
-   "thema": "Serbien: Steckt Russlands Militärgeheimdienst hinter der Explosion?",
-   "kategorie": "Geopolitik",
-   "score": 14.9,
-   "urgency": "HEUTE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Serbien"
-   ],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "tokens": [
-    "serbi",
-    "hint",
-    "russland",
-    "steckt",
-    "explosio",
-    "militärge",
-    "mdienst",
-    "kreml"
-   ],
-   "stichworte": [
-    "Serbien",
-    "hinter",
-    "Russland",
-    "Steckt",
-    "Explosion",
-    "Militärgeheimdienst"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Serbien: Steckt Russlands Militärgeheimdienst hinter der Explosion?",
-     "p": "dw.com",
-     "h": 0.7,
-     "u": "https://www.dw.com/de/serbien-steckt-russlands-militärgeheimdienst-hinter-der-explosion/a-80270849?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "t": "Serbien: Steckt der Kreml hinter dem Inferno? Viele Serben halten Russland für einen Freund, noch immer",
-     "p": "spiegel.de",
-     "h": 0.9,
-     "u": "https://www.spiegel.de/ausland/serbien-steckt-der-kreml-hinter-dem-inferno-viele-serben-halten-russland-fuer-einen-freund-noch-immer-a-b51e9f76-4da1-46f0-afd2-586d631a827c#ref=rss"
-    },
-    {
-     "t": "Nach Explosion in Serbien: Röwekamp für gemeinsames Lagezentrum der Sicherheitsbehörden",
-     "p": "n-tv.de",
-     "h": 7.0,
-     "u": "https://www.n-tv.de/politik/Roewekamp-fuer-gemeinsames-Lagezentrum-der-Sicherheitsbehoerden-id31666949.html"
-    },
-    {
-     "t": "Nachrichtenpodcast: Sabotage in Serbien? Welche Ziele Russland verfolgt",
-     "p": "DIE ZEIT",
-     "h": 10.6
-    },
-    {
-     "t": "USA vermuten Moskau hinter Explosionskatastrophe in Serbien",
-     "p": "dw.com",
-     "h": 31.0,
-     "u": "https://www.dw.com/de/usa-vermuten-moskau-hinter-explosionskatastrophe-in-serbien/a-80267405?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
    "company": "MTU Aero Engines",
    "score": 23.0,
    "urgency": "HEUTE",
-   "sources": 24,
+   "sources": 27,
    "keywords": [
     "kurssturz",
     "uebernahme"
@@ -245,147 +140,296 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "MTU Aero Engines: Das Übernahmerisiko bremst die Aktie",
-     "p": "Onvista",
-     "h": 0.2
+     "t": "MTU Aktie plus 7 Prozent: Bietet der Konzern für Melrose?",
+     "p": "AktienCheck.de",
+     "h": 0.5
     },
     {
-     "t": "MTU Aero Engines-Aktie: Konzern begibt Wandelanleihe",
-     "p": "AD HOC NEWS",
-     "h": 0.4
+     "t": "MTU erwägt ein Gebot für Melrose und GKN Aerospace — doch eine konkrete Offerte gibt es noch nicht",
+     "p": "wallstreetONLINE",
+     "h": 4.0
     },
     {
-     "t": "DAX: MTU treibt Wochenauftakt",
-     "p": "Kapitalmarktexperten",
-     "h": 1.1
+     "t": "Börsentag am 21.12.: Viking bricht ein, Anthropic gibt nach, MTU erholt sich",
+     "p": "www.sharewise.com",
+     "h": 4.1
     },
     {
-     "t": "MTU: Synergien reichen nicht aus",
-     "p": "4investors.de",
-     "h": 3.4
+     "t": "MTU Aero Engines legt kräftig zu",
+     "p": "재경일보",
+     "h": 4.5
     },
     {
-     "t": "MTU Aero Engines: AlphaValue/Baader Europe bestätigt die Empfehlung Add und erhöht das Kursziel von 382 EUR auf 396 EUR.",
-     "p": "MarketScreener Schweiz",
-     "h": 3.6
+     "t": "Schlussglocke Frankfurt: DAX startet mit deutlichem Plus – MTU und Daimler Truck an der Spitze",
+     "p": "Der Aktionär",
+     "h": 4.6
     }
    ],
    "bereich": "finanzen"
   },
   {
-   "company": "Berkshire Hathaway",
-   "score": 22.4,
+   "company": "AMD",
+   "score": 19.8,
    "urgency": "HEUTE",
-   "sources": 14,
+   "sources": 18,
    "keywords": [
     "kurssprung",
-    "kurssturz"
+    "politik"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Berkshire Hathaway kauft Delta-Aktien: 3,8 Millionen in drei Tagen",
-     "p": "Netz Trends",
+     "t": "AMD Adrenalin 26.12.1: Videoprobleme auf Radeon-Karten",
+     "p": "KarloBag.eu",
      "h": 1.1
     },
     {
-     "t": "Delta Air Lines-Aktie legt zu: Berkshire Hathaway investiert 308 Millionen $ und hebt Anteil auf über 10 %",
-     "p": "Investing.com Deutsch",
-     "h": 1.1
+     "t": "Die Nutzer erhalten einen Intel Nova Lake-Chip mit 52 Kernen vor dem Desktop-PC mit AMD Zen 6-Prozessor.",
+     "p": "GameGPU",
+     "h": 1.4
     },
     {
-     "t": "Berkshire Hathaway Aktie: Buffett-Freund gibt Aktivisten keine Chance",
-     "p": "Finanztrends",
-     "h": 1.2
+     "t": "AMD (Advanced Micro Devices) Aktie News: AMD (Advanced Micro Devices) am Abend im Minus",
+     "p": "finanzen.ch",
+     "h": 1.9
     },
     {
-     "t": "Delta Air Lines-Aktie: Berkshire kauft für 308 Mio. Dollar und hält jetzt 10,6 Prozent",
-     "p": "AktienCheck.de",
+     "t": "AMD Aktie: Radeon-Preise sollen später steigen",
+     "p": "Börse Express",
      "h": 2.8
     },
     {
-     "t": "Ärger um KI-Ticketpreise: Berkshire kauft 3 Tage am Stück diese Aktie",
-     "p": "FinanzNachrichten.de",
-     "h": 4.2
+     "t": "AMD-Aktie bei 462,05 Euro – 2,00 % gefallen",
+     "p": "IT Journal",
+     "h": 3.3
     }
    ],
    "bereich": "finanzen"
   },
   {
-   "company": "Adidas",
-   "score": 18.6,
-   "urgency": "HEUTE",
-   "sources": 11,
-   "keywords": [
-    "kurssprung"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Napoli City Half Marathon 2027: Adidas und Teilnehmerrekord",
-     "p": "italien.news",
-     "h": 1.5
-    },
-    {
-     "t": "Adidas Aktie: Barnicle rückt in den Vorstand!",
-     "p": "Börse Express",
-     "h": 2.9
-    },
-    {
-     "t": "Jetzt stark reduziert: Deutschland-Heimtrikots 26 bei adidas im Angebot, bis 80 € Rabatt",
-     "p": "Express",
-     "h": 3.2
-    },
-    {
-     "t": "Energie Cottbus: FCE-Testspiel gegen Nürnberg steht fest - zu Gast bei Adidas",
-     "p": "Lausitzer Rundschau",
-     "h": 3.8
-    },
-    {
-     "t": "DFB Fanshop Final Sale: Letzte adidas DFB Trikots, schwarzes Trikot für 63 Euro",
-     "p": "News zur deutschen Nationalmannschaft",
-     "h": 4.3
-    }
-   ],
-   "bereich": "finanzen"
-  },
-  {
-   "company": "Daimler Truck",
-   "score": 15.0,
-   "urgency": "HEUTE",
+   "bereich": "news",
+   "thema": "Grönlands Regierungschef schildert seine Furcht vor einer Entführung durch die USA",
+   "kategorie": "Geopolitik",
+   "score": 12.2,
+   "urgency": "WOCHE",
    "sources": 5,
-   "keywords": [
-    "kurssprung"
+   "trend": [],
+   "heikel": null,
+   "tokens": [
+    "usa",
+    "grönland",
+    "regierung",
+    "ngschef",
+    "entführun",
+    "fürchtet",
+    "schildert",
+    "furcht"
    ],
+   "stichworte": [
+    "USA",
+    "Grönlands",
+    "Regierungschef",
+    "Entführung",
+    "fürchtete"
+   ],
+   "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Teure Abgase, starke Aktie: Daimler Truck springt an: US-Behörde bittet die Konkurrenz zur Kasse",
-     "p": "FinanzNachrichten.de",
-     "h": 2.2
+     "t": "USA: US-Konflikt um Grönland: Regierungschef fürchtete Entführung",
+     "p": "sueddeutsche.de",
+     "h": 4.7,
+     "u": "https://www.sueddeutsche.de/politik/usa-news-liveblog-donald-trump-groenland-jens-frederik-nielsen-entfuehrung-li.3593852"
     },
     {
-     "t": "DAX Check am Mittag: MTU und Daimler Truck heben ab – Beiersdorf und Vonovia unter Druck",
-     "p": "AktienCheck.de",
-     "h": 3.9
+     "t": "Den USA alles zugetraut: Grönlands verzweifelter Regierungschef hielt Entführung für möglich",
+     "p": "n-tv.de",
+     "h": 6.5,
+     "u": "https://www.n-tv.de/politik/Groenland-Regierungschef-hielt-Entfuehrung-fuer-moeglich-id31668481.html"
     },
     {
-     "t": "DAX dank Infineon, Daimler Truck und MTU vor Weihnachts-Rally",
-     "p": "Der Aktionär",
-     "h": 4.8
+     "t": "Grönlands Regierungschef schildert seine Furcht vor einer Entführung durch die USA",
+     "p": "WELT",
+     "h": 6.9
     },
     {
-     "t": "Daimler Truck Aktie News: Anleger schicken Daimler Truck am Montagvormittag ins Plus",
-     "p": "Finanzen.net",
-     "h": 7.1
+     "t": "Grönlands Regierungschef schildert seine Furcht vor einer Entführung durch die USA",
+     "p": "WELT",
+     "h": 6.9
     },
     {
-     "t": "DAX-Frühmover: MTU Aero Engines, DAIMLER TRUCK HLD..., Rheinmetall, Airbus Group, Infineon, Vonovia SE, Beiersdorf, Symrise, Bayer und Deuts",
-     "p": "Börse Social",
-     "h": 7.1
+     "t": "Grönland: Jens-Frederik Nielsen sagt, er habe sich auf Entführung durch USA vorbereitet",
+     "p": "spiegel.de",
+     "h": 7.1,
+     "u": "https://www.spiegel.de/ausland/groenland-jens-frederik-nielsen-sagt-er-habe-sich-auf-entfuehrung-durch-usa-vorbereitet-a-2f005fb1-1963-44fb-9f64-beb2099ed13f#ref=rss"
     }
+   ]
+  },
+  {
+   "bereich": "news",
+   "thema": "Thüringen: Drei Verletzte bei Messerattacke an Schule – 17-Jähriger wird von Erwachsenen überwältigt",
+   "kategorie": "Politik Deutschland",
+   "score": 11.8,
+   "urgency": "WOCHE",
+   "sources": 5,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "tokens": [
+    "schul",
+    "thüring",
+    "jährig",
+    "verletzt",
+    "drei",
+    "überwälti",
+    "erwachsen",
+    "wältigt"
    ],
-   "bereich": "finanzen"
+   "stichworte": [
+    "Schule",
+    "Thüringen",
+    "Jähriger",
+    "Verletzte",
+    "Drei",
+    "überwältigt"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Thüringen: Drei Verletzte bei Messerattacke an Schule – 17-Jähriger wird von Erwachsenen überwältigt",
+     "p": "WELT",
+     "h": 2.8
+    },
+    {
+     "t": "Mühlhausen: Drei Personen an Schule in Thüringen verletzt – 17-Jähriger festgenommen",
+     "p": "faz.net",
+     "h": 2.9,
+     "u": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/thueringen-drei-personen-an-schule-verletzt-polizei-ermittelt-201796894.html"
+    },
+    {
+     "t": "Drei Verletzte in Thüringen: Erwachsener überwältigt 17-Jährigen nach Messerangriff in Schule",
+     "p": "n-tv.de",
+     "h": 6.3,
+     "u": "https://www.n-tv.de/panorama/Messerangriff-auf-Schueler-Vater-ueberwaeltigt-17-Jaehrigen-id31668858.html"
+    },
+    {
+     "t": "Mühlhausen – Thüringen: 17-Jähriger sticht an Schule auf Menschen ein",
+     "p": "spiegel.de",
+     "h": 6.8,
+     "u": "https://www.spiegel.de/panorama/justiz/muehlhausen-thueringen-17-jaehriger-sticht-an-schule-auf-menschen-ein-a-875eafd9-ad68-441d-83d5-8f8dc7054073#ref=rss"
+    },
+    {
+     "t": "Pläne für Thüringer Schulen: Linke-Fraktion macht Abschaffung von Prüfung zur Bedingung",
+     "p": "DIE ZEIT",
+     "h": 11.5
+    }
+   ]
+  },
+  {
+   "bereich": "news",
+   "thema": "Kreuzfahrtschiffe: Meyer Werft bekommt Milliardenauftrag für vier neue Kreuzfahrtschiffe",
+   "kategorie": "Wirtschaft",
+   "score": 10.9,
+   "urgency": "WOCHE",
+   "sources": 4,
+   "trend": [],
+   "heikel": null,
+   "tokens": [
+    "meyer",
+    "werft",
+    "milliarde",
+    "auftrag",
+    "schiff",
+    "kreuzfahr",
+    "msc",
+    "bekommt"
+   ],
+   "stichworte": [
+    "Meyer",
+    "Werft",
+    "Milliardenauftrag",
+    "Kreuzfahrtschiffe"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Kreuzfahrtschiffe: Meyer Werft bekommt Milliardenauftrag für vier neue Kreuzfahrtschiffe",
+     "p": "DIE ZEIT",
+     "h": 3.3
+    },
+    {
+     "t": "Schiffbau: Reederei MSC könnte bei Meyer Werft einsteigen",
+     "p": "faz.net",
+     "h": 3.7,
+     "u": "https://www.faz.net/aktuell/wirtschaft/reederei-msc-koennte-bei-meyer-werft-einsteigen-201797462.html"
+    },
+    {
+     "t": "Aufträge für Kreuzfahrtschiffe: Gerettete Meyer Werft zieht Milliardenauftrag an Land",
+     "p": "n-tv.de",
+     "h": 4.1,
+     "u": "https://www.n-tv.de/wirtschaft/Gerettete-Meyer-Werft-zieht-Milliardenauftrag-an-Land-id31669260.html"
+    },
+    {
+     "t": "Meyer Werft: Milliardendeal mit MSC Cruises komplett",
+     "p": "spiegel.de",
+     "h": 4.2,
+     "u": "https://www.spiegel.de/wirtschaft/unternehmen/meyer-werft-milliardendeal-mit-msc-cruises-komplett-a-d78c7775-60ff-48eb-84f4-9e24461093d4#ref=rss"
+    }
+   ]
+  },
+  {
+   "bereich": "news",
+   "thema": "Datenlecks bei IKEA, mydealz, Yodeck, Eurostar und Native Instruments",
+   "kategorie": "Tech & KI",
+   "score": 10.9,
+   "urgency": "WOCHE",
+   "sources": 4,
+   "trend": [],
+   "heikel": null,
+   "tokens": [
+    "datenleck",
+    "ikea",
+    "eurostar",
+    "betroff",
+    "nativ",
+    "mydealz",
+    "yodeck",
+    "rument"
+   ],
+   "stichworte": [
+    "Datenleck",
+    "IKEA",
+    "Eurostar",
+    "betroffen",
+    "Native",
+    "mydealz"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "IKEA warnt Kunden vor Datenleck: Auch Flaconi betroffen",
+     "p": "BILD",
+     "h": 5.0
+    },
+    {
+     "t": "Datenlecks bei IKEA, mydealz, Yodeck, Eurostar und Native Instruments",
+     "p": "heise.de",
+     "h": 9.5,
+     "u": "https://www.heise.de/news/Datenlecks-bei-IKEA-mydealz-Yodeck-Eurostar-und-Native-Instruments-11567912.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+     "t": "Datenlecks bei IKEA, mydealz, Yodeck, Eurostar und Native Instruments",
+     "p": "heise online",
+     "h": 9.5
+    },
+    {
+     "t": "Eurostar: Bahnunternehmen meldet Datenleck bei Zulieferer – Kundendaten betroffen",
+     "p": "Spiegel",
+     "h": 20.5
+    }
+   ]
   }
  ]
 }
