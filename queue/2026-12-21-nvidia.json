@@ -1,0 +1,282 @@
+{
+ "id": "2026-12-21-nvidia",
+ "company": "Nvidia",
+ "bereich": "news",
+ "urgency": "EIL",
+ "intern": "Interessant: Einstimmiger Senatsbeschluss zu Chip-Exporten trifft Nvidia direkt, Abstimmung im Repräsentantenhaus steht bevor.",
+ "caption": "Der US-Senat stimmt für schärfere Chip-Exportkontrollen, und zwar einstimmig. Laut Reuters soll am Montag das Repräsentantenhaus beraten.\n\nSchutz für die USA oder Bremse für den Chip-Handel?\n\nQuellen: US-Senat (Pressemitteilung Senator Jim Banks), Reuters, TechCrunch\nMit KI erstellt.\n\n#news #usa #china #chips #ki #nvidia #wirtschaft",
+ "facts": [
+  {
+   "text": "Der US-Senat hat am Sonntag, 20. Dezember 2026, ein Paket für schärfere Exportkontrollen bei Chips per unanimous consent, also einstimmig, verabschiedet. Laut TechCrunch und Reuters bündelt es Texte aus drei Gesetzentwürfen: AI Overwatch Act, Chip Security Act und Match Act.",
+   "sources": [
+    {
+     "url": "https://www.banks.senate.gov/news/press-releases/banks-overwatch-act-passes-the-senate/",
+     "tier": "A"
+    },
+    {
+     "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.cash.ch/news/top-news/us-senat-billigt-scharfere-chip-exportkontrollen-skandal-um-nvidia-994173",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Laut Pressemitteilung von Senator Jim Banks schreibt das Gesetz das Exportverbot für die modernsten KI-Chips in bedenkliche Länder gesetzlich fest und verlängert es für mindestens 18 Monate.",
+   "sources": [
+    {
+     "url": "https://www.banks.senate.gov/news/press-releases/banks-overwatch-act-passes-the-senate/",
+     "tier": "A"
+    },
+    {
+     "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Laut Pressemitteilung von Senator Jim Banks muss das Handelsministerium dem Kongress bestätigen, dass Exporte fortgeschrittener KI-Chips bestimmte Risiken nicht verschärfen, bevor es Lizenzen für weniger fortgeschrittene Chips genehmigt.",
+   "sources": [
+    {
+     "url": "https://www.banks.senate.gov/news/press-releases/banks-overwatch-act-passes-the-senate/",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.cash.ch/news/top-news/us-senat-billigt-scharfere-chip-exportkontrollen-skandal-um-nvidia-994173",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Reuters sollen Unternehmen den Verbleib ihrer Chips nachverfolgen, um Schmuggel zu bekämpfen; laut TechCrunch sollen Firmen die Standorte ihrer fortschrittlichen Chips nachverfolgen.",
+   "sources": [
+    {
+     "url": "https://www.cash.ch/news/top-news/us-senat-billigt-scharfere-chip-exportkontrollen-skandal-um-nvidia-994173",
+     "tier": "B"
+    },
+    {
+     "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut TechCrunch sollen die leistungsstärksten KI-Chips nicht mehr in Gegner der USA wie China und Iran exportiert werden dürfen; laut Reuters soll Chinas Zugang zu sensibler US-Technik unterbunden werden.",
+   "sources": [
+    {
+     "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.cash.ch/news/top-news/us-senat-billigt-scharfere-chip-exportkontrollen-skandal-um-nvidia-994173",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Reuters soll das Repräsentantenhaus am Montag über die Vorlage beraten; der Republikaner Brian Mast will das Paket danach Präsident Donald Trump zur Unterzeichnung vorlegen. Laut TechCrunch könnte das Repräsentantenhaus das Gesetz am Montag behandeln.",
+   "sources": [
+    {
+     "url": "https://www.cash.ch/news/top-news/us-senat-billigt-scharfere-chip-exportkontrollen-skandal-um-nvidia-994173",
+     "tier": "B"
+    },
+    {
+     "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Weltlage · Chip-Exporte",
+  "hinweis": "",
+  "max_seconds": 45,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Eilmeldung",
+    "accent": "red",
+    "text": "US-Senat stimmt für *schärfere* Chip-Exportkontrollen. Was heißt das?",
+    "bg": {
+     "kind": "photo",
+     "query": "United States Capitol Washington"
+    },
+    "beats": [
+     {
+      "say": "Der US-Senat stimmt für schärfere Chip-Exportkontrollen. Was heißt das?",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Einstimmig beschlossen",
+    "media": {
+     "kind": "screenshot",
+     "url": "https://www.banks.senate.gov/news/press-releases/banks-overwatch-act-passes-the-senate/",
+     "mark": "unanimous consent"
+    },
+    "beats": [
+     {
+      "say": "Am Sonntag hat der US-Senat ein Paket aus drei Gesetzen beschlossen, und zwar einstimmig.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "bignumber",
+    "label": "Exportverbot für modernste KI-Chips in bedenkliche Länder",
+    "value": "18 Monate",
+    "value_color": "amber",
+    "sub": "mindestens, gesetzlich festgeschrieben",
+    "source": "Quelle: US-Senat, Pressemitteilung Senator Jim Banks",
+    "beats": [
+     {
+      "say": "Erstens: Laut Senator Banks wird das Exportverbot für die modernsten KI-Chips in bedenkliche Länder gesetzlich festgeschrieben.",
+      "stage": 0
+     },
+     {
+      "say": "Und für mindestens 18 Monate verlängert.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Außerdem",
+    "cards": [
+     {
+      "big": "Kongress",
+      "small": "Bestätigung vor Lizenzen für weniger fortgeschrittene KI-Chips",
+      "color": "teal",
+      "stage": 0
+     },
+     {
+      "big": "Nachverfolgen",
+      "small": "Wo landen die Chips? Gegen Schmuggel",
+      "color": "amber",
+      "stage": 1
+     }
+    ],
+    "source": "Quellen: US-Senat, Reuters",
+    "beats": [
+     {
+      "say": "Außerdem: Bevor es Lizenzen für weniger fortgeschrittene KI-Chips gibt,",
+      "stage": 0
+     },
+     {
+      "say": "muss das Handelsministerium dem Kongress bestätigen, dass sich bestimmte Risiken nicht verschärfen.",
+      "stage": 0
+     },
+     {
+      "say": "Und laut Reuters sollen Firmen nachverfolgen, wo ihre Chips landen, gegen Schmuggel.",
+      "stage": 1
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "China und Iran",
+    "media": {
+     "kind": "map",
+     "countries": [
+      "CHN",
+      "IRN"
+     ],
+     "focus": "CHN",
+     "label": "China"
+    },
+    "beats": [
+     {
+      "say": "Laut TechCrunch geht es um Gegner der USA wie China und Iran.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Wie geht es weiter?",
+    "cards": [
+     {
+      "big": "Repräsentantenhaus",
+      "small": "soll am Montag beraten. Danach will Mast das Paket Trump vorlegen",
+      "color": "white",
+      "stage": 0
+     }
+    ],
+    "source": "Quelle: Reuters",
+    "beats": [
+     {
+      "say": "Wie geht es weiter? Laut Reuters soll das Repräsentantenhaus am Montag beraten.",
+      "stage": 0
+     },
+     {
+      "say": "Danach will der Republikaner Brian Mast das Paket Präsident Trump zur Unterschrift vorlegen.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Schutz oder Bremse?",
+    "sub": "Schreib es in die Kommentare.",
+    "lines": [
+     "Quellen: US-Senat (Senator Jim Banks), Reuters, TechCrunch",
+     "Stand: Montagmittag",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Schutz für die USA oder Bremse für den Chip-Handel? Schreib es in die Kommentare.",
+      "stage": 0
+     }
+    ]
+   }
+  ]
+ },
+ "themen_tokens": [
+  "nvidia",
+  "chip",
+  "export",
+  "senat",
+  "exportkon"
+ ],
+ "faktencheck": {
+  "ok": true,
+  "probleme": [
+   "Hinweis, kein Blocker: spec.scenes[5].beats[1].say ('Danach will der Republikaner Brian Mast das Paket ...') hat kein eigenes 'laut ...'. Der Satz schließt aber mit 'Danach' direkt an 'Laut Reuters ...' in beats[0] derselben Szene an und gibt dieselbe Einordnung wieder (Fakt 6, dort ebenfalls mit nur einem 'Laut Reuters' für beide Teile). Die Zuordnung ist für Hörer klar. Wer sie ganz eindeutig will, kann 'Danach wolle der Republikaner Brian Mast ...' schreiben.",
+   "Hinweis, kein Blocker: In der Caption steht weiterhin '#nvidia', obwohl Nvidia in keinem Fakt vorkommt. Als Hashtag ist das keine Tatsachenbehauptung; sonst wird Nvidia in keinem veröffentlichten Text mehr genannt."
+  ],
+  "agent": "unabhaengig",
+  "vorherige_runden": [
+   {
+    "runde": 1,
+    "ok": false,
+    "geprueft": 18,
+    "probleme": [
+     "Fakt 2: 'in bedenkliche Länder' fehlte, 'für' statt 'um mindestens 18 Monate'",
+     "Fakt 1/6: Hook 'verschärft' klang wie schon geltend",
+     "Fakt 6: Absicht als fester Ablauf dargestellt",
+     "Fakt 3: Bestätigung nur vor Lizenzen für weniger fortgeschrittene KI-Chips"
+    ]
+   },
+   {
+    "runde": 2,
+    "ok": false,
+    "probleme": [
+     "Schlussfrage nannte Nvidia ohne Fakt",
+     "'es' ohne Bezugswort"
+    ]
+   }
+  ]
+ }
+}
