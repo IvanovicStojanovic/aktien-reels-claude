@@ -18,6 +18,9 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from graph import env  # noqa: E402
+
 
 def _req(method, url, data=None, headers=None, body=None, timeout=120):
     h = dict(headers or {})
@@ -34,9 +37,9 @@ def _req(method, url, data=None, headers=None, body=None, timeout=120):
 
 
 def post_reel(video, caption, dry=False):
-    ig, tok = os.environ.get("IG_USER_ID"), os.environ.get("IG_ACCESS_TOKEN")
-    mode = os.environ.get("IG_LOGIN_TYPE", "facebook")
-    ver = os.environ.get("GRAPH_VERSION", "v25.0")
+    ig, tok = env("IG_USER_ID"), env("IG_ACCESS_TOKEN")
+    mode = env("IG_LOGIN_TYPE", "facebook")
+    ver = env("GRAPH_VERSION", "v25.0")
     host = "https://graph.facebook.com" if mode == "facebook" else "https://graph.instagram.com"
     params = {"media_type": "REELS", "caption": caption, "share_to_feed": "true"}
     if os.environ.get("IG_AI_LABEL", "1") == "1":

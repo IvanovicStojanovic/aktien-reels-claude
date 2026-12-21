@@ -13,10 +13,16 @@ class GraphError(RuntimeError):
         self.code = code
 
 
+def env(name, default=""):
+    """Liest eine Einstellung ohne Leerzeichen, Zeilenumbrüche oder Anführungszeichen,
+    die beim Einfügen in GitHub-Secrets leicht mitkommen."""
+    return "".join((os.environ.get(name) or default).split()).strip("'\"")
+
+
 def conf():
-    mode = os.environ.get("IG_LOGIN_TYPE", "facebook")
+    mode = env("IG_LOGIN_TYPE", "facebook")
     host = "https://graph.facebook.com" if mode == "facebook" else "https://graph.instagram.com"
-    return host, os.environ.get("GRAPH_VERSION", "v25.0"), os.environ.get("IG_USER_ID"), os.environ.get("IG_ACCESS_TOKEN")
+    return host, env("GRAPH_VERSION", "v25.0"), env("IG_USER_ID"), env("IG_ACCESS_TOKEN")
 
 
 def ready():
