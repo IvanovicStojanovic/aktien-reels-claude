@@ -23,9 +23,16 @@ why what who when where more than about just could would their there they them b
 """.split())
 WEAK_DF = 0.15  # Woerter in mehr als 15 % aller Meldungen zaehlen beim Buendeln nur halb
 # Allgemeine Woerter, die verschiedene Geschichten verbinden wuerden: zaehlen nur halb
-WEAK = {"deutschl", "deutsch", "deutsche", "regierung", "polizei", "präsident", "praesident", "minister", "berlin",
+WEAK = {"deutschland", "deutsch", "deutsche", "weihnachten", "wochenende", "jahresende", "silvester", "regierung", "polizei", "präsident", "praesident", "minister", "berlin",
         "usa", "us", "eu", "trump", "experte", "bericht", "mensch", "menschen", "stadt", "zwei", "drei", "welt",
         "weltweit", "bund", "land", "länder", "streit", "kritik", "plan", "pläne", "woche", "tage"}
+
+
+def pub_key(pub):
+    """'DER SPIEGEL', 'Spiegel', 'spiegel.de' -> 'spiegel' (eine Redaktion zaehlt nur einmal)."""
+    p = re.sub(r"^(?:www\.|der |die |das )", "", (pub or "").lower().strip())
+    p = re.sub(r"\.(?:de|com|net|org|ch|at|co\.uk|eu|info)$", "", p)
+    return re.sub(r"[^a-z0-9äöü]", "", p)
 
 
 def _stem(w):
@@ -38,7 +45,7 @@ def _stem(w):
     return lw[:9]
 
 
-def words(title):
+def words(title, tails=False):
     """(Stamm, Originalwort) fuer bedeutungstragende Woerter eines Titels."""
     out = []
     for w in re.findall(r"[A-Za-zÄÖÜäöüß][A-Za-zÄÖÜäöüß0-9\-]*", title):
@@ -48,13 +55,21 @@ def words(title):
             continue
         if len(w) >= 4 or (w.isupper() and 2 <= len(w) <= 5):
             out.append((_stem(w), w))
-            if len(w) >= 11 and "-" not in w:  # deutsches Kompositum: "Militärmanöver" passt auch zu "Manöver"
-                out.append((_stem(w[-7:]), w))
+            if tails and len(w) >= 11 and "-" not in w:  # Kompositum: "Militärmanöver" passt auch zu "Manöver"
+                out.append(("~" + _stem(w[-7:]), w))
     return out
 
 
 def stems(title):
     return {s for s, _ in words(title)}
+
+
+def word_groups(title):
+    """Je Wort: Hauptstamm und optional Endstamm eines Kompositums (zaehlt zusammen hoechstens einmal)."""
+    groups = {}
+    for s, w in words(title, tails=True):
+        groups.setdefault(w, set()).add(s.lstrip("~"))
+    return list(groups.values())
 
 
 def _rx(pattern):
@@ -98,32 +113,45 @@ def trend_stems(term):
     return stems(term)
 
 
+WEAK_STEMS = {_stem(w) for w in WEAK}
+MIN_OVERLAP = 2.0
+
+
 def cluster(items, now, max_age):
-    """Gierige Buendelung nach gemeinsamen Stichwoertern (gewichtet nach Seltenheit)."""
+    """Gierige Buendelung nach gemeinsamen Stichwoertern. Seltene Woerter zaehlen voll,
+    haeufige halb; ein Wort zaehlt hoechstens einmal (auch wenn sein Kompositum-Ende passt)."""
     items = [i for i in items if not i["ts"] or now - i["ts"] <= max_age]
     df = Counter()
     per = []
     for it in items:
-        st = stems(it["title"])
-        per.append(st)
-        df.update(st)
+        wg = word_groups(it["title"])
+        per.append(wg)
+        df.update(set().union(*wg) if wg else set())
     n = max(1, len(items))
-    weight = {s: (0.5 if (c / n > WEAK_DF or s in WEAK) else 1.0) for s, c in df.items()}
+
+    def wt(s):
+        if s in WEAK_STEMS:
+            return 0.5
+        f = df[s] / n
+        return 1.0 if f <= 0.02 else 0.75 if f <= WEAK_DF else 0.5
+
+    weight = {s: wt(s) for s in df}
     clusters = []
     order = sorted(range(len(items)), key=lambda k: items[k]["ts"] or now - max_age, reverse=True)
     for k in order:
-        st = per[k]
-        if len(st) < 2:
+        wg = per[k]
+        if len(wg) < 2:
             continue
         best, bo = None, 0.0
         for c in clusters:
-            o = sum(weight[s] for s in st & c["top"])
+            o = sum(max((weight[s] for s in g if s in c["top"]), default=0.0) for g in wg)
             if o > bo:
                 best, bo = c, o
-        if best is not None and bo >= 2.0:
+        st = set().union(*wg)
+        if best is not None and bo >= MIN_OVERLAP:
             best["items"].append(items[k])
             best["stems"].update(st)
-            best["top"] = {s for s, _ in best["stems"].most_common(12)}
+            best["top"] = {s for s, _ in best["stems"].most_common(8)}
         else:
             clusters.append({"items": [items[k]], "stems": Counter(st), "top": set(st)})
     return clusters
@@ -168,7 +196,7 @@ def score_clusters(items, cfg, now, history, kws, trends_g, trends_x, company_rx
                 g = [i for i in g if i["ts"] and i["ts"] > t]
         if blocked and not g:
             continue
-        pubs = {i["pub"].lower() for i in g}
+        pubs = {pub_key(i["pub"]) for i in g}
         if len(pubs) < nc.get("min_quellen", 3):
             continue
         if company_rx and sum(1 for t in titles if company_rx(t)) > len(titles) / 2:
@@ -177,20 +205,26 @@ def score_clusters(items, cfg, now, history, kws, trends_g, trends_x, company_rx
         age = (now - max(tss)).total_seconds() / 3600 if tss else 36.0
         rec = 3.0 if age < 3 else 2.0 if age < 6 else 1.0 if age < 12 else 0.0
         coverage = max((i.get("related", 0) for i in g), default=0)
-        joined = " | ".join(titles)
         kat, kw_w = "Allgemein", 0.0
         best = 0
-        for name, rx, w in kats:
-            hits = len(rx.findall(joined)) if rx else 0
+        for name, rx, w in kats:  # Kategorie nach Anzahl der Titel, die passen
+            hits = sum(1 for t in titles if rx and rx.search(t))
             if hits > best:
                 kat, kw_w, best = name, w, hits
-        gt = [t for t, v, st in g_trends if st and st <= topset | set(c["stems"])]
-        xt = [t for t, st in x_trends if st and st <= topset | set(c["stems"])]
-        kwmap = {}
-        for t in titles:
+        title_stems = [stems(t) for t in titles]
+
+        def central(st):  # Trendbegriff steht in mindestens 40 % der Titel des Themas
+            return st and sum(1 for ts_ in title_stems if st <= ts_) >= max(1, 0.4 * len(titles))
+
+        gt = [t for t, v, st in g_trends if central(st)]
+        xt = [t for t, st in x_trends if central(st)]
+        kwmap, eil_pubs = {}, set()
+        for i in g:
             for name, rx, w, e in kws:
-                if rx.search(t):
+                if rx.search(i["title"]):
                     kwmap[name] = (w, e)
+                    if e and i["ts"] and now - i["ts"] < timedelta(hours=6):
+                        eil_pubs.add(pub_key(i["pub"]))
         kscore = max((w for w, _ in kwmap.values()), default=0.0)
         score = (1.3 * min(len(pubs), 10) + 0.15 * min(coverage, 40) + rec + (4.0 if gt else 0.0)
                  + (3.0 if xt else 0.0) + kw_w + kscore)
@@ -200,7 +234,7 @@ def score_clusters(items, cfg, now, history, kws, trends_g, trends_x, company_rx
             if len(hits) >= max(1, math.ceil(len(titles) / 3)):
                 heikel = "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe"
         eil = (len(pubs) >= nc.get("eil_min_quellen", 6) and age < 6
-               and (gt or xt or any(e for _, e in kwmap.values())) and kw_w >= 0)
+               and (gt or xt or len(eil_pubs) >= 2) and kw_w >= 0)
         min_score = nc.get("min_score", 14)
         if score < min_score and not eil:
             continue

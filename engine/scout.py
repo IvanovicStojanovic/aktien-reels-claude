@@ -174,18 +174,20 @@ def score_groups(items, cfg, now, history, cap_reached=False):
                 g = [i for i in g if i["ts"] and i["ts"] > lts]  # nur neue Entwicklungen zaehlen
                 if not g:
                     continue
-        pubs = {i["pub"].lower() for i in g}
-        kwmap = {}
+        pubs = {themen.pub_key(i["pub"]) for i in g}
+        kwmap, eil_pubs = {}, set()
         for i in g:
             for n, w, e in i["kw"]:
                 kwmap[n] = (w, e)
+                if e and i["ts"] and now - i["ts"] < timedelta(hours=6):
+                    eil_pubs.add(themen.pub_key(i["pub"]))
         ws = sorted((w for w, _ in kwmap.values()), reverse=True)
         kscore = (ws[0] + 0.3 * sum(ws[1:])) if ws else 0.0
         tss = [i["ts"] for i in g if i["ts"]]
         age = (now - max(tss)).total_seconds() / 3600 if tss else 48.0
         rec = 3.0 if age < 3 else 2.0 if age < 6 else 1.0 if age < 12 else 0.0
         score = 2 * kscore + 1.2 * min(len(pubs), 8) + rec + (1.0 if c in interest else 0.0)
-        eil = any(e for _, e in kwmap.values()) and len(pubs) >= cfg.get("eil_min_sources", 3) and age < 12
+        eil = len(eil_pubs) >= 2 and len(pubs) >= cfg.get("eil_min_sources", 3) and age < 12
         if (score < min_score or blocked or cap_reached) and not eil:
             continue
         fresh = age < cfg.get("frische_stunden", 12)
