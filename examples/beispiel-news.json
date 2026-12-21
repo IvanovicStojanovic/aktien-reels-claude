@@ -1,0 +1,27 @@
+{
+ "_hinweis": "MUSTER für allgemeine News. Inhalte und Adressen sind Platzhalter, keine echten Fakten.",
+ "id": "JJJJ-MM-TT-thema",
+ "company": "Kurzer Themenname",
+ "bereich": "news",
+ "urgency": "HEUTE",
+ "heikel": null,
+ "themen_tokens": ["aus", "candidates", "tokens"],
+ "intern": "Interessant: warum das Thema Aufsehen erregt (bleibt intern)",
+ "caption": "Hook in einem Satz. 1 bis 2 Sätze Einordnung. Frage an die Zuschauer?\n\nQuellen: <Primärquelle>, <Agentur>\nMit KI erstellt.\n\n#news #weltgeschehen #kurzerklärt",
+ "facts": [
+  {"text": "Fakt aus der Originalquelle (Behörde, Unternehmen, Gericht, Studie, offizielles Konto).",
+   "sources": [{"url": "https://primaerquelle.example/meldung", "tier": "A"}, {"url": "https://www.tagesschau.de/beispiel", "tier": "B"}]},
+  {"kind": "ereignis", "text": "Ereignis, das zwei verschiedene Agenturen oder Leitmedien aus config 'agenturen' melden.",
+   "sources": [{"url": "https://www.reuters.com/beispiel", "tier": "B"}, {"url": "https://www.dw.com/beispiel", "tier": "B"}]},
+  {"text": "Aussage eines offiziellen X-Kontos (nur die Aussage selbst, im Sprechtext 'laut X-Post von ...').",
+   "sources": [{"url": "https://x.com/offizielles_konto/status/123", "tier": "A", "konto_offiziell": true}, {"url": "https://www.zdf.de/beispiel", "tier": "B"}]},
+  {"kind": "einordnung", "text": "Laut <Medium> ... (Meinung oder Einschätzung, im Sprechtext zuschreiben).",
+   "sources": [{"url": "https://www.spiegel.de/beispiel", "tier": "B"}, {"url": "https://www.faz.net/beispiel", "tier": "B"}]}
+ ],
+ "spec": {"tag": "Weltlage · Thema", "hinweis": "", "max_seconds": 48, "scenes": [
+  {"type": "hook", "kicker": "Weltlage", "accent": "red", "text": "Was ist *passiert*? Und *warum*?", "sub": "Schauen wir genauer hin.",
+   "beats": [{"say": "Was ist passiert? Und warum? Schauen wir genauer hin.", "stage": 0}]},
+  {"type": "question", "text": "Was meinst du?", "sub": "Schreib es in die Kommentare.", "lines": ["Quellen: ...", "Mit KI erstellt."],
+   "beats": [{"say": "Was meinst du? Schreib es in die Kommentare.", "stage": 0}]}
+ ]}
+}

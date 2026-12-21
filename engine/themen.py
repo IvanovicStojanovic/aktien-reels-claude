@@ -17,7 +17,7 @@ werden wurde wurden hat haben hatte sein seine seiner ihre ihr ihren sich so als
 neues neuen erste ersten jetzt heute gestern morgen live ticker news update video podcast liveblog newsblog kommentar
 analyse interview überblick ueberblick was wer warum wieso welche welcher dieser diese dieses jahr jahre jahren prozent
 millionen milliarden euro dollar soll sollen kann können muss müssen will wollen gibt geht macht sagt sagte laut alle
-alles immer wieder schon sehr viel viele weniger kaum fast bereits dafür damit dabei dann denn doch hier dort eines
+jahres monats tages alles immer wieder schon sehr viel viele weniger kaum fast bereits dafür damit dabei dann denn doch hier dort eines
 the and for with from that this into over after amid says said will have has was were are new news latest watch how
 why what who when where more than about just could would their there they them been being also says
 """.split())
@@ -25,7 +25,8 @@ WEAK_DF = 0.15  # Woerter in mehr als 15 % aller Meldungen zaehlen beim Buendeln
 # Allgemeine Woerter, die verschiedene Geschichten verbinden wuerden: zaehlen nur halb
 WEAK = {"deutschland", "deutsch", "deutsche", "weihnachten", "wochenende", "jahresende", "silvester", "regierung", "polizei", "präsident", "praesident", "minister", "berlin",
         "usa", "us", "eu", "trump", "experte", "bericht", "mensch", "menschen", "stadt", "zwei", "drei", "welt",
-        "weltweit", "bund", "land", "länder", "streit", "kritik", "plan", "pläne", "woche", "tage"}
+        "weltweit", "bund", "land", "länder", "streit", "kritik", "plan", "pläne", "woche", "tage", "start",
+        "wochenstart", "advent", "jahr", "morgen", "abend"}
 
 
 def pub_key(pub):
@@ -163,8 +164,9 @@ def score_clusters(items, cfg, now, history, kws, trends_g, trends_x, company_rx
     max_age = timedelta(hours=nc.get("max_alter_stunden", 36))
     kats = [(name, _rx(k["muster"]), float(k.get("gewicht", 0))) for name, k in nc.get("kategorien", {}).items()]
     heikel_rx, sperre_rx = _rx(nc.get("heikel", "")), _rx(nc.get("sperre", ""))
-    g_trends = [(t, v, trend_stems(t)) for t, v in trends_g]
-    x_trends = [(t, trend_stems(t)) for t in trends_x]
+    # Trendbegriffe aus lauter Allerweltswoertern ("Start in die Woche") zaehlen nicht
+    g_trends = [(t, v, st) for t, v in trends_g if (st := trend_stems(t)) - WEAK_STEMS]
+    x_trends = [(t, st) for t in trends_x if (st := trend_stems(t)) - WEAK_STEMS]
     cool = timedelta(hours=nc.get("cooldown_stunden", 36))
     skip = timedelta(hours=cfg.get("skip_hours", 12))
 
