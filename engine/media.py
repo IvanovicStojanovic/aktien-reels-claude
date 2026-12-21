@@ -214,6 +214,19 @@ def photo(m, outdir, idx):
     queries = []
     if m.get("commons"):
         queries.append(dict(common, titles=m["commons"] if m["commons"].startswith("File:") else "File:" + m["commons"]))
+    if m.get("wiki"):  # Hauptbild des Wikipedia-Artikels (Person, Firma, Ort); braucht keine Commons-Suche
+        for lang in ("de", "en"):
+            try:
+                q = {"action": "query", "format": "json", "prop": "pageimages", "piprop": "name",
+                     "titles": m["wiki"], "redirects": "1"}
+                data = json.loads(fetch(f"https://{lang}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(q)))
+                name = next((pg.get("pageimage") for pg in data.get("query", {}).get("pages", {}).values()
+                             if pg.get("pageimage")), None)
+                if name:
+                    queries.append(dict(common, titles="File:" + name))
+                    break
+            except Exception as e:
+                log(f"Wikipedia-Bild {lang} {m['wiki']}: {e}")
     if m.get("query"):
         words = m["query"].split()
         variants = [" ".join(words), " ".join(words[:2])] if len(words) > 2 else [" ".join(words)]
@@ -238,7 +251,7 @@ def photo(m, outdir, idx):
             ii = p["imageinfo"][0]
             meta = ii.get("extmetadata") or {}
             lic = _strip((meta.get("LicenseShortName") or {}).get("value", "")).lower()
-            if ii.get("mime") not in ("image/jpeg", "image/png") or ii.get("width", 0) < 900:
+            if ii.get("mime") not in ("image/jpeg", "image/png") or ii.get("width", 0) < (300 if m.get("portrait") else 900):
                 continue
             if not any(lic.startswith(f) for f in FREE):
                 continue
@@ -252,7 +265,7 @@ def photo(m, outdir, idx):
             lic_s = _strip((meta.get("LicenseShortName") or {}).get("value", ""))
             return {"kind": "photo", "file": path, "credit": f"Foto: {artist} · {lic_s} · Wikimedia Commons",
                     "page": ii.get("descriptionurl", ""), "focus": m.get("focus")}
-    log(f"Commons: kein freies Foto für {m.get('commons') or m.get('query')} ({checked} Treffer geprüft)")
+    log(f"Commons: kein freies Foto für {m.get('commons') or m.get('wiki') or m.get('query')} ({checked} Treffer geprüft)")
     return None
 
 
@@ -310,6 +323,8 @@ def resolve(spec, outdir):
     os.makedirs(outdir, exist_ok=True)
     jobs = [(i, sc["media"]) for i, sc in enumerate(spec["scenes"]) if isinstance(sc.get("media"), dict)]
     jobs += [(i, sc["bg"]) for i, sc in enumerate(spec["scenes"]) if isinstance(sc.get("bg"), dict)]
+    jobs += [(i, dict(c["photo"], kind="photo", portrait=True, _card=j)) for i, sc in enumerate(spec["scenes"])
+             for j, c in enumerate(sc.get("cards") or []) if isinstance(c.get("photo"), dict)]
     browser = pw = None
     if any(m.get("kind") == "screenshot" for _, m in jobs):
         try:
@@ -337,6 +352,15 @@ def resolve(spec, outdir):
                 res = mapdata(m)
         except Exception as e:
             log(f"Szene {i + 1} {kind}: {e}")
+        if "_card" in m:  # Portraet auf einer Karte
+            c = spec["scenes"][i]["cards"][m["_card"]]
+            if res:
+                c["photo"] = dict(c["photo"], **res, resolved=True)
+                report.append(f"Szene {i + 1}: Karte {m['_card'] + 1} Foto -> ok")
+            else:
+                c.pop("photo", None)
+                report.append(f"Szene {i + 1}: Karte {m['_card'] + 1} Foto fehlgeschlagen, ohne Bild")
+            continue
         key = "media" if spec["scenes"][i].get("media") is m else "bg"
         if res:
             spec["scenes"][i][key] = dict(m, **res, resolved=True)

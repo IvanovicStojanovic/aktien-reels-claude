@@ -250,8 +250,11 @@ def build_cards(sc, k):
         timg = text_img(lines, f, COL["white"], W)
         blocks.append(blk(timg.height, 26, lambda y, t=timg: [El(0, y, t)]))
     cards = sc["cards"]
-    cw, tx, tw = W - 140, 56, W - 140 - 56 - 36
     for i, c in enumerate(cards):
+        ph = c.get("photo") if (c.get("photo") or {}).get("resolved") else None
+        ps = int(170 * min(1.0, k)) if ph else 0  # Portraet rechts auf der Karte
+        cw, tx = W - 140, 56
+        tw = cw - tx - 36 - (ps + 24 if ph else 0)
         bf, bl, ok = fit_lines(c["big"], "xbold", sizes(104 * k, 46), tw, 1)
         if not ok:
             bf, bl, ok = fit_lines(c["big"], "xbold", sizes(72 * k, 42), tw, 2)
@@ -261,10 +264,25 @@ def build_cards(sc, k):
         if not ok2:
             issues.append(f"Karte {i + 1}: Zusatztext zu lang")
         bh, lh = int(bf.size * 1.08), int(sf.size * 1.3)
-        ch = 30 + bh * len(bl) + 10 + lh * len(sl) + 30
+        ch = max(30 + bh * len(bl) + 10 + lh * len(sl) + 30, ps + 40 if ph else 0)
         acc = color(c.get("color", "white"))
         card = round_box(cw, ch, 34, (*CARD, 255))
         d = ImageDraw.Draw(card)
+        if ph:
+            try:
+                src_im = Image.open(ph["file"]).convert("RGB")
+                # Gesicht sitzt meist im oberen Drittel: quadratisch von oben zuschneiden
+                side = min(src_im.width, src_im.height)
+                top = 0 if src_im.height > src_im.width else (src_im.height - side) // 2
+                left = (src_im.width - side) // 2
+                face = src_im.crop((left, top, left + side, top + side)).resize((ps, ps), Image.LANCZOS)
+                mask = Image.new("L", (ps, ps), 0)
+                ImageDraw.Draw(mask).ellipse((0, 0, ps - 1, ps - 1), fill=255)
+                px, py = cw - ps - 26, (ch - ps) // 2
+                d.ellipse((px - 5, py - 5, px + ps + 4, py + ps + 4), fill=acc)
+                card.paste(face, (px, py), mask)
+            except Exception as e:  # noqa: BLE001
+                issues.append(f"Karte {i + 1}: Foto nicht lesbar ({e})")
         d.rounded_rectangle((0, 0, 16, ch - 1), radius=8, fill=acc)
         for j, ln in enumerate(bl):
             d.text((tx, 30 + j * bh + asc(bf)), ln, font=bf, fill=acc, anchor="ls")
@@ -1116,7 +1134,16 @@ def main():
             bgfn = (lambda t, d, kb=kb, v=vign: (kb(t, d).astype(np.float32) * v).astype(np.uint8))
             credit = text_img([bgm.get("credit", "")[:90]], font(22, "regular"), (200, 204, 214), W)
         src = sc.get("source", "")
-        if bgfn is not None and not src:
+        def kurz(cr):  # "Foto: Name · Lizenz · Wikimedia Commons" -> "Name (Lizenz)"
+            parts = [x.strip() for x in cr.replace("Foto: ", "").split("·")]
+            return f"{parts[0]} ({parts[1]})" if len(parts) > 1 else parts[0]
+        credits = [kurz(c["photo"]["credit"]) for c in (sc.get("cards") or [])
+                   if (c.get("photo") or {}).get("resolved") and c["photo"].get("credit")]
+        if bgfn is not None and sc["type"] != "hook" and bgm.get("credit"):
+            credits.insert(0, kurz(bgm["credit"]))
+        if credits:
+            src = (src + " · " if src else "") + "Fotos Wikimedia Commons: " + ", ".join(credits)
+        if bgfn is not None and sc["type"] == "hook" and not sc.get("source"):
             src = None
         src_img = None
         if src:
@@ -1124,9 +1151,12 @@ def main():
             lines = wrap(src, sf, 940)
             if len(lines) > 2:
                 sf = font(24, "regular")
-                lines = wrap(src, sf, 960)[:2]
+                lines = wrap(src, sf, 960)
+            if len(lines) > 3:
+                sf = font(21, "regular")
+                lines = wrap(src, sf, 980)[:3]
             src_img = text_img(lines, sf, COL["muted"], W, gap=1.3)
-        if bgfn is not None:
+        if bgfn is not None and sc["type"] == "hook":
             src_img = credit
         scenes.append({"els": els, "bs": bs, "start": start, "end": end, "src": src_img,
                        "type": sc["type"], "issues": issues, "bgfn": bgfn})

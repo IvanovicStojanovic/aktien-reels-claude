@@ -83,6 +83,10 @@ def media_lint(item):
     errs = []
     srcs = {s.get("url", "").rstrip("/") for f in item.get("facts", []) for s in f.get("sources", [])}
     for i, sc in enumerate(item["spec"].get("scenes", []), 1):
+        for j, c in enumerate(sc.get("cards") or [], 1):
+            ph = c.get("photo")
+            if ph is not None and not (isinstance(ph, dict) and (ph.get("wiki") or ph.get("commons") or ph.get("query"))):
+                errs.append(f"Szene {i}: Karte {j} photo braucht wiki, commons oder query")
         for key in ("media", "bg"):
             m = sc.get(key)
             if m is None:
