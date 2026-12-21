@@ -1,16 +1,42 @@
 {
- "stand": "2026-12-20 23:47 UTC",
+ "stand": "2026-12-21 08:45 UTC",
  "aufgabe": "EIL",
  "heute_produziert": 0,
- "feeds_ok": 14,
- "feeds_fehler": 0,
- "meldungen": 585,
+ "feeds_ok": 28,
+ "feeds_fehler": 1,
+ "meldungen": 1495,
+ "trends": {
+  "google": [
+   "geilenkirchen",
+   "kältewelle",
+   "пенсионер",
+   "ndr niedersachsen",
+   "lok-report",
+   "trauer",
+   "flughafen münchen",
+   "horoskop heute",
+   "weihnachtslieder",
+   "alice weidel"
+  ],
+  "x": [
+   "Wochenstart",
+   "Start in die Weihnachtswoche",
+   "Lesch",
+   "schönen 4",
+   "#S04BMG",
+   "Broder",
+   "#Tatort",
+   "Advent",
+   "Start in die Woche",
+   "Weihnachten"
+  ]
+ },
  "kandidaten": [
   {
    "company": "Nvidia",
    "score": 34.7,
    "urgency": "EIL",
-   "sources": 49,
+   "sources": 61,
    "keywords": [
     "fuehrungswechsel",
     "justiz",
@@ -24,37 +50,38 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Nvidia Aktie: Analysten kappen Kursziele",
-     "p": "AktienCheck.de",
-     "h": 0.4
+     "t": "NASDAQ-Titel NVIDIA-Aktie und der Senatsbeschluss zu KI-Chip-Exportkontrollen: Risiken im Überblick",
+     "p": "Finanzen.net",
+     "h": 0.2
     },
     {
-     "t": "Costco & Walmart vs. Nvidia & Micron: KGV 45 gegen 4",
-     "p": "AktienCheck.de",
+     "t": "Live aus Frankfurt, Börsenrückblick 2026, Nvidia, KI & Crazy Predictions",
+     "p": "Investing.com Deutsch",
+     "h": 0.2
+    },
+    {
+     "t": "Nvidia verliert 2,5 Billionen Dollar an Börsenwert",
+     "p": "Nau.ch",
+     "h": 0.2
+    },
+    {
+     "t": "Alles oder nichts? Warum 2027 laut Morningstar richtungsweisend für KI-Aktien wie NASDAQ-Titel NVIDIA sein wird",
+     "p": "Finanzen.net",
      "h": 0.6
     },
     {
-     "t": "Sex, Lügen und Mikrochips: 60 Minutes zerlegt den Nvidia-Skandal – eine Billion Dollar Börsenwert sind schon weg",
-     "p": "AktienCheck.de",
+     "t": "Anthropic, Nvidia und KB Home: Diese Aktien stehen vor Weihnachten im Fokus",
+     "p": "aktien.news",
      "h": 0.9
-    },
-    {
-     "t": "US-Senat verabschiedet Exportkontrollgesetz angesichts von Bedenken wegen Nvidia",
-     "p": "TradingView",
-     "h": 1.2
-    },
-    {
-     "t": "Nvidia Aktie: Einstiegschance oder tiefere KI-Korrektur?",
-     "p": "AktienCheck.de",
-     "h": 1.9
     }
-   ]
+   ],
+   "bereich": "finanzen"
   },
   {
    "company": "Volkswagen",
    "score": 28.1,
    "urgency": "EIL",
-   "sources": 18,
+   "sources": 15,
    "keywords": [
     "gewinnwarnung",
     "rueckruf_streik_hack",
@@ -64,75 +91,38 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Volkswagen-Aktie: Ist die Gewinnwarnung eingepreist?",
+     "t": "Volkswagen (VW) vz Aktie News: Volkswagen (VW) vz am Montagvormittag fester",
+     "p": "Finanzen.net",
+     "h": 0.3
+    },
+    {
+     "t": "Ende der Friedenspflicht: IG Metall berät über Warnstreiks bei VW",
+     "p": "NDR.de",
+     "h": 0.4
+    },
+    {
+     "t": "Volkswagen Aktie Prognose: Warnstreiks drohen, Konsens-Kursziel 95 Euro – was preist die Aktie bei 65 Euro ein?",
      "p": "AktienCheck.de",
-     "h": 1.9
+     "h": 0.5
     },
     {
-     "t": "Tagesgeld mit 3,5% Zinsen: Für wen sich das Angebot der Volkswagen Bank jetzt lohnt und was zu beachten ist",
-     "p": "Express",
-     "h": 5.1
+     "t": "Volkswagen: Achim Schaible übernimmt Europa-Vertrieb",
+     "p": "autohaus.de",
+     "h": 0.8
     },
     {
-     "t": "Gerhard Berger: Wäre nach der Formel 1 beinahe für Volkswagen Dakar gefahren",
-     "p": "Formel1.de",
-     "h": 8.0
-    },
-    {
-     "t": "Volvo and MAN failed, Volkswagen succeeded – the story of Scania’s acquisition",
-     "p": "Magyarbusz [Info]",
-     "h": 10.1
-    },
-    {
-     "t": "Nächster Rückschlag für VW – jetzt droht eine milliardenschwere Rechnung",
+     "t": "\"Nur unter einer Bedingung\" – VW-Boss Blume spricht über Zukunft deutscher Werke",
      "p": "News38",
-     "h": 10.7
+     "h": 0.9
     }
-   ]
-  },
-  {
-   "company": "MTU Aero Engines",
-   "score": 23.0,
-   "urgency": "EIL",
-   "sources": 12,
-   "keywords": [
-    "kurssturz",
-    "uebernahme"
    ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "MTU-Aktie nach dem Melrose-Einbruch: Wie tief kann sie fallen?",
-     "p": "AktienCheck.de",
-     "h": 1.9
-    },
-    {
-     "t": "Airbus-Aktie: Hilft der MTU-Kursrutsch dem Flugzeugbauer? Kaum",
-     "p": "AktienCheck.de",
-     "h": 1.9
-    },
-    {
-     "t": "MTU prüft Gegenangebot für Melrose und könnte 8,8-Milliarden-Übernahme stören",
-     "p": "aktien.news",
-     "h": 8.9
-    },
-    {
-     "t": "Deutsche Aktien im Fokus: Melrose-Pläne kosten MTU 16 %",
-     "p": "AktienCheck.de",
-     "h": 10.4
-    },
-    {
-     "t": "DAX-Aktien vor Weihnachten: MTU stieg in 13 von 16 Jahren",
-     "p": "AktienCheck.de",
-     "h": 11.6
-    }
-   ]
+   "bereich": "finanzen"
   },
   {
    "company": "Palantir",
-   "score": 21.6,
+   "score": 25.0,
    "urgency": "EIL",
-   "sources": 6,
+   "sources": 9,
    "keywords": [
     "fuehrungswechsel",
     "kurssprung",
@@ -141,94 +131,271 @@
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Palantir Aktie: Karp gegen die Kopisten",
+     "p": "AktienCheck.de",
+     "h": 0.1
+    },
+    {
      "t": "Palantir Aktie: Nvidia-Schub hat auch sie erfasst!",
      "p": "Kapitalmarktexperten",
-     "h": 4.3
+     "h": 1.9
     },
     {
-     "t": "Palantir-Aktie: Prognose sieht bis Ende 2027 bis zu 225 Dollar",
-     "p": "aktien.news",
-     "h": 7.5
+     "t": "Palantir Technologies Aktie: ARKK verkauft 1.000 Aktien",
+     "p": "Goldesel.de",
+     "h": 7.1
     },
     {
-     "t": "Palantir CEO Alex Karp reveals his hiring strategy, says he looks for ‘unusually jagged’ talent often fired elsewhere | Trending",
-     "p": "Hindustan Times",
-     "h": 11.7
+     "t": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI",
+     "p": "CryptoRank",
+     "h": 8.0
     },
     {
-     "t": "Palantir Q2 2026: Revenue $1.935B (+93%), U.S. Commercial Surge 149%, Rule of 40 Reaches 155%, Stock Extends Breakout",
-     "p": "TradingKey",
-     "h": 13.6
-    },
-    {
-     "t": "Palantir Aktie: Kurz vorm 52-Wochen-Hoch gelandet!",
-     "p": "Börse Global",
-     "h": 13.8
+     "t": "Die Palantir-Aktie (PLTR) könnte trotz des Zuschlags für das Drohnen-KI-Projekt des Pentagons um 30 % überbewertet sein",
+     "p": "Simply Wall St",
+     "h": 10.6
     }
-   ]
+   ],
+   "bereich": "finanzen"
   },
   {
-   "company": "Boeing",
-   "score": 20.6,
+   "company": "MTU Aero Engines",
+   "score": 23.0,
+   "urgency": "EIL",
+   "sources": 16,
+   "keywords": [
+    "kurssturz",
+    "uebernahme"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Freundlich - MTU von Melrose-Sorgen leicht erholt",
+     "p": "MarketScreener Schweiz",
+     "h": 0.2
+    },
+    {
+     "t": "MTU Aero nimmt milliardenschwere Übernahme ins Visier",
+     "p": "wallstreetONLINE",
+     "h": 0.2
+    },
+    {
+     "t": "MTU Aero Engines Aktie: Melrose-Übernahme kommt auf den Tisch!",
+     "p": "Börse Express",
+     "h": 0.4
+    },
+    {
+     "t": "MTU-Aktie: Melrose-Poker um 8,8 Milliarden Pfund – Fristende am 15. Januar",
+     "p": "AktienCheck.de",
+     "h": 0.9
+    },
+    {
+     "t": "Bieterkampf nimmt Fahrt auf: Neuland für MTU: Triebwerksbauer schielt auf GKN-Mutter Melrose",
+     "p": "FinanzNachrichten.de",
+     "h": 0.9
+    }
+   ],
+   "bereich": "finanzen"
+  },
+  {
+   "company": "Deutsche Bank",
+   "score": 19.4,
    "urgency": "HEUTE",
-   "sources": 10,
+   "sources": 7,
    "keywords": [
     "uebernahme"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Nach Emirates plant jetzt auch Lufthansa 2027 ohne die Boeing 777X",
-     "p": "aeroTELEGRAPH",
-     "h": 2.8
+     "t": "Deutsche Bank Aktie News: Deutsche Bank am Montagvormittag mit positiven Vorzeichen",
+     "p": "finanzen.ch",
+     "h": 0.3
     },
     {
-     "t": "Vorschau: Mittendrin - Flughafen Frankfurt (38) • Eine Boeing voller Mustangs - Pferdetransport per Flugzeug",
-     "p": "ARD Mediathek",
-     "h": 10.6
+     "t": "Deutsche Bank Aktie News: Deutsche Bank am Vormittag mit Aufschlag",
+     "p": "Finanzen.net",
+     "h": 0.3
     },
     {
-     "t": "Rauchwarnung im Frachtraum über dem Atlantik: Boeing 777 mit 309 Menschen bricht Flug ab",
-     "p": "Kreiszeitung.de",
-     "h": 12.1
+     "t": "Aktien: KI-Optimismus treibt breit angelegte Erholung an - Deutsche Bank",
+     "p": "www.tmgm.com",
+     "h": 0.9
     },
     {
-     "t": "Emirates investiert 5 Milliarden Dollar in die Nachrüstung der Boeing-777-Flotte mit vierfach nebeneinander angeordneter Business Class stat",
-     "p": "Avi-Go",
-     "h": 13.2
+     "t": "Deutsche Bank-Aktie: GD 200 nach oben gekreuzt im Deutsche Bank-Chart",
+     "p": "Finanzen.net",
+     "h": 1.1
     },
     {
-     "t": "Boeing: Triebwerksproblem bei der 777X bremst die Aktie aus",
-     "p": "aktien.news",
-     "h": 16.3
+     "t": "Guten Morgen aus der Redaktion: Freundlich in die Weihnachtszeit - Samsung und SK hynix vor guten Wochen? - Deutsche Bank setzt auf US-Flieg",
+     "p": "FinanzNachrichten.de",
+     "h": 1.2
     }
-   ]
+   ],
+   "bereich": "finanzen"
   },
   {
-   "company": "Berkshire Hathaway",
-   "score": 11.5,
-   "urgency": "WOCHE",
-   "sources": 3,
+   "bereich": "news",
+   "thema": "Windenergie-Funktionärin attestiert Deutschland die »dümmsten Netze«",
+   "kategorie": "Sport",
+   "score": 18.5,
+   "urgency": "HEUTE",
+   "sources": 9,
+   "trend": [
+    "X-Trend: Netze",
+    "X-Trend: Energie"
+   ],
+   "heikel": null,
+   "tokens": [
+    "deutschla",
+    "schland",
+    "windenerg",
+    "dümmst",
+    "attestier",
+    "netze",
+    "striert",
+    "peich"
+   ],
+   "stichworte": [
+    "Deutschland",
+    "Deutschland",
+    "Windenergie-Funktionärin",
+    "dümmsten",
+    "attestiert",
+    "Netze"
+   ],
    "keywords": [
-    "kapital",
-    "kurssprung"
+    "zahlen"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Berkshire Hathaway makes another move on airline stock down 15%",
-     "p": "TheStreet",
-     "h": 7.5
+     "t": "Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten",
+     "p": "tagesschau.de",
+     "h": 0.8,
+     "u": "https://www.tagesschau.de/wetter/deutschland/wettervorhersage-deutschland-100.html"
     },
     {
-     "t": "Buffett's 'Sinking Prices' Playbook: Berkshire Stock Jumped Over 70% After Three Major Bottoms",
-     "p": "BigGo Finance",
-     "h": 8.4
+     "t": "Deutschland: Bilger plant Ticketschranken wie in Paris an großen Bahnhöfen",
+     "p": "Handelsblatt",
+     "h": 1.7
     },
     {
-     "t": "Statt Nvidia-Aktien zu kaufen, wählt Berkshire einen Aktienrückkauf im Wert von 9,6 Milliarden US-Dollar",
-     "p": "IDNFinancials",
-     "h": 9.8
+     "t": "Windenergie-Funktionärin attestiert Deutschland die »dümmsten Netze«",
+     "p": "spiegel.de",
+     "h": 1.9,
+     "u": "https://www.spiegel.de/wirtschaft/unternehmen/windenergie-funktionaerin-attestiert-deutschland-die-duemmsten-netze-a-6a1c6530-f0d6-4325-807d-671d272ba97b#ref=rss"
+    },
+    {
+     "t": "Windenergie-Funktionärin attestiert Deutschland die »dümmsten Netze«",
+     "p": "Spiegel",
+     "h": 1.9
+    },
+    {
+     "t": "Windenergie-Funktionärin attestiert Deutschland die »dümmsten Netze«",
+     "p": "Spiegel",
+     "h": 1.9
+    }
+   ]
+  },
+  {
+   "company": "Tesla",
+   "score": 14.2,
+   "urgency": "HEUTE",
+   "sources": 3,
+   "keywords": [
+    "kurssprung",
+    "zahlen"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Tesla-Aktie höher: Werksleiter rechnet mit Tausenden neuen Stellen in Grünheide",
+     "p": "finanzen.at",
+     "h": 0.4
+    },
+    {
+     "t": "Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits?",
+     "p": "24/7 Wall St.",
+     "h": 17.9
+    },
+    {
+     "t": "Anthropic Joins the Nasdaq-100 Monday After “So Much Front-Running.” Tesla’s 2020 Index Debut Is the Warning",
+     "p": "TIKR.com",
+     "h": 18.1
+    },
+    {
+     "t": "Bill Ackman Owns 30 Million Uber Shares. Jim Cramer Says Avoid the Stock as Waymo and Tesla Robotaxis Close In",
+     "p": "24/7 Wall St.",
+     "h": 36.6
+    }
+   ],
+   "bereich": "finanzen"
+  },
+  {
+   "bereich": "news",
+   "thema": "Weiße Weihnachten: Lag früher wirklich öfter Schnee an den Feiertagen?",
+   "kategorie": "Wirtschaft",
+   "score": 17.4,
+   "urgency": "WOCHE",
+   "sources": 4,
+   "trend": [
+    "X-Trend: Weihnachten"
+   ],
+   "heikel": null,
+   "tokens": [
+    "weihnacht",
+    "nacht",
+    "bilanz",
+    "schne",
+    "wirklich",
+    "feiertag",
+    "früh",
+    "öfter"
+   ],
+   "stichworte": [
+    "Weihnachten",
+    "Weihnachten",
+    "Bilanz",
+    "Schnee",
+    "wirklich",
+    "Feiertagen"
+   ],
+   "keywords": [
+    "rueckruf_streik_hack",
+    "zahlen"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Weiße Weihnachten: Lag früher wirklich öfter Schnee an den Feiertagen?",
+     "p": "zeit.de",
+     "h": 0.7,
+     "u": "https://www.zeit.de/wissenschaft/2026-12/weisse-weihnachten-schnee-statistik-deutschland"
+    },
+    {
+     "t": "F.A.Z. Frühdenker: Welche Bilanz zieht die Regierung vor Weihnachten?",
+     "p": "faz.net",
+     "h": 3.8,
+     "u": "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/welche-bilanz-zieht-die-regierung-vor-weihnachten-faz-fruehdenker-201794344.html"
+    },
+    {
+     "t": "Schwarz-rote Koalition: Warum die Steuerreform nicht vor Weihnachten kommt",
+     "p": "tagesschau.de",
+     "h": 5.4,
+     "u": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html"
+    },
+    {
+     "t": "Bilanz des Einzelhandels: Weihnachtsgeschäft enttäuscht erneut",
+     "p": "tagesschau.de",
+     "h": 20.4,
+     "u": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html"
+    },
+    {
+     "t": "Cyberangriffe zu Weihnachten: Warum Unternehmen jetzt besonders gefährdet sind",
+     "p": "WDR",
+     "h": 28.2
     }
    ]
   }
