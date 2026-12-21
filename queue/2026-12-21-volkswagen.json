@@ -179,7 +179,12 @@
       "say": "Und länger arbeiten. Ohne Entgeltausgleich.",
       "stage": 1
      }
-    ]
+    ],
+    "bg": {
+     "kind": "photo",
+     "wiki": "Volkswagenwerk Wolfsburg",
+     "query": "Volkswagen Werk Wolfsburg"
+    }
    },
    {
     "type": "cards",
@@ -189,13 +194,20 @@
       "big": "IG Metall",
       "small": "Eindruck: Vorstand wolle diktieren statt verhandeln",
       "color": "red",
-      "stage": 0
+      "stage": 0,
+      "photo": {
+       "wiki": "IG Metall",
+       "query": "IG Metall Warnstreik"
+      }
      },
      {
       "big": "VW",
       "small": "Nur wenn VW wettbewerbsfähig bleibt, lassen sich Arbeitsplätze dauerhaft sichern",
       "color": "teal",
-      "stage": 1
+      "stage": 1,
+      "photo": {
+       "commons": "File:Wolfsburg, Volkswagenwerk -- 2009 -- 0822.jpg"
+      }
      }
     ],
     "source": "Quellen: ZDFheute, dpa-AFX, autohaus.de",
@@ -275,37 +287,5 @@
     ]
    }
   ]
- },
- "medien": [
-  "Szene 2: screenshot -> screenshot",
-  "Szene 5: screenshot -> screenshot",
-  "Szene 1: photo -> photo"
- ],
- "technik": {
-  "ok": true,
-  "fehler": [],
-  "hinweise": [],
-  "werte": {
-   "dauer": 40.7,
-   "groesse_mb": 7.7,
-   "aufloesung": "1080x1920",
-   "fps": 30.0,
-   "lautheit_lufs": -15.8,
-   "spitze_dbfs": -4.4,
-   "lange_pausen": [],
-   "schwarze_stellen": [],
-   "woerter_pro_sekunde": 2.48
-  }
- },
- "render": {
-  "run_id": "50858859529",
-  "artifact": "reels-14",
-  "ts": "2026-12-21T17:34:18+00:00"
- },
- "sichtkontrolle": {
-  "ok": true,
-  "probleme": [],
-  "durch": "claude",
-  "ts": "2026-12-21T17:34:47+00:00"
  }
 }
