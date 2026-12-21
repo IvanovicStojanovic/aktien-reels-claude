@@ -155,7 +155,7 @@ def cmd_posten(a):
 
     import post_instagram
     try:
-        mid = post_instagram.post_reel(a.video, item["caption"])
+        mid = post_instagram.post_reel(a.video, item["caption"], thumb_ms=item.get("cover_ms"))
     except Exception as e:  # noqa: BLE001
         item["post_fehler"] = item.get("post_fehler", []) + [f"{datetime.now(timezone.utc):%Y-%m-%d %H:%M} {e}"]
         if len(item["post_fehler"]) >= 3:

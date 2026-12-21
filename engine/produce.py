@@ -36,16 +36,17 @@ def publish_preview(item_id, out):
     """Kleine Vorschau und Bildbogen ins Repo (drafts/), damit man sie am Handy ansehen kann."""
     dest = os.path.join(ROOT, "drafts")
     os.makedirs(dest, exist_ok=True)
-    for src, name in (("reel_vorschau.mp4", f"{item_id}_vorschau.mp4"), ("reel_bogen.jpg", f"{item_id}_bogen.jpg")):
+    for src, name in (("reel_vorschau.mp4", f"{item_id}_vorschau.mp4"), ("reel_bogen.jpg", f"{item_id}_bogen.jpg"),
+                      ("reel_cover.jpg", f"{item_id}_cover.jpg")):
         if os.path.exists(os.path.join(out, src)):
             shutil.copy(os.path.join(out, src), os.path.join(dest, name))
     # nur die neuesten 8 Vorschauen behalten, damit das Repo klein bleibt
     old = sorted(glob.glob(os.path.join(dest, "*_vorschau.mp4")), key=os.path.getmtime)[:-8]
     for f in old:
         os.remove(f)
-        jpg = f.replace("_vorschau.mp4", "_bogen.jpg")
-        if os.path.exists(jpg):
-            os.remove(jpg)
+        for jpg in (f.replace("_vorschau.mp4", "_bogen.jpg"), f.replace("_vorschau.mp4", "_cover.jpg")):
+            if os.path.exists(jpg):
+                os.remove(jpg)
 
 
 def build(item, engine):
@@ -69,6 +70,15 @@ def build(item, engine):
     subprocess.check_call([sys.executable, os.path.join(HERE, "render.py"), spec_path, mp4,
                            "--audio", voice, "--durations", durs, "--workdir", os.path.join(out, "_work")])
     open(os.path.join(out, "caption.txt"), "w", encoding="utf-8").write(item["caption"])
+    try:  # Cover: Ende des Hooks, Schlagzeile und Foto voll sichtbar
+        tl = json.load(open(os.path.join(out, "reel_zeitplan.json"), encoding="utf-8"))
+        n0 = len(item["spec"]["scenes"][0]["beats"])
+        end0 = tl[n0 - 1]["start"] + tl[n0 - 1]["dauer"]
+        item["cover_ms"] = int(max(800, (end0 - 0.35) * 1000))
+        subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{item['cover_ms'] / 1000:.2f}", "-i", mp4,
+                               "-frames:v", "1", "-vf", "scale=540:960", os.path.join(out, "reel_cover.jpg")])
+    except Exception as e:  # noqa: BLE001
+        print("Cover nicht bestimmt:", e)
     publish_preview(item["id"], out)
     return mp4
 

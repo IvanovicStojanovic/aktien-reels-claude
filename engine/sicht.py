@@ -37,6 +37,8 @@ def offen():
         bogen = os.path.join(ROOT, "drafts", item["id"] + "_bogen.jpg")
         print(f"## {item['id']} ({item.get('urgency')}, {item.get('company')})")
         print(f"Bildbogen: {bogen if os.path.exists(bogen) else 'FEHLT'}")
+        cover = bogen.replace("_bogen.jpg", "_cover.jpg")
+        print(f"Cover: {cover if os.path.exists(cover) else 'fehlt (Instagram nimmt dann ein beliebiges Bild)'}")
         w = item["technik"].get("werte", {})
         print(f"Technik: {w.get('dauer')} s, {w.get('lautheit_lufs')} LUFS, Hinweise: {item['technik'].get('hinweise') or 'keine'}")
         for r in item.get("medien", []):
