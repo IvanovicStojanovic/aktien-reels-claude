@@ -315,5 +315,8 @@
   "probleme": [],
   "durch": "claude",
   "ts": "2026-12-21T14:59:19+00:00"
- }
+ },
+ "post_fehler": [
+  "2026-12-21 15:04 POST https://rupload.facebook.com/ig-api-upload/v27.0/18648265246021898 -> 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+ ]
 }
