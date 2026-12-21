@@ -780,6 +780,23 @@ def panel_map(m, w, h):
     return fn
 
 
+def headline_img(text):
+    """Feste Schlagzeile oben (gelber Balken, schwarze Schrift), eine oder zwei Zeilen."""
+    for size, maxl in ((42, 1), (38, 1), (34, 2), (30, 2)):
+        f = font(size, "xbold")
+        lines = wrap(text, f, W - 120 - 48)
+        if len(lines) <= maxl:
+            break
+    lines = lines[:2]
+    lh = int(f.size * 1.18)
+    h = lh * len(lines) + 22
+    img = round_box(W - 120, h, 14, (*YELLOW, 255))
+    d = ImageDraw.Draw(img)
+    for i, ln in enumerate(lines):
+        d.text((24, 11 + i * lh + asc(f)), ln, font=f, fill=(12, 12, 16), anchor="ls")
+    return img
+
+
 def tilt(img, q):
     """Bild kippt aus der Tiefe nach vorne (2,5D), q = 0..1."""
     np, cv2 = _np()
@@ -897,6 +914,10 @@ def sub_image(f, lines, active):
 def lint_spec(spec):
     """Liste von Layout-Problemen (leer = alles passt). Rendert keine Bilder."""
     probs = []
+    if spec.get("schlagzeile"):
+        f = font(30, "xbold")
+        if len(wrap(spec["schlagzeile"], f, W - 168)) > 2:
+            probs.append("Schlagzeile zu lang (höchstens 2 kurze Zeilen)")
     for i, sc in enumerate(spec["scenes"], 1):
         try:
             _, issues = layout_scene(sc)
@@ -1169,6 +1190,9 @@ def main():
     bg[:, ::120, :] += 5
     bg = np.clip(bg, 0, 255).astype(np.uint8)
 
+    head_img = None
+    if spec.get("schlagzeile"):
+        head_img = headline_img(spec["schlagzeile"])
     tag = spec.get("tag", "")
     tag_img = Image.new("RGBA", (W, 60), (0, 0, 0, 0))
     td = ImageDraw.Draw(tag_img)
@@ -1315,7 +1339,12 @@ def main():
             frame = Image.blend(frame, Image.new("RGB", (W, H), (255, 255, 255)), 0.55 * fl)
 
         # Rahmen: Tag, Fortschritt, Untertitel
-        frame.paste(tag_img.convert("RGB"), (0, 290), tag_img.getchannel("A"))
+        if head_img is not None and s["type"] != "hook":
+            ha = ease((tm - s["start"]) / 0.3) if scene_i == 1 else 1.0
+            al = head_img.getchannel("A").point([int(i * ha) for i in range(256)]) if ha < 0.995 else head_img.getchannel("A")
+            frame.paste(head_img.convert("RGB"), (60, 280), al)
+        elif head_img is None:
+            frame.paste(tag_img.convert("RGB"), (0, 290), tag_img.getchannel("A"))
         if dis_txt:
             frame.paste(dis_img.convert("RGB"), ((W - dis_w) // 2, 192), dis_img.getchannel("A"))
         d = ImageDraw.Draw(frame)

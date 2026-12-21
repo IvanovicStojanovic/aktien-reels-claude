@@ -56,12 +56,14 @@ def instagram_ton(video):
     return fixed
 
 
-def post_reel(video, caption, dry=False):
+def post_reel(video, caption, dry=False, thumb_ms=None):
     ig, tok = env("IG_USER_ID"), env("IG_ACCESS_TOKEN")
     mode = env("IG_LOGIN_TYPE", "facebook")
     ver = env("GRAPH_VERSION", "v25.0")
     host = "https://graph.facebook.com" if mode == "facebook" else "https://graph.instagram.com"
     params = {"media_type": "REELS", "caption": caption, "share_to_feed": "true"}
+    if thumb_ms:
+        params["thumb_offset"] = str(int(thumb_ms))
     if os.environ.get("IG_AI_LABEL", "1") == "1":
         params["is_ai_generated"] = "true"
     if mode == "facebook":

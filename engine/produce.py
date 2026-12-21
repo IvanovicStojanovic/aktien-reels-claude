@@ -69,6 +69,13 @@ def build(item, engine):
     subprocess.check_call([sys.executable, os.path.join(HERE, "render.py"), spec_path, mp4,
                            "--audio", voice, "--durations", durs, "--workdir", os.path.join(out, "_work")])
     open(os.path.join(out, "caption.txt"), "w", encoding="utf-8").write(item["caption"])
+    try:  # Vorschaubild: Ende der ersten Szene (Hook voll sichtbar)
+        tl = json.load(open(os.path.join(out, "reel_zeitplan.json"), encoding="utf-8"))
+        n0 = len(item["spec"]["scenes"][0]["beats"])
+        end0 = tl[n0 - 1]["start"] + tl[n0 - 1]["dauer"]
+        item["cover_ms"] = int(max(800, (end0 - 0.35) * 1000))
+    except Exception:
+        pass
     publish_preview(item["id"], out)
     return mp4
 
