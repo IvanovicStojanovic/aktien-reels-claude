@@ -335,8 +335,14 @@ def resolve(spec, outdir):
         except Exception as e:
             log(f"Browser nicht verfügbar: {e}")
     report = []
+    import signal
+
+    def _zu_lange(*_):
+        raise TimeoutError("länger als 90 Sekunden")
+    signal.signal(signal.SIGALRM, _zu_lange)
     for n, (i, m) in enumerate(jobs):
         kind, res = m.get("kind"), None
+        signal.alarm(90)  # ein haengender Abruf darf die Produktion nicht blockieren
         try:
             if kind == "screenshot":
                 res = screenshot(m, outdir, n, browser) if browser else None
@@ -352,6 +358,8 @@ def resolve(spec, outdir):
                 res = mapdata(m)
         except Exception as e:
             log(f"Szene {i + 1} {kind}: {e}")
+        finally:
+            signal.alarm(0)
         if "_card" in m:  # Portraet auf einer Karte
             c = spec["scenes"][i]["cards"][m["_card"]]
             if res:
