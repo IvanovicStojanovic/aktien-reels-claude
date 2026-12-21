@@ -79,22 +79,46 @@ def post_reel(video, caption, dry=False):
         raise RuntimeError("IG_LOGIN_TYPE=instagram braucht VIDEO_URL")
 
     auth = {"Authorization": f"Bearer {tok}"}
-    try:
-        c = _req("POST", f"{host}/{ver}/{ig}/media", params, auth)
-    except RuntimeError as e:
-        if "is_ai_generated" not in str(e):
-            raise
-        params.pop("is_ai_generated")  # aeltere API ohne KI-Kennzeichnung
-        c = _req("POST", f"{host}/{ver}/{ig}/media", params, auth)
-    cid = c["id"]
+
+    def container(p):
+        try:
+            return _req("POST", f"{host}/{ver}/{ig}/media", p, auth)
+        except RuntimeError as e:
+            if "is_ai_generated" not in str(e):
+                raise
+            p.pop("is_ai_generated")  # aeltere API ohne KI-Kennzeichnung
+            return _req("POST", f"{host}/{ver}/{ig}/media", p, auth)
 
     if mode == "facebook":
         video = instagram_ton(video)
-        up = c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{ver}/{cid}"
         with open(video, "rb") as f:
             data = f.read()
-        _req("POST", up, headers={"Authorization": f"OAuth {tok}", "offset": "0",
-                                  "file_size": str(len(data))}, body=data, timeout=600)
+        fehler = []
+        cid = None
+        # Der Upload-Server von Meta lehnt manchmal ohne erkennbaren Grund ab ("Request processing failed").
+        # Deshalb: zweimal mit neuem Container versuchen, danach ueber eine oeffentliche Adresse (VIDEO_URL).
+        for versuch in range(2):
+            c = container(dict(params))
+            up = c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{ver}/{c['id']}"
+            try:
+                _req("POST", up, headers={"Authorization": f"OAuth {tok}", "offset": "0",
+                                          "file_size": str(len(data))}, body=data, timeout=600)
+                cid = c["id"]
+                break
+            except RuntimeError as e:
+                fehler.append(str(e))
+                print(f"Upload-Versuch {versuch + 1} abgelehnt: {e}")
+                time.sleep(20)
+        if cid is None:
+            url = os.environ.get("VIDEO_URL", "")
+            if not url:
+                raise RuntimeError("Upload abgelehnt, keine VIDEO_URL als Ersatz: " + " | ".join(fehler))
+            print("Ersatzweg: Instagram holt das Video selbst ab (VIDEO_URL)")
+            p = {k: v for k, v in params.items() if k != "upload_type"}
+            p["video_url"] = url
+            cid = container(p)["id"]
+    else:
+        cid = container(params)["id"]
 
     for _ in range(60):  # bis zu 10 Minuten Verarbeitung
         st = _req("GET", f"{host}/{ver}/{cid}?fields=status_code,status", headers=auth)
