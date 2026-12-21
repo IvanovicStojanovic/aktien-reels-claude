@@ -7,6 +7,8 @@ on:
     paths: ["drafts/*.json"]
   schedule:
     - cron: "23 5-19/2 * * *"
+    # Ersatz für den 7-Uhr-Post (6:02 UTC = 7:02 Berlin im Winter); der Morgen-Lauf von Claude startet Posten um 7:00 selbst.
+    - cron: "2 6 * * *"
   workflow_dispatch:
     inputs:
       freigeben:
