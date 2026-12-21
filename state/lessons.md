@@ -14,7 +14,7 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 - Natürliche Berichterstattung mit Fragen als Überleitung, nicht trocken.
 - Bildtext und Sprechtext passen Wort für Wort zusammen.
 - Stimme de_DE-thorsten-high. Die emotionale Stimme klingt deutlich schlechter.
-- Ziel 45 bis 50 Sekunden.
+- Ziel 30 bis 40 Sekunden (seit 21.12.: kürzer, mehr Pepp). Nur das Wichtigste, Nebensätze streichen.
 - Sprechtempo zügig (Stimme mit Tempo 1,18 statt 1,05); langsam klang komisch. Lieber kürzer texten.
 - "vorher" klingt schlecht ("davor", "vor einem Jahr" nehmen).
 - Zu trocken, packt nicht (21.12.): Die ganze Länge muss Spannung halten, der Hook zählt am meisten.
