@@ -27,7 +27,8 @@ def remember(item, status, media_id=None):
     now = datetime.now(timezone.utc)
     hist.append({"company": item.get("company", "?"), "date": now.strftime("%Y-%m-%d"),
                  "ts": now.isoformat(timespec="seconds"), "id": item.get("id", "?"),
-                 "status": status, "media_id": media_id})
+                 "status": status, "media_id": media_id, "bereich": item.get("bereich", "finanzen"),
+                 **({"tokens": item["themen_tokens"]} if item.get("themen_tokens") else {})})
     save_json(HISTORY, hist[-500:])
 
 

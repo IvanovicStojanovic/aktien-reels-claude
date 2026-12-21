@@ -341,5 +341,94 @@
   "_hinweis": "Aufwärmphase: 1 Post pro Tag. Nach 2 Wochen auf 2 bis 3 erhöhen."
  },
  "vergleich_konten": [],
- "_vergleich_hinweis": "Instagram-Nutzernamen großer Finanz-Seiten (Creator- oder Business-Konten) für den Wochenvergleich, ohne @"
+ "_vergleich_hinweis": "Instagram-Nutzernamen großer Finanz-Seiten (Creator- oder Business-Konten) für den Wochenvergleich, ohne @",
+ "top_n_gesamt": 8,
+ "news": {
+  "aktiv": true,
+  "_hinweis": "Allgemeine Nachrichten. X dient nur als Trend-Signal, nie als Quelle.",
+  "feeds": [
+   "https://www.tagesschau.de/index~rss2.xml",
+   "https://www.spiegel.de/schlagzeilen/index.rss",
+   "https://newsfeed.zeit.de/index",
+   "https://www.n-tv.de/rss",
+   "https://www.faz.net/rss/aktuell/",
+   "https://rss.sueddeutsche.de/rss/Topthemen",
+   "https://rss.dw.com/rdf/rss-de-all",
+   "https://www.heise.de/rss/heise-top-atom.xml",
+   "https://feeds.bbci.co.uk/news/world/rss.xml"
+  ],
+  "gnews_top": true,
+  "gnews_rubriken": [
+   "WORLD",
+   "NATION",
+   "BUSINESS",
+   "TECHNOLOGY",
+   "SCIENCE"
+  ],
+  "trends_google": "https://trends.google.com/trending/rss?geo=DE",
+  "trends_x": "https://trends24.in/germany/",
+  "max_alter_stunden": 36,
+  "min_quellen": 3,
+  "min_score": 14,
+  "eil_min_quellen": 6,
+  "cooldown_stunden": 36,
+  "top_n": 6,
+  "kategorien": {
+   "Geopolitik": {
+    "gewicht": 3,
+    "muster": "\\bchina|taiwan|russland|putin|ukrain|selenskyj|\\bnato\\b|\\biran|israel|gaza|nordkorea|\\busa\\b|trump|weißes haus|white house|sanktion|zölle|\\bzoll|grönland|\\bg7\\b|\\bg20\\b|vereinte nationen|\\bun-|militär|marine|waffenruhe|\\bkrieg\\b|kreml|peking"
+   },
+   "Wirtschaft": {
+    "gewicht": 3,
+    "muster": "konzern|unternehmen|aktie|börse|\\bdax|inflation|\\bezb\\b|\\bfed\\b|zinsen|insolvenz|stellenabbau|arbeitsplätze|streik|übernahme|umsatz|gewinn|rezession|konjunktur|preise|milliarden"
+   },
+   "Tech & KI": {
+    "gewicht": 3,
+    "muster": "\\bki\\b|künstliche intelligenz|openai|chatgpt|anthropic|\\bclaude\\b|gemini|apple|google|microsoft|\\bmeta\\b|nvidia|\\bchip|halbleiter|hacker|cyber|datenleck|software|smartphone|iphone|roboter|\\bx\\.com|musk"
+   },
+   "Auto & Mobilität": {
+    "gewicht": 2.5,
+    "muster": "\\bauto|autobauer|e-auto|elektroauto|verbrenner|\\bbmw|mercedes|volkswagen|\\bvw\\b|porsche|deutsche bahn|\\bbahn\\b|flughafen|lufthansa|tesla|oldtimer|führerschein|tempolimit"
+   },
+   "Wissenschaft & Raumfahrt": {
+    "gewicht": 2.5,
+    "muster": "\\bnasa|\\besa\\b|raumfahrt|rakete|\\bmond|\\bmars\\b|asteroid|weltall|weltraum|forscher|studie|wissenschaftler|entdeckt|fossil|spacex"
+   },
+   "Politik Deutschland": {
+    "gewicht": 1.5,
+    "muster": "bundesregierung|bundestag|kanzler|\\bmerz\\b|minister|koalition|\\bspd\\b|\\bcdu\\b|\\bcsu\\b|grüne|\\bafd\\b|\\bfdp\\b|linke|\\bbsw\\b|haushalt|rente|bürgergeld|wahl"
+   },
+   "Klima & Wetter": {
+    "gewicht": 1.5,
+    "muster": "unwetter|sturm|hitze|\\bflut|hochwasser|schnee|glätte|klima|erdbeben|vulkan|waldbrand|dürre"
+   },
+   "Gesellschaft & Kurioses": {
+    "gewicht": 1,
+    "muster": "rekord|kurios|erstmals|weltweit erste|viral|lotto|jackpot"
+   },
+   "Sport": {
+    "gewicht": -1,
+    "muster": "bundesliga|fußball|fc bayern|\\bbvb\\b|champions league|formel 1|\\bnba\\b|\\bnfl\\b|olympia|\\bwm\\b|\\bem\\b|trainer|transfer|darts|biathlon|handball"
+   },
+   "Promi & Unterhaltung": {
+    "gewicht": -1,
+    "muster": "promi|\\bstar\\b|sängerin|sänger|schauspieler|netflix|kinofilm|\\bserie\\b|dschungelcamp|gntm|royals|prinz|prinzessin|könig|influencer|tv-show"
+   }
+  },
+  "heikel": "\\btote\\b|todesopfer|getötet|tötet|ermordet|\\bmord|leiche|\\bstirbt|gestorben|\\btod\\b|verletzte|anschlag|terror|attentat|amok|schüsse|erschossen|messerangriff|explosion|\\babsturz|vermisst|geiselnahme|\\bkrieg\\b|\\bangriff|bombe|raketenangriff|festgenommen|prozess gegen|urteil gegen|\\bdead\\b|killed|shooting|\\battack",
+  "sperre": "suizid|selbstmord|nimmt sich das leben|kindesmissbrauch|kinderporno|missbrauch von kindern|sexuell(?:er|en)? missbrauch|vergewaltig"
+ },
+ "agenturen": [
+  "reuters.com",
+  "apnews.com",
+  "afp.com",
+  "dpa.com",
+  "tagesschau.de",
+  "zdf.de",
+  "dw.com",
+  "bbc.com",
+  "bbc.co.uk",
+  "deutschlandfunk.de"
+ ],
+ "_agenturen_hinweis": "Für Fakten mit kind 'ereignis': mindestens 2 verschiedene dieser Redaktionen ersetzen die Primärquelle."
 }

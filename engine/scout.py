@@ -20,6 +20,9 @@ import re
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import themen  # noqa: E402
 from datetime import datetime, timedelta, timezone
 from urllib.parse import quote_plus, urlparse
 
@@ -43,29 +46,67 @@ def feed_urls(cfg):
             + [gnews(q, "en") for q in cfg.get("google_news_en", [])])
 
 
+def news_urls(cfg):
+    nc = cfg.get("news", {})
+    if not nc.get("aktiv"):
+        return []
+    loc = "hl=de&gl=DE&ceid=DE:de"
+    urls = list(nc.get("feeds", []))
+    if nc.get("gnews_top", True):
+        urls.append(f"https://news.google.com/rss?{loc}")
+    urls += [f"https://news.google.com/rss/headlines/section/topic/{r}?{loc}" for r in nc.get("gnews_rubriken", [])]
+    return urls
+
+
 def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (aktien-reels scout)"})
     with urllib.request.urlopen(req, timeout=20) as r:
         return r.read()
 
 
+def _local(tag):
+    return tag.split("}")[-1]
+
+
 def parse_rss(data):
+    """RSS 2.0, RDF und Atom. Google-News-Eintraege bringen die Zahl verwandter Artikel mit ("related")."""
     items = []
-    for it in ET.fromstring(data).iter("item"):
-        title = html.unescape((it.findtext("title") or "").strip())
-        src = it.find("source")
-        pub = (src.text or "").strip() if src is not None else ""
+    for it in ET.fromstring(data).iter():
+        kind = _local(it.tag)
+        if kind not in ("item", "entry"):
+            continue
+        f = {}
+        src = None
+        for ch in it:
+            t = _local(ch.tag)
+            if t == "source":
+                src = ch
+            elif t == "link" and kind == "entry":
+                f.setdefault("link", ch.get("href", ""))
+            elif t in ("title", "link", "pubDate", "date", "updated", "published", "description", "summary"):
+                f.setdefault(t, (ch.text or "").strip())
+        title = html.unescape(f.get("title", ""))
+        pub = (src.text or "").strip() if src is not None and src.text else ""
         if pub and title.endswith(" - " + pub):
             title = title[: -len(pub) - 3]
-        link = (it.findtext("link") or "").strip()
+        link = f.get("link", "")
         dom = urlparse((src.get("url") if src is not None else "") or link).netloc.lower()
         dom = dom[4:] if dom.startswith("www.") else dom
-        try:
-            ts = email.utils.parsedate_to_datetime(it.findtext("pubDate")).astimezone(timezone.utc)
-        except Exception:
-            ts = None
-        items.append({"title": title, "pub": pub or dom,
-                      "link": "" if "news.google." in link else link, "ts": ts})
+        ts = None
+        raw = f.get("pubDate") or f.get("date") or f.get("published") or f.get("updated")
+        if raw:
+            try:
+                ts = email.utils.parsedate_to_datetime(raw).astimezone(timezone.utc)
+            except Exception:
+                try:
+                    ts = datetime.fromisoformat(raw.replace("Z", "+00:00")).astimezone(timezone.utc)
+                except Exception:
+                    ts = None
+        desc = f.get("description", "")
+        related = desc.count("<li>") if "news.google." in link else 0
+        if title:
+            items.append({"title": title, "pub": pub or dom, "related": related,
+                          "link": "" if "news.google." in link else link, "ts": ts})
     return items
 
 
@@ -170,6 +211,8 @@ def main():
     ap.add_argument("--out", default=os.path.join(ROOT, "state", "candidates.json"))
     ap.add_argument("--history", default=os.path.join(ROOT, "state", "history.json"))
     ap.add_argument("--files", nargs="*")
+    ap.add_argument("--news-files", nargs="*", help="Offline-Test: allgemeine Nachrichten-Feeds")
+    ap.add_argument("--trends-files", nargs="*", help="Offline-Test: Google-Trends-RSS, X-Trend-Seite")
     ap.add_argument("--now", help="Testzeit, ISO-Format mit Zeitzone")
     a = ap.parse_args()
 
@@ -203,6 +246,42 @@ def main():
                 print(f"Nachsuche-Fehler {name}: {e}", file=sys.stderr)
         cands = score_groups(items, cfg, now, history, cap)
 
+    for c in cands:
+        c["bereich"] = "finanzen"
+
+    # Allgemeine Nachrichten: Themen buendeln, Trends von Google und X als Signal
+    news_items, trends_g, trends_x = [], [], []
+    nsrc = ([("file", f) for f in a.news_files] if a.news_files is not None
+            else [] if a.files else [("url", u) for u in news_urls(cfg)])
+    for kind, s in nsrc:
+        try:
+            news_items += parse_rss(open(s, "rb").read() if kind == "file" else fetch(s))
+            ok += 1
+        except Exception as e:
+            bad += 1
+            print(f"Feed-Fehler: {s[:90]} ({e})", file=sys.stderr)
+    nc = cfg.get("news", {})
+    tsrc = (list(zip(("g", "x"), a.trends_files)) if a.trends_files
+            else [] if a.files or a.news_files is not None
+            else [(k, nc[u]) for k, u in (("g", "trends_google"), ("x", "trends_x")) if nc.get("aktiv") and nc.get(u)])
+    for kind, s in tsrc:
+        try:
+            data = open(s, "rb").read() if os.path.exists(s) else fetch(s)
+            if kind == "g":
+                trends_g = themen.parse_google_trends(data)
+            else:
+                trends_x = themen.parse_x_trends(data)
+        except Exception as e:
+            print(f"Trend-Fehler ({kind}): {e}", file=sys.stderr)
+    if news_items:
+        comps, kws = build_matchers(cfg)
+        ncands = themen.score_clusters(news_items, cfg, now, history, kws, trends_g, trends_x,
+                                       company_rx=lambda t: bool(match_companies(t, comps)))
+        if cap:
+            ncands = [c for c in ncands if c["urgency"] == "EIL"]
+        order = {"EIL": 0, "HEUTE": 1, "WOCHE": 2}
+        cands = sorted(cands + ncands, key=lambda x: (order[x["urgency"]], -x["score"]))[: cfg.get("top_n_gesamt", 8)]
+
     urg = {c["urgency"] for c in cands}
     if "EIL" in urg:
         task = "EIL"
@@ -215,10 +294,16 @@ def main():
 
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
     json.dump({"stand": now.strftime("%Y-%m-%d %H:%M UTC"), "aufgabe": task, "heute_produziert": done_today,
-               "feeds_ok": ok, "feeds_fehler": bad, "meldungen": len(items), "kandidaten": cands},
+               "feeds_ok": ok, "feeds_fehler": bad, "meldungen": len(items) + len(news_items),
+               "trends": {"google": [t for t, _ in trends_g[:10]], "x": trends_x[:10]}, "kandidaten": cands},
               open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"Aufgabe {task} | {ok} Feeds ok, {bad} Fehler, {len(items)} Meldungen, {len(cands)} Kandidaten, "
+    print(f"Aufgabe {task} | {ok} Feeds ok, {bad} Fehler, {len(items) + len(news_items)} Meldungen, "
+          f"{len(trends_g)} Google-Trends, {len(trends_x)} X-Trends, {len(cands)} Kandidaten, "
           f"heute {done_today} produziert")
+    for c in cands:
+        print(f"  {c['urgency']:5} {c['score']:5} {c.get('bereich')}: {c.get('company') or c.get('thema')}"
+              + (f" [{c.get('kategorie')}]" if c.get("kategorie") else "") + (" HEIKEL" if c.get("heikel") else "")
+              + (f" {c['trend']}" if c.get("trend") else ""))
     return 0 if ok else 2
 
 

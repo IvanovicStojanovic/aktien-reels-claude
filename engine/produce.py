@@ -51,6 +51,8 @@ def publish_preview(item_id, out):
 def build(item, engine):
     out = os.path.join(ROOT, "out", item["id"])
     os.makedirs(out, exist_ok=True)
+    if item.get("bereich") == "news":
+        item["spec"].setdefault("hinweis", "")
     spec_path = os.path.join(out, "spec.json")
     json.dump(item["spec"], open(spec_path, "w", encoding="utf-8"), ensure_ascii=False)
     voice, durs = tts.synth(item["spec"], out, engine)

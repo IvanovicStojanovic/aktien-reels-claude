@@ -5,7 +5,10 @@
 
 Regeln: jede Zahl im Video und in der Caption muss in einem belegten Fakt stehen; jeder Fakt
 braucht Quellen von mindestens 2 Domains, Zahlen-Fakten mindestens eine Primaerquelle (tier A);
-keine Kauf-/Verkaufssprache; Laenge; Hinweis "Keine Anlageberatung".
+keine Kauf-/Verkaufssprache; Laenge; Hinweise ("Keine Anlageberatung" bei Finanzen, immer
+"Mit KI erstellt"). Bereich "news": Fakten der Art "ereignis" duerfen statt einer Primaerquelle
+zwei verschiedene Agenturen/Leitmedien aus config "agenturen" haben; Social Media zaehlt nur als
+Originalaussage eines offiziellen Kontos (konto_offiziell: true).
 Exit 0 = bestanden, 1 = Fehler (Bericht als JSON).
 """
 import json
@@ -14,11 +17,17 @@ import re
 import sys
 from urllib.parse import urlparse
 
-BLOCK = [r"kaufempfehlung", r"verkaufsempfehlung", r"jetzt (?:kaufen|verkaufen|einsteigen|zuschlagen)",
-         r"kaufen oder verkaufen", r"unterbewertet", r"überbewertet", r"kursziel", r"geheimtipp",
-         r"schnäppchen", r"rakete", r"\bchancen?\b", r"\bcrash", r"nicht verpassen", r"garantiert",
-         r"\bver(?:doppel|zehnfach)"]
+# Gilt immer: keine Anlageberatung, keine Versprechen
+BLOCK_ALL = [r"kaufempfehlung", r"verkaufsempfehlung", r"jetzt (?:kaufen|verkaufen|einsteigen|zuschlagen)",
+             r"kaufen oder verkaufen", r"kursziel", r"geheimtipp", r"nicht verpassen", r"garantiert",
+             r"du wirst nicht glauben"]
+# Nur im Bereich Finanzen (in allgemeinen Nachrichten sind "Rakete" oder "Crash" oft woertlich gemeint)
+BLOCK_FIN = [r"unterbewertet", r"überbewertet", r"schnäppchen", r"rakete", r"\bchancen?\b", r"\bcrash",
+             r"\bver(?:doppel|zehnfach)"]
 WARN = [r"\bkaufen\b", r"\bverkaufen\b", r"\bwird (?:steigen|fallen)\b", r"\bkursprognose\b"]
+# Reisserisch: Warnung, damit der Faktencheck genau hinsieht
+WARN_NEWS = [r"\bschock", r"unfassbar", r"wahnsinn", r"\bkrass", r"\birre\b", r"skandal", r"bombe\b"]
+SOCIAL = ("x.com", "twitter.com", "instagram.com", "tiktok.com", "facebook.com", "youtube.com", "t.me", "threads.net")
 NUM = re.compile(r"\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?")
 KEYS = ("label", "value", "sub", "title", "text", "big", "small", "say", "kicker")
 TYPES = {"bignumber", "bars", "cards", "question", "hook"}
@@ -114,6 +123,15 @@ def run(item):
     if errors:
         return {"ok": False, "errors": errors, "warnings": warns}
 
+    try:
+        cfg = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
+    except Exception:
+        cfg = {}
+    agenturen = set(cfg.get("agenturen", []))
+    bereich = item.get("bereich", "finanzen")
+    if bereich not in ("finanzen", "news"):
+        errors.append(f"Unbekannter bereich '{bereich}' (finanzen oder news)")
+
     pool = set()
     for i, fact in enumerate(item["facts"], 1):
         srcs = fact.get("sources", [])
@@ -121,19 +139,30 @@ def run(item):
         doms = {domain(s.get("url")) for s in srcs} - {""}
         if len(doms) < 2:
             errors.append(f"Fakt {i}: Quellen von weniger als 2 Domains ({short})")
-        einordnung = fact.get("kind") == "einordnung"
-        if not einordnung and not any(s.get("tier") == "A" for s in srcs):
+        kind = fact.get("kind", "fakt")
+        for s_ in srcs:  # Social Media nur als Originalaussage eines offiziellen Kontos
+            d = domain(s_.get("url"))
+            if any(d == x or d.endswith("." + x) for x in SOCIAL) and s_.get("tier") == "A" \
+                    and not s_.get("konto_offiziell"):
+                errors.append(f"Fakt {i}: Social-Media-Quelle nur als tier A, wenn konto_offiziell: true ({d})")
+        if kind == "ereignis":
+            ag = {d for d in doms if any(d == a or d.endswith("." + a) for a in agenturen)}
+            if len(ag) < 2:
+                errors.append(f"Fakt {i}: Ereignis braucht 2 verschiedene Agenturen/Leitmedien aus config 'agenturen' ({short})")
+        elif kind not in ("einordnung", "fakt"):
+            errors.append(f"Fakt {i}: unbekannte Art '{kind}' (fakt, ereignis, einordnung)")
+        elif kind == "fakt" and not any(s_.get("tier") == "A" for s_ in srcs):
             errors.append(f"Fakt {i}: keine Primärquelle (tier A) ({short})")
-        if not einordnung:  # nur Zahlen mit Primaerbeleg zaehlen
+        if kind != "einordnung":  # nur Zahlen mit Primaer- oder Agenturbeleg zaehlen
             pool.update(n for _, n in numbers(fact.get("text", "")))
 
     for where, t in visible_texts(item):
         low = t.lower()
-        for p in BLOCK:
+        for p in BLOCK_ALL + (BLOCK_FIN if bereich == "finanzen" else []):
             m = re.search(p, low)
             if m:
                 errors.append(f"{where}: verbotene Formulierung '{m.group()}'")
-        for p in WARN:
+        for p in WARN + (WARN_NEWS if bereich == "news" else []):
             m = re.search(p, low)
             if m:
                 warns.append(f"{where}: bitte prüfen '{m.group()}'")
@@ -165,8 +194,12 @@ def run(item):
         errors.append("Unabhängiger Faktencheck fehlt oder nicht bestanden")
 
     cap = item["caption"]
-    if "keine anlageberatung" not in cap.lower():
+    if bereich == "finanzen" and "keine anlageberatung" not in cap.lower():
         errors.append("Caption: Hinweis 'Keine Anlageberatung' fehlt")
+    if "mit ki erstellt" not in cap.lower():
+        errors.append("Caption: Hinweis 'Mit KI erstellt' fehlt")
+    if bereich == "finanzen" and item["spec"].get("hinweis", "x") == "":
+        errors.append("Finanzthema: Bildhinweis 'Keine Anlageberatung' darf nicht leer sein")
     if len(cap) > 2200:
         errors.append("Caption länger als 2200 Zeichen")
     if cap.count("#") > 10:

@@ -676,7 +676,7 @@ def main():
     td.rounded_rectangle((70, 22, 96, 34), radius=6, fill=COL["teal"])
     td.text((112, 28), tag.upper(), font=font(34, "bold"), fill=COL["muted"], anchor="lm")
 
-    dis_txt = "Keine Anlageberatung"
+    dis_txt = spec.get("hinweis", "Keine Anlageberatung")
     dis_f = font(28, "semi")
     dis_w = int(dis_f.getlength(dis_txt)) + 56
     dis_img = round_box(dis_w, 46, 23, (255, 255, 255, 34))
@@ -793,7 +793,8 @@ def main():
 
         # Rahmen: Tag, Fortschritt, Untertitel
         frame.paste(tag_img.convert("RGB"), (0, 290), tag_img.getchannel("A"))
-        frame.paste(dis_img.convert("RGB"), ((W - dis_w) // 2, 192), dis_img.getchannel("A"))
+        if dis_txt:
+            frame.paste(dis_img.convert("RGB"), ((W - dis_w) // 2, 192), dis_img.getchannel("A"))
         d = ImageDraw.Draw(frame)
         d.rounded_rectangle((60, 262, W - 60, 268), radius=3, fill=(255, 255, 255))
         d.rounded_rectangle((60, 262, W - 60, 268), radius=3, fill=(52, 52, 60))

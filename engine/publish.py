@@ -65,6 +65,8 @@ def why_not_auto(item, now):
         gr.append("Sichtkontrolle fehlt oder nicht bestanden")
     if not faktencheck_ok(item):
         gr.append("Faktencheck fehlt oder nicht bestanden")
+    if item.get("heikel"):
+        gr.append("heikles Thema: nur per Freigabe")
     rendered = _ts((item.get("render") or {}).get("ts", ""))
     limit = RULES["max_alter_stunden"].get(item.get("urgency", "WOCHE"), 48)
     if rendered and now - rendered > timedelta(hours=limit):
