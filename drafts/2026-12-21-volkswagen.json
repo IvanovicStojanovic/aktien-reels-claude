@@ -286,5 +286,36 @@
     ]
    }
   ]
+ },
+ "medien": [
+  "Szene 2: screenshot -> screenshot",
+  "Szene 6: screenshot -> screenshot",
+  "Szene 1: photo -> photo",
+  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 3: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A"
+ ],
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Länger als Ziel: 58 s bei 55 s"
+  ],
+  "werte": {
+   "dauer": 58.5,
+   "groesse_mb": 11.0,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.6,
+   "spitze_dbfs": -4.3,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.6
+  }
+ },
+ "render": {
+  "run_id": "50836106363",
+  "artifact": "reels-9",
+  "ts": "2026-12-21T15:40:41+00:00"
  }
 }
