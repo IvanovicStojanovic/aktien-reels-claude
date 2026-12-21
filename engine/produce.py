@@ -53,8 +53,17 @@ def build(item, engine):
     os.makedirs(out, exist_ok=True)
     if item.get("bereich") == "news":
         item["spec"].setdefault("hinweis", "")
+    spec = item["spec"]
+    if any(isinstance(sc.get("media"), dict) or isinstance(sc.get("bg"), dict) for sc in spec["scenes"]):
+        import copy
+        import media
+        spec, report = media.resolve(copy.deepcopy(spec), os.path.join(out, "media"))
+        item["medien"] = report
+        bad = [r for r in report if "fehlgeschlagen" in r]
+        if bad:
+            note(f"🖼️ {item['id']}: " + "; ".join(bad) + " (Szene ohne Bild gerendert)")
     spec_path = os.path.join(out, "spec.json")
-    json.dump(item["spec"], open(spec_path, "w", encoding="utf-8"), ensure_ascii=False)
+    json.dump(spec, open(spec_path, "w", encoding="utf-8"), ensure_ascii=False)
     voice, durs = tts.synth(item["spec"], out, engine)
     mp4 = os.path.join(out, "reel.mp4")
     subprocess.check_call([sys.executable, os.path.join(HERE, "render.py"), spec_path, mp4,

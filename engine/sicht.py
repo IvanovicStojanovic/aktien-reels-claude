@@ -39,8 +39,12 @@ def offen():
         print(f"Bildbogen: {bogen if os.path.exists(bogen) else 'FEHLT'}")
         w = item["technik"].get("werte", {})
         print(f"Technik: {w.get('dauer')} s, {w.get('lautheit_lufs')} LUFS, Hinweise: {item['technik'].get('hinweise') or 'keine'}")
+        for r in item.get("medien", []):
+            print(f"Bild: {r}")
         for i, sc in enumerate(item["spec"]["scenes"], 1):
-            print(f"Szene {i} [{sc.get('type')}]: " + " | ".join(bildtexte(sc)))
+            m = sc.get("media") or sc.get("bg") or {}
+            extra = f" (Bild: {m.get('kind')} {m.get('url') or m.get('commons') or m.get('query') or m.get('symbol') or m.get('countries')})" if m else ""
+            print(f"Szene {i} [{sc.get('type')}]{extra}: " + " | ".join(bildtexte(sc)))
             for b in sc.get("beats", []):
                 print(f"   gesprochen: {b.get('say')}")
         print()

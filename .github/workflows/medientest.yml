@@ -1,0 +1,40 @@
+name: Medientest
+# Testet das Besorgen von Bildmaterial (Screenshot, Foto, Kurs, Karte) und rendert eine stumme Probe.
+# Startet bei Änderungen an proben/medientest.json oder von Hand. Postet nichts.
+on:
+  push:
+    branches: [main]
+    paths: ["proben/medientest.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Werkzeuge installieren
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q pillow numpy opencv-python-headless playwright
+          python -m playwright install --with-deps chromium > /dev/null
+      - name: Bilder besorgen und Probe rendern
+        run: |
+          mkdir -p out/medientest
+          python engine/media.py proben/medientest.json out/medientest | tee out/medientest/bericht.txt
+          python engine/render.py out/medientest/spec_media.json out/medientest/probe.mp4
+          cp out/medientest/probe_bogen.jpg proben/medientest_bogen.jpg
+          cp out/medientest/probe_vorschau.mp4 proben/medientest_vorschau.mp4
+          cp out/medientest/bericht.txt proben/medientest_bericht.txt
+          for f in out/medientest/media/*_shot.png; do [ -e "$f" ] && cp "$f" proben/medientest_$(basename "$f"); done; true
+      - name: Status speichern
+        if: always()
+        run: bash engine/commit_state.sh "Medientest ${{ github.run_number }}"

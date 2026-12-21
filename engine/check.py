@@ -30,7 +30,8 @@ WARN_NEWS = [r"\bschock", r"unfassbar", r"wahnsinn", r"\bkrass", r"\birre\b", r"
 SOCIAL = ("x.com", "twitter.com", "instagram.com", "tiktok.com", "facebook.com", "youtube.com", "t.me", "threads.net")
 NUM = re.compile(r"\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?")
 KEYS = ("label", "value", "sub", "title", "text", "big", "small", "say", "kicker")
-TYPES = {"bignumber", "bars", "cards", "question", "hook"}
+TYPES = {"bignumber", "bars", "cards", "question", "hook", "media"}
+MEDIA_KINDS = {"screenshot", "card", "photo", "chart", "map"}
 WPS = 2.9
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -72,7 +73,43 @@ def visible_texts(item):
             for el in sc.get(lst, []):
                 texts += [(where, el[k]) for k in KEYS if isinstance(el.get(k), str)]
         texts += [(where, ln) for ln in sc.get("lines", []) if not ln.lower().startswith("quellen")]
+        if isinstance(sc.get("media"), dict) and isinstance(sc["media"].get("label"), str):
+            texts.append((where, sc["media"]["label"]))
     return texts
+
+
+def media_lint(item):
+    """Bilder: nur belegte Quellen zeigen, nur freie Fotos, Kurse nur bei Finanzthemen."""
+    errs = []
+    srcs = {s.get("url", "").rstrip("/") for f in item.get("facts", []) for s in f.get("sources", [])}
+    for i, sc in enumerate(item["spec"].get("scenes", []), 1):
+        for key in ("media", "bg"):
+            m = sc.get(key)
+            if m is None:
+                continue
+            if not isinstance(m, dict) or m.get("kind") not in MEDIA_KINDS:
+                errs.append(f"Szene {i}: {key} braucht kind ({', '.join(sorted(MEDIA_KINDS))})")
+                continue
+            k = m["kind"]
+            if key == "bg" and k != "photo":
+                errs.append(f"Szene {i}: Hintergrund (bg) nur als photo")
+            if key == "media" and sc.get("type") != "media":
+                errs.append(f"Szene {i}: media nur in Szenen vom Typ media (sonst bg verwenden)")
+            if k in ("screenshot", "card"):
+                if (m.get("url") or "").rstrip("/") not in srcs:
+                    errs.append(f"Szene {i}: {k}-Adresse muss eine Quelle aus facts sein")
+                if k == "screenshot" and not m.get("mark"):
+                    errs.append(f"Szene {i}: screenshot braucht mark (wörtliche Textstelle der Seite)")
+            if k == "photo" and not (m.get("commons") or m.get("query")):
+                errs.append(f"Szene {i}: photo braucht commons (Dateiname) oder query")
+            if k == "chart":
+                if item.get("bereich", "finanzen") != "finanzen":
+                    errs.append(f"Szene {i}: Kurschart nur bei Finanzthemen")
+                if not m.get("symbol"):
+                    errs.append(f"Szene {i}: chart braucht symbol (Yahoo-Kürzel, z. B. PUM.DE)")
+            if k == "map" and not m.get("countries"):
+                errs.append(f"Szene {i}: map braucht countries (ISO-3, z. B. UKR)")
+    return errs
 
 
 def _norm_tokens(text):
@@ -89,6 +126,8 @@ def _screen_texts(sc):
     for k in ("label", "value", "sub", "text"):
         if isinstance(sc.get(k), str):
             out.append(sc[k])
+    if isinstance(sc.get("media"), dict) and isinstance(sc["media"].get("label"), str):
+        out.append(sc["media"]["label"])
     out += [p.get("text", "") for p in sc.get("pills", [])]
     for c in sc.get("cards", []):
         out += [c.get("big", ""), c.get("small", "")]
@@ -177,6 +216,7 @@ def run(item):
         warns.append(f"Layoutprüfung nicht möglich: {e}")
 
     errors += match_lint(item["spec"])
+    errors += media_lint(item)
 
     scenes = item["spec"].get("scenes", [])
     for i, sc in enumerate(scenes, 1):

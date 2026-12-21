@@ -1,0 +1,109 @@
+{
+ "tag": "Test · Bildmaterial",
+ "hinweis": "Keine Anlageberatung",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "Test",
+   "accent": "red",
+   "text": "Echte *Bilder* im Reel",
+   "bg": {
+    "kind": "photo",
+    "query": "Puma SE headquarters Herzogenaurach"
+   },
+   "beats": [
+    {
+     "say": "Echte Bilder im Reel."
+    }
+   ]
+  },
+  {
+   "type": "media",
+   "text": "Die Quelle",
+   "media": {
+    "kind": "screenshot",
+    "url": "https://www.tagesschau.de/wirtschaft",
+    "mark": "Wirtschaft"
+   },
+   "beats": [
+    {
+     "say": "Die Quelle als echter Ausschnitt mit Markierung."
+    }
+   ]
+  },
+  {
+   "type": "media",
+   "text": "Pressemitteilung",
+   "media": {
+    "kind": "screenshot",
+    "url": "https://about.puma.com/en/newsroom",
+    "mark": "PUMA"
+   },
+   "beats": [
+    {
+     "say": "Die Pressemitteilung von Puma."
+    }
+   ]
+  },
+  {
+   "type": "media",
+   "text": "Schlagzeile",
+   "media": {
+    "kind": "card",
+    "url": "https://www.heise.de/"
+   },
+   "beats": [
+    {
+     "say": "Eine Schlagzeilenkarte."
+    }
+   ]
+  },
+  {
+   "type": "media",
+   "text": "Die Aktie",
+   "media": {
+    "kind": "chart",
+    "symbol": "PUM.DE",
+    "range": "1y",
+    "label": "Puma-Aktie",
+    "stooq": "pum.de"
+   },
+   "beats": [
+    {
+     "say": "Der Kursverlauf der Aktie."
+    }
+   ]
+  },
+  {
+   "type": "media",
+   "text": "Wo?",
+   "media": {
+    "kind": "map",
+    "countries": [
+     "UKR",
+     "RUS"
+    ],
+    "focus": "UKR",
+    "label": "Ukraine"
+   },
+   "beats": [
+    {
+     "say": "Eine Karte."
+    }
+   ]
+  },
+  {
+   "type": "media",
+   "text": "Ein Foto",
+   "media": {
+    "kind": "photo",
+    "commons": "File:Brandenburger Tor abends.jpg"
+   },
+   "beats": [
+    {
+     "say": "Ein freies Foto mit Bildnachweis."
+    }
+   ]
+  }
+ ]
+}

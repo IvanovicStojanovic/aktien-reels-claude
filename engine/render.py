@@ -409,12 +409,436 @@ def build_hook(sc, k):
     return blocks, issues
 
 
+# ----------------------------------------------------------------- Bildmaterial (engine/media.py)
+MEDIA_TOP, MEDIA_BOT = 372, 1262
+YELLOW = (255, 214, 10)
+
+
+def ease_io(p):
+    p = min(1.0, max(0.0, p))
+    return p * p * (3 - 2 * p)
+
+
+def _np():
+    import numpy as np
+    import cv2
+    return np, cv2
+
+
+def cover(img, w, h):
+    """Bild so skalieren und zuschneiden, dass es w x h ganz füllt."""
+    s = max(w / img.width, h / img.height)
+    im = img.resize((max(w, int(img.width * s + 0.5)), max(h, int(img.height * s + 0.5))), Image.LANCZOS)
+    x, y = (im.width - w) // 2, (im.height - h) // 2
+    return im.crop((x, y, x + w, y + h))
+
+
+def rounded_mask(w, h, r):
+    m = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(m).rounded_rectangle((0, 0, w - 1, h - 1), radius=r, fill=255)
+    return m
+
+
+def source_pill(text, icon=None, dark=True):
+    f = font(30, "semi")
+    iw = 44 if icon else 0
+    pw = int(f.getlength(text)) + 48 + (iw + 12 if icon else 0)
+    pill = round_box(pw, 60, 30, (8, 9, 14, 215) if dark else (255, 255, 255, 235))
+    x = 24
+    if icon:
+        try:
+            ic = Image.open(icon).convert("RGBA").resize((iw, iw), Image.LANCZOS)
+            pill.paste(ic, (x, 8), ic)
+            x += iw + 12
+        except Exception:
+            pass
+    ImageDraw.Draw(pill).text((x, 30), text, font=f, fill=(240, 242, 246) if dark else (20, 20, 24), anchor="lm")
+    return pill
+
+
+def _finish(arr_or_img, w, h, mask, overlays=()):
+    img = arr_or_img if isinstance(arr_or_img, Image.Image) else Image.fromarray(arr_or_img)
+    img = img.convert("RGBA")
+    for ov, pos in overlays:
+        img.alpha_composite(ov, pos)
+    img.putalpha(mask)
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((0, 0, w - 1, h - 1), radius=36, outline=(255, 255, 255, 46), width=2)
+    return img
+
+
+def panel_screenshot(m, w, h):
+    np, cv2 = _np()
+    arr = np.asarray(Image.open(m["file"]).convert("RGB"))
+    sh, sw = arr.shape[:2]
+    marks = m.get("marks") or []
+    if marks:
+        cx = (min(r[0] for r in marks) + max(r[2] for r in marks)) / 2
+        cy = (min(r[1] for r in marks) + max(r[3] for r in marks)) / 2
+    else:
+        cx, cy = sw / 2, 0
+    mask = rounded_mask(w, h, 36)
+    pill = source_pill(m.get("domain", ""), m.get("icon"))
+    yel = np.array(YELLOW, dtype=np.float32) / 255.0
+    total_w = sum(r[2] - r[0] for r in marks) or 1
+
+    def fn(t, dur):
+        p = ease_io(t / max(1.0, dur))
+        z = (1.2 + 0.35 * p) if marks else (1.0 + 0.07 * p)
+        cw = sw / z
+        ch = cw * h / w
+        if ch > sh:
+            ch, cw = sh, sh * w / h
+        x0 = min(max(0, sw / 2 + (cx - sw / 2) * (0.5 + 0.5 * p) - cw / 2), sw - cw)
+        y0 = min(max(0, cy - ch / 2), sh - ch)
+        crop = arr[int(y0):int(y0 + ch), int(x0):int(x0 + cw)]
+        out = cv2.resize(crop, (w, h), interpolation=cv2.INTER_AREA).astype(np.float32)
+        hp = ease((t - 0.85) / 0.6)
+        if marks and hp > 0:
+            budget = hp * total_w
+            k = w / cw
+            for r in marks:
+                rw = r[2] - r[0]
+                part = min(rw, budget)
+                budget -= part
+                if part <= 0:
+                    break
+                ax0 = int((r[0] - x0) * k) - 6
+                ax1 = int((r[0] + part - x0) * k) + 6
+                ay0 = int((r[1] - y0) * k) - 4
+                ay1 = int((r[3] - y0) * k) + 4
+                ax0, ax1 = max(0, ax0), min(w, ax1)
+                ay0, ay1 = max(0, ay0), min(h, ay1)
+                if ax1 > ax0 and ay1 > ay0:
+                    out[ay0:ay1, ax0:ax1] *= yel
+        return _finish(out.astype(np.uint8), w, h, mask, [(pill, (22, 22))])
+    return fn
+
+
+def _layout_words(words, f, max_w):
+    """Woerter in Zeilen setzen: [(wort, x, zeile)]."""
+    out, x, line, space = [], 0, 0, f.getlength(" ")
+    for wd in words:
+        ww = f.getlength(wd)
+        if x > 0 and x + ww > max_w:
+            line += 1
+            x = 0
+        out.append((wd, x, line))
+        x += ww + space
+    return out, line + 1
+
+
+def panel_card(m, w, h):
+    np, cv2 = _np()
+    pad = 56
+    base = Image.new("RGBA", (w, h), (247, 247, 249, 255))
+    d = ImageDraw.Draw(base)
+    x = pad
+    if m.get("icon"):
+        try:
+            ic = Image.open(m["icon"]).convert("RGBA").resize((72, 72), Image.LANCZOS)
+            base.paste(ic, (pad, pad), ic)
+            x += 92
+        except Exception:
+            pass
+    d.text((x, pad + 8), (m.get("site") or m.get("domain", ""))[:40], font=font(36, "bold"), fill=(24, 24, 28), anchor="lt")
+    d.text((x, pad + 52), (m.get("date") or m.get("domain", "")), font=font(28, "regular"), fill=(110, 116, 128), anchor="lt")
+    d.line((pad, pad + 112, w - pad, pad + 112), fill=(222, 224, 230), width=2)
+    words = m["title"].split()
+    for s_ in sizes(104, 44, 4):
+        f = font(s_, "xbold")
+        lay, n = _layout_words(words, f, w - 2 * pad)
+        if n * f.size * 1.2 <= h - 300 and n <= 6:
+            break
+    lh = int(f.size * 1.2)
+    ty = pad + 150 + max(0, (h - 300 - n * lh) // 3)
+    want = [x_.lower().strip(".,:;!?\"'„“") for x_ in (m.get("mark") or "").split()]
+    low = [x_.lower().strip(".,:;!?\"'„“") for x_ in words]
+    hl = set(range(len(words)))
+    if want:
+        for i in range(len(low) - len(want) + 1):
+            if low[i:i + len(want)] == want:
+                hl = set(range(i, i + len(want)))
+                break
+    rects = []
+    for i, (wd, wx, ln) in enumerate(lay):
+        if i in hl:
+            rects.append((pad + wx - 6, ty + ln * lh + int(f.size * 0.18), pad + wx + f.getlength(wd) + 6,
+                          ty + ln * lh + int(f.size * 1.12)))
+    txt = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    td = ImageDraw.Draw(txt)
+    for wd, wx, ln in lay:
+        td.text((pad + wx, ty + ln * lh + asc(f)), wd, font=f, fill=(16, 16, 20), anchor="ls")
+    ImageDraw.Draw(base).text((pad, h - pad), "Quelle: " + m.get("domain", ""), font=font(28, "semi"),
+                              fill=(120, 126, 138), anchor="ls")
+    mask = rounded_mask(w, h, 36)
+    total = sum(r[2] - r[0] for r in rects) or 1
+
+    def fn(t, dur):
+        img = base.copy()
+        hp = ease((t - 0.7) / 0.7)
+        if hp > 0:
+            dd = ImageDraw.Draw(img)
+            budget = hp * total
+            for r in rects:
+                part = min(r[2] - r[0], budget)
+                budget -= part
+                if part <= 0:
+                    break
+                dd.rectangle((r[0], r[1], r[0] + part, r[3]), fill=(*YELLOW, 255))
+        img.alpha_composite(txt)
+        z = 1.0 + 0.04 * ease_io(t / max(1.0, dur))
+        if z > 1.001:
+            big = img.resize((int(w * z), int(h * z)), Image.BILINEAR)
+            ox, oy = (big.width - w) // 2, (big.height - h) // 3
+            img = big.crop((ox, oy, ox + w, oy + h))
+        return _finish(img, w, h, mask)
+    return fn
+
+
+def kenburns(m, w, h, zoom=0.12):
+    np, cv2 = _np()
+    src = Image.open(m["file"]).convert("RGB")
+    big = np.asarray(cover(src, int(w * 1.0), int(h * 1.0)))
+    fx, fy = (m.get("focus") or [0.5, 0.45])[:2] if isinstance(m.get("focus"), list) else (0.5, 0.45)
+
+    def frame(t, dur):
+        p = ease_io(t / max(1.0, dur))
+        z = 1.0 + zoom * p
+        cw, ch = w / z, h / z
+        x0 = (w - cw) * (0.5 + (fx - 0.5) * p)
+        y0 = (h - ch) * (0.5 + (fy - 0.5) * p)
+        return cv2.resize(big[int(y0):int(y0 + ch), int(x0):int(x0 + cw)], (w, h), interpolation=cv2.INTER_LINEAR)
+    return frame
+
+
+def panel_photo(m, w, h):
+    np, _ = _np()
+    kb = kenburns(m, w, h)
+    mask = rounded_mask(w, h, 36)
+    grad = Image.new("RGBA", (w, 160), (0, 0, 0, 0))
+    gd = ImageDraw.Draw(grad)
+    for i in range(160):
+        gd.line((0, i, w, i), fill=(0, 0, 0, int(170 * i / 160)))
+    cf = font(22, "regular")
+    gd.text((w - 24, 140), m.get("credit", "")[:90], font=cf, fill=(220, 224, 232), anchor="rs")
+
+    def fn(t, dur):
+        return _finish(kb(t, dur), w, h, mask, [(grad, (0, h - 160))])
+    return fn
+
+
+def de_num(v, dec=2):
+    return f"{v:,.{dec}f}".replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+def panel_chart(m, w, h):
+    np, cv2 = _np()
+    from datetime import datetime
+    pts = m["points"]
+    ys = np.array([p[1] for p in pts], dtype=np.float64)
+    first, last = ys[0], ys[-1]
+    chg = (last / first - 1) * 100
+    up = chg >= 0
+    col = COL["green"] if up else COL["red"]
+    base = Image.new("RGBA", (w, h), (*CARD, 255))
+    d = ImageDraw.Draw(base)
+    d.text((48, 52), m.get("label", "")[:30], font=font(48, "xbold"), fill=COL["white"], anchor="lt")
+    rng = {"1mo": "1 Monat", "3mo": "3 Monate", "6mo": "6 Monate", "1y": "12 Monate", "2y": "2 Jahre",
+           "5y": "5 Jahre"}.get(m.get("range"), m.get("range", ""))
+    d.text((48, 118), f"Kursverlauf · {rng}", font=font(30, "semi"), fill=COL["muted"], anchor="lt")
+    pf = font(42, "xbold")
+    ptxt = ("+" if up else "\u2212") + de_num(abs(chg), 1) + NB + "%"
+    pw_ = int(pf.getlength(ptxt)) + 56
+    ov = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    od = ImageDraw.Draw(ov)
+    od.rounded_rectangle((w - 48 - pw_, 48, w - 48, 120), radius=36, fill=(*col, 52), outline=col, width=3)
+    x0, x1, y0, y1 = 56, w - 150, 210, h - 120
+    lo, hi = ys.min(), ys.max()
+    span = (hi - lo) or 1
+    xs = np.linspace(x0, x1, len(ys))
+    yy = y1 - (ys - lo) / span * (y1 - y0)
+    for gy in np.linspace(y0, y1, 4):
+        od.line((x0, gy, x1 + 40, gy), fill=(255, 255, 255, 22), width=2)
+    base.alpha_composite(ov)
+    d = ImageDraw.Draw(base)
+    d.text((w - 48 - pw_ // 2, 84), ptxt, font=pf, fill=col, anchor="mm")
+    df = font(26, "regular")
+    d.text((x0, h - 72), datetime.fromtimestamp(pts[0][0]).strftime("%m/%Y"), font=df, fill=COL["muted"], anchor="ls")
+    d.text((x1, h - 72), datetime.fromtimestamp(pts[-1][0]).strftime("%m/%Y"), font=df, fill=COL["muted"], anchor="rs")
+    d.text((w - 30, h - 26), "Daten: " + m.get("source", ""), font=font(22, "regular"), fill=(120, 128, 144), anchor="rs")
+    base_arr = np.asarray(base.convert("RGB")).copy()
+    mask = rounded_mask(w, h, 36)
+    cur = m.get("currency", "")
+    cur = {"EUR": "\u20ac", "USD": "$"}.get(cur, cur)
+    lf_ = font(34, "bold")
+    ltxt = de_num(last) + NB + cur
+    lab = round_box(int(lf_.getlength(ltxt)) + 36, 56, 28, (8, 9, 14, 230))
+    ImageDraw.Draw(lab).text((lab.width // 2, 28), ltxt, font=lf_, fill=col, anchor="mm")
+
+    def fn(t, dur):
+        q = ease((t - 0.25) / 1.5)
+        n = max(2, int(q * (len(ys) - 1)) + 1)
+        img = base_arr.copy()
+        P = np.stack([xs[:n], yy[:n]], 1).astype(np.int32)
+        poly = np.vstack([P, [[P[-1][0], y1], [P[0][0], y1]]]).astype(np.int32)
+        ov = img.copy()
+        cv2.fillPoly(ov, [poly], col)
+        img = cv2.addWeighted(ov, 0.16, img, 0.84, 0)
+        cv2.polylines(img, [P], False, col, 6, cv2.LINE_AA)
+        ex, ey = int(P[-1][0]), int(P[-1][1])
+        if q >= 1:
+            pr = (t - 1.75) % 1.4 / 1.4
+            ring = img.copy()
+            cv2.circle(ring, (ex, ey), int(12 + 34 * pr), col, 3, cv2.LINE_AA)
+            img = cv2.addWeighted(ring, 1 - pr, img, pr, 0)
+        cv2.circle(img, (ex, ey), 12, col, -1, cv2.LINE_AA)
+        ovs = []
+        if q >= 1:
+            ovs.append((lab, (max(10, min(w - lab.width - 10, ex - lab.width // 2)), max(150, ey - 80))))
+        return _finish(img, w, h, mask, ovs)
+    return fn
+
+
+_LAND = None
+
+
+def _countries():
+    global _LAND
+    if _LAND is None:
+        p = os.path.join(os.path.dirname(ASSETS), "karten", "laender.json")
+        _LAND = json.load(open(p, encoding="utf-8"))
+    return _LAND
+
+
+def _rings(feat):
+    return [poly[0] for poly in feat["c"]] if feat["t"] == "MultiPolygon" else [feat["c"][0]]
+
+
+def panel_map(m, w, h):
+    np, cv2 = _np()
+    feats = _countries()
+    focus = next((f for f in feats if f["iso"] == m["focus"]), None) or next(f for f in feats if f["iso"] in m["countries"])
+    ring = max(_rings(focus), key=len)
+    lons, lats = [p[0] for p in ring], [p[1] for p in ring]
+    clon, clat = (min(lons) + max(lons)) / 2, (min(lats) + max(lats)) / 2
+    cosl = math.cos(math.radians(clat))
+    bw = max(6.0, (max(lons) - min(lons)) * cosl * 1.6, (max(lats) - min(lats)) * 1.6 * w / h)
+    ratio = 2.6
+    CW, CH = int(w * ratio), int(h * ratio)
+    s = w / bw  # Pixel pro Grad im engen Ausschnitt
+
+    def proj(pts):
+        a = np.array(pts, dtype=np.float64)
+        x = (a[:, 0] - clon) * cosl * s + CW / 2
+        y = -(a[:, 1] - clat) * s + CH / 2
+        return np.stack([x, y], 1).astype(np.int32)
+    land = np.zeros((CH, CW, 3), np.uint8)
+    land[:] = (14, 18, 30)
+    hil = land.copy()
+    for f in feats:
+        polys = [proj(r) for r in _rings(f)] if f["t"] == "Polygon" else [proj(p[0]) for p in f["c"]]
+        polys = [p for p in polys if len(p) > 2]
+        if not polys:
+            continue
+        cv2.fillPoly(land, polys, (46, 52, 66), cv2.LINE_AA)
+        cv2.polylines(land, polys, True, (78, 86, 104), 2, cv2.LINE_AA)
+        if f["iso"] in m["countries"]:
+            cv2.fillPoly(hil, polys, YELLOW if f["iso"] == m["focus"] else (255, 138, 43), cv2.LINE_AA)
+            cv2.polylines(hil, polys, True, (255, 255, 255), 3, cv2.LINE_AA)
+        else:
+            cv2.fillPoly(hil, polys, (46, 52, 66), cv2.LINE_AA)
+            cv2.polylines(hil, polys, True, (78, 86, 104), 2, cv2.LINE_AA)
+    fx, fy = CW / 2, CH / 2
+    mask = rounded_mask(w, h, 36)
+    lab = None
+    if m.get("label"):
+        lf = font(40, "xbold")
+        lw = int(lf.getlength(m["label"])) + 56
+        lab = round_box(lw, 70, 35, (8, 9, 14, 230))
+        ImageDraw.Draw(lab).text((lw // 2, 35), m["label"], font=lf, fill=COL["white"], anchor="mm")
+
+    def fn(t, dur):
+        p = ease_io(t / min(2.4, max(1.0, dur * 0.6)))
+        cw = CW + (w - CW) * p
+        ch = cw * h / w
+        x0, y0 = fx - cw / 2, fy - ch / 2
+        a = ease((t - 0.5) / 0.6)
+        src = cv2.addWeighted(hil, a, land, 1 - a, 0) if 0 < a < 1 else (hil if a >= 1 else land)
+        out = cv2.resize(src[int(y0):int(y0 + ch), int(x0):int(x0 + cw)], (w, h), interpolation=cv2.INTER_AREA)
+        k = w / cw
+        px, py = int((fx - x0) * k), int((fy - y0) * k)
+        if a >= 1:
+            pr = (t - 1.1) % 1.3 / 1.3
+            ring_ = out.copy()
+            cv2.circle(ring_, (px, py), int(14 + 60 * pr), (255, 255, 255), 3, cv2.LINE_AA)
+            out = cv2.addWeighted(ring_, 1 - pr, out, pr, 0)
+        ovs = []
+        if lab is not None and a > 0.3:
+            ovs.append((lab, (max(10, min(w - lab.width - 10, px - lab.width // 2)), max(10, py - 150))))
+        return _finish(out, w, h, mask, ovs)
+    return fn
+
+
+def tilt(img, q):
+    """Bild kippt aus der Tiefe nach vorne (2,5D), q = 0..1."""
+    np, cv2 = _np()
+    w, h = img.size
+    a = np.asarray(img)
+    k = 1 - q
+    inset, drop, sc_ = 0.10 * w * k, 0.10 * h * k, 1 - 0.10 * k
+    cx = w / 2
+    dst = np.float32([[cx - (w / 2 - inset) * sc_, drop], [cx + (w / 2 - inset) * sc_, drop],
+                      [cx + w / 2 * sc_, h * sc_ + drop * 0.3], [cx - w / 2 * sc_, h * sc_ + drop * 0.3]])
+    M = cv2.getPerspectiveTransform(np.float32([[0, 0], [w, 0], [w, h], [0, h]]), dst)
+    return Image.fromarray(cv2.warpPerspective(a, M, (w, h), flags=cv2.INTER_LINEAR, borderValue=(0, 0, 0, 0)))
+
+
+PANELS = {"screenshot": panel_screenshot, "card": panel_card, "photo": panel_photo, "chart": panel_chart,
+          "map": panel_map}
+MEDIA_KINDS = set(PANELS)
+
+
+def layout_media(sc):
+    """Szene mit Bild: optionale Überschrift, darunter das Bild in voller Breite."""
+    issues, els = [], []
+    y = MEDIA_TOP
+    if sc.get("text"):
+        f, lines, ok = fit_lines(sc["text"], "xbold", sizes(64, 44), 940, 2)
+        if not ok:
+            issues.append("Überschrift zu lang")
+        timg = text_img(lines, f, COL["white"], W, gap=1.1)
+        els.append(El(0, y, timg, anim="up"))
+        y += timg.height + 22
+    m = sc.get("media") or {}
+    if m.get("kind") not in MEDIA_KINDS:
+        issues.append(f"unbekannte Bildart '{m.get('kind')}'")
+        return els, issues
+    w, h = W - 100, MEDIA_BOT - y
+    if h < 520:
+        issues.append("zu wenig Platz für das Bild")
+    if m.get("resolved"):
+        el = El(50, y, size=(w, h), anim="tilt", delay=0.05)
+        fn = PANELS[m["kind"]](m, w, h)
+        el.dur = 6.0
+        el.dyn = lambda t, el=el, fn=fn: fn(t, el.dur)
+        el.kind = m["kind"]
+        els.append(el)
+    return els, issues
+
+
 BUILD = {"bignumber": build_bignumber, "cards": build_cards, "bars": build_bars,
          "question": build_question, "hook": build_hook}
 
 
 def layout_scene(sc):
     """Waehlt die groesste Skalierung, bei der alles in den Inhaltsbereich passt."""
+    if sc["type"] == "media":
+        if (sc.get("media") or {}).get("resolved") or not sc.get("_render"):
+            return layout_media(sc)
+        # Bild konnte nicht besorgt werden: Ueberschrift als Textszene
+        return layout_scene(dict(sc, type="question" if not sc.get("text") else "hook",
+                                 text=sc.get("text") or "Was steckt dahinter?", accent="teal"))
     region = BOT - TOP
     last = None
     for k in (1.25, 1.15, 1.07, 1.0, 0.92, 0.85, 0.78, 0.72):
@@ -490,55 +914,113 @@ def lint_spec(spec):
 
 
 # ----------------------------------------------------------------- Ton
-def make_fx(total, sfx_times, path, sr=44100):
+def _write_wav(path, out, sr):
     import numpy as np
-    n = int((total + 0.5) * sr)
-    out = np.zeros(n, dtype=np.float64)
-    t = np.arange(n) / sr
-    # Musikbett: ruhige Akkorde, sehr leise
-    chords = [(110.0, 164.81, 220.0, 261.63), (87.31, 130.81, 174.61, 220.0),
-              (130.81, 196.0, 261.63, 329.63), (98.0, 146.83, 196.0, 246.94)]
-    seg = 4.0
-    for ci, ch in enumerate(chords * (int(total / (seg * 4)) + 2)):
-        t0 = ci * seg
-        if t0 > total + 1:
-            break
-        i0, i1 = int(t0 * sr), min(n, int((t0 + seg + 1.0) * sr))
-        tt = t[i0:i1] - t0
-        env = np.minimum(1, tt / 1.0) * np.minimum(1, (seg + 1.0 - tt) / 1.0)
-        sig = sum(np.sin(2 * np.pi * f * tt) + 0.5 * np.sin(2 * np.pi * (f * 1.004) * tt) for f in ch)
-        out[i0:i1] += 0.0055 * env * sig * (0.85 + 0.15 * np.sin(2 * np.pi * 0.25 * tt))
-    fade = np.minimum(1, t / 1.5) * np.minimum(1, np.maximum(0, (total + 0.5 - t)) / 1.5)
-    out *= fade
-    rng = np.random.default_rng(7)
-    for st, kind in sfx_times:
-        i = int(st * sr)
-        if kind == "boom":
-            m = int(0.7 * sr)
-            tt = np.arange(m) / sr
-            s = 0.34 * np.sin(2 * np.pi * (58 - 18 * np.minimum(1, tt / 0.5)) * tt) * np.exp(-tt * 6.5)
-            nz = rng.normal(size=int(0.25 * sr))
-            nz = np.convolve(nz, np.ones(14) / 14, mode="same") * 2.0
-            s[:len(nz)] += 0.12 * nz * np.exp(-np.arange(len(nz)) / sr * 14)
-        elif kind == "tick":
-            m = int(0.14 * sr)
-            tt = np.arange(m) / sr
-            s = 0.07 * np.sin(2 * np.pi * 1180 * tt) * np.exp(-tt * 38)
-        else:
-            m = int(0.30 * sr)
-            tt = np.arange(m) / sr
-            noise = rng.normal(size=m)
-            noise = np.convolve(noise, np.ones(28) / 28, mode="same") * 3.2
-            s = 0.11 * noise * np.sin(np.pi * np.minimum(1, tt / 0.30)) ** 2
-        j = min(n, i + len(s))
-        if j > i:
-            out[i:j] += s[:j - i]
-    out = np.clip(out, -0.9, 0.9)
+    out = np.clip(out, -0.95, 0.95)
     with wave.open(path, "wb") as wf:
         wf.setnchannels(1)
         wf.setsampwidth(2)
         wf.setframerate(sr)
         wf.writeframes((out * 32767).astype("<i2").tobytes())
+
+
+def make_music(total, path, sr=44100, bpm=100):
+    """Ruhiger Nachrichten-Beat (Kick, Hi-Hat, Bass, Flaechen), wird unter der Stimme geduckt."""
+    import numpy as np
+    n = int((total + 0.5) * sr)
+    out = np.zeros(n)
+    t = np.arange(n) / sr
+    beat = 60.0 / bpm
+    rng = np.random.default_rng(3)
+    roots = [55.0, 43.65, 65.41, 49.0]           # A, F, C, G
+    chords = [(220.0, 261.63, 329.63), (174.61, 220.0, 261.63), (196.0, 261.63, 329.63), (196.0, 246.94, 293.66)]
+    bar = beat * 4
+
+    def add(i, sig):
+        j = min(n, i + len(sig))
+        if j > i:
+            out[i:j] += sig[:j - i]
+    kick_t = np.arange(int(0.35 * sr)) / sr
+    kick = np.sin(2 * np.pi * (48 + 70 * np.exp(-kick_t * 30)) * kick_t) * np.exp(-kick_t * 9) * 0.30
+    hat_n = rng.normal(size=int(0.05 * sr))
+    hat = np.diff(hat_n, prepend=0) * np.exp(-np.arange(len(hat_n)) / sr * 90) * 0.035
+    nb = int(total / beat) + 2
+    for b in range(nb):
+        st = int(b * beat * sr)
+        if b % 4 in (0, 2) or (b % 8 == 7):
+            add(st, kick * (0.8 if b % 4 == 2 else 1.0))
+        add(st + int(beat / 2 * sr), hat)
+        if b % 2 == 1:
+            add(st, hat * 0.6)
+        ci = (b // 4) % 4
+        bt = np.arange(int(beat * 0.9 * sr)) / sr
+        bass = (np.sin(2 * np.pi * roots[ci] * bt) + 0.3 * np.sin(2 * np.pi * roots[ci] * 2 * bt)) \
+            * np.minimum(1, bt / 0.01) * np.exp(-bt * 3.2) * 0.10
+        add(st, bass)
+    for c in range(int(total / bar) + 2):
+        ch = chords[c % 4]
+        i0 = int(c * bar * sr)
+        pt = np.arange(int((bar + 0.6) * sr)) / sr
+        env = np.minimum(1, pt / 0.6) * np.minimum(1, np.maximum(0, bar + 0.6 - pt) / 0.6)
+        pad = sum(np.sin(2 * np.pi * f * pt) + 0.4 * np.sin(2 * np.pi * f * 1.006 * pt) for f in ch)
+        add(i0, pad * env * 0.012)
+        # Pluck-Arpeggio fuer Bewegung
+        for k in range(8):
+            f = ch[k % 3] * (2 if k % 4 == 3 else 1)
+            ptk = np.arange(int(0.4 * sr)) / sr
+            add(i0 + int(k * beat / 2 * sr), np.sin(2 * np.pi * f * ptk) * np.exp(-ptk * 11) * 0.025)
+    fade = np.minimum(1, t / 0.8) * np.minimum(1, np.maximum(0, (total + 0.5 - t)) / 1.2)
+    _write_wav(path, out * fade, sr)
+
+
+def make_sfx(total, sfx_times, path, sr=44100):
+    import numpy as np
+    n = int((total + 0.5) * sr)
+    out = np.zeros(n)
+    rng = np.random.default_rng(7)
+
+    def bandnoise(m, lo, hi):
+        nz = rng.normal(size=m)
+        spec = np.fft.rfft(nz)
+        fr = np.fft.rfftfreq(m, 1 / sr)
+        spec[(fr < lo) | (fr > hi)] = 0
+        x = np.fft.irfft(spec, m)
+        return x / (np.abs(x).max() + 1e-9)
+    for st, kind in sfx_times:
+        i = int(max(0, st) * sr)
+        if kind == "boom":
+            m = int(0.9 * sr)
+            tt = np.arange(m) / sr
+            s = 0.45 * np.sin(2 * np.pi * (42 + 60 * np.exp(-tt * 12)) * tt) * np.exp(-tt * 5)
+            s[:int(0.3 * sr)] += 0.15 * bandnoise(int(0.3 * sr), 100, 3000) * np.exp(-np.arange(int(0.3 * sr)) / sr * 16)
+        elif kind == "tick":
+            m = int(0.12 * sr)
+            tt = np.arange(m) / sr
+            s = 0.08 * np.sin(2 * np.pi * 1320 * tt) * np.exp(-tt * 45)
+        elif kind == "pop":
+            m = int(0.18 * sr)
+            tt = np.arange(m) / sr
+            s = 0.16 * np.sin(2 * np.pi * (380 + 500 * np.exp(-tt * 40)) * tt) * np.exp(-tt * 24)
+        elif kind == "shutter":
+            m = int(0.16 * sr)
+            s = 0.20 * bandnoise(m, 1500, 9000) * np.exp(-np.arange(m) / sr * 50)
+            s[int(0.07 * sr):] += 0.15 * bandnoise(m - int(0.07 * sr), 1200, 7000) * np.exp(-np.arange(m - int(0.07 * sr)) / sr * 60)
+        elif kind == "marker":
+            m = int(0.55 * sr)
+            tt = np.arange(m) / sr
+            s = 0.09 * bandnoise(m, 2500, 7500) * (0.6 + 0.4 * np.sin(2 * np.pi * 22 * tt) ** 2) \
+                * np.minimum(1, tt / 0.03) * np.minimum(1, (0.55 - tt) / 0.1)
+        else:  # whoosh: Rauschen mit wanderndem Filter
+            m = int(0.42 * sr)
+            tt = np.arange(m) / sr
+            lo = bandnoise(m, 200, 1200)
+            hi = bandnoise(m, 1200, 6000)
+            mix = np.sin(np.pi * tt / 0.42)
+            s = 0.16 * (lo * (1 - tt / 0.42) + hi * (tt / 0.42)) * mix ** 2
+        j = min(n, i + len(s))
+        if j > i:
+            out[i:j] += s[:j - i]
+    _write_wav(path, out, sr)
 
 
 def srt_time(t):
@@ -607,6 +1089,7 @@ def main():
 
     scenes = []
     for si, sc in enumerate(spec["scenes"]):
+        sc["_render"] = True
         bs = [b for b in beats if b["scene"] == si]
         els, issues = layout_scene(sc)
         start, end = bs[0]["start"], bs[-1]["start"] + bs[-1]["dur"]
@@ -617,7 +1100,21 @@ def main():
             el.reveal = first["start"] + el.delay + (0.05 if el.stage == 0 else 0.0)
             if el.stage == 0 and ei:
                 el.reveal += min(0.12 * ei, 0.5)
+        for el in els:
+            if hasattr(el, "dur"):
+                el.dur = max(1.0, end - el.reveal)
+        bgfn = None
+        bgm = sc.get("bg") or {}
+        if bgm.get("resolved") and bgm.get("kind") == "photo":
+            kb = kenburns(bgm, W, H, zoom=0.10)
+            vign = np.ones((H, 1, 1), np.float32) * 0.42
+            vign[:500] = np.linspace(0.18, 0.42, 500)[:, None, None]
+            vign[-700:] = np.linspace(0.42, 0.12, 700)[:, None, None]
+            bgfn = (lambda t, d, kb=kb, v=vign: (kb(t, d).astype(np.float32) * v).astype(np.uint8))
+            credit = text_img([bgm.get("credit", "")[:90]], font(22, "regular"), (200, 204, 214), W)
         src = sc.get("source", "")
+        if bgfn is not None and not src:
+            src = None
         src_img = None
         if src:
             sf = font(28, "regular")
@@ -626,8 +1123,10 @@ def main():
                 sf = font(24, "regular")
                 lines = wrap(src, sf, 960)[:2]
             src_img = text_img(lines, sf, COL["muted"], W, gap=1.3)
+        if bgfn is not None:
+            src_img = credit
         scenes.append({"els": els, "bs": bs, "start": start, "end": end, "src": src_img,
-                       "type": sc["type"], "issues": issues})
+                       "type": sc["type"], "issues": issues, "bgfn": bgfn})
     probs = [p for s in scenes for p in s["issues"]]
     if probs:
         print("Layout-Hinweise:", "; ".join(probs), file=sys.stderr)
@@ -685,14 +1184,25 @@ def main():
     # ---- Ton vorbereiten
     sfx = []
     for s in scenes:
-        sfx.append((s["start"], "boom" if s["type"] == "hook" else "whoosh"))
+        sfx.append((s["start"] - (0.12 if s["start"] > 0.3 else 0), "boom" if s["type"] == "hook" else "whoosh"))
         for el in s["els"]:
             if el.tick and el.reveal > s["start"] + 0.2:
                 sfx.append((el.reveal, "tick"))
+            kind = getattr(el, "kind", None)
+            if kind == "screenshot":
+                sfx += [(el.reveal + 0.05, "shutter"), (el.reveal + 0.85, "marker")]
+            elif kind == "card":
+                sfx += [(el.reveal + 0.05, "shutter"), (el.reveal + 0.7, "marker")]
+            elif kind == "chart":
+                sfx += [(el.reveal + 1.75, "pop")]
+            elif kind == "map":
+                sfx += [(el.reveal + 0.5, "pop")]
     os.makedirs(a.workdir, exist_ok=True)
     fx_path = os.path.join(a.workdir, "fx.wav")
+    mus_path = os.path.join(a.workdir, "musik.wav")
     if not a.no_music:
-        make_fx(total, sfx, fx_path)
+        make_sfx(total, sfx, fx_path)
+        make_music(total, mus_path)
 
     base = os.path.splitext(a.out)[0]
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
@@ -700,17 +1210,21 @@ def main():
     ins = 1
     filt = []
     if a.audio and not a.no_music:
-        cmd += ["-i", a.audio, "-i", fx_path]
+        cmd += ["-i", a.audio, "-i", fx_path, "-i", mus_path]
         filt = ["[1:a]aresample=44100,highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,"
-                "volume=1.0[v]", "[2:a]volume=1.0[m]", "[v][m]amix=inputs=2:normalize=0:duration=longest[x]",
+                "volume=1.0,asplit=2[v][sc]",
+                "[3:a]volume=0.9[mu]",
+                "[mu][sc]sidechaincompress=threshold=0.02:ratio=8:attack=15:release=350:makeup=1[md]",
+                "[2:a]volume=1.0[fx]",
+                "[v][md][fx]amix=inputs=3:normalize=0:duration=longest[x]",
                 "[x]loudnorm=I=-15:TP=-1.5:LRA=9,apad=pad_dur=1[aout]"]
     elif a.audio:
         cmd += ["-i", a.audio]
         filt = ["[1:a]aresample=44100,highpass=f=70,acompressor=threshold=-20dB:ratio=3,"
                 "loudnorm=I=-15:TP=-1.5:LRA=9,apad=pad_dur=1[aout]"]
     elif not a.no_music:
-        cmd += ["-i", fx_path]
-        filt = ["[1:a]aresample=44100[aout]"]
+        cmd += ["-i", fx_path, "-i", mus_path]
+        filt = ["[1:a][2:a]amix=inputs=2:normalize=0:duration=longest[aout]"]
     if filt:
         cmd += ["-filter_complex", ";".join(filt), "-map", "0:v", "-map", "[aout]",
                 "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.3f}"]
@@ -733,7 +1247,10 @@ def main():
         s = scenes[scene_i]
         ox = int(120 + 60 * math.sin(tm * 0.35))
         oy = int(120 + 80 * math.cos(tm * 0.27))
-        frame = Image.fromarray(bg[oy:oy + H, ox:ox + W])
+        if s["bgfn"] is not None:
+            frame = Image.fromarray(s["bgfn"](tm - s["start"], s["end"] - s["start"]))
+        else:
+            frame = Image.fromarray(bg[oy:oy + H, ox:ox + W])
 
         # Ausblenden am Szenenende (ausser letzte Szene)
         out_mult = 1.0
@@ -763,6 +1280,12 @@ def main():
             elif el.anim == "pop":
                 dy = int((1 - p) * 24)
             img = el.dyn(el_t) if el.dyn else el.img
+            if el.anim == "tilt":
+                q = ease(el_t / 0.65)
+                if q < 0.999:
+                    img = tilt(img, q)
+                put(el, min(1.0, el_t / 0.22) * out_mult, 0, int((1 - q) * 60), img)
+                continue
             if el.anim == "slam":
                 q = min(1.0, el_t / 0.18)
                 sc_ = 1.0 + 0.38 * (1 - ease(q))
