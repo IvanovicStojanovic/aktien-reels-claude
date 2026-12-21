@@ -275,5 +275,31 @@
     ]
    }
   ]
+ },
+ "medien": [
+  "Szene 2: screenshot -> screenshot",
+  "Szene 5: screenshot -> screenshot",
+  "Szene 1: photo -> photo"
+ ],
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [],
+  "werte": {
+   "dauer": 40.7,
+   "groesse_mb": 7.7,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.8,
+   "spitze_dbfs": -4.4,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.48
+  }
+ },
+ "render": {
+  "run_id": "50858859529",
+  "artifact": "reels-14",
+  "ts": "2026-12-21T17:34:18+00:00"
  }
 }
