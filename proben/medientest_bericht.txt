@@ -1,0 +1,7 @@
+Szene 2: screenshot -> screenshot
+Szene 3: screenshot -> screenshot
+Szene 4: card -> card
+Szene 5: chart fehlgeschlagen, ohne Bild
+Szene 6: map -> map
+Szene 7: photo -> photo
+Szene 1: photo fehlgeschlagen, ohne Bild
