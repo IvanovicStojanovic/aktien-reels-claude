@@ -113,6 +113,35 @@ class Azure:
             f.write(r.read())
 
 
+class Google:
+    """Google Cloud Text-to-Speech, Chirp-3-HD-Stimmen (Gratiskontingent 1 Mio. Zeichen/Monat).
+    Braucht GOOGLE_TTS_KEY (GitHub Secret)."""
+
+    def __init__(self, voice, rate=1.1):
+        self.key = os.environ.get("GOOGLE_TTS_KEY", "").strip()
+        if not self.key:
+            raise RuntimeError("TTS_ENGINE=google braucht das Secret GOOGLE_TTS_KEY")
+        self.voice, self.rate = voice, float(rate)
+
+    def say(self, text, path):
+        import base64
+        import urllib.error
+        import urllib.request
+        body = {"input": {"text": sprechtext(text)},
+                "voice": {"languageCode": "-".join(self.voice.split("-")[:2]), "name": self.voice},
+                "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": SR, "speakingRate": self.rate}}
+        req = urllib.request.Request("https://texttospeech.googleapis.com/v1/text:synthesize",
+                                     data=json.dumps(body).encode(),
+                                     headers={"X-Goog-Api-Key": self.key, "Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                audio = base64.b64decode(json.loads(r.read())["audioContent"])
+        except urllib.error.HTTPError as e:
+            raise RuntimeError(f"Google TTS {e.code}: {e.read().decode(errors='replace')[:300]}") from None
+        with open(path, "wb") as f:
+            f.write(audio)
+
+
 class Silence:
     def say(self, text, path):
         n = int(SR * (len(text.split()) / 2.9 + 0.2))
@@ -130,6 +159,8 @@ def make_engine(name, voice="de_DE-thorsten-high", voices_dir="voices", ref=None
         eng.cfg.noise_scale = float(os.environ.get("PIPER_NOISE", "0.45"))
         eng.cfg.noise_w_scale = float(os.environ.get("PIPER_NOISE_W", "0.55"))
         return eng
+    if name == "google":
+        return Google(os.environ.get("GOOGLE_VOICE", "de-DE-Chirp3-HD-Charon"), os.environ.get("GOOGLE_RATE", "1.1"))
     if name == "azure":
         return Azure(os.environ.get("AZURE_VOICE", "de-DE-ConradNeural"), os.environ.get("AZURE_RATE", "+15%"))
     if name == "chatterbox":

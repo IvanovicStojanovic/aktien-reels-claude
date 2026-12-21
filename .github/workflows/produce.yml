@@ -19,6 +19,9 @@ jobs:
       PIPER_SPEED: ${{ vars.PIPER_SPEED || '1.18' }}
       PIPER_NOISE: ${{ vars.PIPER_NOISE || '0.45' }}
       PIPER_NOISE_W: ${{ vars.PIPER_NOISE_W || '0.55' }}
+      GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+      GOOGLE_VOICE: ${{ vars.GOOGLE_VOICE || 'de-DE-Chirp3-HD-Charon' }}
+      GOOGLE_RATE: ${{ vars.GOOGLE_RATE || '1.1' }}
       AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
       AZURE_SPEECH_REGION: ${{ vars.AZURE_SPEECH_REGION || 'westeurope' }}
       AZURE_VOICE: ${{ vars.AZURE_VOICE || 'de-DE-ConradNeural' }}
