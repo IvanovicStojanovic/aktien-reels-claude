@@ -91,6 +91,22 @@ def main():
     fixed = os.path.splitext(video)[0] + "_48k.mp4"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-c:v", "copy", "-c:a", "aac",
                     "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", fixed], check=True)
+    full = os.path.splitext(video)[0] + "_neu.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-c:v", "libx264", "-preset", "veryfast",
+                    "-crf", "21", "-profile:v", "high", "-level", "4.1", "-pix_fmt", "yuv420p", "-r", "30", "-g", "60",
+                    "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", full], check=True)
+    for path in (video, fixed, full):
+        log(f"{os.path.basename(path)}: " + subprocess.run(["ffprobe", "-v", "error", "-show_entries",
+            "stream=codec_name,profile,level,width,height,pix_fmt,r_frame_rate,sample_rate,channels,bit_rate,codec_tag_string"
+            ":format=duration,bit_rate", "-of", "compact", path], capture_output=True, text=True).stdout.strip().replace("\n", " | "))
+    with open(video, "rb") as f:
+        data_orig = f.read()
+
+    def v_urllib(path, uri):
+        with open(path, "rb") as f:
+            data = f.read()
+        return req("POST", uri, headers={"Authorization": f"OAuth {TOK}", "offset": "0",
+                                         "file_size": str(len(data))}, body=data)
 
     def v_curl(path, uri):
         size = os.path.getsize(path)
@@ -103,21 +119,19 @@ def main():
         return (int(last[1]) if len(last) == 2 and last[1].isdigit() else 0), last[0]
 
     ergebnis = {}
-    for name, path, eigene_url in (("D Ton 48 kHz", fixed, False),
-                                   ("E Original, Upload-Adresse mit eigener Version", video, True),
-                                   ("F Ton 48 kHz, Upload-Adresse mit eigener Version", fixed, True)):
+    for name, path, fn in (("A Original urllib", video, v_urllib), ("A2 Original urllib nochmal", video, v_urllib),
+                           ("C Original curl", video, v_curl), ("D Ton neu kodiert curl", fixed, v_curl),
+                           ("G komplett neu kodiert urllib", full, v_urllib)):
         log(f"\n== Variante {name}")
         cid, uri = container()
         if not cid:
             ergebnis[name] = "kein Container"
             continue
-        if eigene_url:
-            uri = f"https://rupload.facebook.com/ig-api-upload/{VER}/{cid}"
-        code, txt = v_curl(path, uri)
-        log(f"  Upload -> {code}: {txt[:400]}")
+        code, txt = fn(path, uri)
+        log(f"  Upload -> {code}: {txt[:300]}")
         ergebnis[name] = f"Upload {code}"
         if code == 200:
-            ergebnis[name] += f", Verarbeitung {status(cid)}"
+            ergebnis[name] += f", Verarbeitung {status(cid, wait=90)}"
     log("\nErgebnis: " + json.dumps(ergebnis, ensure_ascii=False))
     log("Nichts veroeffentlicht.")
     with open(bericht, "w", encoding="utf-8") as f:
