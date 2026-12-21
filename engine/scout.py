@@ -302,6 +302,8 @@ def main():
     print(f"Aufgabe {task} | {ok} Feeds ok, {bad} Fehler, {len(items) + len(news_items)} Meldungen, "
           f"{len(trends_g)} Google-Trends, {len(trends_x)} X-Trends, {len(cands)} Kandidaten, "
           f"heute {done_today} produziert")
+    for d in sorted(themen.DEBUG, reverse=True)[:12]:
+        print("  News-Thema (Punkte, Redaktionen, Kategorie, Alter h, Trends, Titel):", d)
     for c in cands:
         print(f"  {c['urgency']:5} {c['score']:5} {c.get('bereich')}: {c.get('company') or c.get('thema')}"
               + (f" [{c.get('kategorie')}]" if c.get("kategorie") else "") + (" HEIKEL" if c.get("heikel") else "")

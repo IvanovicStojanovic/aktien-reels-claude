@@ -114,6 +114,7 @@ def trend_stems(term):
 
 
 WEAK_STEMS = {_stem(w) for w in WEAK}
+DEBUG = []  # alle bewerteten Themen, fuer das Log
 MIN_OVERLAP = 2.0
 
 
@@ -236,6 +237,7 @@ def score_clusters(items, cfg, now, history, kws, trends_g, trends_x, company_rx
         eil = (len(pubs) >= nc.get("eil_min_quellen", 6) and age < 6
                and (gt or xt or len(eil_pubs) >= 2) and kw_w >= 0)
         min_score = nc.get("min_score", 14)
+        DEBUG.append((round(score, 1), len(pubs), kat, round(age, 1), (gt + xt)[:2], titles[0][:80]))
         if score < min_score and not eil:
             continue
         urg = "EIL" if eil else ("HEUTE" if age < cfg.get("frische_stunden", 12) and score >= min_score + 4 else "WOCHE")
