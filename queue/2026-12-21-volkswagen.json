@@ -121,6 +121,7 @@
     "text": "Bei *VW* drohen *Warnstreiks*. Was du wissen musst.",
     "bg": {
      "kind": "photo",
+     "commons": "File:Wolfsburg, Volkswagenwerk -- 2009 -- 0822.jpg",
      "query": "Volkswagen Werk Wolfsburg"
     },
     "beats": [
@@ -268,38 +269,5 @@
     ]
    }
   ]
- },
- "medien": [
-  "Szene 2: screenshot -> screenshot",
-  "Szene 5: screenshot -> screenshot",
-  "Szene 1: photo fehlgeschlagen, ohne Bild",
-  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 3: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 3: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons: kein freies Foto für Volkswagen Werk Wolfsburg (0 Treffer geprüft)"
- ],
- "technik": {
-  "ok": true,
-  "fehler": [],
-  "hinweise": [],
-  "werte": {
-   "dauer": 45.2,
-   "groesse_mb": 8.3,
-   "aufloesung": "1080x1920",
-   "fps": 30.0,
-   "lautheit_lufs": -15.6,
-   "spitze_dbfs": -4.3,
-   "lange_pausen": [],
-   "schwarze_stellen": [],
-   "woerter_pro_sekunde": 2.5
-  }
- },
- "render": {
-  "run_id": "50839848686",
-  "artifact": "reels-11",
-  "ts": "2026-12-21T15:59:02+00:00"
  }
 }
