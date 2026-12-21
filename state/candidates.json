@@ -1,10 +1,10 @@
 {
- "stand": "2026-12-21 08:45 UTC",
- "aufgabe": "EIL",
+ "stand": "2026-12-21 08:47 UTC",
+ "aufgabe": "HEUTE",
  "heute_produziert": 0,
- "feeds_ok": 28,
- "feeds_fehler": 1,
- "meldungen": 1495,
+ "feeds_ok": 29,
+ "feeds_fehler": 0,
+ "meldungen": 1531,
  "trends": {
   "google": [
    "geilenkirchen",
@@ -35,8 +35,8 @@
   {
    "company": "Nvidia",
    "score": 34.7,
-   "urgency": "EIL",
-   "sources": 61,
+   "urgency": "HEUTE",
+   "sources": 60,
    "keywords": [
     "fuehrungswechsel",
     "justiz",
@@ -52,27 +52,27 @@
     {
      "t": "NASDAQ-Titel NVIDIA-Aktie und der Senatsbeschluss zu KI-Chip-Exportkontrollen: Risiken im Überblick",
      "p": "Finanzen.net",
-     "h": 0.2
+     "h": 0.3
     },
     {
      "t": "Live aus Frankfurt, Börsenrückblick 2026, Nvidia, KI & Crazy Predictions",
      "p": "Investing.com Deutsch",
-     "h": 0.2
+     "h": 0.3
     },
     {
      "t": "Nvidia verliert 2,5 Billionen Dollar an Börsenwert",
      "p": "Nau.ch",
-     "h": 0.2
+     "h": 0.3
+    },
+    {
+     "t": "Im Zuge von Nvidia-Affäre - US-Senat will Chip-Exporte strenger kontrollieren",
+     "p": "Deutschlandfunk",
+     "h": 0.5
     },
     {
      "t": "Alles oder nichts? Warum 2027 laut Morningstar richtungsweisend für KI-Aktien wie NASDAQ-Titel NVIDIA sein wird",
      "p": "Finanzen.net",
      "h": 0.6
-    },
-    {
-     "t": "Anthropic, Nvidia und KB Home: Diese Aktien stehen vor Weihnachten im Fokus",
-     "p": "aktien.news",
-     "h": 0.9
     }
    ],
    "bereich": "finanzen"
@@ -80,8 +80,8 @@
   {
    "company": "Volkswagen",
    "score": 28.1,
-   "urgency": "EIL",
-   "sources": 15,
+   "urgency": "HEUTE",
+   "sources": 16,
    "keywords": [
     "gewinnwarnung",
     "rueckruf_streik_hack",
@@ -93,7 +93,7 @@
     {
      "t": "Volkswagen (VW) vz Aktie News: Volkswagen (VW) vz am Montagvormittag fester",
      "p": "Finanzen.net",
-     "h": 0.3
+     "h": 0.4
     },
     {
      "t": "Ende der Friedenspflicht: IG Metall berät über Warnstreiks bei VW",
@@ -121,8 +121,8 @@
   {
    "company": "Palantir",
    "score": 25.0,
-   "urgency": "EIL",
-   "sources": 9,
+   "urgency": "HEUTE",
+   "sources": 10,
    "keywords": [
     "fuehrungswechsel",
     "kurssprung",
@@ -133,12 +133,12 @@
     {
      "t": "Palantir Aktie: Karp gegen die Kopisten",
      "p": "AktienCheck.de",
-     "h": 0.1
+     "h": 0.2
     },
     {
      "t": "Palantir Aktie: Nvidia-Schub hat auch sie erfasst!",
      "p": "Kapitalmarktexperten",
-     "h": 1.9
+     "h": 2.0
     },
     {
      "t": "Palantir Technologies Aktie: ARKK verkauft 1.000 Aktien",
@@ -148,7 +148,7 @@
     {
      "t": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI",
      "p": "CryptoRank",
-     "h": 8.0
+     "h": 8.1
     },
     {
      "t": "Die Palantir-Aktie (PLTR) könnte trotz des Zuschlags für das Drohnen-KI-Projekt des Pentagons um 30 % überbewertet sein",
@@ -161,7 +161,7 @@
   {
    "company": "MTU Aero Engines",
    "score": 23.0,
-   "urgency": "EIL",
+   "urgency": "HEUTE",
    "sources": 16,
    "keywords": [
     "kurssturz",
@@ -199,9 +199,9 @@
   },
   {
    "company": "Deutsche Bank",
-   "score": 19.4,
+   "score": 18.2,
    "urgency": "HEUTE",
-   "sources": 7,
+   "sources": 6,
    "keywords": [
     "uebernahme"
    ],
@@ -215,7 +215,7 @@
     {
      "t": "Deutsche Bank Aktie News: Deutsche Bank am Vormittag mit Aufschlag",
      "p": "Finanzen.net",
-     "h": 0.3
+     "h": 0.4
     },
     {
      "t": "Aktien: KI-Optimismus treibt breit angelegte Erholung an - Deutsche Bank",
@@ -225,7 +225,7 @@
     {
      "t": "Deutsche Bank-Aktie: GD 200 nach oben gekreuzt im Deutsche Bank-Chart",
      "p": "Finanzen.net",
-     "h": 1.1
+     "h": 1.2
     },
     {
      "t": "Guten Morgen aus der Redaktion: Freundlich in die Weihnachtszeit - Samsung und SK hynix vor guten Wochen? - Deutsche Bank setzt auf US-Flieg",
@@ -234,70 +234,6 @@
     }
    ],
    "bereich": "finanzen"
-  },
-  {
-   "bereich": "news",
-   "thema": "Windenergie-Funktionärin attestiert Deutschland die »dümmsten Netze«",
-   "kategorie": "Sport",
-   "score": 18.5,
-   "urgency": "HEUTE",
-   "sources": 9,
-   "trend": [
-    "X-Trend: Netze",
-    "X-Trend: Energie"
-   ],
-   "heikel": null,
-   "tokens": [
-    "deutschla",
-    "schland",
-    "windenerg",
-    "dümmst",
-    "attestier",
-    "netze",
-    "striert",
-    "peich"
-   ],
-   "stichworte": [
-    "Deutschland",
-    "Deutschland",
-    "Windenergie-Funktionärin",
-    "dümmsten",
-    "attestiert",
-    "Netze"
-   ],
-   "keywords": [
-    "zahlen"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten",
-     "p": "tagesschau.de",
-     "h": 0.8,
-     "u": "https://www.tagesschau.de/wetter/deutschland/wettervorhersage-deutschland-100.html"
-    },
-    {
-     "t": "Deutschland: Bilger plant Ticketschranken wie in Paris an großen Bahnhöfen",
-     "p": "Handelsblatt",
-     "h": 1.7
-    },
-    {
-     "t": "Windenergie-Funktionärin attestiert Deutschland die »dümmsten Netze«",
-     "p": "spiegel.de",
-     "h": 1.9,
-     "u": "https://www.spiegel.de/wirtschaft/unternehmen/windenergie-funktionaerin-attestiert-deutschland-die-duemmsten-netze-a-6a1c6530-f0d6-4325-807d-671d272ba97b#ref=rss"
-    },
-    {
-     "t": "Windenergie-Funktionärin attestiert Deutschland die »dümmsten Netze«",
-     "p": "Spiegel",
-     "h": 1.9
-    },
-    {
-     "t": "Windenergie-Funktionärin attestiert Deutschland die »dümmsten Netze«",
-     "p": "Spiegel",
-     "h": 1.9
-    }
-   ]
   },
   {
    "company": "Tesla",
@@ -323,81 +259,15 @@
     {
      "t": "Anthropic Joins the Nasdaq-100 Monday After “So Much Front-Running.” Tesla’s 2020 Index Debut Is the Warning",
      "p": "TIKR.com",
-     "h": 18.1
+     "h": 18.2
     },
     {
      "t": "Bill Ackman Owns 30 Million Uber Shares. Jim Cramer Says Avoid the Stock as Waymo and Tesla Robotaxis Close In",
      "p": "24/7 Wall St.",
-     "h": 36.6
+     "h": 36.7
     }
    ],
    "bereich": "finanzen"
-  },
-  {
-   "bereich": "news",
-   "thema": "Weiße Weihnachten: Lag früher wirklich öfter Schnee an den Feiertagen?",
-   "kategorie": "Wirtschaft",
-   "score": 17.4,
-   "urgency": "WOCHE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Weihnachten"
-   ],
-   "heikel": null,
-   "tokens": [
-    "weihnacht",
-    "nacht",
-    "bilanz",
-    "schne",
-    "wirklich",
-    "feiertag",
-    "früh",
-    "öfter"
-   ],
-   "stichworte": [
-    "Weihnachten",
-    "Weihnachten",
-    "Bilanz",
-    "Schnee",
-    "wirklich",
-    "Feiertagen"
-   ],
-   "keywords": [
-    "rueckruf_streik_hack",
-    "zahlen"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Weiße Weihnachten: Lag früher wirklich öfter Schnee an den Feiertagen?",
-     "p": "zeit.de",
-     "h": 0.7,
-     "u": "https://www.zeit.de/wissenschaft/2026-12/weisse-weihnachten-schnee-statistik-deutschland"
-    },
-    {
-     "t": "F.A.Z. Frühdenker: Welche Bilanz zieht die Regierung vor Weihnachten?",
-     "p": "faz.net",
-     "h": 3.8,
-     "u": "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/welche-bilanz-zieht-die-regierung-vor-weihnachten-faz-fruehdenker-201794344.html"
-    },
-    {
-     "t": "Schwarz-rote Koalition: Warum die Steuerreform nicht vor Weihnachten kommt",
-     "p": "tagesschau.de",
-     "h": 5.4,
-     "u": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html"
-    },
-    {
-     "t": "Bilanz des Einzelhandels: Weihnachtsgeschäft enttäuscht erneut",
-     "p": "tagesschau.de",
-     "h": 20.4,
-     "u": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html"
-    },
-    {
-     "t": "Cyberangriffe zu Weihnachten: Warum Unternehmen jetzt besonders gefährdet sind",
-     "p": "WDR",
-     "h": 28.2
-    }
-   ]
   }
  ]
 }
