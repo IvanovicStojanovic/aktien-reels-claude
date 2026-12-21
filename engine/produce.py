@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Fertigung: queue/*.json -> Pruefung -> Stimme -> Video -> Entwurf oder Posten.
+"""Fertigung: queue/*.json -> Pruefung -> Stimme -> Video -> technische Kontrolle -> Entwurf.
 
-  python3 engine/produce.py             neue Auftraege als Entwurf (Video im GitHub-Artefakt)
-  python3 engine/produce.py --post      neue Auftraege direkt posten (AUTO_POST=true)
-  python3 engine/produce.py --approve   aeltesten Entwurf posten (Freigabe)
+  python3 engine/produce.py
+
+Gepostet wird hier nie. Das erledigt engine/publish.py (Workflow "Posten") mit genau dem
+Video, das hier gebaut und geprueft wurde (GitHub-Artefakt dieses Laufs).
 """
-import argparse
 import glob
 import json
 import os
@@ -19,17 +19,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import check  # noqa: E402
+import selfcheck  # noqa: E402
 import tts  # noqa: E402
-
-HISTORY = os.path.join(ROOT, "state", "history.json")
-
-
-def note(line):
-    print(line)
-    path = os.environ.get("GITHUB_STEP_SUMMARY")
-    if path:
-        with open(path, "a", encoding="utf-8") as f:
-            f.write(line + "\n\n")
+from historie import note, remember  # noqa: E402
 
 
 def move(path, folder):
@@ -38,16 +30,6 @@ def move(path, folder):
     dest = os.path.join(dest_dir, os.path.basename(path))
     shutil.move(path, dest)
     return dest
-
-
-def remember(item, status, media_id=None):
-    hist = json.load(open(HISTORY, encoding="utf-8")) if os.path.exists(HISTORY) else []
-    hist = [h for h in hist if h.get("id") != item["id"]]
-    now = datetime.now(timezone.utc)
-    hist.append({"company": item.get("company", "?"), "date": now.strftime("%Y-%m-%d"),
-                 "ts": now.isoformat(timespec="seconds"), "id": item.get("id", "?"),
-                 "status": status, "media_id": media_id})
-    json.dump(hist[-500:], open(HISTORY, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
 def publish_preview(item_id, out):
@@ -81,16 +63,9 @@ def build(item, engine):
 
 
 def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--post", action="store_true")
-    ap.add_argument("--approve", action="store_true")
-    a = ap.parse_args()
-
-    files = sorted(glob.glob(os.path.join(ROOT, "drafts" if a.approve else "queue", "*.json")))
-    if a.approve:
-        files = files[:1]
+    files = sorted(glob.glob(os.path.join(ROOT, "queue", "*.json")))
     if not files:
-        note("Keine Aufträge." if not a.approve else "Kein Entwurf zum Freigeben.")
+        note("Keine Aufträge.")
         return 0
 
     engine = tts.make_engine(os.environ.get("TTS_ENGINE", "piper"),
@@ -119,25 +94,27 @@ def main():
             note(f"❌ {item['id']}: Video konnte nicht erstellt werden (siehe Log)")
             continue
 
-        if a.post or a.approve:
-            try:
-                import post_instagram
-                mid = post_instagram.post_reel(mp4, item["caption"])
-            except Exception as e:
-                failed += 1
-                if not a.approve:
-                    move(f, "drafts")
-                remember(item, "entwurf")
-                note(f"⚠️ {item['id']}: Video fertig, Posten fehlgeschlagen: {e}")
-                continue
-            move(f, "done")
-            remember(item, "gepostet", mid)
-            note(f"✅ {item['id']} gepostet (Instagram-ID {mid})")
-        else:
-            move(f, "drafts")
+        tech = selfcheck.check_video(mp4, item["spec"].get("max_seconds"))
+        item["technik"] = tech
+        item["render"] = {"run_id": os.environ.get("GITHUB_RUN_ID"),
+                          "artifact": f"reels-{os.environ.get('GITHUB_RUN_NUMBER', 'lokal')}",
+                          "ts": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+        item.pop("sichtkontrolle", None)  # neues Video, neue Sichtkontrolle
+        folder = "drafts" if tech["ok"] else "failed"
+        dest = os.path.join(ROOT, folder, os.path.basename(f))
+        os.makedirs(os.path.dirname(dest), exist_ok=True)
+        json.dump(item, open(dest, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        os.remove(f)
+        if tech["ok"]:
             remember(item, "entwurf")
-            note(f"📝 {item['id']}: Entwurf fertig. Video im Artefakt dieses Laufs. "
-                 f"Freigeben: Actions > Produzieren > Run workflow > Haken bei Freigeben")
+            extra = (" Hinweise: " + "; ".join(tech["hinweise"])) if tech["hinweise"] else ""
+            note(f"📝 {item['id']}: Entwurf fertig, technische Kontrolle bestanden "
+                 f"({tech['werte'].get('dauer')} s).{extra} Als Nächstes: Sichtkontrolle durch Claude, "
+                 f"dann Posten (automatisch nur mit AUTO_POST=true, sonst Actions > Posten > Freigeben).")
+        else:
+            failed += 1
+            remember(item, "fehlgeschlagen")
+            note(f"❌ {item['id']}: Technische Kontrolle nicht bestanden: " + "; ".join(tech["fehler"]))
     return 1 if failed else 0
 
 

@@ -1,0 +1,64 @@
+name: Posten
+# Postet nur geprüfte Entwürfe, mit genau dem Video aus dem Produktionslauf.
+# Automatisch nur mit AUTO_POST=true (plus Sichtkontrolle, Faktencheck, Tageslimit, Ruhezeit).
+on:
+  push:
+    branches: [main]
+    paths: ["drafts/*.json"]
+  schedule:
+    - cron: "23 5-19/2 * * *"
+  workflow_dispatch:
+    inputs:
+      freigeben:
+        description: "Entwurf freigeben und jetzt posten"
+        type: boolean
+        default: false
+      id:
+        description: "Bestimmter Entwurf (leer = ältester)"
+        default: ""
+      trockenlauf:
+        description: "Nur testen, nichts posten"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+jobs:
+  posten:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_LOGIN_TYPE: ${{ vars.IG_LOGIN_TYPE || 'facebook' }}
+      GRAPH_VERSION: ${{ vars.GRAPH_VERSION || 'v25.0' }}
+      AUTO_POST: ${{ vars.AUTO_POST || 'false' }}
+      POST_DRY_RUN: ${{ inputs.trockenlauf && 'true' || vars.POST_DRY_RUN || 'false' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Entwurf auswählen
+        id: pick
+        run: |
+          if [ "${{ inputs.freigeben }}" = "true" ]; then
+            python3 engine/publish.py waehlen --freigeben --id "${{ inputs.id }}"
+          else
+            python3 engine/publish.py waehlen --id "${{ inputs.id }}"
+          fi
+      - name: Geprüftes Video holen
+        if: steps.pick.outputs.id != ''
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: ${{ steps.pick.outputs.artifact }}
+          run-id: ${{ steps.pick.outputs.run_id }}
+          github-token: ${{ github.token }}
+          path: dl
+      - name: Posten
+        if: steps.pick.outputs.id != ''
+        run: python3 engine/publish.py posten --id "${{ steps.pick.outputs.id }}" --video "dl/${{ steps.pick.outputs.id }}/reel.mp4"
+      - name: Status speichern
+        if: always()
+        run: bash engine/commit_state.sh "Posten ${{ github.run_number }}"

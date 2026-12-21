@@ -327,5 +327,19 @@
   "Berkshire Hathaway": [
    "Berkshire"
   ]
- }
+ },
+ "posten": {
+  "max_pro_tag": 1,
+  "min_abstand_stunden": 4,
+  "ruhe_von": 22,
+  "ruhe_bis": 7,
+  "max_alter_stunden": {
+   "EIL": 12,
+   "HEUTE": 36,
+   "WOCHE": 120
+  },
+  "_hinweis": "Aufwärmphase: 1 Post pro Tag. Nach 2 Wochen auf 2 bis 3 erhöhen."
+ },
+ "vergleich_konten": [],
+ "_vergleich_hinweis": "Instagram-Nutzernamen großer Finanz-Seiten (Creator- oder Business-Konten) für den Wochenvergleich, ohne @"
 }

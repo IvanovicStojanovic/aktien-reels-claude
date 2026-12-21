@@ -1,0 +1,37 @@
+name: Lernen
+# Holt die Zahlen der geposteten Reels (nach 24 Stunden und 7 Tagen) und die Followerzahl,
+# schreibt einmal pro Woche den Wochenbericht. Kein Claude, keine Tokens.
+on:
+  schedule:
+    - cron: "41 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      bericht:
+        description: "Wochenbericht jetzt neu schreiben"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+jobs:
+  lernen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_LOGIN_TYPE: ${{ vars.IG_LOGIN_TYPE || 'facebook' }}
+      GRAPH_VERSION: ${{ vars.GRAPH_VERSION || 'v25.0' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Zahlen holen
+        run: python3 engine/insights.py
+      - name: Wochenbericht
+        run: |
+          if [ "${{ inputs.bericht }}" = "true" ]; then python3 engine/wochenbericht.py
+          else python3 engine/wochenbericht.py --wenn-faellig; fi
+      - name: Status speichern
+        if: always()
+        run: bash engine/commit_state.sh "Lernen ${{ github.run_number }}"

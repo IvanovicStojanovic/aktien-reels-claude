@@ -4,11 +4,6 @@ on:
     branches: [main]
     paths: ["queue/*.json"]
   workflow_dispatch:
-    inputs:
-      approve:
-        description: "Ältesten Entwurf freigeben und posten"
-        type: boolean
-        default: false
 permissions:
   contents: write
 concurrency:
@@ -19,14 +14,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
-      IG_USER_ID: ${{ secrets.IG_USER_ID }}
-      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-      IG_LOGIN_TYPE: ${{ vars.IG_LOGIN_TYPE || 'facebook' }}
-      GRAPH_VERSION: ${{ vars.GRAPH_VERSION || 'v25.0' }}
       TTS_ENGINE: ${{ vars.TTS_ENGINE || 'piper' }}
       PIPER_VOICE: ${{ vars.PIPER_VOICE || 'de_DE-thorsten-high' }}
       VOICE_REF: assets/meine_stimme.wav
-      AUTO_POST: ${{ vars.AUTO_POST || 'false' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -44,10 +34,7 @@ jobs:
           path: voices
           key: voice-${{ env.PIPER_VOICE }}
       - name: Produzieren
-        run: |
-          if [ "${{ inputs.approve }}" = "true" ]; then python engine/produce.py --approve
-          elif [ "$AUTO_POST" = "true" ]; then python engine/produce.py --post
-          else python engine/produce.py; fi
+        run: python engine/produce.py
       - name: Videos sichern
         if: always()
         uses: actions/upload-artifact@v4
@@ -55,9 +42,10 @@ jobs:
           name: reels-${{ github.run_number }}
           path: |
             out/*/reel.mp4
+            out/*/reel_zeitplan.json
             out/*/caption.txt
           if-no-files-found: ignore
-          retention-days: 14
+          retention-days: 10
       - name: Status speichern
         if: always()
         run: bash engine/commit_state.sh "Produktion ${{ github.run_number }}"

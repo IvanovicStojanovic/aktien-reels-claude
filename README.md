@@ -49,3 +49,16 @@ GitHub Actions: privat 2.000 Minuten im Monat gratis. Der Scout alle 30 Minuten 
   (Actions) erzeugt dieselbe Hörprobe mit sechs Stimmen in `proben/`.
 - **Vorschau:** Nach jeder Produktion liegen `drafts/<id>_vorschau.mp4` und `drafts/<id>_bogen.jpg` im Repo,
   zum Ansehen in der GitHub-App. Es werden nur die neuesten 8 aufbewahrt.
+
+
+## Kontrolle und Lern-Kreislauf
+
+**Ablauf eines Reels:** Auftrag in `queue/` → *Produzieren* (Prüfer, Stimme, Video, technische Kontrolle) → Entwurf in `drafts/` → Sichtkontrolle durch Claude (Bildbogen) → *Posten*.
+
+- **Technische Kontrolle** (`engine/selfcheck.py`, automatisch): Format 1080x1920, Länge, Lautheit, lange Pausen im Ton, schwarze Bilder, Sprechtempo. Nicht bestanden → `failed/`.
+- **Sichtkontrolle** (`engine/sicht.py`, Claude): Claude schaut den Bildbogen an (abgeschnittener Text, leere Szenen, Zahlen gleich Skript, Hinweis sichtbar) und trägt `sichtkontrolle` ein.
+- **Posten** (Workflow *Posten*): postet genau das geprüfte Video aus dem Produktionslauf. Automatisch nur mit `AUTO_POST=true` und wenn Technik, Sichtkontrolle und Faktencheck ok sind, das Tageslimit, der Mindestabstand und die Ruhezeit passen (`config.json` → `posten`). Von Hand: Actions → Posten → Run workflow → *Freigeben*. Mit *Trockenlauf* wird nur getestet.
+- **Lernen** (Workflow *Lernen*, alle 6 Stunden): holt Aufrufe, Reichweite, Likes, Kommentare, Saves, Shares und Wiedergabezeit nach 24 Stunden und 7 Tagen (`state/tracker.json`, `state/tracker.csv`) und die Followerzahl (`state/follower.json`). Jeden Montag: `state/wochenbericht.md` und eine Zeile in `state/wachstum.md`. Optional Vergleich mit großen Seiten: Nutzernamen in `config.json` → `vergleich_konten`.
+- **Lern-Datei** (`state/lessons.md`): Claude pflegt sie einmal pro Woche aus dem Wochenbericht, der Gehirn-Lauf liest sie vor jedem Skript.
+
+Für die Zahlen braucht der Token zusätzlich die Berechtigung `instagram_manage_insights`.
