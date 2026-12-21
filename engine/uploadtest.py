@@ -10,6 +10,7 @@ import subprocess
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -33,7 +34,6 @@ def log(s):
 def req(method, url, data=None, headers=None, body=None, timeout=300):
     h = dict(headers or {})
     if data is not None:
-        import urllib.parse
         body = urllib.parse.urlencode(data).encode()
         h["Content-Type"] = "application/x-www-form-urlencoded"
     r = urllib.request.Request(url, data=body, headers=h, method=method)
