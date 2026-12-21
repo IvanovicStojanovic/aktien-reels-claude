@@ -316,5 +316,11 @@
   "run_id": "50877931020",
   "artifact": "reels-16",
   "ts": "2026-12-21T19:15:24+00:00"
+ },
+ "sichtkontrolle": {
+  "ok": true,
+  "probleme": [],
+  "durch": "claude",
+  "ts": "2026-12-21T19:15:44+00:00"
  }
 }

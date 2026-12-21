@@ -22,6 +22,7 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 - Offene Schleife: früh ankündigen, was noch kommt ("Und Punkt drei betrifft dich direkt"), und es später einlösen.
 - Kurze Sätze (höchstens 10 Wörter), alle 2 bis 3 Sekunden ein neuer Satz. Lieber 8 kurze Szenen als 6 lange.
 - Gegensätze und Fragen als Antrieb ("Die IG Metall sagt ... Und VW?"), ohne Wertungen, die kein Fakt trägt.
+- Bilder passend zum Inhalt (21.12.): Firma genannt → Foto der Firma (bg), Person genannt → Portrait auf der Karte (cards[].photo {"wiki": "Name"}), Land → Karte. Möglichst jede Szene mit echtem Bild.
 
 ## Test dieser Woche (immer nur eine Sache)
 - Neugier-Modus aktiv (seit 21.12.2026): vor jedem Skript `python3 engine/neugier.py vorschlag --id <id>` ausführen und das Ergebnis als Feld "experiment" übernehmen. Auswertung in state/experimente.md.
