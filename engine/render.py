@@ -361,7 +361,7 @@ def build_hook(sc, k):
     issues, blocks = [], []
     toks = parse_marked(sc["text"])
     plain = " ".join(w for w, _ in toks)
-    f, lines, ok = fit_lines(plain, "xbold", sizes(150 * k, 64, 6), 940, 4)
+    f, lines, ok = fit_lines(plain, "xbold", sizes(160 * k, 64, 6), 920, 5)
     if not ok:
         issues.append("Schlagzeile zu lang")
     accent = color(sc.get("accent", "red"))
@@ -387,7 +387,7 @@ def build_hook(sc, k):
                 img = Image.new("RGBA", (ww, lh + 20), (0, 0, 0, 0))
                 col = accent if hl else COL["white"]
                 ImageDraw.Draw(img).text((12, asc(f) + 4), w, font=f, fill=col, anchor="ls")
-                els.append(El(int(x) - 12, y + li * lh, img, anim="slam", delay=0.08 + min(0.11, 0.8 / max(1, len(toks))) * idx, tick=False))
+                els.append(El(int(x) - 12, y + li * lh, img, anim="slam", delay=min(0.07, 0.5 / max(1, len(toks))) * idx, tick=False))
                 x += f.getlength(w) + space
                 idx += 1
         return els
@@ -397,7 +397,7 @@ def build_hook(sc, k):
         if not ok2:
             issues.append("Unterzeile zu lang")
         simg = text_img(l2, f2, COL["teal"], W)
-        blocks.append(blk(simg.height, 20, lambda y, t=simg: [El(0, y, t, delay=0.9, anim="up")]))
+        blocks.append(blk(simg.height, 20, lambda y, t=simg: [El(0, y, t, delay=0.6, anim="up")]))
     hint = sc.get("hinweis", "")
     if hint:
         hf = font(34, "semi")
@@ -1098,7 +1098,10 @@ def main():
         for ei, el in enumerate(els):
             first = next((b for b in bs if b["stage"] >= el.stage), bs[0]) if el.stage else bs[0]
             el.reveal = first["start"] + el.delay + (0.05 if el.stage == 0 else 0.0)
-            if el.stage == 0 and ei:
+            if sc.get("type") == "hook" and el.stage == 0:
+                # Hook: schon das erste Bild zeigt Inhalt (wer scrollt, entscheidet in Sekundenbruchteilen).
+                el.reveal = first["start"] + el.delay - 0.2
+            elif el.stage == 0 and ei:
                 el.reveal += min(0.12 * ei, 0.5)
         for el in els:
             if hasattr(el, "dur"):
@@ -1304,15 +1307,24 @@ def main():
         prog = (tm - s["start"]) / max(0.1, s["end"] - s["start"])
         z = 1.0 + ZOOM * min(1.0, max(0.0, prog))
         if s["type"] == "hook":
-            z += 0.09 * (1 - ease((tm - s["start"]) / 0.55))
+            z += 0.10 * (1 - ease((tm - s["start"]) / 0.6))
+        # Kleiner Ruck bei jedem neuen Satz: das Auge bekommt alle 2 bis 3 Sekunden einen neuen Reiz.
+        for b in s["bs"]:
+            bt = tm - b["start"]
+            if b["start"] > s["start"] + 0.1 and 0 <= bt < 0.28:
+                z += 0.04 * (1 - ease(bt / 0.28))
         arr = np.asarray(frame)
         big = cv2.resize(arr, (int(W * z), int(H * z)), interpolation=cv2.INTER_LINEAR)
         cx, cy = (big.shape[1] - W) // 2, (big.shape[0] - H) // 2
+        if s["type"] == "hook" and tm - s["start"] < 0.35:  # Kamera-Ruck beim Einschlag
+            amp = 9 * (1 - (tm - s["start"]) / 0.35)
+            cx = min(big.shape[1] - W, max(0, cx + int(amp * math.sin(fr * 2.7))))
+            cy = min(big.shape[0] - H, max(0, cy + int(amp * math.cos(fr * 3.1))))
         frame = Image.fromarray(big[cy:cy + H, cx:cx + W])
 
         if s["type"] == "hook" and tm - s["start"] < 0.22:
             fl = 1 - (tm - s["start"]) / 0.22
-            frame = Image.blend(frame, Image.new("RGB", (W, H), (255, 255, 255)), 0.55 * fl)
+            frame = Image.blend(frame, Image.new("RGB", (W, H), (255, 255, 255)), 0.3 * fl)
 
         # Rahmen: Tag, Fortschritt, Untertitel
         frame.paste(tag_img.convert("RGB"), (0, 290), tag_img.getchannel("A"))

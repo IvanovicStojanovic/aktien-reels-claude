@@ -17,6 +17,11 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 - Ziel 45 bis 50 Sekunden.
 - Sprechtempo zügig (Stimme mit Tempo 1,18 statt 1,05); langsam klang komisch. Lieber kürzer texten.
 - "vorher" klingt schlecht ("davor", "vor einem Jahr" nehmen).
+- Zu trocken, packt nicht (21.12.): Die ganze Länge muss Spannung halten, der Hook zählt am meisten.
+- Hook in 1 Sekunde: Konflikt, Folge für den Zuschauer oder Überraschung, konkret ("Ab Januar könnte bei VW das Band stillstehen"). Nie generisch ("Was heißt das?") und keine Behördensprache.
+- Offene Schleife: früh ankündigen, was noch kommt ("Und Punkt drei betrifft dich direkt"), und es später einlösen.
+- Kurze Sätze (höchstens 10 Wörter), alle 2 bis 3 Sekunden ein neuer Satz. Lieber 8 kurze Szenen als 6 lange.
+- Gegensätze und Fragen als Antrieb ("Die IG Metall sagt ... Und VW?"), ohne Wertungen, die kein Fakt trägt.
 
 ## Test dieser Woche (immer nur eine Sache)
 - Neugier-Modus aktiv (seit 21.12.2026): vor jedem Skript `python3 engine/neugier.py vorschlag --id <id>` ausführen und das Ergebnis als Feld "experiment" übernehmen. Auswertung in state/experimente.md.
