@@ -88,35 +88,32 @@ def main():
         log(f"Rechte (granted): {', '.join(sorted(perms))}")
     except ValueError:
         log(f"Rechte: {code} {txt[:300]}")
-    with open(video, "rb") as f:
-        data = f.read()
+    fixed = os.path.splitext(video)[0] + "_48k.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-c:v", "copy", "-c:a", "aac",
+                    "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", fixed], check=True)
 
-    def v_urllib(uri):
-        return req("POST", uri, headers={"Authorization": f"OAuth {TOK}", "offset": "0",
-                                         "file_size": str(size)}, body=data)
-
-    def v_octet(uri):
-        return req("POST", uri, headers={"Authorization": f"OAuth {TOK}", "offset": "0",
-                                         "file_size": str(size), "User-Agent": "curl/8.5.0",
-                                         "Content-Type": "application/octet-stream"}, body=data)
-
-    def v_curl(uri):
+    def v_curl(path, uri):
+        size = os.path.getsize(path)
         p = subprocess.run(["curl", "-sS", "-X", "POST", uri, "-H", f"Authorization: OAuth {TOK}",
                             "-H", "offset: 0", "-H", f"file_size: {size}",
-                            "--data-binary", f"@{video}", "-w", "\nHTTP %{http_code}"],
+                            "--data-binary", f"@{path}", "-w", "\nHTTP %{http_code}"],
                            capture_output=True, text=True, timeout=600)
         out = (p.stdout + p.stderr).strip()
         last = out.rsplit("HTTP ", 1)
         return (int(last[1]) if len(last) == 2 and last[1].isdigit() else 0), last[0]
 
     ergebnis = {}
-    for name, fn in (("A urllib wie bisher", v_urllib), ("B octet-stream", v_octet), ("C curl wie in der Doku", v_curl)):
+    for name, path, eigene_url in (("D Ton 48 kHz", fixed, False),
+                                   ("E Original, Upload-Adresse mit eigener Version", video, True),
+                                   ("F Ton 48 kHz, Upload-Adresse mit eigener Version", fixed, True)):
         log(f"\n== Variante {name}")
         cid, uri = container()
         if not cid:
             ergebnis[name] = "kein Container"
             continue
-        code, txt = fn(uri)
+        if eigene_url:
+            uri = f"https://rupload.facebook.com/ig-api-upload/{VER}/{cid}"
+        code, txt = v_curl(path, uri)
         log(f"  Upload -> {code}: {txt[:400]}")
         ergebnis[name] = f"Upload {code}"
         if code == 200:
