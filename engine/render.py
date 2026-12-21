@@ -23,7 +23,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 W, H = 1080, 1920
 FPS = 30
-WORDS_PER_SECOND = 2.9
+WORDS_PER_SECOND = 3.2
 MIN_BEAT = 1.6
 PAD = 0.25
 TAIL = 0.7            # Standbild am Ende

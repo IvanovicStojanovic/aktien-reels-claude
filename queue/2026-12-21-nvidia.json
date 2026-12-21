@@ -279,40 +279,5 @@
     ]
    }
   ]
- },
- "medien": [
-  "Szene 2: screenshot -> screenshot",
-  "Szene 5: map -> map",
-  "Szene 1: photo -> photo",
-  "  Favicon banks.senate.gov: HTTP Error 404: Not Found"
- ],
- "technik": {
-  "ok": true,
-  "fehler": [],
-  "hinweise": [
-   "Länger als Ziel: 51 s bei 45 s"
-  ],
-  "werte": {
-   "dauer": 50.8,
-   "groesse_mb": 8.9,
-   "aufloesung": "1080x1920",
-   "fps": 30.0,
-   "lautheit_lufs": -15.5,
-   "spitze_dbfs": -1.3,
-   "lange_pausen": [],
-   "schwarze_stellen": [],
-   "woerter_pro_sekunde": 2.69
-  }
- },
- "render": {
-  "run_id": "50826801101",
-  "artifact": "reels-7",
-  "ts": "2026-12-21T14:53:12+00:00"
- },
- "sichtkontrolle": {
-  "ok": true,
-  "probleme": [],
-  "durch": "claude",
-  "ts": "2026-12-21T14:53:35+00:00"
  }
 }

@@ -100,7 +100,7 @@ class Silence:
 
 def make_engine(name, voice="de_DE-thorsten-high", voices_dir="voices", ref=None):
     if name == "piper":
-        return Piper(voice, voices_dir)
+        return Piper(voice, voices_dir, speed=float(os.environ.get("PIPER_SPEED", "1.18")))
     if name == "chatterbox":
         return Chatterbox(ref)
     if name == "silence":

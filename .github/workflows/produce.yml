@@ -16,6 +16,7 @@ jobs:
     env:
       TTS_ENGINE: ${{ vars.TTS_ENGINE || 'piper' }}
       PIPER_VOICE: ${{ vars.PIPER_VOICE || 'de_DE-thorsten-high' }}
+      PIPER_SPEED: ${{ vars.PIPER_SPEED || '1.18' }}
       VOICE_REF: assets/meine_stimme.wav
     steps:
       - uses: actions/checkout@v4

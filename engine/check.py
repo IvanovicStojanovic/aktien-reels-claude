@@ -32,7 +32,7 @@ NUM = re.compile(r"\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?")
 KEYS = ("label", "value", "sub", "title", "text", "big", "small", "say", "kicker")
 TYPES = {"bignumber", "bars", "cards", "question", "hook", "media"}
 MEDIA_KINDS = {"screenshot", "card", "photo", "chart", "map"}
-WPS = 2.9
+WPS = 3.2
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 

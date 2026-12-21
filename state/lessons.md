@@ -15,6 +15,7 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 - Bildtext und Sprechtext passen Wort für Wort zusammen.
 - Stimme de_DE-thorsten-high. Die emotionale Stimme klingt deutlich schlechter.
 - Ziel 45 bis 50 Sekunden.
+- Sprechtempo zügig (Stimme mit Tempo 1,18 statt 1,05); langsam klang komisch. Lieber kürzer texten.
 - "vorher" klingt schlecht ("davor", "vor einem Jahr" nehmen).
 
 ## Test dieser Woche (immer nur eine Sache)
