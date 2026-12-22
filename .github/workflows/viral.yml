@@ -5,9 +5,6 @@ on:
   schedule:
     - cron: "17 17 * * 0"   # Sonntagabend, vor dem Wochenrückblick am Montag
   workflow_dispatch: {}
-  push:
-    branches: [claude/project-thread-7tnpdi]
-    paths: [engine/viral.py, config.json, .github/workflows/viral.yml]
 permissions:
   contents: write
 concurrency:

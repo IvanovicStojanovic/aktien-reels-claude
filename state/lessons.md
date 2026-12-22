@@ -25,6 +25,12 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 - Bilder passend zum Inhalt (21.12.): Firma genannt → Foto der Firma (bg), Person genannt → Portrait auf der Karte (cards[].photo {"wiki": "Name"}), Land → Karte. Möglichst jede Szene mit echtem Bild.
 - Cover = Hook-Bild (automatisch, Ende der ersten Szene). Hook deshalb als Titelbild denken: Schlagzeile kurz und groß, passendes Foto, wichtige Wörter in der Mitte (Profilraster schneidet oben und unten ab). drafts/<id>_cover.jpg in der Sichtkontrolle ansehen.
 
+## Aus viralen Videos der Nische (Annahmen, noch nicht mit eigenen Zahlen belegt)
+- Vor jedem Skript `anleitungen/virale-muster.md` lesen (Themenwahl, Hook, Titelbild, Aufbau). Beispiele: `state/viral.md`.
+- Alltagsnamen mit konkretem Wandel oder Duell liefen weit über dem Üblichen: Toom wird Obi (36-fach), Jysk gegen Ikea (10-fach), BYD-Werk (8-fach), McKinsey-Betriebsrat (6-fach).
+- Geld im Alltag zieht: 10 Euro auf dem Weihnachtsmarkt, Urlaub 2027 ohne Ferien, 90.000 im Depot ohne Steuer.
+- Kuriose Tagesmeldungen (Auto im Stuttgarter Bahntunnel) liefen bei drei Nachrichtenkonten gleichzeitig stark.
+- Kein klarer Unterschied bei Uhrzeit, Gesicht im Titelbild oder Frage im Beitragstext: Zeit lieber in Thema und Hook stecken.
 ## Test dieser Woche (immer nur eine Sache)
 - Neugier-Modus aktiv (seit 21.12.2026): vor jedem Skript `python3 engine/neugier.py vorschlag --id <id>` ausführen und das Ergebnis als Feld "experiment" übernehmen. Auswertung in state/experimente.md.
 

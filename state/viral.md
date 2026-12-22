@@ -4,22 +4,8 @@ Automatisch aus engine/viral.py. Faktor = Aufrufe geteilt durch den Median des K
 
 ## Was starke von schwachen Reels unterscheidet
 
-Je Konto stärkstes gegen schwächstes Viertel, zusammen 96 gegen 96 Reels. Fett = Unterschied größer als der übliche Zufall. Ein Zusammenhang, kein Beweis für die Ursache.
-
-- Gesicht im Titelbild: stark 58 %, schwach 70 %
-- Zahl im Titelbild: stark 22 %, schwach 12 %
-- Titelbild mit mehr als 7 Wörtern: stark 38 %, schwach 27 %
-- Titelbild ohne Schrift: stark 9 %, schwach 19 %
-- Gepostet 11 bis 17 Uhr: stark 55 %, schwach 49 %
-- Gepostet 6 bis 11 Uhr: stark 25 %, schwach 30 %
-- Zahl im ersten Satz: stark 24 %, schwach 28 %
-- Direkte Ansprache (du, dein, ihr): stark 18 %, schwach 21 %
-- Beitragstext beginnt mit Frage: stark 27 %, schwach 25 %
-- Gepostet 17 bis 23 Uhr: stark 19 %, schwach 21 %
-- Titelbild mit 1 bis 7 Wörtern: stark 53 %, schwach 54 %
-- Zitat im ersten Satz: stark 8 %, schwach 9 %
-
-Vermessene Videos: 36 (mehr gibt Instagram nicht heraus). Median: 56 s lang, neues Bild alle 5.2 s.
+Folgt mit dem nächsten Lauf. Im ersten Lauf zählten Test-Reels mit wenigen Aufrufen als schwache Reels, deshalb ist der
+Vergleich hier entfernt. Auch ohne diese Bereinigung war kein Merkmal klar anders.
 
 ## Stärkste Ausreißer
 
@@ -110,56 +96,6 @@ Vermessene Videos: 36 (mehr gibt Instagram nicht heraus). Median: 56 s lang, neu
 30. **tagesschau** (2026-12-19): 4,3 Mio. Aufrufe, 3,8-fach. https://www.instagram.com/reel/DhJWgbsFCW0/
    - Beitragstext: Ein Autofahrer hat in Stuttgart in der Nacht auf Samstag mehrere Hunderte Meter im …
    - Schrift im Titelbild (automatisch gelesen): ven
-
-## Gegenprobe: schwächste Reels derselben Konten
-
-1. **fortunalista** (2026-11-29): 145 Aufrufe, 0,0-fach. https://www.instagram.com/reel/DgUyQYeSTOc/
-   - Beitragstext: 2,6 Millionen Frauen waren 2023 ausschließlich geringfügig beschäftigt, gegenüber 1,8 Millionen Männern.
-   - Schrift im Titelbild (automatisch gelesen): viele Fräuen aus: 19 Minijob Mio. mio. Folge mir für finanzielle Unabhängigkeit …
-2. **fortunalista** (2026-11-28): 137 Aufrufe, 0,0-fach. https://www.instagram.com/reel/DgSNcgxua04/
-   - Beitragstext: Etwa jede zweite abhängig beschäftigte Frau arbeitete 2025 in Teilzeit.
-   - Schrift im Titelbild (automatisch gelesen): So vie arbeite und Teil Abhängig 49,4 55,7 50,6 14,3% Folge mir …
-3. **fortunalista** (2026-11-29): 132 Aufrufe, 0,0-fach. https://www.instagram.com/reel/DgUyQ0cRNyX/
-   - Beitragstext: Nur 29,1 % der Führungskräfte in Deutschland waren 2024 Frauen.
-   - Schrift im Titelbild (automatisch gelesen): So selte Führunc Führungskräfte 29,1% Selbstständige 24,4% Beschäftigten Folge mir für mehr …
-4. **fortunalista** (2026-12-06): 118 Aufrufe, 0,0-fach. https://www.instagram.com/reel/DgmtLqDswT_/
-   - Beitragstext: Beruflich triffst du täglich Entscheidungen.
-   - Schrift im Titelbild (automatisch gelesen): Im Privat Beifah
-5. **fortunalista** (2026-12-06): 116 Aufrufe, 0,0-fach. https://www.instagram.com/reel/DgmtMM9uXBH/
-   - Beitragstext: Drei Bücher, fünf Podcasts, zwölf Videos.
-   - Schrift im Titelbild (automatisch gelesen): Finanzpodcastsistudiert
-6. **fortunalista** (2026-12-06): 111 Aufrufe, 0,0-fach. https://www.instagram.com/reel/DgmtQ4QsARh/
-   - Beitragstext: Im Job führst du Teams.
-   - Schrift im Titelbild (automatisch gelesen): Job-Level:
-7. **fortunalista** (2026-12-06): 111 Aufrufe, 0,0-fach. https://www.instagram.com/reel/DgmtR7jNELV/
-   - Beitragstext: Masterabschluss, Team geführt, und beim ersten ETF auf einmal Panik?
-   - Schrift im Titelbild (automatisch gelesen): Masterabschluss: Check
-8. **finanztip** (2026-12-14): 180 Aufrufe, 0,0-fach, 5 s, Bildwechsel alle 5.2 s. https://www.instagram.com/reel/Dg8ENseqZOH/
-   - Beitragstext: Dein Geld bekommt Flügel.
-   - Schrift im Titelbild (automatisch gelesen): „Hab gehört hier nisten Fünziger.”
-9. **scalable.capital** (2026-12-17): 134 Aufrufe, 0,0-fach, 19 s, Bildwechsel alle 4.8 s. https://www.instagram.com/reel/DhC6-H8Nvc9/
-   - Beitragstext: Schick das jemandem, dessen Geld noch bei 0 % auf dem Girokonto liegt.
-   - Schrift im Titelbild (automatisch gelesen): dh Bis zu 100 bekommen? Kapitalanlagen bergen Risiken.
-   - Gesprochener Einstieg: Für fünf Minuten Aufwand bis zu 100 Euro Zinsen bekommen, das geht.
-10. **scalable.capital** (2026-12-18): 119 Aufrufe, 0,0-fach, 82 s, Bildwechsel alle 16.4 s. https://www.instagram.com/reel/DhFgXu6NlSl/
-   - Beitragstext: Deine ETFs.
-   - Schrift im Titelbild (automatisch gelesen): 120 pro Jahr 1.8300 pro Jahr bis zu300 200 einmalig 200 extra.
-   - Gesprochener Einstieg: das neue Altersvorsorge-Deput kommt.
-11. **madamemoneypenny** (2026-12-04): 3 Aufrufe, 0,0-fach. https://www.instagram.com/reel/DghVnGWBM-2/
-   - Beitragstext: „Für mich lohnt sich das nicht mehr.
-   - Schrift im Titelbild (automatisch gelesen): Altersvorsorgedepot: Dein Geld bleibt nicht nur bis zur Rente angelegt. Beratung
-12. **madamemoneypenny** (2026-12-09): 2 Aufrufe, 0,0-fach. https://www.instagram.com/reel/DguV_byB4w2/
-   - Beitragstext: „Besser oder schlechter, als du dachtest?“ Das wollte Natascha von Lisi wissen, als es …
-   - Schrift im Titelbild (automatisch gelesen): Deine Rentenzahl kann ganz schön sein. er echter, Madame
-13. **madamemoneypenny** (2026-12-09): 2 Aufrufe, 0,0-fach. https://www.instagram.com/reel/DguV-bvqtsi/
-   - Beitragstext: „Irgendwann erbe ich das Haus von meinen Eltern.
-   - Schrift im Titelbild (automatisch gelesen): Wartest du auch auf dein Erbe? Ich habe
-14. **madamemoneypenny** (2026-12-07): 2 Aufrufe, 0,0-fach. https://www.instagram.com/reel/Dgo6MI_vJ0v/
-   - Beitragstext: Pflegst du einen Angehörigen, zum Beispiel deine Mutter?
-   - Schrift im Titelbild (automatisch gelesen): Altersvorsorgedepot: Wer Angehörige kann förderberechtigt sein.
-15. **madamemoneypenny** (2026-12-07): 2 Aufrufe, 0,0-fach. https://www.instagram.com/reel/Dgo6MOhKMJg/
-   - Beitragstext: Gerade mit über 50 hörst du in der Beratung zwei Sätze besonders oft.
-   - Schrift im Titelbild (automatisch gelesen): Altersvorsorgedepot: Nimm nicht einfach die Garantie. Frag zurück. Ind was
 
 ## Konten
 
