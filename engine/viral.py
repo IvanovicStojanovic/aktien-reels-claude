@@ -31,9 +31,9 @@ from historie import load_json, note, save_json  # noqa: E402
 
 BERLIN = ZoneInfo("Europe/Berlin")
 STANDARD = {"tage": 45, "min_alter_stunden": 24, "min_faktor": 2.5, "min_aufrufe": 20000,
-            "min_reels_je_konto": 5, "max_je_konto": 3, "liste": 30, "vermessen": 12}
+            "min_reels_je_konto": 5, "min_basis_anteil": 0.05, "max_je_konto": 3, "liste": 30, "vermessen": 12}
 FELDER = ("id,caption,like_count,comments_count,view_count,timestamp,permalink,"
-          "media_type,media_product_type,media_url")
+          "media_type,media_product_type,media_url,thumbnail_url")
 
 
 def ts(s):
@@ -66,13 +66,15 @@ def reels_mit_faktor(name, konto, c, now):
     if len(reels) < c["min_reels_je_konto"]:
         return [], None
     median = statistics.median(m["view_count"] for m in reels)
+    # Konten mit vielen Test-Reels haben einen winzigen Median. Ohne Untergrenze waere dort alles "viral".
+    basis = max(median, c["min_basis_anteil"] * (konto.get("followers_count") or 0), 1)
     out = [{
         "konto": name, "follower": konto.get("followers_count"), "link": m.get("permalink", ""),
         "gepostet": ts(m["timestamp"]).astimezone(BERLIN).strftime("%Y-%m-%d %H:%M"),
-        "aufrufe": m["view_count"], "faktor": round(m["view_count"] / median, 1),
+        "aufrufe": m["view_count"], "faktor": round(m["view_count"] / basis, 1),
         "likes": m.get("like_count"), "kommentare": m.get("comments_count"),
         "kommentare_pro_1000": round(1000 * (m.get("comments_count") or 0) / m["view_count"], 1),
-        "text_anfang": erster_satz(m.get("caption")), "_url": m.get("media_url"), "_id": m["id"],
+        "text_anfang": erster_satz(m.get("caption")), "_url": m.get("media_url"), "_bild": m.get("thumbnail_url"), "_id": m["id"],
     } for m in reels]
     return out, median
 
@@ -227,12 +229,16 @@ def main():
         note("❌ Kein Konto abrufbar: " + next(iter(konten.values()))["fehler"])
         return 1
 
+    print(f"Von {len(alle)} Reels liefert die Schnittstelle {sum(1 for r in alle if r['_url'])} Videos "
+          f"und {sum(1 for r in alle if r['_bild'])} Titelbilder")
+    heikel = re.compile(cfg.get("news", {}).get("heikel") or r"(?!)", re.I)
+    alle = [r for r in alle if not heikel.search(r["text_anfang"])]
     treffer = auswahl(alle, c)
     for i, r in enumerate(treffer[: c["vermessen"]], 1):
         vermesse(r, i, material)
         print(f"{i:2} {r['konto']} {r['faktor']}x: {r['vermessen']}")
     for r in treffer:
-        r.pop("_url"), r.pop("_id")
+        r.pop("_url"), r.pop("_bild"), r.pop("_id")
     save_json(os.path.join(ROOT, "state", "viral.json"),
               {"stand": now.isoformat(timespec="minutes"), "konten": konten, "reels": treffer})
     with open(os.path.join(ROOT, "state", "viral.md"), "w", encoding="utf-8") as f:
