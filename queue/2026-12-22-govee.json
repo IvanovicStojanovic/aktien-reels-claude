@@ -63,7 +63,7 @@
    ]
   },
   {
-   "text": "Laut dem Forscher hingen 37,6 Millionen Geräte an demselben System (gezählt: 37.614.802, Stand 3. Oktober 2026).",
+   "text": "Laut dem Forscher hingen mehr als 37 Millionen Geräte an demselben System (gezählt: 37.614.802, Stand 3. Oktober 2026).",
    "sources": [
     {
      "url": "https://github.com/xn0tsa/make-yourself-at-home",
@@ -208,8 +208,8 @@
    },
    {
     "type": "bignumber",
-    "label": "Geräte am selben System",
-    "value": "37,6 Millionen",
+    "label": "Geräte: mehr als",
+    "value": "37 Millionen",
     "value_color": "amber",
     "bg": {
      "kind": "photo",
@@ -219,7 +219,7 @@
     "source": "Quelle: Bericht des Forschers (GitHub)",
     "beats": [
      {
-      "say": "Am selben System hingen laut dem Forscher 37,6 Millionen Geräte.",
+      "say": "Am selben System hingen laut dem Forscher mehr als 37 Millionen Geräte.",
       "stage": 0
      }
     ]
@@ -286,8 +286,13 @@
     "sub": "Schreib es in die Kommentare.",
     "bg": {
      "kind": "photo",
-     "commons": "File:RGB gaming headset on desk with ambient lighting.jpg",
-     "query": "LED ambient lighting room"
+     "commons": "File:Christmas lights galore.jpg",
+     "query": "Christmas lights",
+     "focus": [
+      0.2,
+      0.5
+     ],
+     "zoom": 1.5
     },
     "lines": [
      "Quellen: Bericht des Forschers (GitHub), Malwarebytes, Android Authority, tink, simon42",
@@ -322,38 +327,6 @@
    }
   ]
  },
- "nach_faktencheck_geaendert": "Nur gekürzt (Szene 3: 'geheimer' gestrichen und Sätze zusammengezogen, Szene 5: 'Lampen, aber' gestrichen) und Fotos in Szene 1, 6, 8 getauscht. Keine neuen Angaben. Kicker auf Reihenname geändert, Hervorhebung im Hook korrigiert, Fotos in Szene 1 und 8 angepasst.",
- "reihe": "erklaert",
- "medien": [
-  "Szene 2: photo -> photo",
-  "Szene 3: photo -> photo",
-  "Szene 5: photo -> photo",
-  "Szene 6: photo -> photo",
-  "Szene 7: photo -> photo",
-  "Szene 1: photo -> photo",
-  "Szene 4: photo -> photo",
-  "Szene 8: photo -> photo"
- ],
- "cover_ms": 4760,
- "technik": {
-  "ok": true,
-  "fehler": [],
-  "hinweise": [],
-  "werte": {
-   "dauer": 43.2,
-   "groesse_mb": 12.3,
-   "aufloesung": "1080x1920",
-   "fps": 30.0,
-   "lautheit_lufs": -15.8,
-   "spitze_dbfs": -4.2,
-   "lange_pausen": [],
-   "schwarze_stellen": [],
-   "woerter_pro_sekunde": 2.64
-  }
- },
- "render": {
-  "run_id": "51070122311",
-  "artifact": "reels-24",
-  "ts": "2026-12-22T13:33:16+00:00"
- }
+ "nach_faktencheck_geaendert": "Nur gekürzt (Szene 3: 'geheimer' gestrichen und Sätze zusammengezogen, Szene 5: 'Lampen, aber' gestrichen) und Fotos in Szene 1, 6, 8 getauscht. Keine neuen Angaben. Kicker auf Reihenname geändert, Hervorhebung im Hook korrigiert, Fotos in Szene 1 und 8 angepasst. 37,6 Millionen auf 'mehr als 37 Millionen' abgerundet (exakt laut Quelle: 37.614.802), damit die Stimme es sauber spricht.",
+ "reihe": "erklaert"
 }
