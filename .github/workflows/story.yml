@@ -1,0 +1,33 @@
+name: Story
+# Einzelne, freigegebene Story von Hand. Startet nur, wenn storys/auftrag.json auf einem Arbeits-Branch geändert wird.
+# Die Teaser-Story vor jedem Reel macht der Workflow "Posten".
+on:
+  push:
+    branches-ignore: [main]
+    paths: ["storys/auftrag.json"]
+permissions:
+  contents: write
+concurrency:
+  group: story
+  cancel-in-progress: false
+jobs:
+  story:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_LOGIN_TYPE: ${{ vars.IG_LOGIN_TYPE || 'facebook' }}
+      GRAPH_VERSION: ${{ vars.GRAPH_VERSION || 'v25.0' }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: git fetch -q --depth=1 origin +main:refs/remotes/origin/main
+      - run: |
+          V=$(python3 -c "import json;print(json.load(open('storys/auftrag.json'))['video'])")
+          export VIDEO_URL="https://raw.githubusercontent.com/${{ github.repository }}/${{ github.sha }}/$V"
+          python3 engine/story.py einzeln storys/auftrag.json
+      - name: Beleg speichern
+        if: always()
+        run: |
+          git add state/storys.json 2>/dev/null || true
+          git diff --cached --quiet || { git -c user.name=aktien-reels-bot -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -q -m "Story gepostet" && git push -q; }

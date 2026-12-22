@@ -72,6 +72,10 @@ GitHub Actions: privat 2.000 Minuten im Monat gratis. Der Scout alle 30 Minuten 
 Für die Zahlen braucht der Token zusätzlich die Berechtigung `instagram_manage_insights`.
 
 
+## Storys
+
+Vor jedem Reel läuft eine Teaser-Story im Globus-Stil (`engine/teaser.py`, 7 Sekunden, "Kommt gleich"). *Produzieren* baut sie mit, das Standbild liegt als `drafts/<id>_story.jpg` im Repo. *Posten* veröffentlicht sie (`engine/story.py`), wartet `storys.vorlauf_minuten` und lädt dann das Reel hoch. Klappt die Story nicht, geht das Reel trotzdem raus. Text: Feld `story` im Auftrag, zum Beispiel `{"text": "Hast du noch ein *Rezept* zu Hause?", "land": "DE"}`, höchstens 90 Zeichen, nur anteasern. Ohne das Feld nimmt sie `erster_kommentar`. Ausschalten: `config.json` → `storys.aktiv`. Link- und Umfrage-Sticker kann die Schnittstelle nicht.
+
 ## Kommentare
 
 - **Antworten auf eigene Kommentare** (Workflow *Kommentare*, `engine/kommentare.py`): `abruf` schreibt offene Kommentare unter den eigenen Reels ins Log (ohne Nutzernamen, das Repo ist öffentlich). Claude legt Antworten als `antworten/<datum>.json` ab, der Workflow postet sie. Ohne Einzelfreigabe nur mit `config.json` → `kommentare.automatisch: true`, heikle Kommentare immer nur per Freigabe (Run workflow → *antworten* + *freigeben*).

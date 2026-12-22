@@ -60,3 +60,4 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 - 2026-12-21: Datei angelegt.
 - 2026-12-21: 2 Posts pro Tag, Neugier-Modus eingeführt (Ivan).
 - KW 52: Bericht noch ohne Posts mit 24-Stunden-Zahlen, daher keine Muster. Test bleibt der Neugier-Modus.
+- Teaser-Story (Ivan, 22.12.): Jeder Auftrag bekommt das Feld "story": {"text": "Hast du noch ein *Rezept* zu Hause?", "land": "DE"}. Nur anteasern, das Ergebnis nicht verraten, höchstens 90 Zeichen, ein Wort mit * hervorheben. "land" ist das Land, um das es geht. In der Sichtkontrolle auch drafts/<id>_story.jpg ansehen.
