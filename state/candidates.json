@@ -1,144 +1,82 @@
 {
- "stand": "2026-12-22 13:27 UTC",
- "aufgabe": "HEUTE",
- "sendeplatz": {
-  "datum": "2026-12-22",
-  "tag": "Di",
-  "platz": "nachmittag",
-  "reihe": "geld",
-  "name": "Dein Geld",
-  "anleitung": "Preise, Fristen, Steuern, Rente, Verträge: was sich im Geldbeutel ändert und ab wann. Keine Anlagetipps."
- },
- "heute_produziert": 2,
- "feeds_ok": 41,
+ "stand": "2026-12-22 12:30 UTC",
+ "aufgabe": "EIL",
+ "heute_produziert": 1,
+ "feeds_ok": 29,
  "feeds_fehler": 0,
- "meldungen": 1828,
+ "meldungen": 1741,
  "trends": {
   "google": [
-   "explosion",
-   "ind vs sl",
-   "fire point fp-7",
-   "mensur suljović",
-   "nico paz",
-   "handgranate",
-   "bergrettung",
-   "max moerstedt",
-   "schnee",
-   "waldemar anton"
+   "roblox",
+   "akademiker",
+   "nvidia",
+   "schneeberg",
+   "krankenhaus",
+   "marelli",
+   "andrew hayes",
+   "notarzt weimar",
+   "sylvester stallone",
+   "xbox störung"
   ],
   "x": [
    "Säuberung",
    "Kirche",
    "Weihnachten",
    "Opus 5.6",
+   "Lesch",
    "#ThaiSELECTxPondPhuwin",
    "Sternsinger",
    "PPP FAMILY THAI SELECT",
-   "Merz",
-   "Lesch",
-   "Christmas"
+   "Christmas",
+   "Happy Yalda"
   ]
  },
  "kandidaten": [
   {
-   "bereich": "news",
-   "thema": "Netzentgelte 2027: Strom billiger, Gas deutlich teurer",
-   "kategorie": "Geld & Alltag",
-   "score": 15.9,
-   "urgency": "HEUTE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Strom"
-   ],
-   "heikel": null,
-   "tokens": [
-    "deutlich",
-    "teur",
-    "strom",
-    "ntgelt",
-    "billig",
-    "netzentge",
-    "gaspreis",
-    "heiz"
-   ],
-   "stichworte": [
-    "deutlich",
-    "teurer",
-    "Strom",
-    "billiger",
-    "Netzentgelte"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Netzentgelte 2027: Strom billiger, Gas deutlich teurer",
-     "p": "myheimat.de",
-     "h": 1.3
-    },
-    {
-     "t": "Gaspreise steigen: Für viele wird das Heizen 2027 deutlich teurer",
-     "p": "NDR.de",
-     "h": 2.5
-    },
-    {
-     "t": "Energie: Warum die Öl- und Gaspreise wieder deutlich gesunken sind",
-     "p": "Handelsblatt",
-     "h": 5.3
-    },
-    {
-     "t": "Netzentgelte 2027 fix: Strom für Haushalte billiger, Gas teurer",
-     "p": "Der Standard",
-     "h": 23.5
-    }
-   ],
-   "passt_zur_reihe": true
-  },
-  {
-   "company": "Galeria",
-   "score": 25.0,
-   "urgency": "HEUTE",
-   "sources": 12,
+   "company": "Commerzbank",
+   "score": 26.5,
+   "urgency": "EIL",
+   "sources": 48,
    "keywords": [
-    "insolvenz",
-    "marke_im_wandel"
+    "fuehrungswechsel",
+    "rueckruf_streik_hack",
+    "uebernahme"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Wieder insolvent: Wie geht es mit der Galeria-Filiale am Erfurter Anger weiter?",
-     "p": "TAG24",
-     "h": 0.7
+     "t": "Commerzbank-Vorstand räumt das Feld - Wirtschaft - SZ.de",
+     "p": "SZ.de",
+     "h": 0.2
     },
     {
-     "t": "Freiburg: 283 Weihnachtswünsche und viele Freiburger, die Freude schenken - Gemeinsam mit GALERIA brachten Malteser und zahlreiche engagiert",
-     "p": "RegioTrends.de",
+     "t": "Commerzbank-Übernahme: Vier Vorstände bieten Rücktritt an",
+     "p": "LTO.de",
+     "h": 0.5
+    },
+    {
+     "t": "Polizeieinsatz Commerzbank Gütersloh",
+     "p": "Neue Westfälische",
+     "h": 0.6
+    },
+    {
+     "t": "Commerzbank-Aktie: Orlopp bietet Abgang an – wer führt die Bank nach dem 4. Februar?",
+     "p": "AktienCheck.de",
      "h": 0.8
     },
     {
-     "t": "Galeria macht Gutscheine wieder gültig – warum Kunden sie vor Weihnachten bald einlösen sollten",
-     "p": "Allgemeine Zeitung",
-     "h": 3.4
-    },
-    {
-     "t": "Galeria muss zu Weihnachten zittern – diese Details lassen wenig Hoffnung",
-     "p": "DerWesten",
-     "h": 5.0
-    },
-    {
-     "t": "Memmingen: Galeria-Filiale muss bis Mitte Januar auf Entscheidung warten",
-     "p": "New-Facts.eu",
-     "h": 5.9
+     "t": "DAX am Mittag, 22.12.: Commerzbank dreht auf, Infineon ab",
+     "p": "AktienCheck.de",
+     "h": 1.0
     }
    ],
-   "bereich": "finanzen",
-   "passt_zur_reihe": false
+   "bereich": "finanzen"
   },
   {
    "company": "Infineon",
    "score": 24.4,
    "urgency": "HEUTE",
-   "sources": 19,
+   "sources": 18,
    "keywords": [
     "gewinnwarnung",
     "politik",
@@ -147,33 +85,32 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Infineon erwartet bis zum Geschäftsjahr 2031 ein jährliches Wachstum der Auslieferungen PQC-fähiger Lösungen von mehr als 50",
-     "p": "MarketScreener Schweiz",
-     "h": 0.2
-    },
-    {
-     "t": "Infineon Technologies AG: Infineon Sees Strong Growth in Semiconductor-Based Security Solutions Driven by AI and Quantum Computing",
-     "p": "FinanzNachrichten.de",
-     "h": 0.4
-    },
-    {
-     "t": "Infineon Aktie: Repräsentantenhaus winkt Exportbremse durch",
-     "p": "Börse Express",
-     "h": 0.6
-    },
-    {
      "t": "Infineon-Aktie: Es geht wieder stark bergab",
      "p": "WELT",
-     "h": 1.5
+     "h": 0.6
     },
     {
      "t": "Infineon Aktie: PVA-Warnung belastet Branche",
      "p": "Börse Global",
-     "h": 1.6
+     "h": 0.7
+    },
+    {
+     "t": "Infineon-Aktie: Unterschätzt die Börse das Milliardenpotenzial?",
+     "p": "sharedeals.de",
+     "h": 0.8
+    },
+    {
+     "t": "GER40 heute, 22.12.2026: 26.000 geknackt, Infineon fällt",
+     "p": "Admirals",
+     "h": 0.9
+    },
+    {
+     "t": "DAX am Mittag, 22.12.: Commerzbank dreht auf, Infineon ab",
+     "p": "AktienCheck.de",
+     "h": 1.0
     }
    ],
-   "bereich": "finanzen",
-   "passt_zur_reihe": false
+   "bereich": "finanzen"
   },
   {
    "company": "MTU Aero Engines",
@@ -189,37 +126,36 @@
     {
      "t": "MTU Aero Engines-Aktie: Kurs erholt sich",
      "p": "WELT",
-     "h": 1.5
+     "h": 0.6
     },
     {
      "t": "MTU Aktie: Point72 erhöht Short-Wette auf 0,84%",
      "p": "AktienCheck.de",
-     "h": 3.4
+     "h": 2.4
     },
     {
      "t": "MTU Aero Engines-Aktie: Mit deutlich positivem Signal in den Handel",
      "p": "WELT",
-     "h": 3.4
+     "h": 2.5
     },
     {
      "t": "DAX und MDAX schlagen US-Börsen: MTU und Salzgitter stark",
      "p": "Dosya Haber",
-     "h": 3.6
+     "h": 2.7
     },
     {
      "t": "MTU Aktie am 22.12.: Was ein Melrose-Kauf kosten würde",
      "p": "AktienCheck.de",
-     "h": 4.1
+     "h": 3.2
     }
    ],
-   "bereich": "finanzen",
-   "passt_zur_reihe": false
+   "bereich": "finanzen"
   },
   {
    "company": "SAP",
    "score": 21.2,
    "urgency": "HEUTE",
-   "sources": 38,
+   "sources": 39,
    "keywords": [
     "uebernahme",
     "zahlen"
@@ -229,184 +165,209 @@
     {
      "t": "SAP will Pariser KI-Startup Pigment für 3 Mrd. Dollar kaufen",
      "p": "Trending Topics",
-     "h": 1.1
+     "h": 0.1
     },
     {
      "t": "SAP-Aktie: Gleichbleibend",
      "p": "WELT",
-     "h": 1.3
+     "h": 0.4
     },
     {
      "t": "SAP und Pigment: SAP will französisches KI-Start-up Pigment übernehmen",
      "p": "DIE ZEIT",
-     "h": 1.5
+     "h": 0.5
     },
     {
      "t": "Der Börsen-Tag: SAP greift nach französischem KI-Startup",
      "p": "n-tv.de",
-     "h": 1.7
+     "h": 0.8
     },
     {
      "t": "SAP SE Aktie News: SAP SE zeigt sich am Mittag fester",
      "p": "Finanzen.ch",
-     "h": 2.0
+     "h": 1.0
     }
    ],
-   "bereich": "finanzen",
-   "passt_zur_reihe": false
+   "bereich": "finanzen"
   },
   {
    "company": "Amazon",
-   "score": 19.8,
+   "score": 18.6,
    "urgency": "HEUTE",
-   "sources": 44,
+   "sources": 42,
    "keywords": [
-    "kurssprung",
-    "politik"
+    "kurssprung"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Amazon Aktie: Morgan Stanley taxiert den Atomstrom-Preis",
-     "p": "Finanztrends",
-     "h": 0.4
-    },
-    {
-     "t": "Unter 210 Euro: 4K-Monitor von LG mit 27 Zoll und USB-Hub günstig wie nie bei Amazon",
-     "p": "Golem.de",
-     "h": 0.7
-    },
-    {
-     "t": "Atom-Deal von Vistra, Amazon und X-energy, Dezember 2026",
-     "p": "Admirals",
-     "h": 0.7
-    },
-    {
-     "t": "Neu auf Amazon Prime Video: Sci-Fi-Action-Kracher mit Dinos (!), der im Kino völlig unterging – zu Unrecht!",
-     "p": "Filmstarts",
-     "h": 1.0
+     "t": "Amazon verkauft neuen Blitzerwarner tausendfach – für 100 Euro",
+     "p": "n-tv.de",
+     "h": 0.1
     },
     {
      "t": "Gelber Sticker auf dem Amazon-Paket: Was hinter den rätselhaften Codes steckt",
      "p": "CHIP",
-     "h": 1.0
+     "h": 0.1
+    },
+    {
+     "t": "Amazon Aktie: Vistra liefert 1.872 MW erst 2029!",
+     "p": "Börse Global",
+     "h": 0.6
+    },
+    {
+     "t": "Vistra nach Amazon-Deal: Cashflow schlägt Zukunftsmusik",
+     "p": "Investor-Verlag",
+     "h": 0.6
+    },
+    {
+     "t": "Matter-Steckdosen mit Strommessung (4 Stk.) nur rund 8 Euro pro Stück bei Amazon",
+     "p": "Golem.de",
+     "h": 0.7
     }
    ],
-   "bereich": "finanzen",
-   "passt_zur_reihe": false
+   "bereich": "finanzen"
   },
   {
-   "bereich": "news",
-   "thema": "Neuerungen & Gesetze ab 2027: Was sich für Verbraucher bei Steuern, Mindestlohn, Strom, Rente und Bargeld ände",
-   "kategorie": "Geld & Alltag",
-   "score": 12.9,
-   "urgency": "WOCHE",
-   "sources": 3,
-   "trend": [
-    "X-Trend: Strom"
+   "company": "Deutsche Bank",
+   "score": 18.3,
+   "urgency": "HEUTE",
+   "sources": 2,
+   "keywords": [
+    "fuehrungswechsel",
+    "rueckruf_streik_hack",
+    "uebernahme"
    ],
-   "heikel": null,
-   "tokens": [
-    "steu",
-    "ändert",
-    "rente",
-    "estloh",
-    "mindestlo",
-    "rauch",
-    "verbrauch",
-    "strom"
-   ],
-   "stichworte": [
-    "Steuern",
-    "ändert",
-    "Rente",
-    "Mindestlohn"
-   ],
-   "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Steuern: Was sich ab Januar 2027 bei der Rente ändert",
-     "p": "Schwarzwälder Bote",
-     "h": 4.5
+     "t": "Deutsche Bank Stock: Price Rises 1.5%, Rival Undergoes Restructuring",
+     "p": "AktienCheck.de",
+     "h": 3.0
     },
     {
-     "t": "Neuerungen & Gesetze ab 2027: Was sich für Verbraucher bei Steuern, Mindestlohn, Strom, Rente und Bargeld ändert",
-     "p": "Finanzen.net",
-     "h": 5.9
+     "t": "CEO der Commerzbank tritt zurück, während UniCredit die Kontrolle über die deutsche Bank übernimmt",
+     "p": "IDNFinancials",
+     "h": 9.2
     },
     {
-     "t": "Neuerungen & Gesetze ab 2027: Was sich für Verbraucher bei Steuern, Mindestlohn, Strom, Rente und Bargeld ändert",
-     "p": "Finanzen.net",
-     "h": 5.9
+     "t": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall – Was heißt das für Commerzbank Aktie, Deutsche Bank Aktie und Banka",
+     "p": "AktienCheck.de",
+     "h": 15.4
     },
     {
-     "t": "Mindestlohn, Steuern und Sozialabgaben – Was sich 2027 ändert",
-     "p": "TAGESKARTE",
-     "h": 14.0
+     "t": "Bankaktien 21.12.: Deutsche Bank und Commerzbank gleichauf",
+     "p": "AktienCheck.de",
+     "h": 26.9
     }
    ],
-   "passt_zur_reihe": true
+   "bereich": "finanzen"
   },
   {
    "bereich": "news",
-   "thema": "Zuzahlung, Briefporto, Fahrpreise: Diese wichtigen Änderungen gibt es ab Januar 2027!",
-   "kategorie": "Geld & Alltag",
-   "score": 12.7,
+   "thema": "Govee: Schwachstellen erlaubten Übernahme von 14,8 Millionen Nutzerkonten",
+   "kategorie": "Wirtschaft",
+   "score": 13.9,
    "urgency": "WOCHE",
    "sources": 3,
    "trend": [],
    "heikel": null,
    "tokens": [
-    "änderung",
-    "wichtig",
-    "januar",
-    "briefport",
-    "fahrpreis",
-    "zuzahlung",
-    "beim",
-    "schnellla"
+    "stell",
+    "übernahm",
+    "schwachst",
+    "govee",
+    "erlaubt",
+    "nutzerkon",
+    "rkont",
+    "wohnmobil"
    ],
    "stichworte": [
-    "Änderungen",
-    "wichtigen",
-    "Januar",
-    "Briefporto",
-    "Fahrpreise",
-    "Zuzahlung"
+    "Übernahme",
+    "Schwachstellen",
+    "Govee",
+    "erlaubten",
+    "Nutzerkonten"
    ],
    "keywords": [
-    "zahlen"
+    "uebernahme"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Änderung an Schnellladern: Wichtige Neuerung beim Bezahlen für E-Auto-Fahrer ab 1. Januar 2027",
-     "p": "Innsalzach24",
-     "h": 2.8
+     "t": "Govee: Schwachstellen erlaubten Übernahme von 14,8 Millionen Nutzerkonten",
+     "p": "heise.de",
+     "h": 1.4,
+     "u": "https://www.heise.de/news/Govee-Schwachstellen-erlaubten-Uebernahme-von-14-8-Millionen-Nutzerkonten-11569273.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
     },
     {
-     "t": "Zuzahlung, Briefporto, Fahrpreise: Diese wichtigen Änderungen gibt es ab Januar 2027!",
-     "p": "Berliner Kurier",
-     "h": 8.5
+     "t": "Govee: Schwachstellen erlaubten Übernahme von 14,8 Millionen Nutzerkonten",
+     "p": "heise online",
+     "h": 1.4
     },
     {
-     "t": "Zuzahlung, Briefporto, Fahrpreise: Diese wichtigen Änderungen gibt es ab Januar 2027!",
-     "p": "Berliner Kurier",
-     "h": 8.5
-    },
-    {
-     "t": "Zuzahlung, Briefporto, Fahrpreise: Diese wichtigen Änderungen gibt es ab Januar 2027!",
-     "p": "Berliner Kurier",
-     "h": 8.5
-    },
-    {
-     "t": "Zuzahlung, Briefporto, Fahrpreise: Diese wichtigen Änderungen gibt es ab Januar 2027!",
-     "p": "Berliner Kurier",
-     "h": 8.5
+     "t": "Übernahme: Noch ein Wohnmobilhersteller aus Schwaben geht in die USA",
+     "p": "faz.net",
+     "h": 20.2,
+     "u": "https://www.faz.net/aktuell/wirtschaft/unternehmen/carthago-soll-zu-thor-karl-heinz-schuler-verkauft-seinen-wohnmobilhersteller-an-us-konzern-201795662.html"
     }
+   ]
+  },
+  {
+   "bereich": "news",
+   "thema": "Bundesratsbeschluss - Bundeskanzler Merz lehnt Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren ab",
+   "kategorie": "Politik Deutschland",
+   "score": 12.2,
+   "urgency": "WOCHE",
+   "sources": 3,
+   "trend": [
+    "X-Trend: Merz"
    ],
-   "passt_zur_reihe": true
+   "heikel": null,
+   "tokens": [
+    "bund-länd",
+    "merz",
+    "kanzl",
+    "afd-verbo",
+    "lehnt",
+    "bundesrat",
+    "schlus",
+    "bundeskan"
+   ],
+   "stichworte": [
+    "Bund-Länder-AG",
+    "Merz",
+    "Kanzler",
+    "AfD-Verbotsverfahren",
+    "lehnt",
+    "Bundesratsbeschluss"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "\"Nach Ruhe sieht das nicht aus\", Nicole Kohnert, ARD Berlin, zu Kanzler Merz' Nein zu Bund-Länder-AG für AfD-Prüfung",
+     "p": "tagesschau.de",
+     "h": 1.2,
+     "u": "https://www.tagesschau.de/video/video-1705370.html"
+    },
+    {
+     "t": "Bundesratsbeschluss - Bundeskanzler Merz lehnt Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren ab",
+     "p": "Deutschlandfunk",
+     "h": 3.5
+    },
+    {
+     "t": "Bundesratsbeschluss - Bundeskanzler Merz lehnt Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren ab",
+     "p": "Deutschlandfunk",
+     "h": 3.5
+    },
+    {
+     "t": "\"Kein Defizit an Erkenntnissen\": Merz: Bund-Länder-AG zu AfD-Verbot \"wird es nicht geben\"",
+     "p": "n-tv.de",
+     "h": 9.4,
+     "u": "https://www.n-tv.de/politik/Merz-Bund-Laender-AG-zu-AfD-Verbot-wird-es-nicht-geben-id31670245.html"
+    }
+   ]
   }
  ]
 }
