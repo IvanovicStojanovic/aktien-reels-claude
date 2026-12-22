@@ -30,7 +30,10 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - name: Token prüfen
+        run: python3 engine/tokencheck.py
       - name: Offene Kommentare
+        if: always()
         run: python3 engine/kommentare.py abruf
   antworten:
     if: github.event_name == 'push' || inputs.aufgabe == 'antworten'
