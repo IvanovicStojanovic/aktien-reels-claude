@@ -1103,7 +1103,7 @@ def kamera(m, w, h):
                                 .astype(np.uint8)[:, None].repeat(foto.width, 1))
         src = Image.new("RGB", (foto.width, int(h * 1.04)), BG_TOP)
         src.paste(foto.crop((0, 0, foto.width, ph_)), (0, 0), maske)
-    s = max(w / src.width, h / src.height) * 1.04
+    s = max(w / src.width, h / src.height) * 1.04 * max(1.0, float(m.get("zoom") or 1.0))  # zoom: naeher ans Motiv
     big = np.asarray(src.resize((int(src.width * s + 0.5), int(src.height * s + 0.5)), Image.LANCZOS))
     bh, bw = big.shape[:2]
     fokus = m.get("focus") if isinstance(m.get("focus"), list) else None

@@ -51,9 +51,10 @@
      "commons": "File:Tiananmen and flag of the PRC 2010 April.jpg",
      "query": "Tiananmen flag",
      "focus": [
-      0.3,
-      0.5
-     ]
+      0.62,
+      1.0
+     ],
+     "zoom": 1.7
     },
     "source": "Quelle: Auswärtiger Ausschuss, US-Repräsentantenhaus",
     "beats": [
