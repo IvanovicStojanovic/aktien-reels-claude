@@ -1,89 +1,137 @@
 {
- "stand": "2026-12-21 21:35 UTC",
- "aufgabe": "HEUTE",
- "heute_produziert": 2,
- "feeds_ok": 29,
- "feeds_fehler": 0,
- "meldungen": 1422,
+ "stand": "2026-12-22 04:21 UTC",
+ "aufgabe": "EIL",
+ "heute_produziert": 0,
+ "feeds_ok": 28,
+ "feeds_fehler": 1,
+ "meldungen": 1501,
  "trends": {
   "google": [
-   "luke humphries",
-   "russland ukraine",
-   "caspar david friedrich",
-   "kätzchen",
-   "alti üstü istanbul",
-   "bradley brooks",
-   "spacex",
-   "eisenbahn",
-   "saddam hussein",
-   "guterres"
+   "lakers – pacers",
+   "besoldung",
+   "bauer sucht frau bauern",
+   "fussball bundesliga",
+   "chiefs",
+   "richard portnow",
+   "magic – kings",
+   "rtl+",
+   "vollmond dezember 2026",
+   "chiefs – patriots"
   ],
   "x": [
-   "#bauersuchtfrau",
    "Lesch",
-   "#dasperfektedinner",
-   "Weihnachten",
-   "Kirche",
-   "Happy Yalda",
    "Opus 5.6",
+   "Weihnachten",
+   "Happy Yalda",
+   "Kirche",
    "Christmas",
-   "Martin Schindler",
-   "Wochenstart"
+   "#bauersuchtfrau",
+   "wochenstart",
+   "#s04bmg",
+   "#dasperfektedinner"
   ]
  },
  "kandidaten": [
   {
+   "company": "Nvidia",
+   "score": 32.9,
+   "urgency": "EIL",
+   "sources": 26,
+   "keywords": [
+    "fuehrungswechsel",
+    "kapital",
+    "kurssprung",
+    "politik",
+    "rueckkehr",
+    "uebernahme",
+    "zahlen"
+   ],
+   "neue_entwicklung": true,
+   "headlines": [
+    {
+     "t": "KI-Aktien wie NVIDIA im Umbruch: Morningstar sieht 2027 als Schicksalsjahr für KI-Werte",
+     "p": "Finanzen.ch",
+     "h": 1.8
+    },
+    {
+     "t": "Nvidia Aktie: Gesetz geht zu Trump",
+     "p": "Börse Express",
+     "h": 2.0
+    },
+    {
+     "t": "Chinesische Aufsichtsbehörde will Fintech-Unternehmen wegen Offenlegung des Kaufs von Nvidia-Chips bestrafen",
+     "p": "MarketScreener Deutschland",
+     "h": 2.6
+    },
+    {
+     "t": "Chinesische Aufsichtsbehörde will Fintech-Unternehmen wegen der Offenlegung des Kaufs von Nvidia-Chips mit einer Strafe belegen",
+     "p": "TradingView",
+     "h": 2.6
+    },
+    {
+     "t": "Davido Claims He Made Over $1 Million on NVIDIA Stocks After Jensen Huang Was Reinstated as CEO",
+     "p": "Complex",
+     "h": 3.3
+    }
+   ],
+   "bereich": "finanzen"
+  },
+  {
    "bereich": "news",
-   "thema": "Ziviler Flugbetrieb eingestellt: Flughafen Rostock-Laage ist insolvent - Frau des Windparkbetrügers Holt invol",
-   "kategorie": "Auto & Mobilität",
-   "score": 15.2,
+   "thema": "Vereinte Nationen: UN-Sicherheitsrat nominiert vorläufige Generalsekretärin",
+   "kategorie": "Geopolitik",
+   "score": 14.6,
    "urgency": "HEUTE",
-   "sources": 3,
+   "sources": 6,
    "trend": [],
    "heikel": null,
    "tokens": [
-    "rostock-l",
-    "flughaf",
-    "rfahr",
-    "insolvenz",
-    "frau",
-    "estellt",
-    "betrieb",
-    "windparkb"
+    "vorläufig",
+    "un-sicher",
+    "generalse",
+    "retäri",
+    "nominiert",
+    "nation",
+    "vereint",
+    "einigt"
    ],
    "stichworte": [
-    "Rostock-Laage",
-    "Flughafen",
-    "Insolvenzverfahren",
-    "Frau"
+    "vorläufige",
+    "UN-Sicherheitsrat",
+    "Generalsekretärin",
+    "nominiert",
+    "Nationen"
    ],
-   "keywords": [
-    "insolvenz"
-   ],
+   "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Insolvenzverfahren für Flughafen Rostock-Laage angeordnet",
-     "p": "tagesschau.de",
+     "t": "Vereinte Nationen: UN-Sicherheitsrat nominiert vorläufige Generalsekretärin",
+     "p": "zeit.de",
      "h": 1.9,
-     "u": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/flughafen-rostock-laage-gericht-ordnet-insolvenzverfahren-an,flughafen-558.html"
+     "u": "https://www.zeit.de/politik/ausland/2026-12/un-generalsekretaer-nachfolge-catherine-pollard-antonio-guterres"
     },
     {
-     "t": "Mecklenburg-Vorpommern: Flughafen Rostock-Laage muss durch vorläufiges Insolvenzverfahren",
-     "p": "spiegel.de",
-     "h": 3.9,
-     "u": "https://www.spiegel.de/wirtschaft/unternehmen/mecklenburg-vorpommern-flughafen-rostock-laage-muss-durch-vorlaeufiges-insolvenzverfahren-a-a19df261-6be5-40bf-aff5-0776036d04ed#ref=rss"
+     "t": "Vereinte Nationen: UN-Sicherheitsrat nominiert vorläufige Generalsekretärin",
+     "p": "DIE ZEIT",
+     "h": 1.9
     },
     {
-     "t": "Ziviler Flugbetrieb eingestellt: Flughafen Rostock-Laage ist insolvent - Frau des Windparkbetrügers Holt involviert?",
+     "t": "Vereinte Nationen: UN-Sicherheitsrat nominiert vorläufige Generalsekretärin",
+     "p": "DIE ZEIT",
+     "h": 1.9
+    },
+    {
+     "t": "Kommissarische UN-Generalsekretärin: Sie soll als erste Frau an der Spitze der Vereinten Nationen stehen",
+     "p": "sueddeutsche.de",
+     "h": 5.4,
+     "u": "https://www.sueddeutsche.de/politik/catherine-pollard-un-kommissarische-generalsekretaerin-portraet-sicherheitsrat-vereinte-nationen-li.3599756"
+    },
+    {
+     "t": "Zweimonatige Zwischenlösung: UN-Sicherheitsrat einigt sich auf vorläufige Guterres-Nachfolge",
      "p": "n-tv.de",
-     "h": 6.8,
-     "u": "https://www.n-tv.de/wirtschaft/Flughafen-Rostock-Laage-ist-insolvent-Frau-des-Windparkbetruegers-Holt-involviert-id31668671.html"
-    },
-    {
-     "t": "Ziviler Flugbetrieb eingestellt: Flughafen Rostock-Laage ist insolvent - Frau des Windparkbetrügers Holt involviert?",
-     "p": "n-tv.de",
-     "h": 6.8
+     "h": 6.2,
+     "u": "https://www.n-tv.de/politik/UN-Sicherheitsrat-einigt-sich-auf-vorlaeufige-Guterres-Nachfolge-id31669961.html"
     }
    ]
   },
@@ -91,7 +139,7 @@
    "company": "Palantir",
    "score": 25.9,
    "urgency": "HEUTE",
-   "sources": 19,
+   "sources": 17,
    "keywords": [
     "fuehrungswechsel",
     "kapital",
@@ -101,29 +149,69 @@
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Suche nach Unifil-Nachfolge im Libanon + Nato-Befehlshaber fordert europäisches Palantir-Pendant",
+     "p": "Table.Briefings",
+     "h": 0.1
+    },
+    {
+     "t": "Palantir Technologies Aktie: ARKK verkauft 11.451 Aktien",
+     "p": "Goldesel.de",
+     "h": 2.3
+    },
+    {
+     "t": "Palantir Aktie: CFO verkauft Aktien",
+     "p": "Börse Global",
+     "h": 2.4
+    },
+    {
+     "t": "Palantir-CFO verkauft Aktien im Wert von $1,68 Millionen",
+     "p": "Investing.com Deutsch",
+     "h": 2.8
+    },
+    {
      "t": "Militär-Software: Nato-Befehlshaber wirbt für europäische Alternative zu Palantir",
      "p": "Table.Briefings",
-     "h": 1.6
+     "h": 8.3
+    }
+   ],
+   "bereich": "finanzen"
+  },
+  {
+   "company": "Ferrari",
+   "score": 23.9,
+   "urgency": "HEUTE",
+   "sources": 22,
+   "keywords": [
+    "kapital",
+    "rueckkehr",
+    "uebernahme"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Arrowhead Pharmaceuticals: Verwaltungsratsmitglied Mauro Ferrari veräußert Aktien im Wert von knapp 145.000 US-Dollar",
+     "p": "Investing.com Deutsch",
+     "h": 1.0
     },
     {
-     "t": "Palantir-Aktie bei 191,76 Euro – 0,06 % gefallen",
-     "p": "IT Journal",
-     "h": 3.8
+     "t": "Ferrari F40 als Retro-Hypercar: Uygar entwirft einen Partner für den F80",
+     "p": "Tuningblog",
+     "h": 2.3
     },
     {
-     "t": "Palantir-Aktie: HUD setzt auf KI-System für Fördermittel",
-     "p": "AD HOC NEWS",
-     "h": 4.1
+     "t": "What is Ferrari's setback in replacing Vasseur? Rivola rejected a job-share with Coletta",
+     "p": "Nacionale",
+     "h": 2.7
     },
     {
-     "t": "Palantir-Aktie: Damit konnte ja niemand rechnen!",
-     "p": "Börse Express",
-     "h": 4.3
+     "t": "Ayao Komatsu (Haas) als möglicher neuer Ferrari-Teamchef im Gespräch",
+     "p": "Motorcycle Sports",
+     "h": 4.5
     },
     {
-     "t": "Table.Briefings-Podcast „Unmanned“: Nato-Befehlshaber Vandier fordert europäisches Äquivalent zu Palantir",
-     "p": "Table.Briefings",
-     "h": 4.6
+     "t": "Massimo Rivola tritt als MSMA-Präsident zurück – Spekulationen um Ferrari wachsen",
+     "p": "Motorcycle Sports",
+     "h": 6.1
     }
    ],
    "bereich": "finanzen"
@@ -132,7 +220,7 @@
    "company": "MTU Aero Engines",
    "score": 23.0,
    "urgency": "HEUTE",
-   "sources": 27,
+   "sources": 25,
    "keywords": [
     "kurssturz",
     "uebernahme"
@@ -140,296 +228,157 @@
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "MTU Aero Engines Aktie: Melrose öffnet die Bücher!",
+     "p": "Börse Express",
+     "h": 1.6
+    },
+    {
+     "t": "DAX: MTU treibt Wochenauftakt",
+     "p": "Kapitalmarktexperten",
+     "h": 4.9
+    },
+    {
+     "t": "MTU Aktie Prognose: Konsens-Kursziel rund 407 Euro, höchstes Ziel 530 – wie viel Melrose-Risiko preisen Analysten ein?",
+     "p": "AktienCheck.de",
+     "h": 6.0
+    },
+    {
+     "t": "MTU Aero Engines Aktie: Rennen um GKN Aerospace",
+     "p": "AktienCheck.de",
+     "h": 7.1
+    },
+    {
      "t": "MTU Aktie plus 7 Prozent: Bietet der Konzern für Melrose?",
      "p": "AktienCheck.de",
-     "h": 0.5
-    },
-    {
-     "t": "MTU erwägt ein Gebot für Melrose und GKN Aerospace — doch eine konkrete Offerte gibt es noch nicht",
-     "p": "wallstreetONLINE",
-     "h": 4.0
-    },
-    {
-     "t": "Börsentag am 21.12.: Viking bricht ein, Anthropic gibt nach, MTU erholt sich",
-     "p": "www.sharewise.com",
-     "h": 4.1
-    },
-    {
-     "t": "MTU Aero Engines legt kräftig zu",
-     "p": "재경일보",
-     "h": 4.5
-    },
-    {
-     "t": "Schlussglocke Frankfurt: DAX startet mit deutlichem Plus – MTU und Daimler Truck an der Spitze",
-     "p": "Der Aktionär",
-     "h": 4.6
+     "h": 7.3
     }
    ],
    "bereich": "finanzen"
+  },
+  {
+   "company": "Microsoft",
+   "score": 14.0,
+   "urgency": "HEUTE",
+   "sources": 5,
+   "keywords": [
+    "kurssprung"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Cloudflare Soars 6% as Microsoft CEO Warns AI Cyber Costs Could Be a “Permanent Tax”",
+     "p": "TIKR.com",
+     "h": 4.6
+    },
+    {
+     "t": "Microsoft Aktie am 21.12.: Wieder mehr wert als Nvidia",
+     "p": "AktienCheck.de",
+     "h": 6.2
+    },
+    {
+     "t": "Cybersecurity Stocks Stand to Benefit From Microsoft CEO’s AI Warning",
+     "p": "Barron's",
+     "h": 13.4
+    },
+    {
+     "t": "Microsoft nach dem Kursrutsch: Warum die KI-Story stärker ist als der Aktienkurs",
+     "p": "Finanzen.net",
+     "h": 15.8
+    },
+    {
+     "t": "Nvidia, Microsoft, Apple: Das Risiko der wenigen Großkunden",
+     "p": "AktienCheck.de",
+     "h": 17.1
+    }
+   ],
+   "bereich": "finanzen"
+  },
+  {
+   "bereich": "news",
+   "thema": "Mecklenburg-Vorpommern: Flughafen Rostock-Laage muss durch vorläufiges Insolvenzverfahren",
+   "kategorie": "Auto & Mobilität",
+   "score": 13.2,
+   "urgency": "WOCHE",
+   "sources": 3,
+   "trend": [],
+   "heikel": null,
+   "tokens": [
+    "flughaf",
+    "rostock-l",
+    "insolvenz",
+    "rfahr",
+    "angeordne",
+    "äufig",
+    "mecklenbu",
+    "vorläufig"
+   ],
+   "stichworte": [
+    "Flughafen",
+    "Rostock-Laage",
+    "Insolvenzverfahren",
+    "angeordnet"
+   ],
+   "keywords": [
+    "insolvenz"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Insolvenzverfahren für Flughafen Rostock-Laage angeordnet",
+     "p": "tagesschau.de",
+     "h": 8.6,
+     "u": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/flughafen-rostock-laage-gericht-ordnet-insolvenzverfahren-an,flughafen-558.html"
+    },
+    {
+     "t": "Mecklenburg-Vorpommern: Flughafen Rostock-Laage muss durch vorläufiges Insolvenzverfahren",
+     "p": "spiegel.de",
+     "h": 10.6,
+     "u": "https://www.spiegel.de/wirtschaft/unternehmen/mecklenburg-vorpommern-flughafen-rostock-laage-muss-durch-vorlaeufiges-insolvenzverfahren-a-a19df261-6be5-40bf-aff5-0776036d04ed#ref=rss"
+    },
+    {
+     "t": "Ziviler Flugbetrieb eingestellt: Flughafen Rostock-Laage ist insolvent - Frau des Windparkbetrügers Holt involviert?",
+     "p": "n-tv.de",
+     "h": 13.5
+    }
+   ]
   },
   {
    "company": "AMD",
-   "score": 19.8,
-   "urgency": "HEUTE",
-   "sources": 18,
+   "score": 13.0,
+   "urgency": "WOCHE",
+   "sources": 5,
    "keywords": [
-    "kurssprung",
-    "politik"
+    "kurssprung"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "AMD Adrenalin 26.12.1: Videoprobleme auf Radeon-Karten",
-     "p": "KarloBag.eu",
-     "h": 1.1
+     "t": "Cathie Wood's ARK Boosted Its AMD Stake by 14% in Two Weeks. The Chip Stock Just Fell 3% Today After an 18% Weekly Surge",
+     "p": "24/7 Wall St.",
+     "h": 10.4
     },
     {
-     "t": "Die Nutzer erhalten einen Intel Nova Lake-Chip mit 52 Kernen vor dem Desktop-PC mit AMD Zen 6-Prozessor.",
-     "p": "GameGPU",
-     "h": 1.4
+     "t": "Mini-PCs statt Grafikkarten: Palit bringt kleine PCs mit Nvidia RTX Spark und AMD-Chips",
+     "p": "ComputerBase",
+     "h": 14.8
     },
     {
-     "t": "AMD (Advanced Micro Devices) Aktie News: AMD (Advanced Micro Devices) am Abend im Minus",
-     "p": "finanzen.ch",
-     "h": 1.9
+     "t": "Söllner: 10x KI-Chance 2027! Meine 3 Favoriten + Nvidia, IonQ, Bitcoin, Bloom, Meta, AMD!",
+     "p": "Der Aktionär",
+     "h": 16.5
     },
     {
-     "t": "AMD Aktie: Radeon-Preise sollen später steigen",
-     "p": "Börse Express",
-     "h": 2.8
+     "t": "AMD Aktie: Teuer trotz Rücksetzer",
+     "p": "Kapitalmarktexperten",
+     "h": 40.7
     },
     {
-     "t": "AMD-Aktie bei 462,05 Euro – 2,00 % gefallen",
-     "p": "IT Journal",
-     "h": 3.3
+     "t": "AMD Stock Falls Nearly 36% From High: Can It Return to $600 by 2027?",
+     "p": "HK MoneyClub",
+     "h": 47.2
     }
    ],
    "bereich": "finanzen"
-  },
-  {
-   "bereich": "news",
-   "thema": "Grönlands Regierungschef schildert seine Furcht vor einer Entführung durch die USA",
-   "kategorie": "Geopolitik",
-   "score": 12.2,
-   "urgency": "WOCHE",
-   "sources": 5,
-   "trend": [],
-   "heikel": null,
-   "tokens": [
-    "usa",
-    "grönland",
-    "regierung",
-    "ngschef",
-    "entführun",
-    "fürchtet",
-    "schildert",
-    "furcht"
-   ],
-   "stichworte": [
-    "USA",
-    "Grönlands",
-    "Regierungschef",
-    "Entführung",
-    "fürchtete"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "USA: US-Konflikt um Grönland: Regierungschef fürchtete Entführung",
-     "p": "sueddeutsche.de",
-     "h": 4.7,
-     "u": "https://www.sueddeutsche.de/politik/usa-news-liveblog-donald-trump-groenland-jens-frederik-nielsen-entfuehrung-li.3593852"
-    },
-    {
-     "t": "Den USA alles zugetraut: Grönlands verzweifelter Regierungschef hielt Entführung für möglich",
-     "p": "n-tv.de",
-     "h": 6.5,
-     "u": "https://www.n-tv.de/politik/Groenland-Regierungschef-hielt-Entfuehrung-fuer-moeglich-id31668481.html"
-    },
-    {
-     "t": "Grönlands Regierungschef schildert seine Furcht vor einer Entführung durch die USA",
-     "p": "WELT",
-     "h": 6.9
-    },
-    {
-     "t": "Grönlands Regierungschef schildert seine Furcht vor einer Entführung durch die USA",
-     "p": "WELT",
-     "h": 6.9
-    },
-    {
-     "t": "Grönland: Jens-Frederik Nielsen sagt, er habe sich auf Entführung durch USA vorbereitet",
-     "p": "spiegel.de",
-     "h": 7.1,
-     "u": "https://www.spiegel.de/ausland/groenland-jens-frederik-nielsen-sagt-er-habe-sich-auf-entfuehrung-durch-usa-vorbereitet-a-2f005fb1-1963-44fb-9f64-beb2099ed13f#ref=rss"
-    }
-   ]
-  },
-  {
-   "bereich": "news",
-   "thema": "Thüringen: Drei Verletzte bei Messerattacke an Schule – 17-Jähriger wird von Erwachsenen überwältigt",
-   "kategorie": "Politik Deutschland",
-   "score": 11.8,
-   "urgency": "WOCHE",
-   "sources": 5,
-   "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "tokens": [
-    "schul",
-    "thüring",
-    "jährig",
-    "verletzt",
-    "drei",
-    "überwälti",
-    "erwachsen",
-    "wältigt"
-   ],
-   "stichworte": [
-    "Schule",
-    "Thüringen",
-    "Jähriger",
-    "Verletzte",
-    "Drei",
-    "überwältigt"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Thüringen: Drei Verletzte bei Messerattacke an Schule – 17-Jähriger wird von Erwachsenen überwältigt",
-     "p": "WELT",
-     "h": 2.8
-    },
-    {
-     "t": "Mühlhausen: Drei Personen an Schule in Thüringen verletzt – 17-Jähriger festgenommen",
-     "p": "faz.net",
-     "h": 2.9,
-     "u": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/thueringen-drei-personen-an-schule-verletzt-polizei-ermittelt-201796894.html"
-    },
-    {
-     "t": "Drei Verletzte in Thüringen: Erwachsener überwältigt 17-Jährigen nach Messerangriff in Schule",
-     "p": "n-tv.de",
-     "h": 6.3,
-     "u": "https://www.n-tv.de/panorama/Messerangriff-auf-Schueler-Vater-ueberwaeltigt-17-Jaehrigen-id31668858.html"
-    },
-    {
-     "t": "Mühlhausen – Thüringen: 17-Jähriger sticht an Schule auf Menschen ein",
-     "p": "spiegel.de",
-     "h": 6.8,
-     "u": "https://www.spiegel.de/panorama/justiz/muehlhausen-thueringen-17-jaehriger-sticht-an-schule-auf-menschen-ein-a-875eafd9-ad68-441d-83d5-8f8dc7054073#ref=rss"
-    },
-    {
-     "t": "Pläne für Thüringer Schulen: Linke-Fraktion macht Abschaffung von Prüfung zur Bedingung",
-     "p": "DIE ZEIT",
-     "h": 11.5
-    }
-   ]
-  },
-  {
-   "bereich": "news",
-   "thema": "Kreuzfahrtschiffe: Meyer Werft bekommt Milliardenauftrag für vier neue Kreuzfahrtschiffe",
-   "kategorie": "Wirtschaft",
-   "score": 10.9,
-   "urgency": "WOCHE",
-   "sources": 4,
-   "trend": [],
-   "heikel": null,
-   "tokens": [
-    "meyer",
-    "werft",
-    "milliarde",
-    "auftrag",
-    "schiff",
-    "kreuzfahr",
-    "msc",
-    "bekommt"
-   ],
-   "stichworte": [
-    "Meyer",
-    "Werft",
-    "Milliardenauftrag",
-    "Kreuzfahrtschiffe"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Kreuzfahrtschiffe: Meyer Werft bekommt Milliardenauftrag für vier neue Kreuzfahrtschiffe",
-     "p": "DIE ZEIT",
-     "h": 3.3
-    },
-    {
-     "t": "Schiffbau: Reederei MSC könnte bei Meyer Werft einsteigen",
-     "p": "faz.net",
-     "h": 3.7,
-     "u": "https://www.faz.net/aktuell/wirtschaft/reederei-msc-koennte-bei-meyer-werft-einsteigen-201797462.html"
-    },
-    {
-     "t": "Aufträge für Kreuzfahrtschiffe: Gerettete Meyer Werft zieht Milliardenauftrag an Land",
-     "p": "n-tv.de",
-     "h": 4.1,
-     "u": "https://www.n-tv.de/wirtschaft/Gerettete-Meyer-Werft-zieht-Milliardenauftrag-an-Land-id31669260.html"
-    },
-    {
-     "t": "Meyer Werft: Milliardendeal mit MSC Cruises komplett",
-     "p": "spiegel.de",
-     "h": 4.2,
-     "u": "https://www.spiegel.de/wirtschaft/unternehmen/meyer-werft-milliardendeal-mit-msc-cruises-komplett-a-d78c7775-60ff-48eb-84f4-9e24461093d4#ref=rss"
-    }
-   ]
-  },
-  {
-   "bereich": "news",
-   "thema": "Datenlecks bei IKEA, mydealz, Yodeck, Eurostar und Native Instruments",
-   "kategorie": "Tech & KI",
-   "score": 10.9,
-   "urgency": "WOCHE",
-   "sources": 4,
-   "trend": [],
-   "heikel": null,
-   "tokens": [
-    "datenleck",
-    "ikea",
-    "eurostar",
-    "betroff",
-    "nativ",
-    "mydealz",
-    "yodeck",
-    "rument"
-   ],
-   "stichworte": [
-    "Datenleck",
-    "IKEA",
-    "Eurostar",
-    "betroffen",
-    "Native",
-    "mydealz"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "IKEA warnt Kunden vor Datenleck: Auch Flaconi betroffen",
-     "p": "BILD",
-     "h": 5.0
-    },
-    {
-     "t": "Datenlecks bei IKEA, mydealz, Yodeck, Eurostar und Native Instruments",
-     "p": "heise.de",
-     "h": 9.5,
-     "u": "https://www.heise.de/news/Datenlecks-bei-IKEA-mydealz-Yodeck-Eurostar-und-Native-Instruments-11567912.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
-    },
-    {
-     "t": "Datenlecks bei IKEA, mydealz, Yodeck, Eurostar und Native Instruments",
-     "p": "heise online",
-     "h": 9.5
-    },
-    {
-     "t": "Eurostar: Bahnunternehmen meldet Datenleck bei Zulieferer – Kundendaten betroffen",
-     "p": "Spiegel",
-     "h": 20.5
-    }
-   ]
   }
  ]
 }
