@@ -68,5 +68,61 @@
   "credit": "Foto: Globetrotter19 · CC BY-SA 3.0 · Wikimedia Commons",
   "page": "https://commons.wikimedia.org/wiki/File:UniCredit_Bank,_2019_Si%C3%B3fok.jpg",
   "focus": null
+ },
+ "kapitol": {
+  "kind": "photo",
+  "file": "proben/looks/fotos/mkapitol_photo.jpg",
+  "credit": "Foto: United_States_Capitol_-_west_front.jpg: Architect of the Cap · Public domain · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
+  "focus": null
+ },
+ "trump": {
+  "kind": "photo",
+  "file": "proben/looks/fotos/mtrump_photo.jpg",
+  "credit": "Foto: Daniel Torok · Public domain · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+  "focus": null
+ },
+ "asml": {
+  "kind": "photo",
+  "file": "proben/looks/fotos/masml_photo.jpg",
+  "credit": "Foto: A ansems · Public domain · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:ASML_headquarters_Veldhoven.jpg",
+  "focus": null
+ },
+ "binnenhof": {
+  "kind": "photo",
+  "file": "proben/looks/fotos/mbinnenhof_photo.jpg",
+  "credit": "Foto: Michielverbeek · CC BY-SA 4.0 · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Den_Haag,_het_Binnenhof_diverse_RM_met_de_Hofvijver_op_de_voorgrond_foto8_2015-08-05_18.56.jpg",
+  "focus": null
+ },
+ "euflaggen": {
+  "kind": "photo",
+  "file": "proben/looks/fotos/meuflaggen_photo.jpg",
+  "credit": "Foto: Thijs ter Haar · CC BY 2.0 · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:European_Union_Flags_2.jpg",
+  "focus": null
+ },
+ "labor": {
+  "kind": "photo",
+  "file": "proben/looks/fotos/mlabor_photo.jpg",
+  "credit": "Foto: U.S. Department of Energy · Public domain · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Silicon_wafer_researcher.jpg",
+  "focus": null
+ },
+ "wafer": {
+  "kind": "photo",
+  "file": "proben/looks/fotos/mwafer_photo.jpg",
+  "credit": "Foto: Enrique Jiménez · CC BY-SA 2.0 · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg",
+  "focus": null
+ },
+ "weisseshaus": {
+  "kind": "photo",
+  "file": "proben/looks/fotos/mweisseshaus_photo.jpg",
+  "credit": "Foto: Tomascastelazo · CC BY-SA 4.0 · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Edificio_Grassy_(Gran_V%C3%ADa_1)_-_north_facade_-_relief_over_entrance.jpg",
+  "focus": null
  }
 }
