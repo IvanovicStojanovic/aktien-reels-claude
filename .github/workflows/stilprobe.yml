@@ -11,7 +11,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      TTS_ENGINE: piper
+      TTS_ENGINE: google
+      GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+      GOOGLE_VOICE: ${{ vars.GOOGLE_VOICE || 'de-DE-Chirp3-HD-Charon' }}
+      GOOGLE_RATE: ${{ vars.GOOGLE_RATE || '1.15' }}
       PIPER_VOICE: ${{ vars.PIPER_VOICE || 'de_DE-thorsten-high' }}
       PIPER_SPEED: ${{ vars.PIPER_SPEED || '1.18' }}
       PIPER_NOISE: ${{ vars.PIPER_NOISE || '0.45' }}
