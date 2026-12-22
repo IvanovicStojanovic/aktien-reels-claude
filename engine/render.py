@@ -925,6 +925,12 @@ def lint_spec(spec):
             for b in sc["beats"]:
                 if not sub_layout(b["say"])[2]:
                     probs.append(f"Szene {i}: Sprechtext zu lang für Untertitel ({len(b['say'].split())} Wörter)")
+        ort = sc.get("ort")
+        if ort is not None:
+            import globus
+            gut = isinstance(ort, dict) and all(str(ort.get(k) or "EU").upper() in {"EU", *globus.laender()} for k in ("land", "pfeil"))
+            if not gut or not ort.get("land"):
+                probs.append(f"Szene {i}: ort braucht ein zweistelliges Länderkürzel, z. B. {{\"land\": \"NL\"}}")
         src = sc.get("source", "")
         if src and font(28, "regular").getlength(src) > 2 * 940:
             probs.append(f"Szene {i}: Quellenzeile zu lang")
@@ -1188,7 +1194,8 @@ def main():
     ap.add_argument("--keep", action="store_true")
     ap.add_argument("--lint", action="store_true")
     ap.add_argument("--no-music", action="store_true")
-    ap.add_argument("--stil", choices=["v2", "v3"], help="v3 = Wisch-Übergänge, große Untertitel, Fotos bildfüllend")
+    ap.add_argument("--stil", choices=["v2", "v3", "v4"],
+                    help="v3 = Wisch-Übergänge, Fotos bildfüllend; v4 = Globus als Bühne (engine/globus.py)")
     a = ap.parse_args()
 
     spec = json.load(open(a.spec, encoding="utf-8"))
@@ -1199,7 +1206,8 @@ def main():
 
     import numpy as np
     import cv2
-    neu = (a.stil or os.environ.get("REEL_STIL") or spec.get("stil") or "v2") == "v3"
+    stil = a.stil or os.environ.get("REEL_STIL") or spec.get("stil") or "v2"
+    neu = stil in ("v3", "v4")
 
     # ---- Zeitplan
     beats = []
@@ -1224,6 +1232,17 @@ def main():
     speech_end = t
     total = t + TAIL
     nframes = int(math.ceil(total * FPS))
+
+    buehne = None
+    if stil == "v4":  # Kann der Globus eine Szene nicht zeigen, wird das ganze Reel in v3 gerendert.
+        try:
+            import globus
+            buehne = globus.Buehne(spec, beats, total, a.audio)
+            for b in beats:
+                buehne.bild(b["start"] + 0.7 * b["dur"])
+        except Exception as e:  # noqa: BLE001
+            print(f"::warning::Globus-Stil nicht möglich, nehme v3: {type(e).__name__}: {e}")
+            buehne = None
 
     scenes = []
     for si, sc in enumerate(spec["scenes"]):
@@ -1383,6 +1402,8 @@ def main():
     os.makedirs(a.workdir, exist_ok=True)
     fx_path = os.path.join(a.workdir, "fx.wav")
     mus_path = os.path.join(a.workdir, "musik.wav")
+    if buehne:
+        sfx = buehne.sfx
     if not a.no_music:
         make_sfx(total, sfx, fx_path)
         make_music(total, mus_path)
@@ -1516,8 +1537,15 @@ def main():
         return Image.fromarray(cv2.blur(np.ascontiguousarray(bild), (n, 1) if ax else (1, n)))
 
     scene_i = 0
+    fertig = globus.bilder(buehne, [fr / FPS for fr in range(nframes)]) if buehne else None
     for fr in range(nframes):
         tm = fr / FPS
+        if fertig:
+            roh = next(fertig)
+            proc.stdin.write(roh)
+            if fr in sheet_marks:
+                thumbs[fr] = Image.frombytes("RGB", (W, H), roh).resize((270, 480), Image.LANCZOS)
+            continue
         while scene_i < len(scenes) - 1 and tm >= scenes[scene_i]["end"] - 1e-6:
             scene_i += 1
         s = scenes[scene_i]
@@ -1547,6 +1575,8 @@ def main():
         if fr in sheet_marks:
             thumbs[fr] = frame.resize((270, 480), Image.LANCZOS)
 
+    if fertig:
+        fertig.close()  # Rechenprozesse beenden, sonst bleibt die Leitung zu ffmpeg offen
     proc.stdin.close()
     if proc.wait() != 0:
         raise SystemExit("ffmpeg fehlgeschlagen")

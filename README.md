@@ -45,6 +45,8 @@ GitHub Actions: privat 2.000 Minuten im Monat gratis. Der Scout alle 30 Minuten 
 - **Renderer v2** (`engine/render.py`): echte Animation (einfahrende Karten, hochzählende Zahlen, Zoom,
   Fortschrittsbalken), Untertitel mit Wort-für-Wort-Hervorhebung, Text passt sich automatisch an,
   leise Musik und Soundeffekte (`--no-music` schaltet sie ab).
+- **Stil** (`config.json` → `stil`): `v4` = Globus als Bühne (`engine/globus.py`, Karten und Flaggen in `assets/globus/`),
+  `v3` = Fotos bildfüllend, `v2` = Tafeln. Kann v4 eine Szene nicht zeigen, wird automatisch v3 genommen.
 - **Layout-Prüfung** läuft im Prüfer (`check.py`) und einzeln mit `python3 engine/render.py spec.json --lint`.
   Texte, die nicht passen, werden schon vor dem Rendern gemeldet (zum Beispiel mehr als etwa 18 Wörter pro Beat).
 - **Stimme:** `engine/tts.py` bereitet Zahlen, Einheiten und Fachwörter für die Aussprache auf.
