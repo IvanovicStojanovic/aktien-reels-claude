@@ -272,6 +272,10 @@ def run(item):
         errors.append("Caption länger als 2200 Zeichen")
     if cap.count("#") > 10:
         warns.append("mehr als 10 Hashtags")
+    if item.get("titelbild"):
+        import titelbild
+        variante = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8")).get("titelbild", "aus")
+        warns += titelbild.pruefen(item["titelbild"], variante)
     if not item.get("erster_kommentar"):
         warns.append("Feld erster_kommentar fehlt: Unter dem Reel erscheint nur eine allgemeine Frage")
 
