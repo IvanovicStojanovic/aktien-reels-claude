@@ -36,6 +36,10 @@ VOICES = [
     ("09_englisch_gemini_puck", "Puck", G, PROMPT_EN, EN, 1.0),
 ]
 
+# Gemini-TTS hat kein Gratiskontingent: nur mit GEMINI_PROBEN=true (Ivans Zustimmung zu den Kosten).
+if os.environ.get("GEMINI_PROBEN", "false") != "true":
+    VOICES = [v for v in VOICES if not v[2]]
+
 out = os.path.join(ROOT, "proben", "chirp")
 os.makedirs(out, exist_ok=True)
 log = []
