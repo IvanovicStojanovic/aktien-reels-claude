@@ -15,7 +15,7 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 - Bildtext und Sprechtext passen Wort für Wort zusammen.
 - Stimme: Google Chirp 3 HD Charon (Ivans Wahl 22.12., Tempo 1,15); Ersatz Piper Thorsten nur bei Ausfall. Sätze kurz und mit Satzzeichen schreiben, Chirp betont danach.
 - Ziel 30 bis 40 Sekunden (seit 21.12.: kürzer, mehr Pepp). Nur das Wichtigste, Nebensätze streichen.
-- Sprechtempo zügig (Stimme mit Tempo 1,18 statt 1,05); langsam klang komisch. Lieber kürzer texten.
+- Sprechtempo zügig; langsam klang komisch. Lieber kürzer texten.
 - "vorher" klingt schlecht ("davor", "vor einem Jahr" nehmen).
 - Zu trocken, packt nicht (21.12.): Die ganze Länge muss Spannung halten, der Hook zählt am meisten.
 - Hook in 1 Sekunde: Konflikt, Folge für den Zuschauer oder Überraschung, konkret ("Ab Januar könnte bei VW das Band stillstehen"). Nie generisch ("Was heißt das?") und keine Behördensprache.
