@@ -16,7 +16,22 @@
    "hook_frage": true,
    "szenen": 7,
    "dauer": 47.7,
-   "experiment": null
+   "experiment": null,
+   "reihe": null,
+   "h24": {
+    "views": 63,
+    "reach": 51,
+    "likes": 4,
+    "comments": 2,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 10,
+    "ig_reels_avg_watch_time": 10616,
+    "ig_reels_video_view_total_time": 647619,
+    "haltequote": 0.223,
+    "teilen_speichern_pro_1000": 39.2,
+    "abgerufen": "2026-12-22T23:32+00:00"
+   }
   },
   "2026-12-21-volkswagen": {
    "id": "2026-12-21-volkswagen",
@@ -39,6 +54,21 @@
     "variante": "direkt",
     "standard": "frage",
     "anleitung": "Hook spricht den Zuschauer direkt an (\"Das betrifft dein Handy.\")"
+   },
+   "reihe": null,
+   "h24": {
+    "views": 245,
+    "reach": 210,
+    "likes": 2,
+    "comments": 9,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 14,
+    "ig_reels_avg_watch_time": 7187,
+    "ig_reels_video_view_total_time": 1645989,
+    "haltequote": 0.18,
+    "teilen_speichern_pro_1000": 4.8,
+    "abgerufen": "2026-12-22T23:32+00:00"
    }
   },
   "2026-12-22-nvidia": {
@@ -62,8 +92,47 @@
     "variante": "fotos",
     "standard": "gemischt",
     "anleitung": "Möglichst viele echte Fotos (Commons) als Hintergrund und Bildtafel"
-   }
+   },
+   "reihe": null
+  },
+  "2026-12-22-commerzbank": {
+   "id": "2026-12-22-commerzbank",
+   "media_id": "17923969809538050",
+   "permalink": "https://www.instagram.com/reel/DhQHddNAG7N/",
+   "gepostet": "2026-12-22T13:04+00:00",
+   "datum": "2026-12-22",
+   "uhrzeit": "14:04",
+   "wochentag": "Di",
+   "firma": "Commerzbank",
+   "dringlichkeit": "EIL",
+   "format": "reel",
+   "kicker": "Commerzbank",
+   "hook": "Commerzbank-Chefin bietet Rückzug an. Und dein Konto?",
+   "hook_frage": true,
+   "szenen": 7,
+   "dauer": 42.5,
+   "experiment": null,
+   "reihe": null
+  },
+  "2026-12-22-zuzahlung": {
+   "id": "2026-12-22-zuzahlung",
+   "media_id": "18346047703272608",
+   "permalink": "https://www.instagram.com/reel/DhQYFd0Tgcn/",
+   "gepostet": "2026-12-22T15:29+00:00",
+   "datum": "2026-12-22",
+   "uhrzeit": "16:29",
+   "wochentag": "Di",
+   "firma": "Rezept-Zuzahlung",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Dein Geld",
+   "hook": "Rezept einlösen: Bald mindestens 7,50 statt 5 Euro",
+   "hook_frage": false,
+   "szenen": 6,
+   "dauer": 27.4,
+   "experiment": null,
+   "reihe": "geld"
   }
  },
- "stand": "2026-12-22T07:01+00:00"
+ "stand": "2026-12-22T23:32+00:00"
 }

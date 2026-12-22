@@ -2,30 +2,30 @@
 
 Anteil Experimente gerade: 38 %. Eine Variante gilt erst ab 3 Posts als belegt. Verglichen wird der Median nach 24 Stunden.
 
-Noch keine Posts mit 24-Stunden-Zahlen.
-
 ## Hook-Art
 
-- frage (Standard): noch nicht getestet
+- frage (Standard): 1 Posts, Median erreicht 51, Haltequote 22 %
 - zahl: noch nicht getestet
 - schockfakt: noch nicht getestet
-- direkt: noch nicht getestet
+- direkt: 1 Posts, Median erreicht 210, Haltequote 18 %, +312 % gegenüber Standard (noch zu wenig Posts)
+- wandel: noch nicht getestet
 
 ## Länge
 
-- normal (Standard): noch nicht getestet
+- normal (Standard): 2 Posts, Median erreicht 130, Haltequote 20 %
 - kurz: noch nicht getestet
 
 ## Bildmaterial
 
-- gemischt (Standard): noch nicht getestet
+- gemischt (Standard): 2 Posts, Median erreicht 130, Haltequote 20 %
 - screenshots: noch nicht getestet
 - fotos: noch nicht getestet
 
 ## Schluss
 
-- frage (Standard): noch nicht getestet
+- frage (Standard): 2 Posts, Median erreicht 130, Haltequote 20 %
 - ausblick: noch nicht getestet
+- weiterleiten: noch nicht getestet
 
 ## Für Claude
 
