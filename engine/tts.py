@@ -38,6 +38,36 @@ def _de_number(token):
     return words
 
 
+_WAEHRUNG = r"(Euro|Dollar)(?!\w)"
+_BETRAG = r"(?<![\d.,])(\d{1,3}(?:\.\d{3})+|\d+),(\d\d)(?!\d)"
+
+
+def _preise(text):
+    """Preise wie im Alltag (Ivan, 22.12.2026): '7,50 Euro' -> 'sieben Euro fünfzig', '7,50 statt 5 Euro' ->
+    'sieben fünfzig statt ...', '0,50 Euro' -> 'fünfzig Cent'. Andere Kommazahlen (Prozent, Millionen) bleiben."""
+    from num2words import num2words
+
+    def wort(n):
+        return "ein" if n == 1 else num2words(n, lang="de")
+
+    def mit_einheit(m):
+        ganz, cent, einheit = int(m.group(1).replace(".", "")), int(m.group(2)), m.group(3)
+        if not ganz and cent:
+            return f"{wort(cent)} Cent"
+        return f"{wort(ganz)} {einheit}" + (f" {num2words(cent, lang='de')}" if cent else "")
+
+    def ohne_einheit(m):
+        ganz, cent = int(m.group(1).replace(".", "")), int(m.group(2))
+        if not ganz and cent:
+            return f"{wort(cent)} Cent"
+        return num2words(ganz, lang="de") + (f" {num2words(cent, lang='de')}" if cent else "")
+
+    # Betrag ohne eigene Einheit, die Einheit folgt erst nach der zweiten Zahl
+    text = re.sub(_BETRAG + r"(?=\s+(?:statt|auf|bis|und|oder|zu|nach)\s+(?:bisher\s+|zu\s+)?\d[\d.,]*\s+" + _WAEHRUNG + ")",
+                  ohne_einheit, text)
+    return re.sub(_BETRAG + r"\s+" + _WAEHRUNG, mit_einheit, text)
+
+
 def sprechtext(text, dict_path=None):
     """Macht aus Anzeigetext Sprechtext: Fachwörter, Einheiten, Zahlen ausgeschrieben."""
     d = {}
@@ -51,6 +81,7 @@ def sprechtext(text, dict_path=None):
     text = text.replace("%", " Prozent").replace("€", " Euro").replace("$", " Dollar")
     text = re.sub(r"(?<![\w])[−–-](?=\d)", "minus ", text)
     text = re.sub(r"\+(?=\d)", "plus ", text)
+    text = _preise(text)
     text = re.sub(r"\d[\d.]*(?:,\d+)?", lambda m: _de_number(m.group(0).rstrip(".")) + ("." if m.group(0).endswith(".") else ""), text)
     return re.sub(r"\s+", " ", text).strip()
 
