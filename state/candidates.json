@@ -1,388 +1,481 @@
 {
- "stand": "2026-12-22 14:01 UTC",
+ "stand": "2026-12-22 19:51 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
-  "datum": "2026-12-22",
-  "tag": "Di",
-  "platz": "nachmittag",
-  "reihe": "geld",
-  "name": "Dein Geld",
-  "anleitung": "Preise, Fristen, Steuern, Rente, Verträge: was sich im Geldbeutel ändert und ab wann. Keine Anlagetipps."
+  "datum": "2026-12-23",
+  "tag": "Mi",
+  "platz": "morgen",
+  "reihe": "erklaert",
+  "name": "Kurz erklärt",
+  "anleitung": "Die wichtigste Nachricht des Tages, verständlich erklärt, immer mit der Folge für den Zuschauer."
  },
- "heute_produziert": 2,
- "feeds_ok": 31,
- "feeds_fehler": 10,
- "meldungen": 1393,
+ "heute_produziert": 3,
+ "feeds_ok": 42,
+ "feeds_fehler": 0,
+ "meldungen": 2050,
  "trends": {
   "google": [
-   "küchenschlacht heute",
-   "hilfsmittel",
-   "dividende",
-   "thrillerserie",
-   "regensburg",
-   "moabit",
-   "merlsheim",
-   "königsfamilie",
-   "jackpot",
-   "skifahrer"
+   "inter vs lazio",
+   "schlosshotel hugenpoet",
+   "darts heute spielplan",
+   "inter – lazio",
+   "charles leclerc",
+   "frankenpost",
+   "arte",
+   "bahrenfeld",
+   "van barneveld",
+   "julia roberts"
   ],
   "x": [
-   "Säuberung",
    "Kirche",
+   "Säuberung",
    "Weihnachten",
    "Opus 5.6",
-   "#ThaiSELECTxPondPhuwin",
+   "Christmas",
    "Sternsinger",
-   "PPP FAMILY THAI SELECT",
-   "Merz",
-   "Lesch",
-   "Christmas"
+   "Ganondorf",
+   "#ThaiSELECTxPondPhuwin",
+   "Pressearchiv",
+   "PPP FAMILY THAI SELECT"
   ]
  },
  "kandidaten": [
   {
-   "company": "MTU Aero Engines",
+   "company": "Galeria",
    "score": 23.0,
    "urgency": "HEUTE",
-   "sources": 17,
+   "sources": 10,
    "keywords": [
-    "kurssturz",
-    "uebernahme"
+    "insolvenz",
+    "marke_im_wandel"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "MTU Aero Engines-Aktie: Kurs erholt sich",
-     "p": "WELT",
-     "h": 2.1
+     "t": "Wieder insolvent: Wie geht es mit der Galeria-Filiale am Erfurter Anger weiter?",
+     "p": "TAG24",
+     "h": 7.1
     },
     {
-     "t": "MTU Aktie: Point72 erhöht Short-Wette auf 0,84%",
-     "p": "AktienCheck.de",
-     "h": 3.9
+     "t": "Freiburg: 283 Weihnachtswünsche und viele Freiburger, die Freude schenken - Gemeinsam mit GALERIA brachten Malteser und zahlreiche engagiert",
+     "p": "RegioTrends.de",
+     "h": 7.2
     },
     {
-     "t": "MTU Aero Engines-Aktie: Mit deutlich positivem Signal in den Handel",
-     "p": "WELT",
-     "h": 4.0
+     "t": "Sprunghaft mehr Arbeitslose durch Galeria-Lager Auf einen freien Job kommen sechs Fiege-Leute",
+     "p": "Hellweger Anzeiger",
+     "h": 7.9
     },
     {
-     "t": "DAX und MDAX schlagen US-Börsen: MTU und Salzgitter stark",
-     "p": "Dosya Haber",
-     "h": 4.2
+     "t": "Galeria macht Gutscheine wieder gültig – warum Kunden sie vor Weihnachten bald einlösen sollten",
+     "p": "Allgemeine Zeitung",
+     "h": 9.8
     },
     {
-     "t": "MTU Aktie am 22.12.: Was ein Melrose-Kauf kosten würde",
-     "p": "AktienCheck.de",
-     "h": 4.7
+     "t": "Galeria muss zu Weihnachten zittern – diese Details lassen wenig Hoffnung",
+     "p": "DerWesten",
+     "h": 11.4
     }
    ],
    "bereich": "finanzen",
-   "passt_zur_reihe": false
-  },
-  {
-   "company": "Amazon",
-   "score": 19.8,
-   "urgency": "HEUTE",
-   "sources": 45,
-   "keywords": [
-    "kurssprung",
-    "politik"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Zelda: Ocarina of Time für die Switch 2: So funktioniert der legale Import-Trick über Amazon Japan",
-     "p": "Netzwelt",
-     "h": 0.3
-    },
-    {
-     "t": "iPhone 17 bei Amazon: Salbei und Weiß kosten jetzt jeweils 999 Euro",
-     "p": "BornCity",
-     "h": 0.4
-    },
-    {
-     "t": "Amazon Prime Video im Dezember: Diese Titel müssen nach Weihnachten gehen",
-     "p": "BILD",
-     "h": 0.5
-    },
-    {
-     "t": "«Wir bei Amazon suchen Allzweckroboter»",
-     "p": "Finanz und Wirtschaft",
-     "h": 0.6
-    },
-    {
-     "t": "Amazon Aktie: Morgan Stanley taxiert den Atomstrom-Preis",
-     "p": "Finanztrends",
-     "h": 1.0
-    }
-   ],
-   "bereich": "finanzen",
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
   },
   {
    "company": "SAP",
-   "score": 14.8,
+   "score": 20.6,
    "urgency": "HEUTE",
-   "sources": 4,
+   "sources": 44,
    "keywords": [
     "uebernahme"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "SAP plant Milliardenübernahme – Abschluss bereits in Kürze?",
-     "p": "wallstreetONLINE",
-     "h": 4.1
+     "t": "SAP-Aktie bei 187,48 Euro – 2,26 % gestiegen",
+     "p": "IT Journal",
+     "h": 0.9
     },
     {
-     "t": "SAP Aktie: Konzern will Milliarden-Start-up Pigment kaufen",
+     "t": "SAP in exklusiven Gesprächen über Übernahme der KI-Planungsplattform Pigment",
+     "p": "MarketScreener Deutschland",
+     "h": 1.7
+    },
+    {
+     "t": "Beste DAX-Aktien 22.12.: SAP rutscht in die Flop 10",
      "p": "AktienCheck.de",
-     "h": 4.9
+     "h": 1.8
     },
     {
-     "t": "SAP ADR Aktie: SAP verhandelt exklusiv über Pigment-Übernahme",
-     "p": "Goldesel.de",
-     "h": 6.4
+     "t": "SAP Aktie DAX Verlierer: Pigment-Deal und Tech-Schwäche drücken – Zahlt SAP zu viel für den KI-Schub?",
+     "p": "AktienCheck.de",
+     "h": 2.7
     },
     {
-     "t": "SAP-Aktie: Was unterschätzt die Börse bei diesem DAX-Riesen?",
-     "p": "sharedeals.de",
-     "h": 27.3
+     "t": "Neuer Kursturbo für die SAP-Aktie? KI-Übernahme könnte das Geschäft mit Bestandskunden ankurbeln",
+     "p": "Börse Online",
+     "h": 2.9
     }
    ],
    "bereich": "finanzen",
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
   },
   {
    "bereich": "news",
    "thema": "Bundesratsbeschluss - SPD kritisiert Merz' Nein zur Prüfung von AfD-Verbotsantrag durch Bund-Länder-Gruppe",
    "kategorie": "Politik Deutschland",
-   "score": 13.4,
-   "urgency": "WOCHE",
+   "score": 17.4,
+   "urgency": "HEUTE",
    "sources": 4,
    "trend": [
     "X-Trend: Merz"
    ],
    "heikel": null,
    "tokens": [
-    "merz",
-    "bund-länd",
     "afd-verbo",
+    "merz",
     "prüfung",
-    "nein",
-    "schlus",
-    "bundesrat",
-    "kritisier"
+    "bund-länd",
+    "kritisier",
+    "kanzl",
+    "absag",
+    "bundesrat"
    ],
    "stichworte": [
+    "AfD-Verbotsantrag",
     "Merz",
-    "Bund-Länder-Gruppe",
-    "AfD-Verbot",
     "Prüfung",
-    "Nein"
+    "Bund-Länder-Gruppe",
+    "kritisiert",
+    "Kanzler"
    ],
-   "keywords": [],
+   "keywords": [
+    "marke_im_wandel"
+   ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
-     "p": "zeit.de",
-     "h": 0.0,
-     "u": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-friedrich-merz-bundesrat-cdu"
+     "t": "Kanzler Merz lehnt Prüfung eines AfD-Verbotsverfahrens durch Bund-Länder-AG ab",
+     "p": "tagesschau.de",
+     "h": 0.2,
+     "u": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705746.html"
     },
     {
-     "t": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
-     "p": "zeit.de",
-     "h": 0.0,
-     "u": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-friedrich-merz-bundesrat-cdu"
+     "t": "Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz",
+     "p": "tagesschau.de",
+     "h": 1.9,
+     "u": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html"
+    },
+    {
+     "t": "Absage an Bund-Länder-Gruppe: Ist ein AfD-Verbotsantrag jetzt vom Tisch?",
+     "p": "tagesschau.de",
+     "h": 3.2,
+     "u": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-bund-laender-100.html"
+    },
+    {
+     "t": "Debatte um AfD-Verbot: Friedrich Merz stellt sich gegen Ministerpräsidenten",
+     "p": "FAZ",
+     "h": 4.1
     },
     {
      "t": "Bundesratsbeschluss - SPD kritisiert Merz' Nein zur Prüfung von AfD-Verbotsantrag durch Bund-Länder-Gruppe",
      "p": "Deutschlandfunk",
-     "h": 0.9
-    },
-    {
-     "t": "\"Nach Ruhe sieht das nicht aus\", Nicole Kohnert, ARD Berlin, zu Kanzler Merz' Nein zu Bund-Länder-AG für AfD-Prüfung",
-     "p": "tagesschau.de",
-     "h": 2.8,
-     "u": "https://www.tagesschau.de/video/video-1705370.html"
-    },
-    {
-     "t": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
-     "p": "tagesschau.de",
-     "h": 4.8,
-     "u": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
+     "h": 5.7
     }
    ],
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
   },
   {
    "bereich": "news",
-   "thema": "Sebastian Kisters, ARD Madrid, zur spanischen Weihnachtslotterie \"El Gordo\"",
-   "kategorie": "Wirtschaft",
-   "score": 10.9,
-   "urgency": "WOCHE",
-   "sources": 3,
+   "thema": "EU und Großbritannien verschieben Zölle auf Elektrofahrzeuge um zwei Jahre",
+   "kategorie": "Geopolitik",
+   "score": 16.1,
+   "urgency": "HEUTE",
+   "sources": 7,
    "trend": [],
    "heikel": null,
    "tokens": [
-    "gordo",
-    "spanisch",
-    "otteri",
-    "weihnacht",
-    "sebastia",
-    "kister",
-    "ard",
-    "madrid"
+    "eu",
+    "großbrita",
+    "tanni",
+    "zölle",
+    "verschieb",
+    "zwei",
+    "elektroau",
+    "roauto"
    ],
    "stichworte": [
-    "Gordo",
-    "spanischen",
-    "Weihnachtslotterie",
-    "Sebastian",
-    "Kisters"
+    "EU",
+    "Großbritannien",
+    "Zölle",
+    "verschieben",
+    "zwei"
    ],
    "keywords": [
-    "zahlen"
+    "politik"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Sebastian Kisters, ARD Madrid, zur spanischen Weihnachtslotterie \"El Gordo\"",
-     "p": "tagesschau.de",
-     "h": 0.2,
-     "u": "https://www.tagesschau.de/video/video-1705466.html"
+     "t": "EU und Großbritannien verschieben Zölle auf Elektrofahrzeuge um zwei Jahre",
+     "p": "aktien.news",
+     "h": 5.8
     },
     {
-     "t": "„El Gordo“ 2026: Provinzstadt räumt 800 Millionen Euro bei Weihnachtslotterie ab",
-     "p": "faz.net",
-     "h": 0.4,
-     "u": "https://www.faz.net/aktuell/gesellschaft/trends-nischen/spanische-weihnachtslotterie-provinzstadt-aranda-de-duero-raeumt-el-gordo-ab-201799402.html"
+     "t": "Großbritannien und EU verschieben Zölle auf Elektroautos erneut bis 2028",
+     "p": "IDNFinancials",
+     "h": 8.5
     },
     {
-     "t": "Lotterie \"El Gordo\" versetzt spanische Stadt in Freudentaumel",
-     "p": "tagesschau.de",
-     "h": 0.5,
-     "u": "https://www.tagesschau.de/ausland/europa/spanien-lotterie-elgordo-100.html"
+     "t": "EU und Großbritannien setzen E-Auto-Zölle für zwei Jahre aus",
+     "p": "aktien.news",
+     "h": 10.3
     },
     {
-     "t": "El Gordo 2026: Uhrzeit, Livestream und Gewinnzahlen der spanischen Weihnachtslotterie",
+     "t": "Abkommen zwischen der EU und dem Vereinigten Königreich zur Verschiebung der Zölle auf Elektroautos und Batterien um zwei Jahre",
+     "p": "Informat.ro",
+     "h": 11.6
+    },
+    {
+     "t": "E-Autos: EU und Großbritannien wenden Zölle vorerst ab",
+     "p": "Logistik Heute",
+     "h": 13.0
+    }
+   ],
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Kindergeld 2027: Im Januar gibt es nur 259 Euro statt 267 Euro, wann das Geld nachkommen soll",
+   "kategorie": "Geld & Alltag",
+   "score": 15.1,
+   "urgency": "HEUTE",
+   "sources": 7,
+   "trend": [],
+   "heikel": null,
+   "tokens": [
+    "geld",
+    "kindergel",
+    "januar",
+    "wann",
+    "konto",
+    "statt",
+    "rente",
+    "dezemb"
+   ],
+   "stichworte": [
+    "Geld",
+    "Kindergeld",
+    "Januar",
+    "Wann",
+    "Konto",
+    "statt"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Kindergeld 2027: Im Januar gibt es nur 259 Euro statt 267 Euro, wann das Geld nachkommen soll",
+     "p": "Frankfurter Rundschau",
+     "h": 4.0
+    },
+    {
+     "t": "Rente im Dezember 2026: Wann ist das Geld in diesem Monat auf dem Konto?",
      "p": "RND.de",
-     "h": 2.9
+     "h": 6.9
+    },
+    {
+     "t": "Kindergeld-Auszahlung Januar 2027: An diesen Tagen ist es so weit",
+     "p": "DerWesten",
+     "h": 7.2
+    },
+    {
+     "t": "Mehr Geld bei Rente, Kindergeld und Mindestlohn im neuen Jahr – was 2027 teurer wird",
+     "p": "SOL.DE",
+     "h": 8.5
+    },
+    {
+     "t": "259 statt 267 Euro: Warum Eltern im Januar weniger Kindergeld als geplant bekommen",
+     "p": "CHIP",
+     "h": 8.7
+    }
+   ],
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Energieversorgung - Bundeswirtschaftsministerin Reiche (CDU) hofft auf Rückkehr zur Atomkraft",
+   "kategorie": "Politik Deutschland",
+   "score": 14.4,
+   "urgency": "HEUTE",
+   "sources": 4,
+   "trend": [],
+   "heikel": null,
+   "tokens": [
+    "reich",
+    "atomkraft",
+    "hofft",
+    "isteri",
+    "energieve",
+    "cdu",
+    "sorgung",
+    "bundeswir"
+   ],
+   "stichworte": [
+    "Reiche",
+    "Atomkraft",
+    "hofft",
+    "Energieversorgung",
+    "CDU"
+   ],
+   "keywords": [
+    "rueckkehr"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Energieversorgung - Bundeswirtschaftsministerin Reiche (CDU) hofft auf Rückkehr zur Atomkraft",
+     "p": "Deutschlandfunk",
+     "h": 1.0
+    },
+    {
+     "t": "Wirtschaftsministerin Reiche: Mit Energie anecken",
+     "p": "tagesschau.de",
+     "h": 4.3,
+     "u": "https://www.tagesschau.de/inland/innenpolitik/reiche-wirtschaftsministerin-bilanz-100.html"
+    },
+    {
+     "t": "Atomkraft-Comeback in Deutschland: Ministerin Reiche drängt auf „Umkehr“",
+     "p": "Merkur.de",
+     "h": 6.1
+    },
+    {
+     "t": "Kleine modulare Reaktoren: Reiche hofft auf baldige Atomkraft-Wende",
+     "p": "faz.net",
+     "h": 9.0,
+     "u": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/warum-katherina-reiche-auf-eine-baldige-atomkraft-wende-hofft-accg-201798987.html"
+    }
+   ],
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Ukraine-Krieg: Wolodymyr Selenskyj meldet Volltreffer mit heimisch produzierter Rakete FP-7",
+   "kategorie": "Geopolitik",
+   "score": 18.2,
+   "urgency": "HEUTE",
+   "sources": 5,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "tokens": [
+    "selenskyj",
+    "raket",
+    "ukraine-k",
+    "chaft",
+    "botschaft",
+    "londo",
+    "wolodymyr",
+    "treff"
+   ],
+   "stichworte": [
+    "Selenskyj",
+    "Rakete",
+    "Ukraine-Krieg",
+    "Botschafter",
+    "London"
+   ],
+   "keywords": [
+    "fuehrungswechsel"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Ukraine-Krieg: Wolodymyr Selenskyj meldet Volltreffer mit heimisch produzierter Rakete FP-7",
+     "p": "spiegel.de",
+     "h": 0.5,
+     "u": "https://www.spiegel.de/wissenschaft/technik/ukraine-krieg-wolodymyr-selenskyj-meldet-volltreffer-mit-heimisch-produzierter-rakete-fp-7-a-e40f19e3-9199-471f-860e-eeab569fb175#ref=rss"
+    },
+    {
+     "t": "Neue Patriotraketen? Selenskyj zuversichtlich nach Telefonat mit Trump | Ukraine-News",
+     "p": "T-Online",
+     "h": 3.4
+    },
+    {
+     "t": "Ukraine-Krieg: Selenskyj irritiert über Rücktritt von ukrainischem Botschafter in London",
+     "p": "WELT",
+     "h": 3.8
+    },
+    {
+     "t": "Ukraine-Krieg: Selenskyj irritiert über Rücktritt von ukrainischem Botschafter in London",
+     "p": "WELT",
+     "h": 3.8
+    },
+    {
+     "t": "Ukraine – Wolodymyr Selenskyj: Andrij Janewskyj ersetzt Walerij Saluschnyj als Botschafter in London",
+     "p": "spiegel.de",
+     "h": 4.7,
+     "u": "https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-andrij-janewskyj-ersetzt-walerij-saluschnyj-als-botschafter-in-london-a-10187130-dfa7-4f41-8498-a68e5fb32f3f#ref=rss"
     }
    ],
    "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "7.500 Kamikaze-Drohnen an einem Tag: Ukraine meldet massive russische Angriffe und hohe Verluste",
+   "thema": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
    "kategorie": "Geopolitik",
-   "score": 10.9,
-   "urgency": "WOCHE",
-   "sources": 4,
+   "score": 14.8,
+   "urgency": "HEUTE",
+   "sources": 5,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "tokens": [
     "angriff",
-    "meldet",
+    "hormu",
+    "straß",
     "iran",
-    "kuwait",
-    "verlust",
-    "ukrain",
-    "massiv",
-    "kamikaze-"
+    "meldet",
+    "öltank",
+    "us-ziel",
+    "kuwait"
    ],
    "stichworte": [
-    "Angriffe",
-    "meldet",
+    "Angriff",
+    "Hormus",
+    "Straße",
     "Iran",
-    "Kuwait",
-    "Verluste",
-    "Ukraine"
+    "meldet",
+    "Öltanker"
    ],
-   "keywords": [],
+   "keywords": [
+    "rueckruf_streik_hack"
+   ],
    "neue_entwicklung": false,
    "headlines": [
+    {
+     "t": "Nahost-Konflikt: Erneuter Angriff in Straße von Hormus",
+     "p": "TAG24",
+     "h": 4.1
+    },
+    {
+     "t": "Wieder Angriff in Strasse von Hormus",
+     "p": "Cash",
+     "h": 9.8
+    },
+    {
+     "t": "Iran: Zwei Öltanker in Straße von Hormus auf Minen gelaufen",
+     "p": "国际在线",
+     "h": 10.4
+    },
     {
      "t": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
      "p": "tagesschau.de",
-     "h": 5.9,
+     "h": 11.7,
      "u": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html"
     },
     {
-     "t": "Drohnenangriff im Irak: Iran schwört nach mutmaßlichem US-Angriff im Irak »Rache«",
-     "p": "DIE ZEIT",
-     "h": 6.5
-    },
-    {
-     "t": "Iran greift erneut US-Militärbasis in Kuwait an",
-     "p": "n-tv.de",
-     "h": 12.5
-    },
-    {
-     "t": "7.500 Kamikaze-Drohnen an einem Tag: Ukraine meldet massive russische Angriffe und hohe Verluste",
-     "p": "Frankfurter Rundschau",
-     "h": 29.8
-    },
-    {
-     "t": "7.500 Kamikaze-Drohnen an einem Tag: Ukraine meldet massive russische Angriffe und hohe Verluste",
-     "p": "Frankfurter Rundschau",
-     "h": 29.8
-    }
-   ],
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Anschlag auf Rüstungsfirma befürchtet: Festnahmen in Südbaden",
-   "kategorie": "Geopolitik",
-   "score": 10.7,
-   "urgency": "WOCHE",
-   "sources": 3,
-   "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "tokens": [
-    "anschlag",
-    "gsfirma",
-    "rüstungsf",
-    "festnahm",
-    "befürchte",
-    "südbad",
-    "vereitelt",
-    "rgründ"
-   ],
-   "stichworte": [
-    "Anschlag",
-    "Rüstungsfirma",
-    "Festnahmen",
-    "befürchtet",
-    "Südbaden"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Anschlag auf Rüstungsfirma befürchtet: Festnahmen in Südbaden",
+     "t": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
      "p": "tagesschau.de",
-     "h": 1.3,
-     "u": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/baden-festnahme-anschlagsplaene-ruestungsfirma-100.html"
-    },
-    {
-     "t": "Anschlag auf Rüstungsfirma befürchtet: Festnahmen in Südbaden",
-     "p": "tagesschau.de",
-     "h": 3.0
-    },
-    {
-     "t": "Hintergründe noch unklar: Anschlag auf Rüstungsfirma vereitelt - zwei Männer festgenommen",
-     "p": "n-tv.de",
-     "h": 3.9,
-     "u": "https://www.n-tv.de/politik/Anschlag-auf-Ruestungsfirma-vereitelt-zwei-Maenner-festgenommen-id31671241.html"
-    },
-    {
-     "t": "Festnahmen in Polen Geheimdienst vereitelt Anschlag auf Lagerhalle – Russland unter Verdacht",
-     "p": "Der Tagesspiegel",
-     "h": 28.3
+     "h": 11.7,
+     "u": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html"
     }
    ],
    "passt_zur_reihe": false
