@@ -67,8 +67,10 @@ def build(item, engine):
     json.dump(spec, open(spec_path, "w", encoding="utf-8"), ensure_ascii=False)
     voice, durs = tts.synth(item["spec"], out, engine)
     mp4 = os.path.join(out, "reel.mp4")
+    stil = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8")).get("stil", "v2")
     subprocess.check_call([sys.executable, os.path.join(HERE, "render.py"), spec_path, mp4,
-                           "--audio", voice, "--durations", durs, "--workdir", os.path.join(out, "_work")])
+                           "--audio", voice, "--durations", durs, "--workdir", os.path.join(out, "_work"),
+                           "--stil", os.environ.get("REEL_STIL") or stil])
     open(os.path.join(out, "caption.txt"), "w", encoding="utf-8").write(item["caption"])
     try:  # Cover: Ende des Hooks, Schlagzeile und Foto voll sichtbar
         tl = json.load(open(os.path.join(out, "reel_zeitplan.json"), encoding="utf-8"))

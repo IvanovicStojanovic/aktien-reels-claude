@@ -1041,6 +1041,124 @@ def make_sfx(total, sfx_times, path, sr=44100):
     _write_wav(path, out, sr)
 
 
+# ----------------------------------------------------------------- Neuer Stil (stil = "v3")
+WISCH = 0.14          # halbe Dauer des Uebergangs zwischen zwei Szenen
+SUB_MITTE = 1450      # Mitte der grossen Untertitel
+
+
+def voll_szene(sc):
+    """Foto-Szenen bildfuellend: aus der Bildtafel wird der Hintergrund, eine einzelne Personenkarte wird gross."""
+    m = sc.get("media") or {}
+    if sc["type"] == "media" and m.get("resolved") and m.get("kind") == "photo":
+        return dict(sc, type="voll", bg=m, media=None)
+    karten = sc.get("cards") or []
+    if sc["type"] == "cards" and len(karten) == 1 and (karten[0].get("photo") or {}).get("resolved"):
+        return dict(sc, type="person", bg=dict(karten[0]["photo"], kind="photo", portrait=True))
+    return sc
+
+
+def schatten_text(lines, f, fill, gap=1.1):
+    """Text mit weichem Schatten, lesbar auf jedem Foto."""
+    from PIL import ImageFilter
+    img = text_img(lines, f, fill, W, gap=gap, pad=24)
+    sh = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    sh.putalpha(img.getchannel("A").filter(ImageFilter.GaussianBlur(9)).point(lambda v: min(255, int(v * 1.7))))
+    sh.alpha_composite(img)
+    return sh
+
+
+def layout_voll(sc):
+    if not sc.get("text"):
+        return [], []
+    f, lines, ok = fit_lines(sc["text"], "xbold", sizes(112, 44), 940, 2)
+    return [El(0, 350, schatten_text(lines, f, COL["white"]), anim="slam")], [] if ok else ["Überschrift zu lang"]
+
+
+def layout_person(sc):
+    """Name und Aussage gross unter dem bildfuellenden Portraet."""
+    c, issues = sc["cards"][0], []
+    f, lines, ok = fit_lines(c["big"], "xbold", sizes(128, 42), 940, 2)
+    f2, l2, ok2 = fit_lines(c["small"], "bold", sizes(50, 30, 2), 900, 4)
+    if not (ok and ok2):
+        issues.append("Text zur Person zu lang")
+    a = schatten_text(lines, f, color(c.get("color", "white")))
+    b = schatten_text(l2, f2, COL["white"], gap=1.2)
+    y = 1290 - b.height - a.height + 30
+    els = [El(0, y, a, anim="slam", tick=True), El(0, y + a.height - 30, b, delay=0.2)]
+    if sc.get("title"):
+        ft, lt, _ = fit_lines(sc["title"], "bold", sizes(64, 44), 900, 1)
+        els.append(El(0, 350, schatten_text(lt, ft, COL["white"])))
+    return els, issues
+
+
+def kamera(m, w, h):
+    """Foto fuellt das ganze Bild; breite Fotos werden abgeschwenkt, sonst langsamer Zoom (ohne Ruckeln)."""
+    np, cv2 = _np()
+    src = Image.open(m["file"]).convert("RGB")
+    if m.get("portrait"):  # Gesicht frei ueber dem Namen: Foto oben, darunter ins Dunkle auslaufen lassen
+        s = max(w * 1.04 / src.width, 1250 / src.height)
+        foto = src.resize((int(src.width * s + 0.5), int(src.height * s + 0.5)), Image.LANCZOS)
+        ph_ = min(foto.height, h)
+        maske = Image.fromarray(np.interp(np.arange(ph_), [0, ph_ * 0.72, ph_ - 1], [255, 255, 0])
+                                .astype(np.uint8)[:, None].repeat(foto.width, 1))
+        src = Image.new("RGB", (foto.width, int(h * 1.04)), BG_TOP)
+        src.paste(foto.crop((0, 0, foto.width, ph_)), (0, 0), maske)
+    s = max(w / src.width, h / src.height) * 1.04 * max(1.0, float(m.get("zoom") or 1.0))  # zoom: naeher ans Motiv
+    big = np.asarray(src.resize((int(src.width * s + 0.5), int(src.height * s + 0.5)), Image.LANCZOS))
+    bh, bw = big.shape[:2]
+    fokus = m.get("focus") if isinstance(m.get("focus"), list) else None
+    fx, fy = fokus[:2] if fokus else (0.5, 0.0 if m.get("portrait") else 0.5)
+    weg = 0 if m.get("portrait") else min((bw - w) * 0.5, w * 0.30)
+
+    def frame(t, dur):
+        p = min(1.0, max(0.0, t / max(1.0, dur)))
+        z = 1.0 + 0.10 * p
+        cw, ch = w / z, h / z
+        x0 = min(max(0.0, bw * fx - cw / 2 + weg * (p - 0.5)), bw - cw)
+        y0 = min(max(0.0, (bh - ch) * fy), bh - ch)
+        return cv2.warpAffine(big, np.float32([[z, 0, -x0 * z], [0, z, -y0 * z]]), (w, h), flags=cv2.INTER_LINEAR,
+                              borderMode=cv2.BORDER_REPLICATE)
+    return frame
+
+
+def sub_gruppen(text):
+    """Sprechtext in kurze Gruppen teilen: hoechstens 3 Woerter, Schnitt nach Satzzeichen."""
+    words, out, cur = text.split(), [], []
+    for w in words:
+        if cur and len(" ".join(cur + [w])) > 21:
+            out.append(cur)
+            cur = []
+        cur.append(w)
+        if len(cur) == 3 or re.search(r"[.,:;!?]$", w) and not re.search(r"\d\.$", w):
+            out.append(cur)
+            cur = []
+    if cur:
+        # ein einzelnes kurzes Wort am Ende nicht allein stehen lassen
+        if out and len(cur) == 1 and len(" ".join(out[-1] + cur)) <= 21 and not re.search(r"[.,:;!?]$", out[-1][-1]):
+            out[-1] += cur
+        else:
+            out.append(cur)
+    return out
+
+
+def sub_gross(woerter, aktiv):
+    """Grosse Untertitel ohne Kasten: weiss mit schwarzer Kontur, das gesprochene Wort gelb."""
+    text = " ".join(woerter)
+    for s in sizes(88, 48):
+        f = font(s, "xbold")
+        if f.getlength(text) + s * 0.12 * len(woerter) <= 900:
+            break
+    img = Image.new("RGBA", (W, int(f.size * 1.6)), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    sp = f.getlength(" ") + f.size * 0.12
+    x = (W - sum(f.getlength(w) for w in woerter) - sp * (len(woerter) - 1)) / 2
+    for i, w in enumerate(woerter):
+        d.text((x, f.size * 1.2), w, font=f, fill=COL["teal"] if i == aktiv else COL["white"], anchor="ls",
+               stroke_width=9, stroke_fill=(0, 0, 0))
+        x += f.getlength(w) + sp
+    return img
+
+
 def srt_time(t):
     ms = int(round(t * 1000))
     h, ms = divmod(ms, 3600000)
@@ -1070,6 +1188,7 @@ def main():
     ap.add_argument("--keep", action="store_true")
     ap.add_argument("--lint", action="store_true")
     ap.add_argument("--no-music", action="store_true")
+    ap.add_argument("--stil", choices=["v2", "v3"], help="v3 = Wisch-Übergänge, große Untertitel, Fotos bildfüllend")
     a = ap.parse_args()
 
     spec = json.load(open(a.spec, encoding="utf-8"))
@@ -1080,6 +1199,7 @@ def main():
 
     import numpy as np
     import cv2
+    neu = (a.stil or os.environ.get("REEL_STIL") or spec.get("stil") or "v2") == "v3"
 
     # ---- Zeitplan
     beats = []
@@ -1108,8 +1228,10 @@ def main():
     scenes = []
     for si, sc in enumerate(spec["scenes"]):
         sc["_render"] = True
+        if neu:
+            sc = voll_szene(sc)
         bs = [b for b in beats if b["scene"] == si]
-        els, issues = layout_scene(sc)
+        els, issues = {"voll": layout_voll, "person": layout_person}.get(sc["type"], layout_scene)(sc)
         start, end = bs[0]["start"], bs[-1]["start"] + bs[-1]["dur"]
         if si == len(spec["scenes"]) - 1:
             end = total
@@ -1121,16 +1243,24 @@ def main():
                 el.reveal = first["start"] + el.delay - 0.2
             elif el.stage == 0 and ei:
                 el.reveal += min(0.12 * ei, 0.5)
+            if neu and el.stage == 0 and sc.get("type") != "hook":
+                # Der Wisch bringt die Szene mit: Inhalt steht schon, wenn sie ankommt.
+                el.reveal = start - 0.40 + min(0.05 * ei, 0.2)
         for el in els:
             if hasattr(el, "dur"):
                 el.dur = max(1.0, end - el.reveal)
         bgfn = None
         bgm = sc.get("bg") or {}
         if bgm.get("resolved") and bgm.get("kind") == "photo":
-            kb = kenburns(bgm, W, H, zoom=0.10)
+            kb = kamera(bgm, W, H) if neu else kenburns(bgm, W, H, zoom=0.10)
             vign = np.ones((H, 1, 1), np.float32) * 0.42
             vign[:500] = np.linspace(0.18, 0.42, 500)[:, None, None]
             vign[-700:] = np.linspace(0.42, 0.12, 700)[:, None, None]
+            if sc["type"] in ("voll", "person"):  # Foto hell zeigen, nur hinter Text abdunkeln
+                hell = [(0, 0.45), (330, 0.55), (640, 0.95), (1000, 0.95), (1400, 0.45), (H, 0.25)]
+                if sc["type"] == "person":
+                    hell = [(0, 0.6), (420, 1.0), (930, 1.0), (1120, 0.42), (H, 0.2)]
+                vign[:, 0, 0] = np.interp(np.arange(H), [p[0] for p in hell], [p[1] for p in hell])
             bgfn = (lambda t, d, kb=kb, v=vign: (kb(t, d).astype(np.float32) * v).astype(np.uint8))
             credit = text_img([bgm.get("credit", "")[:90]], font(22, "regular"), (200, 204, 214), W)
         src = sc.get("source", "")
@@ -1138,7 +1268,7 @@ def main():
             parts = [x.strip() for x in cr.replace("Foto: ", "").split("·")]
             return f"{parts[0]} ({parts[1]})" if len(parts) > 1 else parts[0]
         credits = [kurz(c["photo"]["credit"]) for c in (sc.get("cards") or [])
-                   if (c.get("photo") or {}).get("resolved") and c["photo"].get("credit")]
+                   if (c.get("photo") or {}).get("resolved") and c["photo"].get("credit") and sc["type"] != "person"]
         if bgfn is not None and sc["type"] != "hook" and bgm.get("credit"):
             credits.insert(0, kurz(bgm["credit"]))
         if credits:
@@ -1155,11 +1285,12 @@ def main():
             if len(lines) > 3:
                 sf = font(21, "regular")
                 lines = wrap(src, sf, 980)[:3]
-            src_img = text_img(lines, sf, COL["muted"], W, gap=1.3)
+            src_img = text_img(lines, sf, (214, 220, 232) if neu and bgfn is not None else COL["muted"], W, gap=1.3)
         if bgfn is not None and sc["type"] == "hook":
             src_img = credit
         scenes.append({"els": els, "bs": bs, "start": start, "end": end, "src": src_img,
-                       "type": sc["type"], "issues": issues, "bgfn": bgfn})
+                       "type": sc["type"], "issues": issues, "bgfn": bgfn,
+                       "src_y": 1300 if neu and sc["type"] in ("voll", "person", "media") else SRC_Y})
     probs = [p for s in scenes for p in s["issues"]]
     if probs:
         print("Layout-Hinweise:", "; ".join(probs), file=sys.stderr)
@@ -1189,6 +1320,25 @@ def main():
             sub_cache[key] = sub_image(f, lines, idx)
         return sub_cache[key]
 
+    def sub_neu(b, tb):
+        """(Bild, Versatz) der grossen Untertitel; jede neue Wortgruppe springt kurz hoch."""
+        _, _, _, weights = b["sub"]
+        span = max(0.4, b["dur"] - 0.30)
+        x = min(span, max(0.0, tb - 0.05)) / span * sum(weights)
+        acc, n = 0.0, 0
+        gruppen = sub_gruppen(b["say"])
+        for gi, g in enumerate(gruppen):
+            g_start = acc
+            for wi in range(len(g)):
+                acc += weights[n]
+                n += 1
+                if x <= acc or n == len(weights):
+                    key = (id(b), gi, wi)
+                    if key not in sub_cache:
+                        sub_cache[key] = sub_gross(g, wi)
+                    seit = tb - 0.05 - g_start / sum(weights) * span
+                    return sub_cache[key], int(16 * (1 - ease(seit / 0.14)))
+
     # ---- Hintergrund
     pw, ph = W + 240, H + 240
     yy = np.linspace(0, 1, ph)[:, None, None]
@@ -1206,7 +1356,7 @@ def main():
     tag_img = Image.new("RGBA", (W, 60), (0, 0, 0, 0))
     td = ImageDraw.Draw(tag_img)
     td.rounded_rectangle((70, 22, 96, 34), radius=6, fill=COL["teal"])
-    td.text((112, 28), tag.upper(), font=font(34, "bold"), fill=COL["muted"], anchor="lm")
+    td.text((112, 28), tag.upper(), font=font(34, "bold"), fill=COL["white"] if neu else COL["muted"], anchor="lm")
 
     dis_txt = spec.get("hinweis", "Keine Anlageberatung")
     dis_f = font(28, "semi")
@@ -1272,12 +1422,8 @@ def main():
     for b in beats:
         sheet_marks[int((b["start"] + min(b["dur"] * 0.8, 2.0)) * FPS)] = b["say"]
 
-    scene_i = 0
-    for fr in range(nframes):
-        tm = fr / FPS
-        while scene_i < len(scenes) - 1 and tm >= scenes[scene_i]["end"] - 1e-6:
-            scene_i += 1
-        s = scenes[scene_i]
+    def szene(s, tm):
+        """Eine Szene ohne Rahmen und Untertitel zum Zeitpunkt tm."""
         ox = int(120 + 60 * math.sin(tm * 0.35))
         oy = int(120 + 80 * math.cos(tm * 0.27))
         if s["bgfn"] is not None:
@@ -1287,7 +1433,7 @@ def main():
 
         # Ausblenden am Szenenende (ausser letzte Szene)
         out_mult = 1.0
-        if scene_i < len(scenes) - 1:
+        if not neu and s is not scenes[-1]:
             out_mult = min(1.0, max(0.0, (s["end"] - tm) / EXIT))
 
         def put(el, a_mult, dx, dy, img):
@@ -1330,7 +1476,7 @@ def main():
                 continue
             put(el, p * out_mult, dx, dy, img)
         if s["src"] is not None:
-            e = type("E", (), {"x": 0, "y": SRC_Y})
+            e = type("E", (), {"x": 0, "y": s["src_y"]})
             put(e, ease((tm - s["start"] - 0.3) / 0.4) * out_mult, 0, 0, s["src"])
 
         # Zoom ueber die Szene
@@ -1348,13 +1494,35 @@ def main():
         cx, cy = (big.shape[1] - W) // 2, (big.shape[0] - H) // 2
         if s["type"] == "hook" and tm - s["start"] < 0.35:  # Kamera-Ruck beim Einschlag
             amp = 9 * (1 - (tm - s["start"]) / 0.35)
-            cx = min(big.shape[1] - W, max(0, cx + int(amp * math.sin(fr * 2.7))))
-            cy = min(big.shape[0] - H, max(0, cy + int(amp * math.cos(fr * 3.1))))
+            cx = min(big.shape[1] - W, max(0, cx + int(amp * math.sin(round(tm * FPS) * 2.7))))
+            cy = min(big.shape[0] - H, max(0, cy + int(amp * math.cos(round(tm * FPS) * 3.1))))
         frame = Image.fromarray(big[cy:cy + H, cx:cx + W])
 
         if s["type"] == "hook" and tm - s["start"] < 0.22:
             fl = 1 - (tm - s["start"]) / 0.22
             frame = Image.blend(frame, Image.new("RGB", (W, H), (255, 255, 255)), 0.3 * fl)
+        return frame
+
+    def uebergang(k, tm):
+        """Schneller Wisch von Szene k-1 zu k mit Bewegungsunschaerfe; nie ein leeres Bild dazwischen."""
+        q = ease_io((tm - scenes[k]["start"] + WISCH) / (2 * WISCH))
+        ax = k % 2  # abwechselnd nach oben und zur Seite
+        paar = [np.asarray(szene(scenes[k - 1], min(tm, scenes[k - 1]["end"]))),
+                np.asarray(szene(scenes[k], max(tm, scenes[k]["start"] + 0.12)))]
+        off = int(q * (W if ax else H))
+        streifen = np.concatenate(paar, axis=ax)
+        bild = streifen[:, off:off + W] if ax else streifen[off:off + H]
+        n = 1 + int(150 * math.sin(math.pi * q))
+        return Image.fromarray(cv2.blur(np.ascontiguousarray(bild), (n, 1) if ax else (1, n)))
+
+    scene_i = 0
+    for fr in range(nframes):
+        tm = fr / FPS
+        while scene_i < len(scenes) - 1 and tm >= scenes[scene_i]["end"] - 1e-6:
+            scene_i += 1
+        s = scenes[scene_i]
+        schnitt = next((k for k in range(1, len(scenes)) if abs(tm - scenes[k]["start"]) < WISCH), None) if neu else None
+        frame = uebergang(schnitt, tm) if schnitt else szene(s, tm)
 
         # Rahmen: Tag, Fortschritt, Untertitel
         frame.paste(tag_img.convert("RGB"), (0, 290), tag_img.getchannel("A"))
@@ -1368,8 +1536,12 @@ def main():
             d.rounded_rectangle((60, 262, 60 + pw_, 268), radius=3, fill=COL["teal"])
         beat = next((b for b in reversed(s["bs"]) if tm >= b["start"] - 1e-6), s["bs"][0])
         if s["type"] not in ("question", "hook") and tm < speech_end:
-            si_ = sub_at(beat, tm - beat["start"])
-            frame.paste(si_.convert("RGB"), (60, SUB_BOTTOM - si_.height), si_.getchannel("A"))
+            if neu:
+                si_, dy = sub_neu(beat, tm - beat["start"])
+                frame.paste(si_.convert("RGB"), (0, SUB_MITTE - si_.height // 2 + dy), si_.getchannel("A"))
+            else:
+                si_ = sub_at(beat, tm - beat["start"])
+                frame.paste(si_.convert("RGB"), (60, SUB_BOTTOM - si_.height), si_.getchannel("A"))
 
         proc.stdin.write(frame.tobytes())
         if fr in sheet_marks:
