@@ -55,6 +55,15 @@ def warten(cid):
 
 def main():
     a = json.load(open(sys.argv[1], encoding="utf-8"))
+    if a.get("modus") == "diagnose":  # nur lesen
+        for pfad, felder in (("me", "id"), ("me/permissions", None), (graph.user_id(), "username,media_count"),
+                             (f"{graph.user_id()}/content_publishing_limit", "quota_usage,config")):
+            try:
+                r = graph.get(pfad, **({"fields": felder} if felder else {}))
+                print("OK", pfad.replace(graph.user_id(), "<konto>"), json.dumps(r.get("data", "gelesen")))
+            except graph.GraphError as e:
+                print("FEHLER", pfad.replace(graph.user_id(), "<konto>"), e, "Code", e.code)
+        return
     rid, posten = a["id"], a.get("modus") == "posten"
     beleg = os.path.join(ROOT, "storys", rid + ".json")
     if posten:
