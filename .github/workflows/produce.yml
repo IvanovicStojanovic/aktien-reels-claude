@@ -58,6 +58,7 @@ jobs:
           name: reels-${{ github.run_number }}
           path: |
             out/*/reel.mp4
+            out/*/story.mp4
             out/*/reel_zeitplan.json
             out/*/caption.txt
           if-no-files-found: ignore

@@ -31,7 +31,7 @@ concurrency:
 jobs:
   posten:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     env:
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
@@ -67,11 +67,17 @@ jobs:
         run: |
           B="medien-${{ github.run_id }}"
           mkdir -p /tmp/medien && cp "dl/${{ steps.pick.outputs.id }}/reel.mp4" /tmp/medien/reel.mp4
-          cd /tmp/medien && git init -q && git checkout -q -b "$B" && git add reel.mp4
+          S="dl/${{ steps.pick.outputs.id }}/story.mp4"; if [ -f "$S" ]; then cp "$S" /tmp/medien/story.mp4; fi
+          cd /tmp/medien && git init -q && git checkout -q -b "$B" && git add .
           git -c user.name=aktien-reels-bot -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -q -m "Video für Instagram (wird nach dem Posten gelöscht)"
           git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "$B"
           echo "VIDEO_URL=https://raw.githubusercontent.com/${{ github.repository }}/$B/reel.mp4" >> "$GITHUB_ENV"
           echo "MEDIEN_BRANCH=$B" >> "$GITHUB_ENV"
+          if [ -f story.mp4 ]; then echo "STORY_URL=https://raw.githubusercontent.com/${{ github.repository }}/$B/story.mp4" >> "$GITHUB_ENV"; fi
+      - name: Teaser-Story vor dem Reel
+        if: steps.pick.outputs.id != '' && env.STORY_URL != ''
+        continue-on-error: true  # ohne Story geht das Reel trotzdem raus
+        run: python3 engine/story.py vorab --id "${{ steps.pick.outputs.id }}"
       - name: Posten
         if: steps.pick.outputs.id != ''
         run: python3 engine/publish.py posten --id "${{ steps.pick.outputs.id }}" --video "dl/${{ steps.pick.outputs.id }}/reel.mp4"

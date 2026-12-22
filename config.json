@@ -429,6 +429,11 @@
    "Berkshire"
   ]
  },
+ "storys": {
+  "aktiv": true,
+  "vorlauf_minuten": 5,
+  "_hinweis": "Vor jedem Reel läuft eine Teaser-Story \"Kommt gleich\" (Ivan, 22.12.2026). Danach wartet Posten so viele Minuten und lädt das Reel hoch. Text: Feld story.text im Auftrag."
+ },
  "posten": {
   "automatisch": true,
   "_automatisch": "Reels mit bestandener Technik, Faktencheck und Sichtkontrolle automatisch posten (heikle Themen nie). Zum Ausschalten auf false setzen.",

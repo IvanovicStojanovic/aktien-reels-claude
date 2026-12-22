@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Eine Story über die offizielle Instagram-Schnittstelle posten (Workflow "Story").
+"""Teaser-Story über die offizielle Instagram-Schnittstelle posten.
 
-  python3 engine/story.py storys/auftrag.json
+  python3 engine/story.py vorab --id ID        Workflow "Posten": Story vor dem Reel, danach kurz warten (STORY_URL)
+  python3 engine/story.py einzeln auftrag.json Workflow "Story": einzelne Story von Hand (VIDEO_URL)
 
-Auftrag: {"id": "<ID des Reels>", "video": "storys/<ID>.mp4", "modus": "test" | "posten"}
-  test     Container anlegen und Verarbeitung abwarten, veröffentlicht NICHTS
-  posten   nur wenn das Reel online ist (done/<ID>.json auf main) und es noch keine Story dazu gibt
-Instagram holt das Video selbst ab (VIDEO_URL). Sticker (Link, Umfrage) kann die Schnittstelle nicht.
+Auftrag für "einzeln": {"id": "<ID des Reels>", "video": "storys/x.mp4", "modus": "test" | "posten"}
+"test" legt nur einen Container an und veröffentlicht nichts. Zu jedem Reel gibt es höchstens eine Story
+(state/storys.json). Sticker (Link, Umfrage) kann die Schnittstelle nicht.
 """
 import json
 import os
@@ -19,15 +19,21 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import graph  # noqa: E402
+from historie import load_json, note, save_json  # noqa: E402
+
+LISTE = os.path.join(ROOT, "state", "storys.json")
 
 
-def reel_online(rid):
-    """Link des geposteten Reels laut main, sonst None."""
-    r = subprocess.run(["git", "show", f"origin/main:done/{rid}.json"], cwd=ROOT, capture_output=True, text=True)
-    if r.returncode:
-        return None
-    g = json.loads(r.stdout).get("gepostet") or {}
-    return g.get("permalink") or g.get("media_id")
+def reel_bereit(rid):
+    """Eine Story kündigt nur an, was wirklich kommt: Reel online oder Entwurf mit bestandenen Prüfungen (main)."""
+    for ordner in ("done", "drafts"):
+        r = subprocess.run(["git", "show", f"origin/main:{ordner}/{rid}.json"], cwd=ROOT, capture_output=True, text=True)
+        if r.returncode:
+            continue
+        i = json.loads(r.stdout)
+        return bool(i.get("gepostet")) if ordner == "done" else \
+            all((i.get(k) or {}).get("ok") for k in ("technik", "faktencheck"))
+    return False
 
 
 def container(url):
@@ -37,56 +43,61 @@ def container(url):
     except graph.GraphError as e:
         if "is_ai_generated" not in str(e):
             raise
-        print("KI-Kennzeichnung für Storys nicht unterstützt, der Hinweis steht im Bild")
-        p.pop("is_ai_generated")
+        p.pop("is_ai_generated")  # der Hinweis "Mit KI erstellt" steht im Bild
         return graph.post(f"{graph.user_id()}/media", **p)["id"]
 
 
-def warten(cid):
-    for _ in range(40):
+def hochladen(url):
+    cid = container(url)
+    for _ in range(30):
         st = graph.get(cid, fields="status_code,status")
         if st.get("status_code") == "FINISHED":
-            return
+            return cid
         if st.get("status_code") in ("ERROR", "EXPIRED"):
             raise RuntimeError(f"Verarbeitung fehlgeschlagen: {st}")
         time.sleep(10)
     raise RuntimeError("Verarbeitung dauert zu lange")
 
 
-def main():
-    a = json.load(open(sys.argv[1], encoding="utf-8"))
-    if a.get("modus") == "diagnose":  # nur lesen
-        for pfad, felder in (("me", "id"), ("me/permissions", None), (graph.user_id(), "username,media_count"),
-                             (f"{graph.user_id()}/content_publishing_limit", "quota_usage,config")):
-            try:
-                r = graph.get(pfad, **({"fields": felder} if felder else {}))
-                print("OK", pfad.replace(graph.user_id(), "<konto>"), json.dumps(r.get("data", "gelesen")))
-            except graph.GraphError as e:
-                print("FEHLER", pfad.replace(graph.user_id(), "<konto>"), e, "Code", e.code)
+def posten(rid, url):
+    liste = load_json(LISTE, [])
+    if any(s["id"] == rid for s in liste):
+        note(f"Zu {rid} gibt es schon eine Story")
+        return False
+    cid = hochladen(url)
+    # Vor dem Veröffentlichen eintragen: Lieber eine Story zu wenig als dieselbe zweimal
+    eintrag = {"id": rid, "ts": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+    save_json(LISTE, liste + [eintrag])
+    eintrag["media_id"] = graph.post(f"{graph.user_id()}/media_publish", creation_id=cid)["id"]
+    save_json(LISTE, liste + [eintrag])
+    note(f"📣 {rid}: Teaser-Story online seit {eintrag['ts']}")
+    return True
+
+
+def vorab(rid):
+    cfg = load_json(os.path.join(ROOT, "config.json"), {}).get("storys") or {}
+    if not cfg.get("aktiv"):
         return
-    rid, posten = a["id"], a.get("modus") == "posten"
-    beleg = os.path.join(ROOT, "storys", rid + ".json")
-    if posten:
-        if os.path.exists(beleg):
-            sys.exit(f"Zu {rid} gibt es schon eine Story, nichts gepostet")
-        reel = reel_online(rid)
-        if not reel:
-            sys.exit(f"Reel {rid} ist noch nicht online, nichts gepostet")
-    cid = container(os.environ["VIDEO_URL"])
-    warten(cid)
-    if not posten:
+    if os.environ.get("POST_DRY_RUN") == "true":
+        note(f"🧪 Trockenlauf: Teaser-Story zu {rid} würde jetzt gepostet")
+        return
+    if posten(rid, os.environ["STORY_URL"]):
+        time.sleep(60 * min(10, max(0, cfg.get("vorlauf_minuten", 5))))
+
+
+def einzeln(pfad):
+    a = json.load(open(pfad, encoding="utf-8"))
+    if a.get("modus") != "posten":
+        hochladen(os.environ["VIDEO_URL"])
         print("Test bestanden: Instagram nimmt das Video als Story an. Nichts veröffentlicht.")
-        return
-    mid = graph.post(f"{graph.user_id()}/media_publish", creation_id=cid)["id"]
-    info = {"id": rid, "media_id": mid, "ts": datetime.now(timezone.utc).isoformat(timespec="seconds"), "reel": reel}
-    with open(beleg, "w", encoding="utf-8") as f:  # sofort sichern, damit nichts doppelt gepostet wird
-        json.dump(info, f, ensure_ascii=False, indent=1)
-    try:
-        info.update(graph.get(mid, fields="permalink,media_product_type"))
-    except graph.GraphError as e:
-        print("Link nicht abrufbar:", e)
-    print("Story gepostet:", json.dumps(info, ensure_ascii=False))
+    elif not reel_bereit(a["id"]):
+        sys.exit(f"Reel {a['id']} ist nicht fertig geprüft, keine Story gepostet")
+    else:
+        posten(a["id"], os.environ["VIDEO_URL"])
 
 
 if __name__ == "__main__":
-    main()
+    if sys.argv[1] == "vorab":
+        vorab(sys.argv[sys.argv.index("--id") + 1])
+    else:
+        einzeln(sys.argv[2])

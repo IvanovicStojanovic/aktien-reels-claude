@@ -37,16 +37,38 @@ def publish_preview(item_id, out):
     dest = os.path.join(ROOT, "drafts")
     os.makedirs(dest, exist_ok=True)
     for src, name in (("reel_vorschau.mp4", f"{item_id}_vorschau.mp4"), ("reel_bogen.jpg", f"{item_id}_bogen.jpg"),
-                      ("reel_cover.jpg", f"{item_id}_cover.jpg")):
+                      ("reel_cover.jpg", f"{item_id}_cover.jpg"), ("story_bild.jpg", f"{item_id}_story.jpg")):
         if os.path.exists(os.path.join(out, src)):
             shutil.copy(os.path.join(out, src), os.path.join(dest, name))
     # nur die neuesten 8 Vorschauen behalten, damit das Repo klein bleibt
     old = sorted(glob.glob(os.path.join(dest, "*_vorschau.mp4")), key=os.path.getmtime)[:-8]
     for f in old:
         os.remove(f)
-        for jpg in (f.replace("_vorschau.mp4", "_bogen.jpg"), f.replace("_vorschau.mp4", "_cover.jpg")):
+        for jpg in (f.replace("_vorschau.mp4", "_bogen.jpg"), f.replace("_vorschau.mp4", "_cover.jpg"),
+                    f.replace("_vorschau.mp4", "_story.jpg")):
             if os.path.exists(jpg):
                 os.remove(jpg)
+
+
+def teaser_story(item, spec, out):
+    """Teaser-Story zum Reel (engine/teaser.py). Ein Fehler hier hält das Reel nie auf, dann gibt es keine Story."""
+    item.pop("story_video", None)
+    if not (json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8")).get("storys") or {}).get("aktiv"):
+        return
+    erste = spec["scenes"][0]
+    foto = next((m for m in (erste.get("bg"), erste.get("media")) if isinstance(m, dict) and m.get("resolved")
+                 and m.get("kind", "photo") == "photo"), None)
+    if foto:
+        json.dump(foto, open(os.path.join(out, "story_foto.json"), "w", encoding="utf-8"), ensure_ascii=False)
+    try:
+        ziel = os.path.join(out, "story.mp4")
+        subprocess.check_call([sys.executable, os.path.join(HERE, "teaser.py"), os.path.join(out, "auftrag.json"), ziel]
+                              + (["--foto-json", os.path.join(out, "story_foto.json")] if foto else []), timeout=600)
+        subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-ss", "2.5", "-i", ziel, "-frames:v", "1",
+                               "-vf", "scale=540:960", os.path.join(out, "story_bild.jpg")])
+        item["story_video"] = True
+    except (OSError, subprocess.SubprocessError) as e:
+        note(f"⚠️ {item['id']}: Teaser-Story nicht erstellt, das Reel ist davon nicht betroffen: {e}")
 
 
 def build(item, engine):
@@ -64,6 +86,7 @@ def build(item, engine):
         if bad:
             note(f"🖼️ {item['id']}: " + "; ".join(bad) + " (Szene ohne Bild gerendert)")
     spec_path = os.path.join(out, "spec.json")
+    json.dump(item, open(os.path.join(out, "auftrag.json"), "w", encoding="utf-8"), ensure_ascii=False)
     json.dump(spec, open(spec_path, "w", encoding="utf-8"), ensure_ascii=False)
     voice, durs = tts.synth(item["spec"], out, engine)
     mp4 = os.path.join(out, "reel.mp4")
@@ -81,6 +104,7 @@ def build(item, engine):
                                "-frames:v", "1", "-vf", "scale=540:960", os.path.join(out, "reel_cover.jpg")])
     except Exception as e:  # noqa: BLE001
         print("Cover nicht bestimmt:", e)
+    teaser_story(item, spec, out)
     publish_preview(item["id"], out)
     return mp4
 
