@@ -37,9 +37,9 @@ jobs:
           sys.path.insert(0, "engine")
           import graph
           host, ver, ig, tok = graph.conf()
-          r = urllib.request.Request(f"{host}/{ver}/{ig}?fields=username", headers={"Authorization": f"Bearer {tok}"})
+          r = urllib.request.Request(f"{host}/{ver}/{ig}/media?fields=timestamp,permalink,caption&limit=4", headers={"Authorization": f"Bearer {tok}"})
           try:
-              a = urllib.request.urlopen(r, timeout=60); print("OK", a.status)
+              a = urllib.request.urlopen(r, timeout=60); print("OK", a.status); import json; [print("OK", m["timestamp"], m["permalink"], (m.get("caption") or "")[:60].replace(chr(10)," ")) for m in json.load(a)["data"]]
           except urllib.error.HTTPError as e:
               a = e; print("FEHLER", e.code, e.read().decode(errors="replace").replace(tok, "***"))
           for k, v in a.headers.items():
