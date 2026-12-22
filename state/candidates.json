@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22 14:01 UTC",
+ "stand": "2026-12-22 15:11 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2026-12-22",
@@ -9,42 +9,83 @@
   "name": "Dein Geld",
   "anleitung": "Preise, Fristen, Steuern, Rente, Verträge: was sich im Geldbeutel ändert und ab wann. Keine Anlagetipps."
  },
- "heute_produziert": 2,
- "feeds_ok": 31,
- "feeds_fehler": 10,
- "meldungen": 1393,
+ "heute_produziert": 3,
+ "feeds_ok": 40,
+ "feeds_fehler": 9,
+ "meldungen": 1507,
  "trends": {
   "google": [
-   "küchenschlacht heute",
-   "hilfsmittel",
-   "dividende",
-   "thrillerserie",
-   "regensburg",
-   "moabit",
-   "merlsheim",
-   "königsfamilie",
-   "jackpot",
-   "skifahrer"
+   "geld",
+   "oberhausen",
+   "adana 01 - amed",
+   "christian drosten",
+   "fc rot-weiß erfurt",
+   "meschede",
+   "liam neeson",
+   "russische botschaft berlin",
+   "noaa",
+   "bietigheim steelers"
   ],
   "x": [
-   "Säuberung",
    "Kirche",
+   "Säuberung",
    "Weihnachten",
    "Opus 5.6",
    "#ThaiSELECTxPondPhuwin",
    "Sternsinger",
    "PPP FAMILY THAI SELECT",
    "Merz",
-   "Lesch",
-   "Christmas"
+   "Christmas",
+   "Lesch"
   ]
  },
  "kandidaten": [
   {
+   "company": "Infineon",
+   "score": 24.4,
+   "urgency": "HEUTE",
+   "sources": 19,
+   "keywords": [
+    "gewinnwarnung",
+    "politik",
+    "zahlen"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Infineon-Aktie: PQC-Lösungen sollen durch KI stark wachsen",
+     "p": "AD HOC NEWS",
+     "h": 0.2
+    },
+    {
+     "t": "Infineon Technologies ADR Aktie: PQC-Lösungen sollen jährlich um über 50 Prozent wachsen",
+     "p": "Goldesel.de",
+     "h": 1.0
+    },
+    {
+     "t": "Megatrend Post-Quanten-Kryptografie: So ist Infineon mit dabei",
+     "p": "Der Aktionär",
+     "h": 1.1
+    },
+    {
+     "t": "Infineon erwartet starkes Wachstum bei der Post-Quanten-Kryptografie",
+     "p": "MarketScreener Schweiz",
+     "h": 1.2
+    },
+    {
+     "t": "Infineon erwartet bis zum Geschäftsjahr 2031 ein jährliches Wachstum der Auslieferungen PQC-fähiger Lösungen von mehr als 50",
+     "p": "MarketScreener Schweiz",
+     "h": 1.9
+    }
+   ],
+   "bereich": "finanzen",
+   "passt_zur_reihe": false
+  },
+  {
    "company": "MTU Aero Engines",
    "score": 23.0,
    "urgency": "HEUTE",
-   "sources": 17,
+   "sources": 16,
    "keywords": [
     "kurssturz",
     "uebernahme"
@@ -52,69 +93,29 @@
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Form 8.3 - The Vanguard Group, Inc.: MTU Aero Engines AG",
+     "p": "finanzen.ch",
+     "h": 0.7
+    },
+    {
      "t": "MTU Aero Engines-Aktie: Kurs erholt sich",
      "p": "WELT",
-     "h": 2.1
+     "h": 3.3
     },
     {
      "t": "MTU Aktie: Point72 erhöht Short-Wette auf 0,84%",
      "p": "AktienCheck.de",
-     "h": 3.9
+     "h": 5.1
     },
     {
      "t": "MTU Aero Engines-Aktie: Mit deutlich positivem Signal in den Handel",
      "p": "WELT",
-     "h": 4.0
+     "h": 5.1
     },
     {
      "t": "DAX und MDAX schlagen US-Börsen: MTU und Salzgitter stark",
      "p": "Dosya Haber",
-     "h": 4.2
-    },
-    {
-     "t": "MTU Aktie am 22.12.: Was ein Melrose-Kauf kosten würde",
-     "p": "AktienCheck.de",
-     "h": 4.7
-    }
-   ],
-   "bereich": "finanzen",
-   "passt_zur_reihe": false
-  },
-  {
-   "company": "Amazon",
-   "score": 19.8,
-   "urgency": "HEUTE",
-   "sources": 45,
-   "keywords": [
-    "kurssprung",
-    "politik"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Zelda: Ocarina of Time für die Switch 2: So funktioniert der legale Import-Trick über Amazon Japan",
-     "p": "Netzwelt",
-     "h": 0.3
-    },
-    {
-     "t": "iPhone 17 bei Amazon: Salbei und Weiß kosten jetzt jeweils 999 Euro",
-     "p": "BornCity",
-     "h": 0.4
-    },
-    {
-     "t": "Amazon Prime Video im Dezember: Diese Titel müssen nach Weihnachten gehen",
-     "p": "BILD",
-     "h": 0.5
-    },
-    {
-     "t": "«Wir bei Amazon suchen Allzweckroboter»",
-     "p": "Finanz und Wirtschaft",
-     "h": 0.6
-    },
-    {
-     "t": "Amazon Aktie: Morgan Stanley taxiert den Atomstrom-Preis",
-     "p": "Finanztrends",
-     "h": 1.0
+     "h": 5.4
     }
    ],
    "bereich": "finanzen",
@@ -122,33 +123,38 @@
   },
   {
    "company": "SAP",
-   "score": 14.8,
+   "score": 20.6,
    "urgency": "HEUTE",
-   "sources": 4,
+   "sources": 42,
    "keywords": [
     "uebernahme"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "SAP plant Milliardenübernahme – Abschluss bereits in Kürze?",
-     "p": "wallstreetONLINE",
-     "h": 4.1
+     "t": "Walldorf: SAP will französisches KI-Start-up Pigment kaufen",
+     "p": "Rhein-Neckar-Zeitung",
+     "h": 0.2
     },
     {
-     "t": "SAP Aktie: Konzern will Milliarden-Start-up Pigment kaufen",
-     "p": "AktienCheck.de",
-     "h": 4.9
+     "t": "SAP will Pigment kaufen: Was steckt hinter dem Milliarden-Deal?",
+     "p": "WirtschaftsWoche",
+     "h": 0.7
     },
     {
-     "t": "SAP ADR Aktie: SAP verhandelt exklusiv über Pigment-Übernahme",
-     "p": "Goldesel.de",
-     "h": 6.4
+     "t": "ROUNDUP: SAP will KI-Planungsspezialisten Pigment übernehmen",
+     "p": "Finanzen.net",
+     "h": 1.0
     },
     {
-     "t": "SAP-Aktie: Was unterschätzt die Börse bei diesem DAX-Riesen?",
+     "t": "SAP-Aktie: Sind die 260 Euro von Jefferies jetzt drin?",
      "p": "sharedeals.de",
-     "h": 27.3
+     "h": 1.3
+    },
+    {
+     "t": "Pigment-Übernahme: SAP will KI-Agenten und Unternehmensplanung bündeln",
+     "p": "AD HOC NEWS",
+     "h": 1.6
     }
    ],
    "bereich": "finanzen",
@@ -156,72 +162,149 @@
   },
   {
    "bereich": "news",
-   "thema": "Bundesratsbeschluss - SPD kritisiert Merz' Nein zur Prüfung von AfD-Verbotsantrag durch Bund-Länder-Gruppe",
-   "kategorie": "Politik Deutschland",
-   "score": 13.4,
+   "thema": "Minijob-Grenze steigt auf 633 Euro: Was sich für Verbraucher dadurch bei Gehalt und Arbeitsstunden ändert",
+   "kategorie": "Geld & Alltag",
+   "score": 10.9,
    "urgency": "WOCHE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Merz"
-   ],
+   "sources": 3,
+   "trend": [],
    "heikel": null,
    "tokens": [
-    "merz",
-    "bund-länd",
-    "afd-verbo",
-    "prüfung",
-    "nein",
-    "schlus",
-    "bundesrat",
-    "kritisier"
+    "minijob-g",
+    "steigt",
+    "ändert",
+    "gehalt",
+    "rauch",
+    "verbrauch",
+    "stund",
+    "dadurch"
    ],
    "stichworte": [
-    "Merz",
-    "Bund-Länder-Gruppe",
-    "AfD-Verbot",
-    "Prüfung",
-    "Nein"
+    "Minijob-Grenze",
+    "steigt",
+    "ändert",
+    "Gehalt",
+    "Verbraucher"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
-     "p": "zeit.de",
-     "h": 0.0,
-     "u": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-friedrich-merz-bundesrat-cdu"
+     "t": "Minijob-Grenze steigt auf 633 Euro: Was sich für Verbraucher dadurch bei Gehalt und Arbeitsstunden ändert",
+     "p": "Merkur.de",
+     "h": 0.2
     },
     {
-     "t": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
-     "p": "zeit.de",
-     "h": 0.0,
-     "u": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-friedrich-merz-bundesrat-cdu"
+     "t": "Minijob-Grenze steigt zum 1. Januar: Neue Regeln für Gehalt und Arbeitszeit im Überblick",
+     "p": "Frankfurter Rundschau",
+     "h": 1.3
     },
     {
-     "t": "Bundesratsbeschluss - SPD kritisiert Merz' Nein zur Prüfung von AfD-Verbotsantrag durch Bund-Länder-Gruppe",
-     "p": "Deutschlandfunk",
-     "h": 0.9
+     "t": "Neuerungen & Gesetze ab 2027: Was sich für Verbraucher bei Steuern, Mindestlohn, Strom, Rente und Bargeld ändert",
+     "p": "Finanzen.net",
+     "h": 7.6
+    }
+   ],
+   "passt_zur_reihe": true
+  },
+  {
+   "company": "Microsoft",
+   "score": 12.8,
+   "urgency": "WOCHE",
+   "sources": 4,
+   "keywords": [
+    "kurssprung"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "SAP nimmt mit Pigment einen KI-Rivalen von Microsoft Excel ins Visier",
+     "p": "Bloomberg.com",
+     "h": 5.2
     },
     {
-     "t": "\"Nach Ruhe sieht das nicht aus\", Nicole Kohnert, ARD Berlin, zu Kanzler Merz' Nein zu Bund-Länder-AG für AfD-Prüfung",
+     "t": "Cloudflare Soars 6% as Microsoft CEO Warns AI Cyber Costs Could Be a “Permanent Tax”",
+     "p": "TIKR.com",
+     "h": 15.5
+    },
+    {
+     "t": "Microsoft nach dem Kursrutsch: Warum die KI-Story stärker ist als der Aktienkurs",
+     "p": "Finanzen.net",
+     "h": 26.6
+    },
+    {
+     "t": "Microsoft Aktie: Nadella warnt vor Dauer-Sicherheitssteuer",
+     "p": "Börse Express",
+     "h": 29.6
+    }
+   ],
+   "bereich": "finanzen",
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Ukraine-Ticker: Ukraine greift Krim-Brücke an – Verkehr gestoppt",
+   "kategorie": "Geopolitik",
+   "score": 11.9,
+   "urgency": "WOCHE",
+   "sources": 4,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "tokens": [
+    "ukrain",
+    "krim-brüc",
+    "greift",
+    "gestoppt",
+    "verkehr",
+    "ukraine-t",
+    "russisch",
+    "angriff"
+   ],
+   "stichworte": [
+    "Ukraine",
+    "Krim-Brücke",
+    "greift",
+    "gestoppt",
+    "Verkehr",
+    "Ukraine-Ticker"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Ukraine-Ticker: Ukraine greift Krim-Brücke an – Verkehr gestoppt",
+     "p": "BR",
+     "h": 1.2
+    },
+    {
+     "t": "Ukraine-Ticker: Ukraine greift Krim-Brücke an – Verkehr gestoppt",
+     "p": "BR",
+     "h": 1.2
+    },
+    {
+     "t": "Ukraine greift russische Schiffe an: Kriegsverbrechen Selenskyjs?",
+     "p": "LTO.de",
+     "h": 24.5
+    },
+    {
+     "t": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
      "p": "tagesschau.de",
-     "h": 2.8,
-     "u": "https://www.tagesschau.de/video/video-1705370.html"
+     "h": 26.7,
+     "u": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html"
     },
     {
-     "t": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
-     "p": "tagesschau.de",
-     "h": 4.8,
-     "u": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
+     "t": "7.500 Kamikaze-Drohnen an einem Tag: Ukraine meldet massive russische Angriffe und hohe Verluste",
+     "p": "Frankfurter Rundschau",
+     "h": 31.0
     }
    ],
    "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Sebastian Kisters, ARD Madrid, zur spanischen Weihnachtslotterie \"El Gordo\"",
+   "thema": "Lotterie \"El Gordo\" versetzt spanische Stadt in Freudentaumel",
    "kategorie": "Wirtschaft",
-   "score": 10.9,
+   "score": 11.7,
    "urgency": "WOCHE",
    "sources": 3,
    "trend": [],
@@ -231,17 +314,17 @@
     "spanisch",
     "otteri",
     "weihnacht",
-    "sebastia",
-    "kister",
-    "ard",
-    "madrid"
+    "stadt",
+    "freudenta",
+    "ntaumel",
+    "lotteri"
    ],
    "stichworte": [
     "Gordo",
-    "spanischen",
+    "spanische",
     "Weihnachtslotterie",
-    "Sebastian",
-    "Kisters"
+    "Stadt",
+    "Freudentaumel"
    ],
    "keywords": [
     "zahlen"
@@ -249,140 +332,91 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Sebastian Kisters, ARD Madrid, zur spanischen Weihnachtslotterie \"El Gordo\"",
+     "t": "Spanische Weihnachtslotterie: 2,9 Milliarden Euro bei \"El Gordo\" verlost",
      "p": "tagesschau.de",
-     "h": 0.2,
+     "h": 0.7,
      "u": "https://www.tagesschau.de/video/video-1705466.html"
+    },
+    {
+     "t": "El Gordo 2026: Uhrzeit, Livestream und Gewinnzahlen der spanischen Weihnachtslotterie",
+     "p": "RND.de",
+     "h": 0.7
     },
     {
      "t": "„El Gordo“ 2026: Provinzstadt räumt 800 Millionen Euro bei Weihnachtslotterie ab",
      "p": "faz.net",
-     "h": 0.4,
+     "h": 1.5,
      "u": "https://www.faz.net/aktuell/gesellschaft/trends-nischen/spanische-weihnachtslotterie-provinzstadt-aranda-de-duero-raeumt-el-gordo-ab-201799402.html"
     },
     {
      "t": "Lotterie \"El Gordo\" versetzt spanische Stadt in Freudentaumel",
      "p": "tagesschau.de",
-     "h": 0.5,
+     "h": 1.7,
      "u": "https://www.tagesschau.de/ausland/europa/spanien-lotterie-elgordo-100.html"
     },
     {
-     "t": "El Gordo 2026: Uhrzeit, Livestream und Gewinnzahlen der spanischen Weihnachtslotterie",
-     "p": "RND.de",
-     "h": 2.9
+     "t": "Lotterie \"El Gordo\" versetzt spanische Stadt in Freudentaumel",
+     "p": "tagesschau.de",
+     "h": 1.7,
+     "u": "https://www.tagesschau.de/ausland/europa/spanien-lotterie-elgordo-100.html"
     }
    ],
    "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "7.500 Kamikaze-Drohnen an einem Tag: Ukraine meldet massive russische Angriffe und hohe Verluste",
-   "kategorie": "Geopolitik",
-   "score": 10.9,
+   "thema": "Ölpreise legen deutlich zu und steigen den fünften Tag in Folge",
+   "kategorie": "Wirtschaft",
+   "score": 11.2,
    "urgency": "WOCHE",
    "sources": 4,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "tokens": [
+    "folge",
+    "ölprei",
+    "legen",
+    "fünft",
+    "deutlich",
     "angriff",
-    "meldet",
-    "iran",
-    "kuwait",
-    "verlust",
-    "ukrain",
-    "massiv",
-    "kamikaze-"
+    "steig",
+    "ölpreis"
    ],
    "stichworte": [
-    "Angriffe",
-    "meldet",
-    "Iran",
-    "Kuwait",
-    "Verluste",
-    "Ukraine"
+    "Folge",
+    "Ölpreis",
+    "legen",
+    "fünften",
+    "deutlich",
+    "Angriff"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
-     "p": "tagesschau.de",
-     "h": 5.9,
-     "u": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html"
+     "t": "Ölpreise legen deutlich zu und steigen den fünften Tag in Folge",
+     "p": "Finanzen.net",
+     "h": 0.7
     },
     {
-     "t": "Drohnenangriff im Irak: Iran schwört nach mutmaßlichem US-Angriff im Irak »Rache«",
-     "p": "DIE ZEIT",
-     "h": 6.5
+     "t": "Fünfter Anstieg in Folge: Ölpreis reagiert auf neuen Angriff im Golf",
+     "p": "finanzen.at",
+     "h": 5.6
     },
     {
-     "t": "Iran greift erneut US-Militärbasis in Kuwait an",
-     "p": "n-tv.de",
-     "h": 12.5
+     "t": "Ölpreis heute, 22. Dezember 2026: Angriffe vs. Angebot",
+     "p": "Admirals",
+     "h": 7.7
     },
     {
-     "t": "7.500 Kamikaze-Drohnen an einem Tag: Ukraine meldet massive russische Angriffe und hohe Verluste",
-     "p": "Frankfurter Rundschau",
-     "h": 29.8
+     "t": "Autoindustrie: BYD und Tesla legen deutlich zu – VW verliert Marktanteile",
+     "p": "Handelsblatt",
+     "h": 9.5
     },
     {
-     "t": "7.500 Kamikaze-Drohnen an einem Tag: Ukraine meldet massive russische Angriffe und hohe Verluste",
-     "p": "Frankfurter Rundschau",
-     "h": 29.8
-    }
-   ],
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Anschlag auf Rüstungsfirma befürchtet: Festnahmen in Südbaden",
-   "kategorie": "Geopolitik",
-   "score": 10.7,
-   "urgency": "WOCHE",
-   "sources": 3,
-   "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "tokens": [
-    "anschlag",
-    "gsfirma",
-    "rüstungsf",
-    "festnahm",
-    "befürchte",
-    "südbad",
-    "vereitelt",
-    "rgründ"
-   ],
-   "stichworte": [
-    "Anschlag",
-    "Rüstungsfirma",
-    "Festnahmen",
-    "befürchtet",
-    "Südbaden"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Anschlag auf Rüstungsfirma befürchtet: Festnahmen in Südbaden",
-     "p": "tagesschau.de",
-     "h": 1.3,
-     "u": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/baden-festnahme-anschlagsplaene-ruestungsfirma-100.html"
-    },
-    {
-     "t": "Anschlag auf Rüstungsfirma befürchtet: Festnahmen in Südbaden",
-     "p": "tagesschau.de",
-     "h": 3.0
-    },
-    {
-     "t": "Hintergründe noch unklar: Anschlag auf Rüstungsfirma vereitelt - zwei Männer festgenommen",
-     "p": "n-tv.de",
-     "h": 3.9,
-     "u": "https://www.n-tv.de/politik/Anschlag-auf-Ruestungsfirma-vereitelt-zwei-Maenner-festgenommen-id31671241.html"
-    },
-    {
-     "t": "Festnahmen in Polen Geheimdienst vereitelt Anschlag auf Lagerhalle – Russland unter Verdacht",
-     "p": "Der Tagesspiegel",
-     "h": 28.3
+     "t": "Ölpreis: Brent steigt den vierten Handelstag in Folge – Wackelt die Überangebots-These für 2027?",
+     "p": "AktienCheck.de",
+     "h": 19.8
     }
    ],
    "passt_zur_reihe": false
