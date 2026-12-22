@@ -1102,7 +1102,7 @@ def kamera(m, w, h):
         maske = Image.fromarray(np.interp(np.arange(ph_), [0, ph_ * 0.72, ph_ - 1], [255, 255, 0])
                                 .astype(np.uint8)[:, None].repeat(foto.width, 1))
         src = Image.new("RGB", (foto.width, int(h * 1.04)), BG_TOP)
-        src.paste(foto.crop((0, 0, foto.width, ph_)), (0, 130), maske)
+        src.paste(foto.crop((0, 0, foto.width, ph_)), (0, 0), maske)
     s = max(w / src.width, h / src.height) * 1.04
     big = np.asarray(src.resize((int(src.width * s + 0.5), int(src.height * s + 0.5)), Image.LANCZOS))
     bh, bw = big.shape[:2]
