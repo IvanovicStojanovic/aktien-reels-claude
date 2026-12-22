@@ -30,20 +30,11 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Genau ein Lesezugriff
-        run: |
-          python3 - <<'PY'
-          import sys, urllib.request, urllib.error
-          sys.path.insert(0, "engine")
-          import graph
-          import base64, re
-          d = graph.get("18346047703272608", fields="thumbnail_url,comments{text,timestamp}")
-          print("OK Kommentare", [c["text"] for c in d.get("comments", {}).get("data", []) if c["text"].startswith("Hast du noch ein Rezept")])
-          b = urllib.request.urlopen(d["thumbnail_url"], timeout=60).read()
-          print("OK Bild", len(b))
-          s = base64.b64encode(b).decode()
-          for n in range(0, len(s), 4000): print("B64 " + s[n:n+4000])
-          PY
+      - name: Token prüfen
+        run: python3 engine/tokencheck.py
+      - name: Offene Kommentare
+        if: always()
+        run: python3 engine/kommentare.py abruf
   antworten:
     if: github.event_name == 'push' || inputs.aufgabe == 'antworten'
     runs-on: ubuntu-latest
