@@ -1,0 +1,192 @@
+{
+ "bereich": "news",
+ "caption": "331 zu 0: Das US-Repräsentantenhaus hat am Montag schärfere Regeln für Chip-Exporte beschlossen. Verbündete sollen beim Druck auf China mitziehen. Die Niederlande halten das Gesetz für unnötig und unklug.\n\nSoll Europa mitziehen?\n\nQuellen: Auswärtiger Ausschuss des US-Repräsentantenhauses, Regierung der Niederlande, Reuters, Benzinga\nMit KI erstellt.\n\n#news #usa #china #europa #chips #asml #wirtschaft",
+ "spec": {
+  "tag": "Weltlage · Chip-Streit",
+  "hinweis": "",
+  "max_seconds": 40,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Eilmeldung",
+    "accent": "red",
+    "text": "US-Kongress macht *Druck* auf *Europa*. Warum?",
+    "sub": "Es geht um Chips.",
+    "bg": {
+     "kind": "photo",
+     "wiki": "Berlaymont-Gebäude",
+     "query": "Berlaymont building"
+    },
+    "beats": [
+     {
+      "say": "Der US-Kongress macht Druck auf Europa. Warum? Es geht um Chips.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "331 zu 0 Stimmen",
+    "media": {
+     "kind": "photo",
+     "commons": "File:United States Capitol west front edit2.jpg",
+     "query": "United States Capitol"
+    },
+    "beats": [
+     {
+      "say": "331 zu 0 Stimmen. Das Repräsentantenhaus will schärfere Regeln für Chip-Exporte.",
+      "stage": 0
+     },
+     {
+      "say": "Und darin steckt eine Frist.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Das Ziel: China",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Tiananmen and flag of the PRC 2010 April.jpg",
+     "query": "Tiananmen flag"
+    },
+    "source": "Quelle: Auswärtiger Ausschuss, US-Repräsentantenhaus",
+    "beats": [
+     {
+      "say": "Das Ziel: China. Dorthin sollen besonders wichtige Chip-Maschinen nicht mehr verkauft werden.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "bignumber",
+    "label": "Frist für Verbündete",
+    "value": "150 Tage",
+    "value_color": "amber",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:Silicon Wafer 20190210.jpg",
+     "query": "silicon wafer"
+    },
+    "source": "Quelle: Auswärtiger Ausschuss, US-Repräsentantenhaus",
+    "beats": [
+     {
+      "say": "Die Frist für Verbündete: 150 Tage. Dann sollen sie mitziehen.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Sonst greifen die USA ein",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Silicon wafer researcher.jpg",
+     "query": "silicon wafer researcher"
+    },
+    "source": "Quelle: Auswärtiger Ausschuss, US-Repräsentantenhaus",
+    "beats": [
+     {
+      "say": "Sonst greifen die USA selbst ein. Auch bei Maschinen von dort, wenn US-Technik drinsteckt.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Betroffen: auch ASML",
+    "media": {
+     "kind": "photo",
+     "commons": "File:ASML headquarters Veldhoven.jpg",
+     "query": "ASML Veldhoven"
+    },
+    "beats": [
+     {
+      "say": "Betroffen wären laut Reuters auch Maschinen von ASML aus den Niederlanden.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Unnötig und unklug",
+    "media": {
+     "kind": "photo",
+     "wiki": "Binnenhof (Den Haag)",
+     "query": "Binnenhof Den Haag"
+    },
+    "beats": [
+     {
+      "say": "Und die Niederlande? Die Regierung nennt das Gesetz unnötig und unklug.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Mit EU-Partnern dagegen",
+    "media": {
+     "kind": "photo",
+     "commons": "File:European Union Flags 2.jpg",
+     "query": "European Union flags"
+    },
+    "beats": [
+     {
+      "say": "Mit EU-Partnern will sie dagegenhalten.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Und jetzt?",
+    "cards": [
+     {
+      "big": "Donald Trump",
+      "small": "Unterschreibt er? Das Weiße Haus antwortete zunächst nicht",
+      "color": "amber",
+      "stage": 0,
+      "photo": {
+       "wiki": "Donald Trump",
+       "query": "Donald Trump official portrait"
+      }
+     }
+    ],
+    "source": "Quelle: Reuters",
+    "beats": [
+     {
+      "say": "Jetzt liegt es bei Donald Trump. Unterschreibt er?",
+      "stage": 0
+     },
+     {
+      "say": "Das Weiße Haus antwortete laut Reuters zunächst nicht.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Soll Europa mitziehen?",
+    "sub": "Schreib es in die Kommentare.",
+    "lines": [
+     "Quellen: US-Repräsentantenhaus, Regierung der Niederlande, Reuters, Benzinga",
+     "Stand: Dienstagmorgen",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Soll Europa mitziehen? Schreib es in die Kommentare.",
+      "stage": 0
+     }
+    ],
+    "bg": {
+     "kind": "photo",
+     "commons": "File:Berlaymont building 2024.jpg",
+     "query": "Berlaymont building"
+    }
+   }
+  ]
+ },
+ "id": "stil-v3-chip"
+}
