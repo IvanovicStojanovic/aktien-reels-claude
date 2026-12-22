@@ -290,5 +290,39 @@
    "Fakt 3 (nicht blockierend): Die 150-Tage-Frist ist durch die A-Quelle (Auswärtiger Ausschuss) bestätigt. Die als zweite Quelle angegebene Korea Times nennt laut Abruf keine 150 Tage, belegt diese Zahl also nicht."
   ],
   "agent": "unabhaengig"
+ },
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: map -> map",
+  "Szene 5: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 7: Karte 1 Foto -> ok",
+  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A"
+ ],
+ "cover_ms": 3440,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Länger als Ziel: 44 s bei 40 s"
+  ],
+  "werte": {
+   "dauer": 43.9,
+   "groesse_mb": 11.2,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.5,
+   "spitze_dbfs": -4.3,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.75
+  }
+ },
+ "render": {
+  "run_id": "50971906984",
+  "artifact": "reels-17",
+  "ts": "2026-12-22T04:27:45+00:00"
  }
 }
