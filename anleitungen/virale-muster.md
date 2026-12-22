@@ -29,7 +29,8 @@ Dann prüfen. Ein Nein bei den ersten beiden Fragen wirft den Hook raus:
 
 ## 3. Titelbild
 - Es zeigt, worum es geht: der bekannte Name oder das Produkt steht in der Schlagzeile und ist im Foto zu sehen.
-- Ein Motiv, eine Aussage. Schlagzeile möglichst 3 bis 7 Wörter. Auf Daumengröße noch lesbar.
+- Immer mit Schlagzeile, nie nur ein Bild. Lieber konkret (bis 10 Wörter) als kurz und vage. Auf Daumengröße noch lesbar.
+- Eine Zahl darf in die Schlagzeile, wenn sie die Folge greifbar macht. Der Hook bleibt eine Geschichte oder Frage, die Zahl trägt ihn nicht allein.
 
 ## 4. Aufbau
 - Erstes gesprochenes Wort gehört zur Sache. Keine Begrüßung, kein "In diesem Video".
