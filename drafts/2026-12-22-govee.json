@@ -275,5 +275,35 @@
   ]
  },
  "nach_faktencheck_geaendert": "Stark gekürzt (Ivan, 22.12.): Szenen zur Gerätezahl und zu Wasserkochern gestrichen, Sätze verkürzt, Fotos getauscht, Reihenname als Kicker. Keine neuen Angaben.",
- "reihe": "erklaert"
+ "reihe": "erklaert",
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 6: photo -> photo"
+ ],
+ "cover_ms": 3909,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [],
+  "werte": {
+   "dauer": 22.3,
+   "groesse_mb": 10.5,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -16.0,
+   "spitze_dbfs": -4.1,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.87
+  }
+ },
+ "render": {
+  "run_id": "51074020037",
+  "artifact": "reels-27",
+  "ts": "2026-12-22T13:52:08+00:00"
+ }
 }
