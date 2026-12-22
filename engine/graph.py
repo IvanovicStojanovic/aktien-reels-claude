@@ -52,5 +52,35 @@ def get(path, **params):
             raise GraphError(f"{e.code}: {body[:200]}") from None
 
 
+def post(path, **params):
+    """Schreibender Zugriff (zum Beispiel Antwort auf einen Kommentar). Kein automatischer zweiter Versuch,
+    damit nichts doppelt erscheint."""
+    host, ver, _, tok = conf()
+    req = urllib.request.Request(f"{host}/{ver}/{path}", data=urllib.parse.urlencode(params).encode(),
+                                 headers={"Authorization": f"Bearer {tok}"}, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read() or b"{}")
+    except urllib.error.HTTPError as e:
+        body = e.read().decode(errors="replace")
+        try:
+            err = json.loads(body).get("error", {})
+        except json.JSONDecodeError:
+            err = {}
+        raise GraphError(f"{e.code}: {err.get('message', body[:200])}", err.get("code")) from None
+
+
+def rechte():
+    """Erteilte Berechtigungen des Tokens, oder None, wenn sie sich nicht abfragen lassen (Instagram-Login)."""
+    if conf()[0] != "https://graph.facebook.com":
+        return None
+    return {p["permission"] for p in get("me/permissions").get("data", []) if p.get("status") == "granted"}
+
+
 def token_expired(err):
     return isinstance(err, GraphError) and err.code in (190, 102)
+
+
+def limit_erreicht(err):
+    """Aufruflimit der App. Gilt auch für Posten und Lernen, deshalb dann sofort aufhören."""
+    return isinstance(err, GraphError) and err.code in (4, 17, 32, 613)

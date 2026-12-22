@@ -62,3 +62,10 @@ GitHub Actions: privat 2.000 Minuten im Monat gratis. Der Scout alle 30 Minuten 
 - **Lern-Datei** (`state/lessons.md`): Claude pflegt sie einmal pro Woche aus dem Wochenbericht, der Gehirn-Lauf liest sie vor jedem Skript.
 
 Für die Zahlen braucht der Token zusätzlich die Berechtigung `instagram_manage_insights`.
+
+
+## Kommentare und Aktivität
+
+- **Antworten auf eigene Kommentare** (Workflow *Kommentare*, `engine/kommentare.py`): `abruf` schreibt offene Kommentare unter den eigenen Reels ins Log (ohne Nutzernamen, das Repo ist öffentlich). Claude legt Antworten als `antworten/<datum>.json` ab, der Workflow postet sie. Ohne Einzelfreigabe nur mit `config.json` → `kommentare.automatisch: true`, heikle Kommentare immer nur per Freigabe (Run workflow → *antworten* + *freigeben*).
+- **Tagesliste** (`engine/tagesliste.py`): sucht in den Konten aus `config.json` → `aktivitaet.konten` frische, passende Beiträge und nennt täglich zwei Konten zum Folgen. Nur lesend: Folgen und Kommentieren bei anderen macht Ivan selbst. `--pruefen` zeigt, welche Konten abrufbar sind.
+- Der Token braucht dafür zusätzlich `instagram_manage_comments`; die Tagesliste läuft auch ohne.

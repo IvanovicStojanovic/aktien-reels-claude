@@ -477,5 +477,54 @@
     }
    }
   }
+ },
+ "kommentare": {
+  "automatisch": false,
+  "_automatisch": "Antworten auf Kommentare unter den eigenen Reels ohne Einzelfreigabe posten. Heikle Kommentare nie.",
+  "max_pro_lauf": 10,
+  "tage": 14
+ },
+ "aktivitaet": {
+  "_hinweis": "Tagesliste für Ivan: Es wird nur gelesen. Folgen und Kommentieren bei anderen macht Ivan selbst.",
+  "start": "2026-12-22",
+  "folgen_pro_tag": 2,
+  "beitraege_pro_tag": 5,
+  "abfragen_pro_tag": 15,
+  "max_alter_stunden": 30,
+  "konten": [
+   "finanztip",
+   "boerse.online",
+   "wirtschaftswoche",
+   "deraktionaer",
+   "aktienmitkopf",
+   "gruenderszene",
+   "finanzfluss",
+   "handelsblatt",
+   "aktiengram",
+   "t3n_magazin",
+   "finanznerd",
+   "zdfwiso",
+   "scalable.capital",
+   "heiseonline",
+   "finanzwende",
+   "aktien.guide",
+   "finanzrocker",
+   "comdirect",
+   "consorsbank",
+   "traderepublic",
+   "mrwissen2go",
+   "katapultmagazin",
+   "correctiv_org",
+   "strg_f",
+   "tagesschau",
+   "zdfheute",
+   "ntv_nachrichten",
+   "spiegelmagazin",
+   "zeit",
+   "faz",
+   "sz",
+   "welt",
+   "br24"
+  ]
  }
 }

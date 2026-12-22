@@ -1,0 +1,176 @@
+#!/usr/bin/env python3
+"""Antworten auf Kommentare unter den EIGENEN Reels (offizielle Schnittstelle, Workflow "Kommentare").
+
+  abruf                    offene Kommentare als Zeilen "KOMMENTAR {json}" ins Log schreiben
+  antworten [--freigeben]  Antworten aus antworten/*.json posten
+
+Das Repo ist öffentlich: Nutzernamen und Kommentartexte werden deshalb nie gespeichert, im Log steht
+nur der Text ohne Namen und @-Erwähnungen. Kommentiert wird ausschließlich unter eigenen Beiträgen.
+
+Auftrag: antworten/<name>.json = [{"comment_id": "...", "text": "...", "heikel": false}]
+Ohne --freigeben nur mit config.json kommentare.automatisch=true und nie bei "heikel".
+Braucht die Berechtigung instagram_manage_comments.
+"""
+import argparse
+import glob
+import json
+import os
+import re
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+import graph  # noqa: E402
+from historie import load_json, note, save_json  # noqa: E402
+
+RECHT = "instagram_manage_comments"
+PROTOKOLL = os.path.join(ROOT, "state", "kommentare.json")
+RULES = {"automatisch": False, "max_pro_lauf": 10, "tage": 14}
+RULES.update({k: v for k, v in load_json(os.path.join(ROOT, "config.json"), {}).get("kommentare", {}).items()
+              if not k.startswith("_")})
+MAX_ZEICHEN = 300
+VERBOTEN = [
+    (r"https?://|www\.", "enthält einen Link"),
+    (r"\b(?:kauft?|verkauft?|kaufen|verkaufen|einsteigen|aussteigen|nachkaufen)\b.{0,30}\b(?:jetzt|sofort|unbedingt)\b"
+     r"|\b(?:jetzt|sofort|unbedingt)\b.{0,30}\b(?:kaufen|verkaufen|einsteigen|aussteigen|nachkaufen)\b"
+     r"|\b(?:kaufempfehlung|kursziel|garantiert)\b", "klingt nach Anlageberatung"),
+]
+
+
+def ohne_namen(text):
+    return re.sub(r"@[\w.]+", "@…", text or "").strip()
+
+
+def text_fehler(text):
+    text = (text or "").strip()
+    if not text:
+        return "leer"
+    if len(text) > MAX_ZEICHEN:
+        return f"länger als {MAX_ZEICHEN} Zeichen"
+    for muster, grund in VERBOTEN:
+        if re.search(muster, text, re.I):
+            return grund
+    return None
+
+
+def seiten(path, **params):
+    """Alle Einträge einer Liste, höchstens 10 Seiten."""
+    for _ in range(10):
+        r = graph.get(path, **params)
+        yield from r.get("data", [])
+        after = r.get("paging", {}).get("cursors", {}).get("after")
+        if not after or not r.get("paging", {}).get("next"):
+            return
+        params["after"] = after
+
+
+def offene(now=None):
+    """Fremde Kommentare unter eigenen Beiträgen der letzten Tage, auf die das Konto noch nicht geantwortet hat."""
+    now = now or datetime.now(timezone.utc)
+    ich = graph.get(graph.user_id(), fields="username")["username"].lower()
+    out = []
+    for m in graph.get(f"{graph.user_id()}/media", fields="id,caption,timestamp,comments_count,permalink",
+                       limit=50).get("data", []):
+        alt = now - datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00"))
+        if alt > timedelta(days=RULES["tage"]) or not m.get("comments_count"):
+            continue
+        for c in seiten(f"{m['id']}/comments", fields="id,text,timestamp,username,hidden,replies.limit(50){username}",
+                        limit=50):
+            antworten = c.get("replies", {}).get("data", [])
+            if (c.get("username") or "").lower() == ich or c.get("hidden"):
+                continue
+            if any((r.get("username") or "").lower() == ich for r in antworten):
+                continue
+            out.append({"comment_id": c["id"], "text": ohne_namen(c.get("text")), "zeit": c.get("timestamp"),
+                        "reel": m.get("permalink"), "caption": (m.get("caption") or "").split("\n")[0][:200]})
+    return out
+
+
+def bereit():
+    if not graph.ready():
+        note("❌ IG_USER_ID oder IG_ACCESS_TOKEN fehlt")
+        return False
+    r = graph.rechte()
+    if r is not None and RECHT not in r:
+        note(f"❌ Dem Token fehlt die Berechtigung {RECHT}. Kommentare lassen sich damit weder lesen noch beantworten.")
+        return False
+    return True
+
+
+def cmd_abruf():
+    if not bereit():
+        return 1
+    offen = offene()
+    for k in offen:
+        print("KOMMENTAR " + json.dumps(k, ensure_ascii=False))
+    note(f"Offene Kommentare: {len(offen)}")
+    return 0
+
+
+def cmd_antworten(freigeben):
+    dateien = sorted(glob.glob(os.path.join(ROOT, "antworten", "*.json")))
+    if not dateien:
+        print("Keine Antworten in der Warteschlange.")
+        return 0
+    if not freigeben and RULES["automatisch"] is not True:
+        note("Antworten warten auf Freigabe (config.json kommentare.automatisch ist aus).")
+        return 0
+    if not bereit():
+        return 1
+    erlaubt = {k["comment_id"] for k in offene()}
+    protokoll = load_json(PROTOKOLL, [])
+    fertig = {p["comment_id"] for p in protokoll if p["status"] in ("beantwortet", "unklar")}
+    gepostet, fehler = 0, 0
+    for datei in dateien:
+        rest = []
+        for a in load_json(datei, []):
+            cid, text = str(a.get("comment_id", "")), (a.get("text") or "").strip()
+            if a.get("heikel") and not freigeben:
+                rest.append(a)
+                continue
+            if cid in fertig:
+                continue
+            grund = text_fehler(text) or (None if cid in erlaubt else
+                                          "kein offener Kommentar unter einem eigenen Beitrag")
+            if grund:
+                status = "abgelehnt"
+                note(f"⚠️ Antwort auf {cid} nicht gepostet: {grund}")
+            elif gepostet >= RULES["max_pro_lauf"]:
+                rest.append(a)
+                continue
+            else:
+                if gepostet:
+                    time.sleep(20)
+                try:
+                    graph.post(f"{cid}/replies", message=text)
+                    status, gepostet = "beantwortet", gepostet + 1
+                    fertig.add(cid)
+                except graph.GraphError as e:
+                    status, grund, fehler = "fehler", str(e), fehler + 1
+                    note(f"❌ Antwort auf {cid}: {e}")
+                except OSError as e:  # Zeitüberschreitung: könnte angekommen sein, deshalb nicht wiederholen
+                    status, grund, fehler = "unklar", str(e), fehler + 1
+                    fertig.add(cid)
+                    note(f"❌ Antwort auf {cid} unklar: {e}")
+            protokoll.append({"comment_id": cid, "status": status, "grund": grund,
+                              "ts": datetime.now(timezone.utc).isoformat(timespec="seconds")})
+            save_json(PROTOKOLL, protokoll[-500:])
+        if rest:
+            save_json(datei, rest)
+        else:
+            os.remove(datei)
+    note(f"Antworten gepostet: {gepostet}, Fehler: {fehler}")
+    return 1 if fehler else 0
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    sub.add_parser("abruf")
+    p = sub.add_parser("antworten")
+    p.add_argument("--freigeben", action="store_true")
+    args = ap.parse_args()
+    sys.exit(cmd_abruf() if args.cmd == "abruf" else cmd_antworten(args.freigeben))
