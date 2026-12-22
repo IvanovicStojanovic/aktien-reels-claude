@@ -113,6 +113,21 @@ class Azure:
             f.write(r.read())
 
 
+def chirp_input(text):
+    """Eingabe fuer Chirp 3 HD: kurze Pause nach einer Frage, wenn danach noch etwas kommt
+    (die Frage klingt dann fragender), und eigene Aussprache aus assets/aussprache_ipa.json."""
+    markup = re.sub(r"\?\s+(?=\S)", "? [pause short] ", text) if os.environ.get("GOOGLE_FRAGEPAUSE", "1") == "1" else text
+    inp = {"markup": markup} if "[pause" in markup else {"text": markup}
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "aussprache_ipa.json")
+    if os.path.exists(path):
+        d = {k: v for k, v in json.load(open(path, encoding="utf-8")).items() if not k.startswith("_")}
+        hits = [{"phrase": k, "phonetic_encoding": "PHONETIC_ENCODING_IPA", "pronunciation": v}
+                for k, v in d.items() if re.search(r"(?<!\w)" + re.escape(k) + r"(?!\w)", markup)]
+        if hits:
+            inp["custom_pronunciations"] = {"pronunciations": hits}
+    return inp
+
+
 class Google:
     """Google Cloud Text-to-Speech, Chirp-3-HD-Stimmen (Gratiskontingent 1 Mio. Zeichen/Monat).
     Braucht GOOGLE_TTS_KEY (GitHub Secret)."""
@@ -139,7 +154,7 @@ class Google:
             if self.rate != 1.0:
                 body["audioConfig"]["speakingRate"] = self.rate
         else:
-            body = {"input": {"text": sprechtext(text)},
+            body = {"input": chirp_input(sprechtext(text)),
                     "voice": {"languageCode": "-".join(self.voice.split("-")[:2]), "name": self.voice},
                     "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": SR, "speakingRate": self.rate}}
         req = urllib.request.Request("https://texttospeech.googleapis.com/v1/text:synthesize",
@@ -159,8 +174,13 @@ class Google:
                 if attempt == 2:
                     raise RuntimeError(f"Google TTS nicht erreichbar: {e}") from None
             time.sleep(3 * (attempt + 1))
-        with open(path, "wb") as f:
+        raw = path + ".roh.wav"
+        with open(raw, "wb") as f:
             f.write(audio)
+        # De-Esser: S- und T-Laute weniger scharf (Ivan: "Frist" klang zu scharf)
+        subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af",
+                               os.environ.get("GOOGLE_FILTER", "deesser=i=0.6:m=0.5:f=0.5"), path])
+        os.remove(raw)
 
 
 class Silence:
