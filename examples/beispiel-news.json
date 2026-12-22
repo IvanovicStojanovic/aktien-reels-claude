@@ -8,6 +8,7 @@
  "themen_tokens": ["aus", "candidates", "tokens"],
  "intern": "Interessant: warum das Thema Aufsehen erregt (bleibt intern)",
  "caption": "Hook in einem Satz. 1 bis 2 Sätze Einordnung. Frage an die Zuschauer?\n\nQuellen: <Primärquelle>, <Agentur>\nMit KI erstellt.\n\n#news #weltgeschehen #kurzerklärt",
+ "erster_kommentar": "Kurze, neutrale Frage zum Thema (nicht die aus der Caption)?",
  "facts": [
   {"text": "Fakt aus der Originalquelle (Behörde, Unternehmen, Gericht, Studie, offizielles Konto).",
    "sources": [{"url": "https://primaerquelle.example/meldung", "tier": "A"}, {"url": "https://www.tagesschau.de/beispiel", "tier": "B"}]},

@@ -22,6 +22,8 @@ jobs:
       GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
       GOOGLE_VOICE: ${{ vars.GOOGLE_VOICE || 'de-DE-Chirp3-HD-Charon' }}
       GOOGLE_RATE: ${{ vars.GOOGLE_RATE || '1.1' }}
+      GOOGLE_MODEL: ${{ vars.GOOGLE_MODEL || '' }}
+      GOOGLE_PROMPT: ${{ vars.GOOGLE_PROMPT || '' }}
       AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
       AZURE_SPEECH_REGION: ${{ vars.AZURE_SPEECH_REGION || 'westeurope' }}
       AZURE_VOICE: ${{ vars.AZURE_VOICE || 'de-DE-ConradNeural' }}

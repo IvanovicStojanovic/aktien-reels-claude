@@ -32,6 +32,8 @@ RULES = {"automatisch": False, "max_pro_lauf": 10, "tage": 14}
 RULES.update({k: v for k, v in load_json(os.path.join(ROOT, "config.json"), {}).get("kommentare", {}).items()
               if not k.startswith("_")})
 MAX_ZEICHEN = 300
+ERSATZFRAGEN = ["Was ist eure Meinung dazu? 👇", "Wie seht ihr das? Schreibt es gern in die Kommentare.",
+                "Was denkt ihr, wie geht das weiter?", "Findet ihr das richtig oder falsch? 👇"]
 VERBOTEN = [
     (r"https?://|www\.", "enthält einen Link"),
     (r"\b(?:kauft?|verkauft?|kaufen|verkaufen|einsteigen|aussteigen|nachkaufen)\b.{0,30}\b(?:jetzt|sofort|unbedingt)\b"
@@ -56,6 +58,25 @@ def text_fehler(text):
     return None
 
 
+def erster_text(item):
+    """Frage für den ersten eigenen Kommentar: aus dem Auftrag ("erster_kommentar"), sonst eine allgemeine.
+    Bei heiklen Themen nie die allgemeine."""
+    text = (item.get("erster_kommentar") or "").strip()
+    if text and not text_fehler(text):
+        return text
+    if item.get("heikel"):
+        return None
+    return ERSATZFRAGEN[sum(map(ord, item.get("id", ""))) % len(ERSATZFRAGEN)]
+
+
+def erster_kommentar(item, media_id):
+    """Kommentiert das eigene, gerade gepostete Reel. Gibt die Kommentar-ID zurück oder None."""
+    text = erster_text(item)
+    if RULES.get("erster_kommentar") is not True or not text:
+        return None
+    return graph.post(f"{media_id}/comments", message=text).get("id")
+
+
 def seiten(path, **params):
     """Alle Einträge einer Liste, höchstens 10 Seiten."""
     for _ in range(10):
@@ -68,7 +89,9 @@ def seiten(path, **params):
 
 
 def offene(now=None):
-    """Fremde Kommentare unter eigenen Beiträgen der letzten Tage, auf die das Konto noch nicht geantwortet hat."""
+    """Fremde Kommentare unter eigenen Beiträgen der letzten Tage, bei denen das Konto noch nicht das letzte
+    Wort hatte. Antwortet jemand auf unsere Antwort, zählt die neueste fremde Nachricht als offen.
+    "_faden" und "_name" (oberster Kommentar, Nutzername) sind nur intern und dürfen nie ins Log."""
     now = now or datetime.now(timezone.utc)
     ich = graph.get(graph.user_id(), fields="username")["username"].lower()
     out = []
@@ -77,15 +100,24 @@ def offene(now=None):
         alt = now - datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00"))
         if alt > timedelta(days=RULES["tage"]) or not m.get("comments_count"):
             continue
-        for c in seiten(f"{m['id']}/comments", fields="id,text,timestamp,username,hidden,replies.limit(50){username}",
+        for c in seiten(f"{m['id']}/comments", fields="id,text,timestamp,username,hidden,"
+                        "replies.limit(50){id,text,timestamp,username,hidden}",
                         limit=50):
-            antworten = c.get("replies", {}).get("data", [])
-            if (c.get("username") or "").lower() == ich or c.get("hidden"):
+            if c.get("hidden"):
                 continue
-            if any((r.get("username") or "").lower() == ich for r in antworten):
+            verlauf = sorted((x for x in c.get("replies", {}).get("data", []) if not x.get("hidden")),
+                             key=lambda x: x.get("timestamp") or "")
+            letzter = verlauf[-1] if verlauf else c
+            if (letzter.get("username") or "").lower() == ich:
                 continue
-            out.append({"comment_id": c["id"], "text": ohne_namen(c.get("text")), "zeit": c.get("timestamp"),
-                        "reel": m.get("permalink"), "caption": (m.get("caption") or "").split("\n")[0][:200]})
+            eintrag = {"comment_id": letzter["id"], "text": ohne_namen(letzter.get("text")),
+                       "zeit": letzter.get("timestamp"), "reel": m.get("permalink"),
+                       "caption": (m.get("caption") or "").split("\n")[0][:200],
+                       "_faden": c["id"], "_name": letzter.get("username") if verlauf else None}
+            if verlauf:
+                eintrag["verlauf"] = [("wir: " if (x.get("username") or "").lower() == ich else "fremd: ")
+                                      + ohne_namen(x.get("text")) for x in [c] + verlauf[:-1]][-6:]
+            out.append(eintrag)
     return out
 
 
@@ -105,7 +137,7 @@ def cmd_abruf():
         return 1
     offen = offene()
     for k in offen:
-        print("KOMMENTAR " + json.dumps(k, ensure_ascii=False))
+        print("KOMMENTAR " + json.dumps({f: v for f, v in k.items() if f[0] != "_"}, ensure_ascii=False))
     note(f"Offene Kommentare: {len(offen)}")
     return 0
 
@@ -120,7 +152,7 @@ def cmd_antworten(freigeben):
         return 0
     if not bereit():
         return 1
-    erlaubt = {k["comment_id"] for k in offene()}
+    erlaubt = {k["comment_id"]: k for k in offene()}
     protokoll = load_json(PROTOKOLL, [])
     fertig = {p["comment_id"] for p in protokoll if p["status"] in ("beantwortet", "unklar")}
     gepostet, fehler = 0, 0
@@ -145,7 +177,9 @@ def cmd_antworten(freigeben):
                 if gepostet:
                     time.sleep(20)
                 try:
-                    graph.post(f"{cid}/replies", message=text)
+                    ziel = erlaubt[cid]  # Antworten hängen immer am obersten Kommentar, deshalb die Person nennen
+                    anrede = f"@{ziel['_name']} " if ziel["_name"] else ""
+                    graph.post(f"{ziel['_faden']}/replies", message=anrede + text)
                     status, gepostet = "beantwortet", gepostet + 1
                     fertig.add(cid)
                 except graph.GraphError as e:

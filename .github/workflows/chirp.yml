@@ -1,7 +1,12 @@
-name: Chirp-Stimmen testen
+name: Google-Stimmen testen (Chirp und Gemini)
 # Erzeugt Hoerproben mit Google Chirp 3 HD. Braucht das Secret GOOGLE_TTS_KEY.
 on:
   workflow_dispatch:
+    inputs:
+      gemini:
+        description: "Auch Gemini-TTS-Proben (kostet ab dem ersten Zeichen, kein Gratiskontingent)"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -14,6 +19,7 @@ jobs:
     env:
       GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
       GOOGLE_RATE: ${{ vars.GOOGLE_RATE || '1.1' }}
+      GEMINI_PROBEN: ${{ inputs.gemini && 'true' || 'false' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
