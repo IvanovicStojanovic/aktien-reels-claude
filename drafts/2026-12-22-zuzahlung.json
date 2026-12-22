@@ -13,7 +13,7 @@
  ],
  "intern": "Interessant: betrifft fast alle gesetzlich Versicherten, konkreter Stichtag, Tipp zum Weiterschicken.",
  "experiment": null,
- "caption": "Ab dem 1. Januar steigt die Zuzahlung für Medikamente auf Rezept: mindestens 7,50 Euro statt 5 Euro, höchstens 15 Euro statt 10 Euro. Das gilt für gesetzlich Versicherte. Kostet das Medikament weniger als der Mindestbetrag, zahlst du nur den Preis. Der Landesapothekerverband Baden-Württemberg rät, Rezepte noch im Dezember einzulösen.\n\nSchick das jemandem, der noch ein Rezept zu Hause liegen hat.\n\nQuellen: AOK, Techniker Krankenkasse, ABDA, Pharmazeutische Zeitung, aponet, Aponeo\nMit KI erstellt.\n\n#apotheke #rezept #zuzahlung #krankenkasse #geldsparen #verbraucher #news",
+ "caption": "Ab dem 1. Januar steigt die Zuzahlung für Medikamente auf Rezept: mindestens 7,50 Euro statt 5 Euro, höchstens 15 Euro statt 10 Euro. Das gilt für gesetzlich Versicherte. Kostet das Medikament weniger als der Mindestbetrag, zahlst du nur den Preis. Der Landesapothekerverband Baden-Württemberg rät, Rezepte noch im Dezember einzulösen.\n\nSchick das jemandem, der noch ein Rezept zu Hause liegen hat.\n\nQuellen: AOK, Techniker Krankenkasse, ABDA, Pharmazeutische Zeitung, aponet, Aponeo\nMit KI erstellt.\nTitelbild: Foto von Sven Teschke · CC BY-SA 2.0 de · Wikimedia Commons\n\n#apotheke #rezept #zuzahlung #krankenkasse #geldsparen #verbraucher #news",
  "erster_kommentar": "Hast du noch ein Rezept zu Hause liegen?",
  "facts": [
   {
@@ -240,5 +240,42 @@
   "run_id": "51081578220",
   "artifact": "reels-30",
   "ts": "2026-12-22T14:28:17+00:00"
- }
+ },
+ "titelbild": {
+  "zeilen": [
+   "REZEPT WIRD",
+   "*TEURER*"
+  ],
+  "land": [
+   "DE"
+  ],
+  "foto": {
+   "commons": "File:Pharmacy Germany.jpg",
+   "query": "Apotheke Deutschland"
+  },
+  "umriss": [
+   [
+    0.175,
+    0.253
+   ],
+   [
+    0.82,
+    0.253
+   ],
+   [
+    0.823,
+    0.943
+   ],
+   [
+    0.8,
+    0.993
+   ],
+   [
+    0.168,
+    0.978
+   ]
+  ]
+ },
+ "titelbild_datei": "drafts/2026-12-22-zuzahlung_titelbild.jpg",
+ "titelbild_tag": "2026-12-22"
 }

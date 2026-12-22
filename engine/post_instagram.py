@@ -56,7 +56,30 @@ def instagram_ton(video):
     return fixed
 
 
-def post_reel(video, caption, dry=False, thumb_ms=None):
+def post_reel(video, caption, dry=False, thumb_ms=None, cover_url=None):
+    """Postet das Reel. Lehnt Instagram das eigene Titelbild ab, geht es mit dem Standbild aus dem Video weiter."""
+    if not cover_url:
+        return _post_reel(video, caption, dry, thumb_ms)
+    try:
+        return _post_reel(video, caption, dry, thumb_ms, cover_url)
+    except NochNichtGepostet as e:
+        print(f"Mit eigenem Titelbild abgelehnt, zweiter Versuch ohne: {e}")
+        return _post_reel(video, caption, dry, thumb_ms)
+
+
+class NochNichtGepostet(RuntimeError):
+    """Fehler vor dem Veröffentlichen: ein neuer Versuch kann nicht doppelt posten."""
+
+
+def _post_reel(video, caption, dry=False, thumb_ms=None, cover_url=None):
+    try:
+        cid, veroeffentlichen = _vorbereiten(video, caption, dry, thumb_ms, cover_url)
+    except RuntimeError as e:
+        raise NochNichtGepostet(str(e)) from None
+    return veroeffentlichen(cid)
+
+
+def _vorbereiten(video, caption, dry, thumb_ms, cover_url):
     ig, tok = env("IG_USER_ID"), env("IG_ACCESS_TOKEN")
     mode = env("IG_LOGIN_TYPE", "facebook")
     ver = env("GRAPH_VERSION", "v25.0")
@@ -64,6 +87,8 @@ def post_reel(video, caption, dry=False, thumb_ms=None):
     params = {"media_type": "REELS", "caption": caption, "share_to_feed": "true"}
     if thumb_ms:  # Cover: Bild an dieser Stelle (Millisekunden)
         params["thumb_offset"] = str(int(thumb_ms))
+    if cover_url:  # hat Vorrang vor thumb_offset; Instagram holt das Bild selbst ab
+        params["cover_url"] = cover_url
     if os.environ.get("IG_AI_LABEL", "1") == "1":
         params["is_ai_generated"] = "true"
     if mode == "facebook":
@@ -74,7 +99,7 @@ def post_reel(video, caption, dry=False, thumb_ms=None):
     if dry:
         print(f"[Trockenlauf] POST {host}/{ver}/<IG_USER_ID>/media {sorted(params)}")
         print(f"[Trockenlauf] Upload {os.path.getsize(video)} Bytes, Status abfragen, media_publish")
-        return "trockenlauf"
+        return None, lambda _: "trockenlauf"
     if not ig or not tok:
         raise RuntimeError("IG_USER_ID oder IG_ACCESS_TOKEN fehlt (GitHub Secrets)")
     if mode != "facebook" and not params["video_url"]:
@@ -133,7 +158,7 @@ def post_reel(video, caption, dry=False, thumb_ms=None):
     else:
         raise RuntimeError("Instagram-Verarbeitung dauert zu lange")
 
-    return _req("POST", f"{host}/{ver}/{ig}/media_publish", {"creation_id": cid}, auth)["id"]
+    return cid, lambda c: _req("POST", f"{host}/{ver}/{ig}/media_publish", {"creation_id": c}, auth)["id"]
 
 
 if __name__ == "__main__":
