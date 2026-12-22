@@ -1,6 +1,6 @@
 # Experimente (Neugier)
 
-Anteil Experimente gerade: 39 %. Eine Variante gilt erst ab 3 Posts als belegt. Verglichen wird der Median nach 24 Stunden.
+Anteil Experimente gerade: 38 %. Eine Variante gilt erst ab 3 Posts als belegt. Verglichen wird der Median nach 24 Stunden.
 
 Noch keine Posts mit 24-Stunden-Zahlen.
 

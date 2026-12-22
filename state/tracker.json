@@ -40,7 +40,30 @@
     "standard": "frage",
     "anleitung": "Hook spricht den Zuschauer direkt an (\"Das betrifft dein Handy.\")"
    }
+  },
+  "2026-12-22-nvidia": {
+   "id": "2026-12-22-nvidia",
+   "media_id": "18159238858530336",
+   "permalink": "https://www.instagram.com/reel/DhPXGsXSIAR/",
+   "gepostet": "2026-12-22T06:01+00:00",
+   "datum": "2026-12-22",
+   "uhrzeit": "07:01",
+   "wochentag": "Di",
+   "firma": "Nvidia",
+   "dringlichkeit": "EIL",
+   "format": "reel",
+   "kicker": "Eilmeldung",
+   "hook": "US-Kongress macht Druck auf Europa. Warum?",
+   "hook_frage": true,
+   "szenen": 8,
+   "dauer": 44.2,
+   "experiment": {
+    "dimension": "bildmix",
+    "variante": "fotos",
+    "standard": "gemischt",
+    "anleitung": "Möglichst viele echte Fotos (Commons) als Hintergrund und Bildtafel"
+   }
   }
  },
- "stand": "2026-12-21T21:17+00:00"
+ "stand": "2026-12-22T07:01+00:00"
 }
