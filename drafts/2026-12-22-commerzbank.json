@@ -309,5 +309,37 @@
     "agent": "unabhaengig"
    }
   ]
+ },
+ "medien": [
+  "Szene 3: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 2: Karte 1 Foto -> ok",
+  "Szene 4: Karte 1 Foto -> ok"
+ ],
+ "cover_ms": 4510,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Sehr schnell gesprochen: 'Der Antrag ist jetzt vom Tisch.…' (3.7 Wörter/s)"
+  ],
+  "werte": {
+   "dauer": 42.5,
+   "groesse_mb": 10.1,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.7,
+   "spitze_dbfs": -4.3,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.72
+  }
+ },
+ "render": {
+  "run_id": "51063649253",
+  "artifact": "reels-20",
+  "ts": "2026-12-22T13:01:51+00:00"
  }
 }
