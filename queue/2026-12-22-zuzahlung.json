@@ -210,35 +210,5 @@
    }
   ]
  },
- "nach_faktencheck_geaendert": "Doppeltes 'Euro' im Hook gestrichen, Foto in Szene 2 getauscht, Ausschnitt in Szene 5. Keine neuen Angaben.",
- "medien": [
-  "Szene 2: photo -> photo",
-  "Szene 3: photo -> photo",
-  "Szene 4: photo -> photo",
-  "Szene 5: photo -> photo",
-  "Szene 1: photo -> photo",
-  "Szene 6: photo -> photo"
- ],
- "cover_ms": 4340,
- "technik": {
-  "ok": true,
-  "fehler": [],
-  "hinweise": [],
-  "werte": {
-   "dauer": 26.9,
-   "groesse_mb": 14.0,
-   "aufloesung": "1080x1920",
-   "fps": 30.0,
-   "lautheit_lufs": -15.9,
-   "spitze_dbfs": -4.3,
-   "lange_pausen": [],
-   "schwarze_stellen": [],
-   "woerter_pro_sekunde": 2.75
-  }
- },
- "render": {
-  "run_id": "51078051160",
-  "artifact": "reels-29",
-  "ts": "2026-12-22T14:11:49+00:00"
- }
+ "nach_faktencheck_geaendert": "Doppeltes 'Euro' im Hook gestrichen, Foto in Szene 2 getauscht, Ausschnitt in Szene 5. Keine neuen Angaben."
 }
