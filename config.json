@@ -118,7 +118,7 @@
   {
    "name": "marke_im_wandel",
    "weight": 4,
-   "pattern": "neuer name|umbenenn|umbenannt|heißt (?:jetzt|künftig|bald)|verschwindet|filialen|schließt.{0,30}(?:laden|läden|geschäft|märkte|werk|standort)|schließung|neuer eigentümer|preiserhöhung|wird teurer|erhöht.{0,20}preise|senkt.{0,20}preise|neues konzept|ende für|\\baus für"
+   "pattern": "neuer name|umbenenn|umbenannt|heißt (?:jetzt|künftig|bald)|verschwindet|filialen|schließt.{0,30}(?:laden|läden|geschäft|märkte|werk|standort)|\\bschließung|neuer eigentümer|preiserhöhung|wird teurer|erhöht.{0,20}preise|senkt.{0,20}preise|neues konzept|ende für|\\baus für"
   },
   {
    "name": "fuehrungswechsel",
