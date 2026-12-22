@@ -87,7 +87,7 @@
     "type": "hook",
     "kicker": "Dein Geld",
     "accent": "red",
-    "text": "*Rezept* einlösen: Bald mindestens *7,50 Euro* statt 5 Euro",
+    "text": "*Rezept* einlösen: Bald mindestens *7,50* statt 5 Euro",
     "bg": {
      "kind": "photo",
      "commons": "File:Pharmacy Germany.jpg",
@@ -95,7 +95,7 @@
     },
     "beats": [
      {
-      "say": "Wenn du ein Rezept einlöst, zahlst du bald mindestens 7,50 Euro statt 5 Euro.",
+      "say": "Wenn du ein Rezept einlöst, zahlst du bald mindestens 7,50 statt 5 Euro.",
       "stage": 0
      }
     ]
@@ -105,7 +105,7 @@
     "text": "Ab dem 1. Januar",
     "media": {
      "kind": "photo",
-     "commons": "File:Apotheke-Zeichen in Deutschland.jpg",
+     "commons": "File:Ravensburg Engel-Apotheke Schild.jpg",
      "query": "Apotheke Schild"
     },
     "source": "Quellen: AOK, Techniker Krankenkasse",
@@ -154,7 +154,11 @@
     "media": {
      "kind": "photo",
      "commons": "File:Pharmacist.jpg",
-     "query": "pharmacist pharmacy"
+     "query": "pharmacist pharmacy",
+     "focus": [
+      0.5,
+      0.0
+     ]
     },
     "source": "Quelle: Landesapothekerverband Baden-Württemberg",
     "beats": [
@@ -206,34 +210,5 @@
    }
   ]
  },
- "medien": [
-  "Szene 2: photo -> photo",
-  "Szene 3: photo -> photo",
-  "Szene 4: photo -> photo",
-  "Szene 5: photo -> photo",
-  "Szene 1: photo -> photo",
-  "Szene 6: photo -> photo"
- ],
- "cover_ms": 4830,
- "technik": {
-  "ok": true,
-  "fehler": [],
-  "hinweise": [],
-  "werte": {
-   "dauer": 26.7,
-   "groesse_mb": 13.6,
-   "aufloesung": "1080x1920",
-   "fps": 30.0,
-   "lautheit_lufs": -15.7,
-   "spitze_dbfs": -4.3,
-   "lange_pausen": [],
-   "schwarze_stellen": [],
-   "woerter_pro_sekunde": 2.8
-  }
- },
- "render": {
-  "run_id": "51077229652",
-  "artifact": "reels-28",
-  "ts": "2026-12-22T14:08:06+00:00"
- }
+ "nach_faktencheck_geaendert": "Doppeltes 'Euro' im Hook gestrichen, Foto in Szene 2 getauscht, Ausschnitt in Szene 5. Keine neuen Angaben."
 }
