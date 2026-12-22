@@ -1,5 +1,5 @@
 name: Kommentare
-# Abruf: offene Kommentare unter den eigenen Reels und die Tagesliste, nur lesend, Ergebnis steht im Log.
+# Abruf: offene Kommentare unter den eigenen Reels, nur lesend, Ergebnis steht im Log.
 # Antworten: postet Antworten aus antworten/ unter den eigenen Reels (ohne Freigabe nur mit kommentare.automatisch=true).
 on:
   push:
@@ -30,10 +30,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Tagesliste
-        run: python3 engine/tagesliste.py
       - name: Offene Kommentare
-        if: always()
         run: python3 engine/kommentare.py abruf
   antworten:
     if: github.event_name == 'push' || inputs.aufgabe == 'antworten'
