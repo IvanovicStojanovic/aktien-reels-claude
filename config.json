@@ -342,7 +342,7 @@
   },
   "_hinweis": "2 Posts pro Tag (Ivan, 21.12.2026). Mindestens 4 Stunden Abstand, Ruhe 22 bis 7 Uhr."
  },
- "vergleich_konten": [],
+ "vergleich_konten": ["finanzfluss", "handelsblatt", "wirtschaftswoche", "managermagazin", "finanztip", "deraktionaer", "aktienmitkopf", "hedgefonds.henning", "madamemoneypenny", "fortunalista", "traderepublic", "scalable.capital", "gruenderszene", "t3n_magazin", "zdfwiso", "tagesschau", "zdfheute", "spiegelmagazin", "zeit", "welt", "faz", "sz", "br24", "nzz", "mrwissen2go", "news_wg", "stern", "rtlaktuell"],
  "_vergleich_hinweis": "Instagram-Nutzernamen großer Finanz-Seiten (Creator- oder Business-Konten) für den Wochenvergleich, ohne @",
  "top_n_gesamt": 8,
  "news": {
@@ -448,7 +448,8 @@
      "frage": "Hook als Geschichte oder Frage (\"Puma im Minus. Aber warum?\")",
      "zahl": "Hook startet mit der stärksten Zahl groß im Bild (\"18 Monate.\")",
      "schockfakt": "Hook als knappe, überraschende Feststellung ohne Frage",
-     "direkt": "Hook spricht den Zuschauer direkt an (\"Das betrifft dein Handy.\")"
+     "direkt": "Hook spricht den Zuschauer direkt an (\"Das betrifft dein Handy.\")",
+     "wandel": "Hook als Wandel oder Duell zweier Namen, die jeder kennt (\"Aus Laden A wird Laden B.\")"
     }
    },
    "laenge": {
@@ -473,7 +474,8 @@
     "standard": "frage",
     "varianten": {
      "frage": "Endet mit einer offenen Frage an die Zuschauer",
-     "ausblick": "Endet mit einem konkreten Ausblick (was als Nächstes passiert, mit Datum)"
+     "ausblick": "Endet mit einem konkreten Ausblick (was als Nächstes passiert, mit Datum)",
+     "weiterleiten": "Endet mit einem konkreten Anlass zum Weiterschicken (\"Schick das jemandem, der gerade ein Auto kauft.\")"
     }
    }
   }

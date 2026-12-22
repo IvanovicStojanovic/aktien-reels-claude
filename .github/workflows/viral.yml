@@ -1,0 +1,34 @@
+name: Virale Videos
+# Sucht einmal pro Woche die Ausreißer der Vergleichskonten und vermisst die stärksten.
+# Kein Claude, keine Tokens. Bilder und Videos anderer Konten werden nicht gespeichert (Repo ist öffentlich).
+on:
+  schedule:
+    - cron: "17 17 * * 0"   # Sonntagabend, vor dem Wochenrückblick am Montag
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: viral
+  cancel-in-progress: false
+jobs:
+  viral:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_LOGIN_TYPE: ${{ vars.IG_LOGIN_TYPE || 'facebook' }}
+      GRAPH_VERSION: ${{ vars.GRAPH_VERSION || 'v25.0' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Werkzeuge
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg tesseract-ocr tesseract-ocr-deu > /dev/null
+          pip install -q faster-whisper "opencv-python-headless<5"
+      - name: Suchen und vermessen
+        run: python engine/viral.py
+      - name: Ergebnis speichern
+        run: bash engine/commit_state.sh "Virale Videos ${{ github.run_number }}"
