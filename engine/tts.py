@@ -236,7 +236,113 @@ def synth(spec, out_dir, engine):
         return _synth(spec, out_dir, fallback())
 
 
+def _pausen(x, sr):
+    """Stille Stellen in einem Mono-Signal (int16-Array): Liste (Mitte s, Laenge s)."""
+    import numpy as np
+    hop = int(sr * 0.01)
+    n = len(x) // hop
+    rms = np.sqrt((x[:n * hop].astype(np.float32).reshape(n, hop) ** 2).mean(1))
+    still = rms < max(rms.max() * 0.04, 1.0)
+    out, start = [], None
+    for i, s in enumerate(list(still) + [False]):
+        if s and start is None:
+            start = i
+        elif not s and start is not None:
+            if i - start >= 8:  # mindestens 80 ms
+                out.append(((start + i) / 2 * 0.01, (i - start) * 0.01))
+            start = None
+    return out
+
+
+def _schnitte(texts, pausen, total):
+    """Ordnet jeder Grenze zwischen zwei Beats eine Pause zu (monoton, nah an der erwarteten Stelle
+    nach Textanteil, lange Pausen bevorzugt). Gibt Schnittzeiten zurueck."""
+    # Alle Satzenden ausrichten (nicht nur Beat-Grenzen): mehr Ankerpunkte, genauer.
+    saetze, grenze = [], []
+    for bi, t in enumerate(texts):
+        teile = [s for s in re.split(r"(?<=[.!?])\s+", t) if s]
+        for si, s in enumerate(teile):
+            saetze.append(len(sprechtext(s)))
+            grenze.append(si == len(teile) - 1 and bi < len(texts) - 1)
+    cum, s = [], 0
+    for L in saetze[:-1]:
+        s += L
+        cum.append(total * s / sum(saetze))
+    k, m = len(cum), len(pausen)
+    if k == 0:
+        return []
+    if m < k:
+        raise RuntimeError("zu wenige Pausen zum Schneiden")
+    INF = float("inf")
+    cost = [[INF] * (m + 1) for _ in range(k + 1)]
+    back = [[0] * (m + 1) for _ in range(k + 1)]
+    for j in range(m + 1):
+        cost[0][j] = 0.0
+    for i in range(1, k + 1):
+        for j in range(i, m + 1):
+            # Grenze i auf Pause j-1, oder Pause j-1 nicht benutzt
+            take = cost[i - 1][j - 1] + abs(pausen[j - 1][0] - cum[i - 1]) - 1.0 * pausen[j - 1][1]
+            skip = cost[i][j - 1]
+            if take <= skip:
+                cost[i][j], back[i][j] = take, 1
+            else:
+                cost[i][j], back[i][j] = skip, 0
+    res, i, j = [], k, m
+    while i > 0:
+        if back[i][j]:
+            res.append(pausen[j - 1][0])
+            i -= 1
+        j -= 1
+    res = res[::-1]
+    return [t for t, g in zip(res, grenze) if g]
+
+
+def _synth_am_stueck(spec, out_dir, engine, modus):
+    """Spricht den ganzen Text (modus "skript") oder jede Szene (modus "szene") in einem Aufruf,
+    fuer natuerlichen Rhythmus, und schneidet danach an den Pausen in Beats."""
+    import numpy as np
+    os.makedirs(out_dir, exist_ok=True)
+    scenes = [[b["say"] for b in sc["beats"]] for sc in spec["scenes"]]
+    gruppen = [sum(scenes, [])] if modus == "skript" else scenes
+    voice_wav = os.path.join(out_dir, "voice.wav")
+    gap = np.zeros(int(SR * GAP), dtype=np.int16)
+    teile, durs = [], []
+    for gi, texts in enumerate(gruppen):
+        raw = os.path.join(out_dir, f"g{gi:03d}_raw.wav")
+        norm = os.path.join(out_dir, f"g{gi:03d}.wav")
+        engine.say(" ".join(texts), raw)
+        subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", raw,
+                               "-ar", str(SR), "-ac", "1", "-sample_fmt", "s16", norm])
+        with wave.open(norm) as r:
+            x = np.frombuffer(r.readframes(r.getnframes()), dtype=np.int16)
+        os.remove(raw)
+        os.remove(norm)
+        cuts = [0] + [int(t * SR) for t in _schnitte(texts, _pausen(x, SR), len(x) / SR)] + [len(x)]
+        for a, b in zip(cuts, cuts[1:]):
+            teile.append(x[a:b])
+            durs.append((b - a) / SR)
+        if modus == "szene":
+            teile.append(gap)
+            durs[-1] += GAP
+    with wave.open(voice_wav, "wb") as out:
+        out.setnchannels(1)
+        out.setsampwidth(2)
+        out.setframerate(SR)
+        out.writeframes(np.concatenate(teile).tobytes())
+    dur_path = os.path.join(out_dir, "durations.json")
+    json.dump([round(d, 4) for d in durs], open(dur_path, "w"))
+    return voice_wav, dur_path
+
+
 def _synth(spec, out_dir, engine):
+    modus = os.environ.get("GOOGLE_AM_STUECK", "") if isinstance(engine, Google) else ""
+    if modus in ("skript", "szene"):
+        try:
+            return _synth_am_stueck(spec, out_dir, engine, modus)
+        except RuntimeError as e:
+            if "Pausen" not in str(e):
+                raise
+            print(f"Warnung: {e}, spreche Satz fuer Satz.", flush=True)
     os.makedirs(out_dir, exist_ok=True)
     texts = [b["say"] for sc in spec["scenes"] for b in sc["beats"]]
     voice_wav = os.path.join(out_dir, "voice.wav")
