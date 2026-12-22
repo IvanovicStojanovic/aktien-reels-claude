@@ -1,213 +1,50 @@
 {
- "stand": "2026-12-22 15:12 UTC",
+ "stand": "2026-12-22 14:01 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2026-12-22",
   "tag": "Di",
   "platz": "nachmittag",
-  "reihe": "welt",
-  "name": "Was die Welt bewegt",
-  "anleitung": "Geopolitik (Ivan, 22.12.2026): In den ersten Sekunden sagen, was passiert ist, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit 'laut ...', jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Heikle Themen (Krieg, Opfer) nicht für diesen Platz nehmen, sondern nur in der Abschlussmeldung vorschlagen."
+  "reihe": "geld",
+  "name": "Dein Geld",
+  "anleitung": "Preise, Fristen, Steuern, Rente, Verträge: was sich im Geldbeutel ändert und ab wann. Keine Anlagetipps."
  },
- "heute_produziert": 3,
- "feeds_ok": 42,
- "feeds_fehler": 0,
- "meldungen": 2068,
+ "heute_produziert": 2,
+ "feeds_ok": 31,
+ "feeds_fehler": 10,
+ "meldungen": 1393,
  "trends": {
   "google": [
-   "a93",
-   "geld",
-   "sri lanka national cricket team vs india national cricket team",
-   "oberhausen",
-   "adana 01 - amed",
-   "christian drosten",
-   "fc rot-weiß erfurt",
-   "meschede",
-   "liam neeson",
-   "russische botschaft berlin"
+   "küchenschlacht heute",
+   "hilfsmittel",
+   "dividende",
+   "thrillerserie",
+   "regensburg",
+   "moabit",
+   "merlsheim",
+   "königsfamilie",
+   "jackpot",
+   "skifahrer"
   ],
   "x": [
-   "Kirche",
    "Säuberung",
+   "Kirche",
    "Weihnachten",
    "Opus 5.6",
    "#ThaiSELECTxPondPhuwin",
    "Sternsinger",
    "PPP FAMILY THAI SELECT",
    "Merz",
-   "Christmas",
-   "Lesch"
+   "Lesch",
+   "Christmas"
   ]
  },
  "kandidaten": [
   {
-   "bereich": "news",
-   "thema": "EU und Großbritannien wenden Zölle auf E-Autos vorerst ab",
-   "kategorie": "Geopolitik",
-   "score": 14.6,
-   "urgency": "HEUTE",
-   "sources": 6,
-   "trend": [],
-   "heikel": null,
-   "tokens": [
-    "tanni",
-    "großbrita",
-    "eu",
-    "e-auto",
-    "wend",
-    "zölle",
-    "vorerst",
-    "erneut"
-   ],
-   "stichworte": [
-    "Großbritannien",
-    "EU",
-    "E-Autos",
-    "wenden",
-    "Zölle"
-   ],
-   "keywords": [
-    "politik"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Keine Brexit-Zölle auf E-Autos: EU und Großbritannien melden Einigung",
-     "p": "electrive.net",
-     "h": 7.1
-    },
-    {
-     "t": "EU und Großbritannien wenden Zölle auf E-Autos vorerst ab",
-     "p": "brennessel magazin",
-     "h": 10.7
-    },
-    {
-     "t": "E-Autos: EU und Großbritannien wenden Zölle erneut ab",
-     "p": "Spiegel",
-     "h": 19.3
-    },
-    {
-     "t": "E-Autos: EU und Großbritannien wenden Zölle erneut ab",
-     "p": "Spiegel",
-     "h": 19.3
-    },
-    {
-     "t": "EU und Großbritannien wenden Zölle auf E-Autos vorerst ab",
-     "p": "MV online",
-     "h": 20.6
-    }
-   ],
-   "passt_zur_reihe": true
-  },
-  {
-   "company": "Infineon",
-   "score": 24.4,
-   "urgency": "HEUTE",
-   "sources": 19,
-   "keywords": [
-    "gewinnwarnung",
-    "politik",
-    "zahlen"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Infineon-Aktie: PQC-Lösungen sollen durch KI stark wachsen",
-     "p": "AD HOC NEWS",
-     "h": 0.2
-    },
-    {
-     "t": "Infineon Technologies ADR Aktie: PQC-Lösungen sollen jährlich um über 50 Prozent wachsen",
-     "p": "Goldesel.de",
-     "h": 1.0
-    },
-    {
-     "t": "Megatrend Post-Quanten-Kryptografie: So ist Infineon mit dabei",
-     "p": "Der Aktionär",
-     "h": 1.1
-    },
-    {
-     "t": "Infineon erwartet starkes Wachstum bei der Post-Quanten-Kryptografie",
-     "p": "MarketScreener Schweiz",
-     "h": 1.2
-    },
-    {
-     "t": "Infineon erwartet bis zum Geschäftsjahr 2031 ein jährliches Wachstum der Auslieferungen PQC-fähiger Lösungen von mehr als 50",
-     "p": "MarketScreener Schweiz",
-     "h": 2.0
-    }
-   ],
-   "bereich": "finanzen",
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Debatte über Verbot: Die SPD zeigt sich irritiert über Merz’ Absage an eine AfD-Arbeitsgruppe",
-   "kategorie": "Politik Deutschland",
-   "score": 16.1,
-   "urgency": "HEUTE",
-   "sources": 6,
-   "trend": [
-    "X-Trend: Merz"
-   ],
-   "heikel": null,
-   "tokens": [
-    "merz",
-    "afd-verbo",
-    "spd",
-    "bund-länd",
-    "absag",
-    "prüfung",
-    "irritiert",
-    "zeigt"
-   ],
-   "stichworte": [
-    "Merz",
-    "AfD-Verbotsprüfung",
-    "SPD",
-    "Bund-Länder-Gruppe",
-    "Absage",
-    "Prüfung"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Debatte über Verbot: Die SPD zeigt sich irritiert über Merz’ Absage an eine AfD-Arbeitsgruppe",
-     "p": "faz.net",
-     "h": 0.4,
-     "u": "https://www.faz.net/aktuell/politik/inland/debatte-um-afd-verbot-friedrich-merz-stellt-sich-gegen-ministerpraesidenten-accg-201797807.html"
-    },
-    {
-     "t": "Streit um AfD-Verbotsprüfung: SPD irritiert über Merz' Absage",
-     "p": "n-tv.de",
-     "h": 1.5,
-     "u": "https://www.n-tv.de/politik/SPD-irritiert-ueber-Merz-Absage-id31671920.html"
-    },
-    {
-     "t": "Umgang mit der AfD: Merz zeigt, wie man Partei und Koalition maximal brüskiert",
-     "p": "sueddeutsche.de",
-     "h": 2.0,
-     "u": "https://www.sueddeutsche.de/meinung/merz-bundesrat-afd-verbotsverfahren-csu-unfrieden-kommentar-li.3600030"
-    },
-    {
-     "t": "Bundesratsbeschluss - SPD kritisiert Merz' Nein zur Prüfung von AfD-Verbotsantrag durch Bund-Länder-Gruppe",
-     "p": "Deutschlandfunk",
-     "h": 2.1
-    },
-    {
-     "t": "Bundesratsbeschluss - SPD kritisiert Merz' Nein zur Prüfung von AfD-Verbotsantrag durch Bund-Länder-Gruppe",
-     "p": "Deutschlandfunk",
-     "h": 2.1
-    }
-   ],
-   "passt_zur_reihe": false
-  },
-  {
    "company": "MTU Aero Engines",
    "score": 23.0,
    "urgency": "HEUTE",
-   "sources": 16,
+   "sources": 17,
    "keywords": [
     "kurssturz",
     "uebernahme"
@@ -215,127 +52,103 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Form 8.3 - The Vanguard Group, Inc.: MTU Aero Engines AG",
-     "p": "finanzen.ch",
-     "h": 0.7
-    },
-    {
      "t": "MTU Aero Engines-Aktie: Kurs erholt sich",
      "p": "WELT",
-     "h": 3.3
+     "h": 2.1
     },
     {
      "t": "MTU Aktie: Point72 erhöht Short-Wette auf 0,84%",
      "p": "AktienCheck.de",
-     "h": 5.1
+     "h": 3.9
     },
     {
      "t": "MTU Aero Engines-Aktie: Mit deutlich positivem Signal in den Handel",
      "p": "WELT",
-     "h": 5.2
+     "h": 4.0
     },
     {
      "t": "DAX und MDAX schlagen US-Börsen: MTU und Salzgitter stark",
      "p": "Dosya Haber",
-     "h": 5.4
+     "h": 4.2
+    },
+    {
+     "t": "MTU Aktie am 22.12.: Was ein Melrose-Kauf kosten würde",
+     "p": "AktienCheck.de",
+     "h": 4.7
     }
    ],
    "bereich": "finanzen",
    "passt_zur_reihe": false
   },
   {
-   "bereich": "news",
-   "thema": "Neuerungen & Gesetze ab 2027: Was sich für Verbraucher bei Steuern, Mindestlohn, Strom, Rente und Bargeld ände",
-   "kategorie": "Geld & Alltag",
-   "score": 15.2,
+   "company": "Amazon",
+   "score": 19.8,
    "urgency": "HEUTE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Strom"
+   "sources": 45,
+   "keywords": [
+    "kurssprung",
+    "politik"
    ],
-   "heikel": null,
-   "tokens": [
-    "ändert",
-    "mindestlo",
-    "estloh",
-    "rente",
-    "steu",
-    "minijob",
-    "neuerung",
-    "gesetz"
-   ],
-   "stichworte": [
-    "ändert",
-    "Mindestlohn",
-    "Rente",
-    "Steuern",
-    "Minijob"
-   ],
-   "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Mindestlohn und Minijob 2027: Das ändert sich für Arbeitnehmer und Arbeitgeber",
-     "p": "Anwalt.de",
-     "h": 2.5
+     "t": "Zelda: Ocarina of Time für die Switch 2: So funktioniert der legale Import-Trick über Amazon Japan",
+     "p": "Netzwelt",
+     "h": 0.3
     },
     {
-     "t": "In wenigen Tagen greifen neue Regeln: Was sich bei Rente und Minijobs ab 2027 ändert",
-     "p": "Gegen-Hartz",
-     "h": 4.9
+     "t": "iPhone 17 bei Amazon: Salbei und Weiß kosten jetzt jeweils 999 Euro",
+     "p": "BornCity",
+     "h": 0.4
     },
     {
-     "t": "Neuerungen & Gesetze ab 2027: Was sich für Verbraucher bei Steuern, Mindestlohn, Strom, Rente und Bargeld ändert",
-     "p": "Finanzen.net",
-     "h": 7.6
+     "t": "Amazon Prime Video im Dezember: Diese Titel müssen nach Weihnachten gehen",
+     "p": "BILD",
+     "h": 0.5
     },
     {
-     "t": "Neuerungen & Gesetze ab 2027: Was sich für Verbraucher bei Steuern, Mindestlohn, Strom, Rente und Bargeld ändert",
-     "p": "Finanzen.net",
-     "h": 7.6
+     "t": "«Wir bei Amazon suchen Allzweckroboter»",
+     "p": "Finanz und Wirtschaft",
+     "h": 0.6
     },
     {
-     "t": "Mindestlohn, Steuern und Sozialabgaben – Was sich 2027 ändert",
-     "p": "TAGESKARTE",
-     "h": 15.7
+     "t": "Amazon Aktie: Morgan Stanley taxiert den Atomstrom-Preis",
+     "p": "Finanztrends",
+     "h": 1.0
     }
    ],
+   "bereich": "finanzen",
    "passt_zur_reihe": false
   },
   {
    "company": "SAP",
-   "score": 20.6,
+   "score": 14.8,
    "urgency": "HEUTE",
-   "sources": 41,
+   "sources": 4,
    "keywords": [
     "uebernahme"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Walldorf: SAP will französisches KI-Start-up Pigment kaufen",
-     "p": "Rhein-Neckar-Zeitung",
-     "h": 0.3
+     "t": "SAP plant Milliardenübernahme – Abschluss bereits in Kürze?",
+     "p": "wallstreetONLINE",
+     "h": 4.1
     },
     {
-     "t": "SAP will Pigment kaufen: Was steckt hinter dem Milliarden-Deal?",
-     "p": "WirtschaftsWoche",
-     "h": 0.7
+     "t": "SAP Aktie: Konzern will Milliarden-Start-up Pigment kaufen",
+     "p": "AktienCheck.de",
+     "h": 4.9
     },
     {
-     "t": "ROUNDUP: SAP will KI-Planungsspezialisten Pigment übernehmen",
-     "p": "Finanzen.net",
-     "h": 1.0
+     "t": "SAP ADR Aktie: SAP verhandelt exklusiv über Pigment-Übernahme",
+     "p": "Goldesel.de",
+     "h": 6.4
     },
     {
-     "t": "SAP-Aktie: Sind die 260 Euro von Jefferies jetzt drin?",
+     "t": "SAP-Aktie: Was unterschätzt die Börse bei diesem DAX-Riesen?",
      "p": "sharedeals.de",
-     "h": 1.3
-    },
-    {
-     "t": "Pigment-Übernahme: SAP will KI-Agenten und Unternehmensplanung bündeln",
-     "p": "AD HOC NEWS",
-     "h": 1.7
+     "h": 27.3
     }
    ],
    "bereich": "finanzen",
@@ -343,115 +156,236 @@
   },
   {
    "bereich": "news",
-   "thema": "EU und Großbritannien verschieben Zölle auf Elektrofahrzeuge um zwei Jahre",
-   "kategorie": "Geopolitik",
-   "score": 13.2,
+   "thema": "Bundesratsbeschluss - SPD kritisiert Merz' Nein zur Prüfung von AfD-Verbotsantrag durch Bund-Länder-Gruppe",
+   "kategorie": "Politik Deutschland",
+   "score": 13.4,
    "urgency": "WOCHE",
    "sources": 4,
-   "trend": [],
+   "trend": [
+    "X-Trend: Merz"
+   ],
    "heikel": null,
    "tokens": [
-    "eu",
-    "großbrita",
-    "zölle",
-    "tanni",
-    "verschieb",
-    "zwei",
-    "elektroau",
-    "roauto"
+    "merz",
+    "bund-länd",
+    "afd-verbo",
+    "prüfung",
+    "nein",
+    "schlus",
+    "bundesrat",
+    "kritisier"
    ],
    "stichworte": [
-    "EU",
-    "Großbritannien",
-    "Zölle",
-    "verschieben",
-    "zwei"
-   ],
-   "keywords": [
-    "politik"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "EU und Großbritannien verschieben Zölle auf Elektrofahrzeuge um zwei Jahre",
-     "p": "aktien.news",
-     "h": 1.2
-    },
-    {
-     "t": "Großbritannien und EU verschieben Zölle auf Elektroautos erneut bis 2028",
-     "p": "IDNFinancials",
-     "h": 3.9
-    },
-    {
-     "t": "EU und Großbritannien setzen E-Auto-Zölle für zwei Jahre aus",
-     "p": "aktien.news",
-     "h": 5.7
-    },
-    {
-     "t": "Abkommen zwischen der EU und dem Vereinigten Königreich zur Verschiebung der Zölle auf Elektroautos und Batterien um zwei Jahre",
-     "p": "Informat.ro",
-     "h": 7.0
-    },
-    {
-     "t": "EU und Großbritannien vermeiden Zölle auf Elektroautos",
-     "p": "KarloBag.eu",
-     "h": 17.0
-    }
-   ],
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "„Den Boden für eine militärische Aggression bereiten“ – Europa in der Eskalationsfalle",
-   "kategorie": "Geopolitik",
-   "score": 11.9,
-   "urgency": "WOCHE",
-   "sources": 4,
-   "trend": [],
-   "heikel": null,
-   "tokens": [
-    "europa",
-    "eskalatio",
-    "russland",
-    "militäris",
-    "nsfall",
-    "boden",
-    "ärisch",
-    "aggressio"
-   ],
-   "stichworte": [
-    "Europa",
-    "Eskalationsfalle",
-    "Russland",
-    "militärische",
-    "Boden"
+    "Merz",
+    "Bund-Länder-Gruppe",
+    "AfD-Verbot",
+    "Prüfung",
+    "Nein"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "„Den Boden für eine militärische Aggression bereiten“ – Europa in der Eskalationsfalle",
-     "p": "WELT",
-     "h": 0.4
+     "t": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
+     "p": "zeit.de",
+     "h": 0.0,
+     "u": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-friedrich-merz-bundesrat-cdu"
     },
     {
-     "t": "Russland warnt vor einem Szenario, in dem Europa auf einen militärischen Konflikt vorbereitet ist.",
-     "p": "Vietnam.vn",
-     "h": 12.9
+     "t": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
+     "p": "zeit.de",
+     "h": 0.0,
+     "u": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-friedrich-merz-bundesrat-cdu"
     },
     {
-     "t": "Russlands Sabotagekrieg in Europa - eine neue Eskalationsstufe?",
-     "p": "dw.com",
-     "h": 18.6,
-     "u": "https://www.dw.com/de/russlands-sabotagekrieg-in-europa-eine-neue-eskalationsstufe/a-80272780?maca=de-rss-de-all-1119-rdf"
+     "t": "Bundesratsbeschluss - SPD kritisiert Merz' Nein zur Prüfung von AfD-Verbotsantrag durch Bund-Länder-Gruppe",
+     "p": "Deutschlandfunk",
+     "h": 0.9
     },
     {
-     "t": "Tut Russland bald „etwas sehr Dummes” in Europa? Diplomaten warnen vor Eskalation durch paranoiden Putin",
-     "p": "Tagesspiegel",
-     "h": 25.9
+     "t": "\"Nach Ruhe sieht das nicht aus\", Nicole Kohnert, ARD Berlin, zu Kanzler Merz' Nein zu Bund-Länder-AG für AfD-Prüfung",
+     "p": "tagesschau.de",
+     "h": 2.8,
+     "u": "https://www.tagesschau.de/video/video-1705370.html"
+    },
+    {
+     "t": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
+     "p": "tagesschau.de",
+     "h": 4.8,
+     "u": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
     }
    ],
-   "passt_zur_reihe": true
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Sebastian Kisters, ARD Madrid, zur spanischen Weihnachtslotterie \"El Gordo\"",
+   "kategorie": "Wirtschaft",
+   "score": 10.9,
+   "urgency": "WOCHE",
+   "sources": 3,
+   "trend": [],
+   "heikel": null,
+   "tokens": [
+    "gordo",
+    "spanisch",
+    "otteri",
+    "weihnacht",
+    "sebastia",
+    "kister",
+    "ard",
+    "madrid"
+   ],
+   "stichworte": [
+    "Gordo",
+    "spanischen",
+    "Weihnachtslotterie",
+    "Sebastian",
+    "Kisters"
+   ],
+   "keywords": [
+    "zahlen"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Sebastian Kisters, ARD Madrid, zur spanischen Weihnachtslotterie \"El Gordo\"",
+     "p": "tagesschau.de",
+     "h": 0.2,
+     "u": "https://www.tagesschau.de/video/video-1705466.html"
+    },
+    {
+     "t": "„El Gordo“ 2026: Provinzstadt räumt 800 Millionen Euro bei Weihnachtslotterie ab",
+     "p": "faz.net",
+     "h": 0.4,
+     "u": "https://www.faz.net/aktuell/gesellschaft/trends-nischen/spanische-weihnachtslotterie-provinzstadt-aranda-de-duero-raeumt-el-gordo-ab-201799402.html"
+    },
+    {
+     "t": "Lotterie \"El Gordo\" versetzt spanische Stadt in Freudentaumel",
+     "p": "tagesschau.de",
+     "h": 0.5,
+     "u": "https://www.tagesschau.de/ausland/europa/spanien-lotterie-elgordo-100.html"
+    },
+    {
+     "t": "El Gordo 2026: Uhrzeit, Livestream und Gewinnzahlen der spanischen Weihnachtslotterie",
+     "p": "RND.de",
+     "h": 2.9
+    }
+   ],
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "7.500 Kamikaze-Drohnen an einem Tag: Ukraine meldet massive russische Angriffe und hohe Verluste",
+   "kategorie": "Geopolitik",
+   "score": 10.9,
+   "urgency": "WOCHE",
+   "sources": 4,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "tokens": [
+    "angriff",
+    "meldet",
+    "iran",
+    "kuwait",
+    "verlust",
+    "ukrain",
+    "massiv",
+    "kamikaze-"
+   ],
+   "stichworte": [
+    "Angriffe",
+    "meldet",
+    "Iran",
+    "Kuwait",
+    "Verluste",
+    "Ukraine"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
+     "p": "tagesschau.de",
+     "h": 5.9,
+     "u": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html"
+    },
+    {
+     "t": "Drohnenangriff im Irak: Iran schwört nach mutmaßlichem US-Angriff im Irak »Rache«",
+     "p": "DIE ZEIT",
+     "h": 6.5
+    },
+    {
+     "t": "Iran greift erneut US-Militärbasis in Kuwait an",
+     "p": "n-tv.de",
+     "h": 12.5
+    },
+    {
+     "t": "7.500 Kamikaze-Drohnen an einem Tag: Ukraine meldet massive russische Angriffe und hohe Verluste",
+     "p": "Frankfurter Rundschau",
+     "h": 29.8
+    },
+    {
+     "t": "7.500 Kamikaze-Drohnen an einem Tag: Ukraine meldet massive russische Angriffe und hohe Verluste",
+     "p": "Frankfurter Rundschau",
+     "h": 29.8
+    }
+   ],
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Anschlag auf Rüstungsfirma befürchtet: Festnahmen in Südbaden",
+   "kategorie": "Geopolitik",
+   "score": 10.7,
+   "urgency": "WOCHE",
+   "sources": 3,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "tokens": [
+    "anschlag",
+    "gsfirma",
+    "rüstungsf",
+    "festnahm",
+    "befürchte",
+    "südbad",
+    "vereitelt",
+    "rgründ"
+   ],
+   "stichworte": [
+    "Anschlag",
+    "Rüstungsfirma",
+    "Festnahmen",
+    "befürchtet",
+    "Südbaden"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Anschlag auf Rüstungsfirma befürchtet: Festnahmen in Südbaden",
+     "p": "tagesschau.de",
+     "h": 1.3,
+     "u": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/baden-festnahme-anschlagsplaene-ruestungsfirma-100.html"
+    },
+    {
+     "t": "Anschlag auf Rüstungsfirma befürchtet: Festnahmen in Südbaden",
+     "p": "tagesschau.de",
+     "h": 3.0
+    },
+    {
+     "t": "Hintergründe noch unklar: Anschlag auf Rüstungsfirma vereitelt - zwei Männer festgenommen",
+     "p": "n-tv.de",
+     "h": 3.9,
+     "u": "https://www.n-tv.de/politik/Anschlag-auf-Ruestungsfirma-vereitelt-zwei-Maenner-festgenommen-id31671241.html"
+    },
+    {
+     "t": "Festnahmen in Polen Geheimdienst vereitelt Anschlag auf Lagerhalle – Russland unter Verdacht",
+     "p": "Der Tagesspiegel",
+     "h": 28.3
+    }
+   ],
+   "passt_zur_reihe": false
   }
  ]
 }
