@@ -787,9 +787,10 @@ class Buehne:
             f, al = schrift(26, 500), ease((t - t0 - .4) / .4)
             z = [x for l in zeilen for x in umbruch(l, f, 900)][:5]
             y = 1650 - 36 * (len(z) - 1)
+            breit = max(f.getlength(l) for l in z) / 2 + 24
+            d.rounded_rectangle((W / 2 - breit, y - 28, W / 2 + breit, 1650 + 28), 14, fill=TINTE + (int(205 * al),))
             for l in z:
-                d.text((W / 2, y), l, font=f, fill=(226, 231, 242, int(255 * al)), anchor="mm", stroke_width=3,
-                       stroke_fill=(6, 8, 16, int(200 * al)))
+                d.text((W / 2, y), l, font=f, fill=(226, 231, 242, int(255 * al)), anchor="mm")
                 y += 36
         im.alpha_composite(lay)
         a = np.asarray(im.convert("RGB")).copy()

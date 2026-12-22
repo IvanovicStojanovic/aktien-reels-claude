@@ -1,6 +1,6 @@
 {
  "stil": "v4",
- "_stil": "v3 = schnelle Übergänge, große Untertitel, Fotos bildfüllend (Ivan, 22.12.2026). Zurück zum alten Stil: v2.",
+ "_stil": "v4 = Globus als Bühne (Ivan, 22.12.2026). Zurück: v3 = Fotos bildfüllend, v2 = Tafeln.",
  "plan": {
   "aktiv": true,
   "_hinweis": "Sendeplan (Ivan, 22.12.2026). Vorliebe, kein Zwang: Ohne gutes Thema für die Reihe gewinnt das stärkste andere. Siehe engine/plan.py.",
