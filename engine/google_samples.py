@@ -34,6 +34,9 @@ VOICES = [
     ("07_chirp_fenrir", "de-DE-Chirp3-HD-Fenrir", "", "", DE, 1.15),
     ("08_chirp_puck", "de-DE-Chirp3-HD-Puck", "", "", DE, 1.15),
     ("09_englisch_gemini_puck", "Puck", G, PROMPT_EN, EN, 1.0),
+    ("10_chirp_orus", "de-DE-Chirp3-HD-Orus", "", "", DE, 1.15),
+    ("11_chirp_aoede", "de-DE-Chirp3-HD-Aoede", "", "", DE, 1.15),
+    ("12_englisch_chirp_puck", "en-US-Chirp3-HD-Puck", "", "", EN, 1.15),
 ]
 
 # Gemini-TTS hat kein Gratiskontingent: nur mit GEMINI_PROBEN=true (Ivans Zustimmung zu den Kosten).
