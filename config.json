@@ -1,9 +1,50 @@
 {
  "stil": "v3",
  "_stil": "v3 = schnelle Übergänge, große Untertitel, Fotos bildfüllend (Ivan, 22.12.2026). Zurück zum alten Stil: v2.",
+ "plan": {
+  "aktiv": true,
+  "_hinweis": "Sendeplan (Ivan, 22.12.2026). Vorliebe, kein Zwang: Ohne gutes Thema für die Reihe gewinnt das stärkste andere. Siehe engine/plan.py.",
+  "mittag_ab": 12,
+  "ende_ab": 20,
+  "morgen": {"Mo": "erklaert", "Di": "erklaert", "Mi": "erklaert", "Do": "erklaert", "Fr": "erklaert", "Sa": "erklaert", "So": "erklaert"},
+  "nachmittag": {"Mo": "marken", "Di": "geld", "Mi": "marken", "Do": "geld", "Fr": "marken", "Sa": "kurios", "So": "woche"},
+  "reihen": {
+   "erklaert": {
+    "name": "Kurz erklärt",
+    "anleitung": "Die wichtigste Nachricht des Tages, verständlich erklärt, immer mit der Folge für den Zuschauer.",
+    "kategorien": ["Geopolitik", "Wirtschaft", "Tech & KI", "Auto & Mobilität", "Wissenschaft & Raumfahrt", "Politik Deutschland", "Klima & Wetter", "Geld & Alltag"],
+    "firmen": true
+   },
+   "marken": {
+    "name": "Marken im Wandel",
+    "anleitung": "Ein Name, den jeder kennt, und etwas Konkretes, das sich gerade ändert (Name, Besitzer, Filialen, Preis) oder ein Duell zweier Marken.",
+    "kategorien": [],
+    "alltagsmarken": true
+   },
+   "geld": {
+    "name": "Dein Geld",
+    "anleitung": "Preise, Fristen, Steuern, Rente, Verträge: was sich im Geldbeutel ändert und ab wann. Keine Anlagetipps.",
+    "kategorien": ["Geld & Alltag"]
+   },
+   "kurios": {
+    "name": "Kurios, aber wahr",
+    "anleitung": "Eine überraschende, harmlose Meldung, die man Freunden schickt. Nie auf Kosten von Opfern oder Privatpersonen.",
+    "kategorien": ["Gesellschaft & Kurioses", "Wissenschaft & Raumfahrt"]
+   },
+   "woche": {
+    "name": "Die Woche in 45 Sekunden",
+    "anleitung": "Die drei wichtigsten Nachrichten der Woche, je höchstens zwei Szenen, höchstens 45 Sekunden. Die wichtigsten zählen, nicht unsere eigenen Reels; belegte Fakten aus reels_der_woche dürfen nach einem Aktualitätscheck wiederverwendet werden. company = \"Wochenrückblick\", bereich = \"news\".",
+    "kategorien": []
+   }
+  }
+ },
+ "alltagsmarken": ["Adidas", "Puma", "BMW", "Mercedes-Benz", "Volkswagen", "Porsche", "Tesla", "BYD", "Toyota", "Renault", "Stellantis", "Ferrari", "Commerzbank", "Deutsche Bank", "Allianz", "DHL Group", "Deutsche Telekom", "Beiersdorf", "Henkel", "Lufthansa", "Zalando", "Vonovia", "Apple", "Microsoft", "Alphabet", "Amazon", "Meta", "Netflix", "OpenAI", "Xiaomi", "Nestlé", "Rewe", "Edeka", "Aldi", "Lidl", "Kaufland", "Rossmann", "Toom", "Obi", "Hornbach", "Ikea", "Jysk", "MediaMarkt", "Deichmann", "H&M", "Zara", "Shein", "Temu", "Tchibo", "Galeria", "Birkenstock", "Haribo", "Ferrero", "Milka", "Coca-Cola", "McDonald's", "Burger King", "Starbucks", "Deutsche Bahn", "Flixbus", "Ryanair", "TUI", "Sparkasse", "PayPal", "Klarna", "Spotify", "Disney", "Nintendo", "Samsung", "Miele", "Lego", "WhatsApp", "dm", "Netto"],
  "faktencheck": "alle",
  "min_score": 10,
- "eil_min_sources": 3,
+ "eil_min_sources": 6,
+ "eil_max_pro_woche": 2,
+ "_eil": "Eilmeldungen nur in echten Ausnahmen (Ivan, 22.12.2026). Ist das Wochenkontingent voll, laufen sie als HEUTE.",
+ "wiederholung_fruehestens_stunden": 24,
  "cooldown_days": 14,
  "max_age_hours": 48,
  "top_n": 6,
@@ -31,7 +72,11 @@
   "Übernahme Milliarden Aktie",
   "Ad-hoc Aktie",
   "Aktie Rekordhoch",
-  "Quartalszahlen Aktie Überraschung"
+  "Quartalszahlen Aktie Überraschung",
+  "Filialen schließen Kette",
+  "Umbenennung Marke neuer Name",
+  "Supermarkt Discounter Änderung",
+  "Preiserhöhung Kunden ab Januar"
  ],
  "google_news_en": [
   "CEO resigns shares",
@@ -41,6 +86,11 @@
   "shares surge record"
  ],
  "keywords": [
+  {
+   "name": "marke_im_wandel",
+   "weight": 4,
+   "pattern": "neuer name|umbenenn|umbenannt|heißt (?:jetzt|künftig|bald)|verschwindet|filialen|schließt.{0,30}(?:laden|läden|geschäft|märkte|werk|standort)|schließung|neuer eigentümer|preiserhöhung|wird teurer|erhöht.{0,20}preise|senkt.{0,20}preise|neues konzept|ende für|\\baus für"
+  },
   {
    "name": "fuehrungswechsel",
    "weight": 5,
@@ -108,6 +158,49 @@
   }
  ],
  "companies": {
+  "Rewe": ["Rewe"],
+  "Edeka": ["Edeka"],
+  "Aldi": ["Aldi"],
+  "Lidl": ["Lidl"],
+  "Kaufland": ["Kaufland"],
+  "Rossmann": ["Rossmann"],
+  "Toom": ["Toom"],
+  "Obi": ["Obi"],
+  "Hornbach": ["Hornbach"],
+  "Ikea": ["Ikea"],
+  "Jysk": ["Jysk"],
+  "MediaMarkt": ["MediaMarkt", "Media Markt", "Saturn-Mutter", "Ceconomy"],
+  "Deichmann": ["Deichmann"],
+  "H&M": ["H&M"],
+  "Zara": ["Zara"],
+  "Shein": ["Shein"],
+  "Temu": ["Temu"],
+  "Tchibo": ["Tchibo"],
+  "Galeria": ["Galeria"],
+  "Birkenstock": ["Birkenstock"],
+  "Haribo": ["Haribo"],
+  "Ferrero": ["Ferrero"],
+  "Milka": ["Milka"],
+  "Coca-Cola": ["Coca-Cola"],
+  "McDonald's": ["McDonald's", "McDonald’s", "McDonalds"],
+  "Burger King": ["Burger King"],
+  "Starbucks": ["Starbucks"],
+  "Deutsche Bahn": ["Deutsche Bahn"],
+  "Flixbus": ["Flixbus"],
+  "Ryanair": ["Ryanair"],
+  "TUI": ["TUI"],
+  "Sparkasse": ["Sparkasse"],
+  "PayPal": ["PayPal"],
+  "Klarna": ["Klarna"],
+  "Spotify": ["Spotify"],
+  "Disney": ["Disney"],
+  "Nintendo": ["Nintendo"],
+  "Samsung": ["Samsung"],
+  "Miele": ["Miele"],
+  "Lego": ["Lego"],
+  "WhatsApp": ["WhatsApp"],
+  "dm": ["dm-drogerie", "Drogeriemarkt dm", "dm-Drogeriemarkt"],
+  "Netto": ["Netto Marken-Discount", "Netto-Filialen", "Discounter Netto"],
   "Adidas": [
    "Adidas"
   ],
@@ -362,6 +455,16 @@
    "https://feeds.bbci.co.uk/news/world/rss.xml"
   ],
   "gnews_top": true,
+  "gnews_suche": [
+   "Verbraucher Änderung ab Januar",
+   "Verbraucherzentrale warnt",
+   "Preise steigen Verbraucher",
+   "Rente Steuern Änderung",
+   "Krankenkasse Beitrag Zuzahlung",
+   "Deutschlandticket Preis",
+   "Strompreis Gaspreis Haushalte",
+   "kurios Meldung"
+  ],
   "gnews_rubriken": [
    "WORLD",
    "NATION",
@@ -375,9 +478,13 @@
   "min_quellen": 3,
   "min_score": 10,
   "eil_min_quellen": 6,
-  "cooldown_stunden": 36,
+  "cooldown_stunden": 72,
   "top_n": 6,
   "kategorien": {
+   "Geld & Alltag": {
+    "gewicht": 4,
+    "muster": "verbraucher|\\brente|rentner|riester|altersvorsorge|kindergeld|elterngeld|mindestlohn|minijob|steuererklärung|grundfreibetrag|krankenkasse|zusatzbeitrag|zuzahlung|deutschlandticket|strompreis|gaspreis|spritpreis|benzinpreis|lebensmittelpreis|wird teurer|werden teurer|preiserhöhung|\\bmiete|mieter|bürgergeld|girokonto|gebühren|rundfunkbeitrag|\\bporto\\b|rückruf"
+   },
    "Geopolitik": {
     "gewicht": 3,
     "muster": "\\bchina|taiwan|russland|putin|ukrain|selenskyj|\\bnato\\b|\\biran|israel|gaza|nordkorea|\\busa\\b|trump|weißes haus|white house|sanktion|zölle|\\bzoll|grönland|\\bg7\\b|\\bg20\\b|vereinte nationen|\\bun-|militär|marine|waffenruhe|\\bkrieg\\b|kreml|peking"
@@ -407,8 +514,8 @@
     "muster": "unwetter|sturm|hitze|\\bflut|hochwasser|schnee|glätte|klima|erdbeben|vulkan|waldbrand|dürre"
    },
    "Gesellschaft & Kurioses": {
-    "gewicht": 1,
-    "muster": "rekord|kurios|erstmals|weltweit erste|viral|lotto|jackpot"
+    "gewicht": 2,
+    "muster": "rekord|kurios|skurril|ungewöhnlich|erstmals|weltweit erste|viral|lotto|jackpot"
    },
    "Sport": {
     "gewicht": -1,

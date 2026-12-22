@@ -157,6 +157,7 @@ def main():
         L += gruppen(basis, "Uhrzeit", lambda r: zeitfenster(r["uhrzeit"]))
         L += gruppen(basis, "Länge", lambda r: laenge(r.get("dauer")))
         L += gruppen(basis, "Dringlichkeit", lambda r: r.get("dringlichkeit") or "?")
+        L += gruppen(basis, "Reihe", lambda r: r.get("reihe") or "ohne")
         L += gruppen(basis, "Kicker", lambda r: r.get("kicker") or "ohne")
 
     L += vergleich(cfg)

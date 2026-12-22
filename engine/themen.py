@@ -159,7 +159,8 @@ def cluster(items, now, max_age):
     return clusters
 
 
-def score_clusters(items, cfg, now, history, kws, trends_g, trends_x, company_rx=None):
+def score_clusters(items, cfg, now, history, kws, trends_g, trends_x, company_rx=None,
+                   eil_frei=True):
     nc = cfg.get("news", {})
     max_age = timedelta(hours=nc.get("max_alter_stunden", 36))
     kats = [(name, _rx(k["muster"]), float(k.get("gewicht", 0))) for name, k in nc.get("kategorien", {}).items()]
@@ -195,10 +196,12 @@ def score_clusters(items, cfg, now, history, kws, trends_g, trends_x, company_rx
             continue
         top = [s for s, _ in c["stems"].most_common(8)]
         topset = set(top)
-        blocked = False
+        blocked, wieder_ok = False, True
         for t, toks in recent:
             if len(topset & toks) >= 3:
                 blocked = True
+                if now - t < timedelta(hours=cfg.get("wiederholung_fruehestens_stunden", 0)):
+                    wieder_ok = False
                 g = [i for i in g if i["ts"] and i["ts"] > t]
         if blocked and not g:
             continue
@@ -242,6 +245,10 @@ def score_clusters(items, cfg, now, history, kws, trends_g, trends_x, company_rx
         eil = (len(pubs) >= nc.get("eil_min_quellen", 6) and age < 6
                and (gt or xt or len(eil_pubs) >= 2) and kw_w >= 0)
         min_score = nc.get("min_score", 14)
+        if blocked and not (eil and wieder_ok):
+            continue  # dasselbe Thema nur bei einer echten Wendung und nicht kurz nach dem ersten Reel
+        if eil and not eil_frei:  # Wochenkontingent voll: laeuft als normales Tagesthema
+            eil, score = False, max(score, min_score + 4)
         DEBUG.append((round(score, 1), len(pubs), kat, round(age, 1), (gt + xt)[:2], titles[0][:80]))
         if score < min_score and not eil:
             continue
