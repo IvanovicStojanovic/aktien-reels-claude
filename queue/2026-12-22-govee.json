@@ -149,14 +149,19 @@
   "scenes": [
    {
     "type": "hook",
-    "kicker": "Smart Home",
+    "kicker": "Kurz erklärt",
     "accent": "red",
-    "text": "Hängen bei dir *Govee*-Lichter? Fremde hätten sie *steuern* können.",
+    "text": "Hängen bei dir *Govee-Lichter?* Fremde hätten sie *steuern* können.",
     "sub": "Und nicht nur die Lichter.",
     "bg": {
      "kind": "photo",
      "commons": "File:Christmas lights galore.jpg",
-     "query": "Christmas lights house night"
+     "query": "Christmas lights house night",
+     "focus": [
+      0.6,
+      0.5
+     ],
+     "zoom": 1.5
     },
     "beats": [
      {
@@ -281,8 +286,8 @@
     "sub": "Schreib es in die Kommentare.",
     "bg": {
      "kind": "photo",
-     "commons": "File:Binstead House Christmas Lights.JPG",
-     "query": "Christmas lights night"
+     "commons": "File:RGB gaming headset on desk with ambient lighting.jpg",
+     "query": "LED ambient lighting room"
     },
     "lines": [
      "Quellen: Bericht des Forschers (GitHub), Malwarebytes, Android Authority, tink, simon42",
@@ -317,37 +322,6 @@
    }
   ]
  },
- "nach_faktencheck_geaendert": "Nur gekürzt (Szene 3: 'geheimer' gestrichen und Sätze zusammengezogen, Szene 5: 'Lampen, aber' gestrichen) und Fotos in Szene 1, 6, 8 getauscht. Keine neuen Angaben.",
- "medien": [
-  "Szene 2: photo -> photo",
-  "Szene 3: photo -> photo",
-  "Szene 5: photo -> photo",
-  "Szene 6: photo -> photo",
-  "Szene 7: photo -> photo",
-  "Szene 1: photo -> photo",
-  "Szene 4: photo -> photo",
-  "Szene 8: photo -> photo"
- ],
- "cover_ms": 5190,
- "technik": {
-  "ok": true,
-  "fehler": [],
-  "hinweise": [],
-  "werte": {
-   "dauer": 42.2,
-   "groesse_mb": 12.4,
-   "aufloesung": "1080x1920",
-   "fps": 30.0,
-   "lautheit_lufs": -15.8,
-   "spitze_dbfs": -4.2,
-   "lange_pausen": [],
-   "schwarze_stellen": [],
-   "woerter_pro_sekunde": 2.7
-  }
- },
- "render": {
-  "run_id": "51069563845",
-  "artifact": "reels-23",
-  "ts": "2026-12-22T13:30:20+00:00"
- }
+ "nach_faktencheck_geaendert": "Nur gekürzt (Szene 3: 'geheimer' gestrichen und Sätze zusammengezogen, Szene 5: 'Lampen, aber' gestrichen) und Fotos in Szene 1, 6, 8 getauscht. Keine neuen Angaben. Kicker auf Reihenname geändert, Hervorhebung im Hook korrigiert, Fotos in Szene 1 und 8 angepasst.",
+ "reihe": "erklaert"
 }
