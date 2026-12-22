@@ -1095,6 +1095,14 @@ def kamera(m, w, h):
     """Foto fuellt das ganze Bild; breite Fotos werden abgeschwenkt, sonst langsamer Zoom (ohne Ruckeln)."""
     np, cv2 = _np()
     src = Image.open(m["file"]).convert("RGB")
+    if m.get("portrait"):  # Gesicht frei ueber dem Namen: Foto oben, darunter ins Dunkle auslaufen lassen
+        s = max(w * 1.04 / src.width, 1250 / src.height)
+        foto = src.resize((int(src.width * s + 0.5), int(src.height * s + 0.5)), Image.LANCZOS)
+        ph_ = min(foto.height, h)
+        maske = Image.fromarray(np.interp(np.arange(ph_), [0, ph_ * 0.72, ph_ - 1], [255, 255, 0])
+                                .astype(np.uint8)[:, None].repeat(foto.width, 1))
+        src = Image.new("RGB", (foto.width, int(h * 1.04)), BG_TOP)
+        src.paste(foto.crop((0, 0, foto.width, ph_)), (0, 130), maske)
     s = max(w / src.width, h / src.height) * 1.04
     big = np.asarray(src.resize((int(src.width * s + 0.5), int(src.height * s + 0.5)), Image.LANCZOS))
     bh, bw = big.shape[:2]
@@ -1251,7 +1259,7 @@ def main():
             if sc["type"] in ("voll", "person"):  # Foto hell zeigen, nur hinter Text abdunkeln
                 hell = [(0, 0.45), (330, 0.55), (640, 0.95), (1000, 0.95), (1400, 0.45), (H, 0.25)]
                 if sc["type"] == "person":
-                    hell = [(0, 0.55), (420, 0.95), (820, 0.95), (1080, 0.42), (H, 0.2)]
+                    hell = [(0, 0.6), (420, 1.0), (930, 1.0), (1120, 0.42), (H, 0.2)]
                 vign[:, 0, 0] = np.interp(np.arange(H), [p[0] for p in hell], [p[1] for p in hell])
             bgfn = (lambda t, d, kb=kb, v=vign: (kb(t, d).astype(np.float32) * v).astype(np.uint8))
             credit = text_img([bgm.get("credit", "")[:90]], font(22, "regular"), (200, 204, 214), W)
@@ -1348,7 +1356,7 @@ def main():
     tag_img = Image.new("RGBA", (W, 60), (0, 0, 0, 0))
     td = ImageDraw.Draw(tag_img)
     td.rounded_rectangle((70, 22, 96, 34), radius=6, fill=COL["teal"])
-    td.text((112, 28), tag.upper(), font=font(34, "bold"), fill=COL["muted"], anchor="lm")
+    td.text((112, 28), tag.upper(), font=font(34, "bold"), fill=COL["white"] if neu else COL["muted"], anchor="lm")
 
     dis_txt = spec.get("hinweis", "Keine Anlageberatung")
     dis_f = font(28, "semi")
