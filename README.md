@@ -17,7 +17,7 @@ Von der Meldung bis zum fertigen Video vergeht typischerweise weniger als eine S
 `frische_stunden` (ab wann eine Meldung nicht mehr frisch ist), `max_pro_tag` (Reels pro Tag, EIL zählt nicht), `cooldown_days` (Sperre je Firma nach einem Reel, neue Entwicklungen kommen trotzdem durch), `skip_hours` (Sperre nach Verwerfen), `fueller_ab_stunde` (ab wann ein Lückenfüller erlaubt ist), `nachsuche` (gezielte Nachsuche für die heißesten Firmen).
 
 ### Sendeplan
-Zwei feste Plätze am Tag, eingestellt in `config.json` → `plan`: morgens "Kurz erklärt", nachmittags je Wochentag "Marken im Wandel", "Dein Geld", "Kurios, aber wahr" oder "Die Woche in 30 Sekunden". `python3 engine/plan.py` zeigt die Reihe des nächsten Platzes. Der Scout sortiert passende Themen nach oben, erzwingt aber nichts. Eilmeldungen: `eil_max_pro_woche`, `eil_min_sources`, `news.eil_min_quellen`; dieselbe Firma oder dasselbe Thema frühestens nach `wiederholung_fruehestens_stunden`.
+Zwei feste Plätze am Tag, eingestellt in `config.json` → `plan`: morgens "Kurz erklärt" oder "Was die Welt bewegt" (Geopolitik, Di, Do, Sa), nachmittags je Wochentag "Marken im Wandel", "Dein Geld", "Kurios, aber wahr" oder "Die Woche in 30 Sekunden". `python3 engine/plan.py` zeigt die Reihe des nächsten Platzes. Der Scout sortiert passende Themen nach oben, erzwingt aber nichts. Eilmeldungen: `eil_max_pro_woche`, `eil_min_sources`, `news.eil_min_quellen`; dieselbe Firma oder dasselbe Thema frühestens nach `wiederholung_fruehestens_stunden`.
 
 ## Ordner
 - `engine/` Skripte: `scout.py`, `check.py` (Prüfer), `tts.py` (Stimme), `render.py`, `post_instagram.py`, `produce.py`

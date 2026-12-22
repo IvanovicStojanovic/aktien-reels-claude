@@ -43,6 +43,8 @@ def platz(cfg, now):
 def passt(cfg, reihe, kandidat):
     """Passt ein Scout-Kandidat zur Reihe? Finanzkandidaten nach Firma, News nach Kategorie."""
     r = ((cfg.get("plan") or {}).get("reihen") or {}).get(reihe, {})
+    if kandidat.get("heikel"):
+        return False  # wird nie automatisch gepostet, der Platz bliebe leer
     if kandidat.get("bereich") == "news":
         return kandidat.get("kategorie") in r.get("kategorien", [])
     if r.get("alltagsmarken"):

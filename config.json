@@ -6,7 +6,7 @@
   "_hinweis": "Sendeplan (Ivan, 22.12.2026). Vorliebe, kein Zwang: Ohne gutes Thema für die Reihe gewinnt das stärkste andere. Siehe engine/plan.py.",
   "mittag_ab": 12,
   "ende_ab": 20,
-  "morgen": {"Mo": "erklaert", "Di": "erklaert", "Mi": "erklaert", "Do": "erklaert", "Fr": "erklaert", "Sa": "erklaert", "So": "erklaert"},
+  "morgen": {"Mo": "erklaert", "Di": "welt", "Mi": "erklaert", "Do": "welt", "Fr": "erklaert", "Sa": "welt", "So": "erklaert"},
   "nachmittag": {"Mo": "marken", "Di": "geld", "Mi": "marken", "Do": "geld", "Fr": "marken", "Sa": "kurios", "So": "woche"},
   "reihen": {
    "erklaert": {
@@ -14,6 +14,11 @@
     "anleitung": "Die wichtigste Nachricht des Tages, verständlich erklärt, immer mit der Folge für den Zuschauer.",
     "kategorien": ["Geopolitik", "Wirtschaft", "Tech & KI", "Auto & Mobilität", "Wissenschaft & Raumfahrt", "Politik Deutschland", "Klima & Wetter", "Geld & Alltag"],
     "firmen": true
+   },
+   "welt": {
+    "name": "Was die Welt bewegt",
+    "anleitung": "Geopolitik (Ivan, 22.12.2026): In den ersten Sekunden sagen, was passiert ist, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit 'laut ...', jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Heikle Themen (Krieg, Opfer) nicht für diesen Platz nehmen, sondern nur in der Abschlussmeldung vorschlagen.",
+    "kategorien": ["Geopolitik"]
    },
    "marken": {
     "name": "Marken im Wandel",
@@ -451,6 +456,7 @@
   "_hinweis": "Allgemeine Nachrichten. X dient nur als Trend-Signal, nie als Quelle.",
   "feeds": [
    "https://www.tagesschau.de/index~rss2.xml",
+   "https://www.tagesschau.de/ausland/index~rss2.xml",
    "https://www.spiegel.de/schlagzeilen/index.rss",
    "https://newsfeed.zeit.de/index",
    "https://www.n-tv.de/rss",
@@ -469,7 +475,14 @@
    "Krankenkasse Beitrag Zuzahlung",
    "Deutschlandticket Preis",
    "Strompreis Gaspreis Haushalte",
-   "kurios Meldung"
+   "kurios Meldung",
+   "Handelsstreit Zölle EU",
+   "Sanktionen EU Folgen",
+   "Gipfel Staatschefs Abkommen",
+   "Verhandlungen Waffenruhe",
+   "Ölpreis Straße von Hormus",
+   "China Taiwan USA",
+   "NATO Bundeswehr Europa"
   ],
   "gnews_rubriken": [
    "WORLD",
@@ -485,7 +498,7 @@
   "min_score": 10,
   "eil_min_quellen": 6,
   "cooldown_stunden": 72,
-  "top_n": 6,
+  "top_n": 12,
   "kategorien": {
    "Geld & Alltag": {
     "gewicht": 4,
@@ -493,7 +506,7 @@
    },
    "Geopolitik": {
     "gewicht": 3,
-    "muster": "\\bchina|taiwan|russland|putin|ukrain|selenskyj|\\bnato\\b|\\biran|israel|gaza|nordkorea|\\busa\\b|trump|weißes haus|white house|sanktion|zölle|\\bzoll|grönland|\\bg7\\b|\\bg20\\b|vereinte nationen|\\bun-|militär|marine|waffenruhe|\\bkrieg\\b|kreml|peking"
+    "muster": "\\bchina|taiwan|handelsstreit|gipfel|eu-kommission|eu-außenminister|außenminister|diplomat|friedensgespräch|friedensplan|freihandel|straße von hormus|\\bopec|syrien|türkei|erdogan|\\bindien|venezuela|saudi|russland|putin|ukrain|selenskyj|\\bnato\\b|\\biran|israel|gaza|nordkorea|\\busa\\b|trump|weißes haus|white house|sanktion|zölle|\\bzoll|grönland|\\bg7\\b|\\bg20\\b|vereinte nationen|\\bun-|militär|marine|waffenruhe|\\bkrieg\\b|kreml|peking"
    },
    "Wirtschaft": {
     "gewicht": 3,
