@@ -145,11 +145,20 @@ class Google:
         req = urllib.request.Request("https://texttospeech.googleapis.com/v1/text:synthesize",
                                      data=json.dumps(body).encode(),
                                      headers={"X-Goog-Api-Key": self.key, "Content-Type": "application/json"})
-        try:
-            with urllib.request.urlopen(req, timeout=60) as r:
-                audio = base64.b64decode(json.loads(r.read())["audioContent"])
-        except urllib.error.HTTPError as e:
-            raise RuntimeError(f"Google TTS {e.code}: {e.read().decode(errors='replace')[:300]}") from None
+        import time
+        for attempt in range(3):
+            try:
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    audio = base64.b64decode(json.loads(r.read())["audioContent"])
+                break
+            except urllib.error.HTTPError as e:
+                msg = f"Google TTS {e.code}: {e.read().decode(errors='replace')[:300]}"
+                if e.code < 500 and e.code != 429 or attempt == 2:
+                    raise RuntimeError(msg) from None
+            except (urllib.error.URLError, TimeoutError, OSError) as e:
+                if attempt == 2:
+                    raise RuntimeError(f"Google TTS nicht erreichbar: {e}") from None
+            time.sleep(3 * (attempt + 1))
         with open(path, "wb") as f:
             f.write(audio)
 
@@ -172,8 +181,15 @@ def make_engine(name, voice="de_DE-thorsten-high", voices_dir="voices", ref=None
         eng.cfg.noise_w_scale = float(os.environ.get("PIPER_NOISE_W", "0.55"))
         return eng
     if name == "google":
-        return Google(os.environ.get("GOOGLE_VOICE", "de-DE-Chirp3-HD-Charon"), os.environ.get("GOOGLE_RATE", "1.1"),
-                      os.environ.get("GOOGLE_MODEL", ""), os.environ.get("GOOGLE_PROMPT", ""))
+        try:
+            eng = Google(os.environ.get("GOOGLE_VOICE", "de-DE-Chirp3-HD-Charon"), os.environ.get("GOOGLE_RATE", "1.15"),
+                         os.environ.get("GOOGLE_MODEL", ""), os.environ.get("GOOGLE_PROMPT", ""))
+        except RuntimeError as e:
+            print(f"Warnung: {e}. Ersatzstimme Piper.", flush=True)
+            return make_engine("piper", voice, voices_dir)
+        # Faellt Google aus, wird das ganze Reel mit Piper gesprochen (nie gemischte Stimmen).
+        eng.fallback = lambda: make_engine("piper", voice, voices_dir)
+        return eng
     if name == "azure":
         return Azure(os.environ.get("AZURE_VOICE", "de-DE-ConradNeural"), os.environ.get("AZURE_RATE", "+15%"))
     if name == "chatterbox":
@@ -184,7 +200,19 @@ def make_engine(name, voice="de_DE-thorsten-high", voices_dir="voices", ref=None
 
 
 def synth(spec, out_dir, engine):
-    """Gibt (Pfad zu voice.wav, Pfad zu durations.json) zurueck."""
+    """Gibt (Pfad zu voice.wav, Pfad zu durations.json) zurueck.
+    Hat die Stimme einen Ersatz (fallback) und schlaegt sie fehl, wird alles mit dem Ersatz neu gesprochen."""
+    fallback = getattr(engine, "fallback", None)
+    if fallback is None:
+        return _synth(spec, out_dir, engine)
+    try:
+        return _synth(spec, out_dir, engine)
+    except Exception as e:  # noqa: BLE001
+        print(f"Warnung: Stimme fehlgeschlagen ({str(e)[:200]}). Ganzes Reel mit Ersatzstimme.", flush=True)
+        return _synth(spec, out_dir, fallback())
+
+
+def _synth(spec, out_dir, engine):
     os.makedirs(out_dir, exist_ok=True)
     texts = [b["say"] for sc in spec["scenes"] for b in sc["beats"]]
     voice_wav = os.path.join(out_dir, "voice.wav")
