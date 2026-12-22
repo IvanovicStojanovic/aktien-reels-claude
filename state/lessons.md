@@ -13,7 +13,7 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 - Wenige Zahlen, eine Kernaussage pro Szene. "Millionen Euro" nur einmal pro Satz.
 - Natürliche Berichterstattung mit Fragen als Überleitung, nicht trocken.
 - Bildtext und Sprechtext passen Wort für Wort zusammen.
-- Stimme de_DE-thorsten-high. Die emotionale Stimme klingt deutlich schlechter.
+- Stimme: Google Chirp 3 HD Charon (Ivans Wahl 22.12., Tempo 1,15); Ersatz Piper Thorsten nur bei Ausfall. Sätze kurz und mit Satzzeichen schreiben, Chirp betont danach.
 - Ziel 30 bis 40 Sekunden (seit 21.12.: kürzer, mehr Pepp). Nur das Wichtigste, Nebensätze streichen.
 - Sprechtempo zügig (Stimme mit Tempo 1,18 statt 1,05); langsam klang komisch. Lieber kürzer texten.
 - "vorher" klingt schlecht ("davor", "vor einem Jahr" nehmen).
