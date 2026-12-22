@@ -13,7 +13,8 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 - Wenige Zahlen, eine Kernaussage pro Szene. "Millionen Euro" nur einmal pro Satz.
 - Natürliche Berichterstattung mit Fragen als Überleitung, nicht trocken.
 - Bildtext und Sprechtext passen Wort für Wort zusammen.
-- Stimme: Google Chirp 3 HD Charon (Ivans Wahl 22.12., Tempo 1,15); Ersatz Piper Thorsten nur bei Ausfall. Sätze kurz und mit Satzzeichen schreiben, Chirp betont danach.
+- Stimme: Google Chirp 3 HD Charon (Ivans Wahl 22.12., Tempo 1,15, kein De-Esser: lispelt); Ersatz Piper Thorsten nur bei Ausfall. Sätze kurz und mit Satzzeichen schreiben, Chirp betont danach.
+- Fragen für die Stimme (Ivan 22.12.): nie Ein-Wort-Fragen wie "Warum?". Fragen mit 3 bis 5 Wörtern ("Und warum das Ganze?", "Was heißt das für dich?"); danach Antwort als neuer Satz (Code setzt eine kurze Pause). Kurze Schlüsselwörter wie "Frist" nicht allein ans Satzende ("darin steckt eine Frist für Verbündete" statt "... eine Frist."). Falsch klingende Wörter: assets/aussprache_ipa.json (IPA, nur Google) bzw. assets/aussprache.json.
 - Ziel 30 bis 40 Sekunden (seit 21.12.: kürzer, mehr Pepp). Nur das Wichtigste, Nebensätze streichen.
 - Sprechtempo zügig; langsam klang komisch. Lieber kürzer texten.
 - "vorher" klingt schlecht ("davor", "vor einem Jahr" nehmen).
@@ -26,6 +27,13 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 - Cover = Hook-Bild (automatisch, Ende der ersten Szene). Hook deshalb als Titelbild denken: Schlagzeile kurz und groß, passendes Foto, wichtige Wörter in der Mitte (Profilraster schneidet oben und unten ab). drafts/<id>_cover.jpg in der Sichtkontrolle ansehen.
 
 - Neuer Stil v3 (22.12.): Fotos füllen das ganze Bild. Jede Szene braucht ein echtes Foto zum Gesagten (Person, Firma, Ort, Produkt), auch bignumber und question über "bg". Lange Szenen mit zwei Sätzen lieber in zwei Szenen mit zwei Fotos teilen. Ausschnitt steuern, wenn das Motiv klein oder am Rand ist: im Foto "focus" [x, y] (0 bis 1) und "zoom" (1 bis 2) setzen. Eine Karte mit einer Person und Foto wird automatisch zum großen Porträt.
+
+## Sendeplan (Ivan, 22.12.2026)
+- Vor der Themenwahl `python3 engine/plan.py` ausführen. Kandidaten mit `passt_zur_reihe` zuerst; ist keiner davon stark, das stärkste andere Thema mit der Reihe, die am besten passt.
+- Auftrag bekommt `"reihe": "<Schlüssel>"`, der Hook-`kicker` ist der Name der Reihe (nur bei EIL "Eilmeldung").
+- EIL nur, wenn es viele Menschen in Deutschland direkt betrifft oder alle darüber reden, zwei verlässliche Redaktionen es bestätigen und `eilmeldung_moeglich` true ist. Sonst HEUTE.
+- Sonntagnachmittag: Reihe `woche` auch ohne passenden Kandidaten (Test, viermal). Heikle Themen darin weglassen.
+- Nach vier Wochen (Wochenbericht, Abschnitt "Reihe") Ivan die Reihen im Vergleich vorlegen.
 
 ## Aus viralen Videos der Nische (Annahmen, noch nicht mit eigenen Zahlen belegt)
 - Vor jedem Skript `anleitungen/virale-muster.md` lesen (Themenwahl, Hook, Titelbild, Aufbau). Beispiele: `state/viral.md`.

@@ -1,0 +1,327 @@
+{
+ "id": "2026-12-22-govee",
+ "company": "Govee",
+ "bereich": "news",
+ "urgency": "HEUTE",
+ "heikel": null,
+ "themen_tokens": [
+  "schwachst",
+  "govee",
+  "nutzerkon",
+  "rkont"
+ ],
+ "intern": "Interessant: Alltagsprodukt, das zu Weihnachten in vielen Wohnungen hängt, mit konkretem Tipp.",
+ "experiment": null,
+ "caption": "Hängen bei dir Lichter von Govee? Durch eine Sicherheitslücke hätten Fremde laut einem Sicherheitsforscher Geräte über das Internet steuern können. Die Hauptursache ist seit November behoben. Laut dem Forscher führt Govee inzwischen alle gemeldeten Funde als behoben, laut Malwarebytes folgen weitere Korrekturen bis Ende März 2027. Govee sagt, es gebe keine Hinweise auf Missbrauch.\n\nKennst du jemanden mit solchen Lichtern? Schick es weiter.\n\nQuellen: Bericht des Forschers Sammy Azdoufal (GitHub), Malwarebytes, Android Authority, tink, simon42\nMit KI erstellt.\n\n#govee #smarthome #sicherheit #lichterkette #weihnachten #technik #news",
+ "erster_kommentar": "Welches Gerät bei dir zu Hause hängt am Internet, obwohl es das eigentlich gar nicht müsste?",
+ "facts": [
+  {
+   "text": "Ein Sicherheitsforscher (Sammy Azdoufal) hat am 17. Dezember 2026 einen Bericht über Sicherheitslücken bei Govee veröffentlicht. Damit hätten Fremde Geräte anderer Nutzer aus der Ferne steuern können, darunter smarte Lampen und LED-Streifen, aber auch Heizgeräte und Wasserkocher.",
+   "sources": [
+    {
+     "url": "https://github.com/xn0tsa/make-yourself-at-home",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.simon42.com/govee-cloud-sicherheitsluecken/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Der Forscher testete die Fernsteuerung auch an der smarten Zeitschaltuhr (Govee Smart Water Timer) am Wasserhahn eines Journalisten, der zugestimmt hatte. Er schickte den Befehl von seinem Laptop, das Gerät führte ihn aus.",
+   "sources": [
+    {
+     "url": "https://github.com/xn0tsa/make-yourself-at-home",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Ursache war ein geheimer Schlüssel, der fest in der Govee-App steckte. Er war für alle Konten derselbe.",
+   "sources": [
+    {
+     "url": "https://github.com/xn0tsa/make-yourself-at-home",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tink.de/blog/govee-sicherheitsluecke-standort/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Laut dem Forscher hingen 37,6 Millionen Geräte an demselben System (gezählt: 37.614.802, Stand 3. Oktober 2026).",
+   "sources": [
+    {
+     "url": "https://github.com/xn0tsa/make-yourself-at-home",
+     "tier": "A"
+    },
+    {
+     "url": "https://androidauthority.com/govee-smart-home-security-vulnerabilities-3747777",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.simon42.com/govee-cloud-sicherheitsluecken/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Govee hat die Hauptursache am 5. November 2026 behoben, drei Tage nach dem vollständigen Bericht. Der Forscher hat das am 15. November selbst geprüft. Laut dem Bericht des Forschers führt Govee seit dem 14. Dezember 2026 alle dort beschriebenen Funde als behoben.",
+   "sources": [
+    {
+     "url": "https://github.com/xn0tsa/make-yourself-at-home",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.simon42.com/govee-cloud-sicherheitsluecken/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Govee gibt es keine Hinweise darauf, dass die Lücken ausgenutzt wurden (berichtet von Android Authority und Malwarebytes).",
+   "sources": [
+    {
+     "url": "https://androidauthority.com/govee-smart-home-security-vulnerabilities-3747777",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Malwarebytes und tink sind weitere Korrekturen bis Ende März 2027 geplant (Ende des ersten Quartals).",
+   "sources": [
+    {
+     "url": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tink.de/blog/govee-sicherheitsluecke-standort/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Der Forscher rät Nutzern, in der App bei jedem Gerät zu prüfen, mit wem es geteilt ist, und unbekannte Konten zu entfernen.",
+   "sources": [
+    {
+     "url": "https://github.com/xn0tsa/make-yourself-at-home",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tink.de/blog/govee-sicherheitsluecke-standort/",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Technik · Smart Home",
+  "hinweis": "",
+  "max_seconds": 42,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Kurz erklärt",
+    "accent": "red",
+    "text": "Hängen bei dir *Govee-Lichter?* Fremde hätten sie *steuern* können.",
+    "sub": "Und nicht nur die Lichter.",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:Christmas lights galore.jpg",
+     "query": "Christmas lights house night",
+     "focus": [
+      0.6,
+      0.5
+     ],
+     "zoom": 1.5
+    },
+    "beats": [
+     {
+      "say": "Hängen bei dir Govee-Lichter? Fremde hätten sie steuern können. Und nicht nur die Lichter.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Per Laptop: fremder Wasserhahn",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Brass water tap.jpg",
+     "query": "garden water tap"
+    },
+    "source": "Quelle: Bericht des Forschers (GitHub)",
+    "beats": [
+     {
+      "say": "Ein Sicherheitsforscher hat es getestet, mit Erlaubnis eines Journalisten.",
+      "stage": 0
+     },
+     {
+      "say": "Per Laptop steuerte er einen fremden Wasserhahn mit smarter Zeitschaltuhr.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Ein Schlüssel für alle Konten",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Hacker typing on a Linux laptop - Milano 2022.jpg",
+     "query": "laptop keyboard dark"
+    },
+    "source": "Quelle: Bericht des Forschers (GitHub)",
+    "beats": [
+     {
+      "say": "Wie konnte das passieren? In der App steckte ein Schlüssel für alle Konten.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "bignumber",
+    "label": "Geräte am selben System",
+    "value": "37,6 Millionen",
+    "value_color": "amber",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:LED Light Strip Huaqiangbei July 2024.jpg",
+     "query": "LED strip lights"
+    },
+    "source": "Quelle: Bericht des Forschers (GitHub)",
+    "beats": [
+     {
+      "say": "Am selben System hingen laut dem Forscher 37,6 Millionen Geräte.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Auch Wasserkocher",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Boilingkettle.jpg",
+     "query": "electric kettle"
+    },
+    "source": "Quelle: Bericht des Forschers (GitHub)",
+    "beats": [
+     {
+      "say": "Darunter auch Heizgeräte und Wasserkocher.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Hauptursache behoben",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Woman adjusts smart home thermostat while holding smartphone in home setting.jpg",
+     "query": "smart home smartphone"
+    },
+    "source": "Quellen: Bericht des Forschers, Android Authority",
+    "beats": [
+     {
+      "say": "Die gute Nachricht: Die Hauptursache ist seit November behoben.",
+      "stage": 0
+     },
+     {
+      "say": "Laut Govee gibt es keine Hinweise auf Missbrauch.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Prüfe das in der App",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Person sitting indoors using a phone while resting on a sofa in a casual setting closeup.jpg",
+     "query": "person using smartphone sofa"
+    },
+    "source": "Quelle: Bericht des Forschers (GitHub)",
+    "beats": [
+     {
+      "say": "Und was kannst du jetzt tun? Prüfe in der App, mit wem deine Geräte geteilt sind.",
+      "stage": 0
+     },
+     {
+      "say": "Unbekannte Konten entfernst du.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Steuerst du dein Licht noch per App?",
+    "sub": "Schreib es in die Kommentare.",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:RGB gaming headset on desk with ambient lighting.jpg",
+     "query": "LED ambient lighting room"
+    },
+    "lines": [
+     "Quellen: Bericht des Forschers (GitHub), Malwarebytes, Android Authority, tink, simon42",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Steuerst du dein Licht noch per App? Schreib es in die Kommentare.",
+      "stage": 0
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "probleme": [
+   "Hinweis, kein Sperrgrund: facts[1] nennt neben dem GitHub-Bericht weiterhin Malwarebytes als Quelle. Ob Malwarebytes das neue Beispiel mit der Wasser-Zeitschaltuhr erwähnt, konnte ich ohne Webrecherche nicht prüfen. Belegt ist es durch den mir vorgelegten Wortlaut des GitHub-Berichts. Falls es bei Malwarebytes nicht steht, diese Quelle bei facts[1] streichen. Die Quellenzeile in Szene 2 nennt nur den Bericht und passt."
+  ],
+  "agent": "unabhaengig",
+  "vorherige_runden": [
+   {
+    "ok": false,
+    "geprueft": 6,
+    "probleme": [
+     "Fakt 2 (Szene 2): Lichter an der Wand waren laut GitHub-Bericht auf das Konto des Forschers registriert und mit dem Konto der Journalistin geteilt; Fakt und Sprechtext lassen das weg. Ergänzen oder anderes Beispiel nehmen. (gekürzt)"
+    ],
+    "nicht_pruefbar": [
+     "Fakt 7: Malwarebytes und tink nennen Ende März 2027, laut GitHub-Bericht sind seit 14.12.2026 alle Funde als behoben geführt. (gekürzt)"
+    ],
+    "agent": "unabhaengig"
+   }
+  ]
+ },
+ "nach_faktencheck_geaendert": "Nur gekürzt (Szene 3: 'geheimer' gestrichen und Sätze zusammengezogen, Szene 5: 'Lampen, aber' gestrichen) und Fotos in Szene 1, 6, 8 getauscht. Keine neuen Angaben. Kicker auf Reihenname geändert, Hervorhebung im Hook korrigiert, Fotos in Szene 1 und 8 angepasst.",
+ "reihe": "erklaert"
+}
