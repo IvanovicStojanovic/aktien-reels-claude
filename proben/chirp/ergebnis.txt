@@ -1,0 +1,6 @@
+ok 06_chirp_charon
+ok 07_chirp_fenrir
+ok 08_chirp_puck
+ok 10_chirp_orus
+ok 11_chirp_aoede
+ok 12_englisch_chirp_puck
