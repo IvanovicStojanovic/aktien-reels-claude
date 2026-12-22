@@ -155,8 +155,8 @@
     "sub": "Und nicht nur die Lichter.",
     "bg": {
      "kind": "photo",
-     "commons": "File:House with Christmas lights Miracle of Christmas neighborhood, Keizer, OR 09.jpg",
-     "query": "house Christmas lights night"
+     "commons": "File:Christmas lights galore.jpg",
+     "query": "Christmas lights house night"
     },
     "beats": [
      {
@@ -196,11 +196,7 @@
     "source": "Quelle: Bericht des Forschers (GitHub)",
     "beats": [
      {
-      "say": "Wie konnte das passieren? In der App steckte ein geheimer Schlüssel.",
-      "stage": 0
-     },
-     {
-      "say": "Ein Schlüssel für alle Konten.",
+      "say": "Wie konnte das passieren? In der App steckte ein Schlüssel für alle Konten.",
       "stage": 0
      }
     ]
@@ -234,7 +230,7 @@
     "source": "Quelle: Bericht des Forschers (GitHub)",
     "beats": [
      {
-      "say": "Darunter Lampen, aber auch Heizgeräte und Wasserkocher.",
+      "say": "Darunter auch Heizgeräte und Wasserkocher.",
       "stage": 0
      }
     ]
@@ -244,8 +240,8 @@
     "text": "Hauptursache behoben",
     "media": {
      "kind": "photo",
-     "commons": "File:Hand holding Smartphone.jpg",
-     "query": "hand holding smartphone"
+     "commons": "File:Woman adjusts smart home thermostat while holding smartphone in home setting.jpg",
+     "query": "smart home smartphone"
     },
     "source": "Quellen: Bericht des Forschers, Android Authority",
     "beats": [
@@ -285,8 +281,8 @@
     "sub": "Schreib es in die Kommentare.",
     "bg": {
      "kind": "photo",
-     "commons": "File:Christmas lights galore.jpg",
-     "query": "Christmas lights"
+     "commons": "File:Binstead House Christmas Lights.JPG",
+     "query": "Christmas lights night"
     },
     "lines": [
      "Quellen: Bericht des Forschers (GitHub), Malwarebytes, Android Authority, tink, simon42",
@@ -321,38 +317,5 @@
    }
   ]
  },
- "medien": [
-  "Szene 2: photo -> photo",
-  "Szene 3: photo -> photo",
-  "Szene 5: photo -> photo",
-  "Szene 6: photo -> photo",
-  "Szene 7: photo -> photo",
-  "Szene 1: photo -> photo",
-  "Szene 4: photo -> photo",
-  "Szene 8: photo -> photo"
- ],
- "cover_ms": 4700,
- "technik": {
-  "ok": true,
-  "fehler": [],
-  "hinweise": [
-   "Länger als Ziel: 45 s bei 42 s"
-  ],
-  "werte": {
-   "dauer": 45.4,
-   "groesse_mb": 15.1,
-   "aufloesung": "1080x1920",
-   "fps": 30.0,
-   "lautheit_lufs": -15.9,
-   "spitze_dbfs": -4.1,
-   "lange_pausen": [],
-   "schwarze_stellen": [],
-   "woerter_pro_sekunde": 2.62
-  }
- },
- "render": {
-  "run_id": "51068822622",
-  "artifact": "reels-21",
-  "ts": "2026-12-22T13:27:02+00:00"
- }
+ "nach_faktencheck_geaendert": "Nur gekürzt (Szene 3: 'geheimer' gestrichen und Sätze zusammengezogen, Szene 5: 'Lampen, aber' gestrichen) und Fotos in Szene 1, 6, 8 getauscht. Keine neuen Angaben."
 }
