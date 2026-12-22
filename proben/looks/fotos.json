@@ -1,0 +1,72 @@
+{
+ "tower": {
+  "kind": "photo",
+  "file": "proben/looks/fotos/mtower_photo.jpg",
+  "credit": "Foto: Paul Colin Hennig firstdorsal.eu · CC BY-SA 4.0 · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Commerzbank_Tower_and_Frankfurt_banking_skyline_(2025).jpg",
+  "focus": null
+ },
+ "orcel": {
+  "kind": "photo",
+  "file": "proben/looks/fotos/morcel_photo.jpg",
+  "credit": "Foto: UniCredit · CC BY 4.0 · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Andrea_Orcel.jpg",
+  "focus": null
+ },
+ "filiale": {
+  "kind": "photo",
+  "file": "proben/looks/fotos/mfiliale_photo.jpg",
+  "credit": "Foto: GeorgHH · Public domain · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Commerzbank_HH-Altstadt01.jpg",
+  "focus": null
+ },
+ "duesseldorf": {
+  "kind": "photo",
+  "file": "proben/looks/fotos/mduesseldorf_photo.jpg",
+  "credit": "Foto: Kürschner (talk) 16:22, 26 November 2026 (UTC) · CC0 · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Commerzbank_D%C3%BCsseldorf,_November_2026_(1).jpg",
+  "focus": null
+ },
+ "karten2": {
+  "kind": "photo",
+  "file": "proben/looks/fotos/mkarten2_photo.jpg",
+  "credit": "Foto: Shixart1985 · CC BY 2.0 · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Close-up_of_a_woman_looking_at_a_credit_card_while_working_on_her_laptop.jpg",
+  "focus": null
+ },
+ "automat": {
+  "kind": "photo",
+  "file": "proben/looks/fotos/mautomat_photo.jpg",
+  "credit": "Foto: 4028mdk09 · CC BY-SA 3.0 · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Internationaler_Geldautomat_Commerzbank.JPG",
+  "focus": null
+ },
+ "hvb": {
+  "kind": "photo",
+  "file": "proben/looks/fotos/mhvb_photo.jpg",
+  "credit": "Foto: User:Mattes · CC BY-SA 3.0 · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:HypoVereinsbank_-_Filiale_M%C3%BCnchen-Harlaching_aussen.JPG",
+  "focus": null
+ },
+ "hvb2": {
+  "kind": "photo",
+  "file": "proben/looks/fotos/mhvb2_photo.jpg",
+  "credit": "Foto: Martin Falbisoner · CC BY-SA 4.0 · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:HVB-Tower_Munich,_June_2017.jpg",
+  "focus": null
+ },
+ "euro": {
+  "kind": "photo",
+  "file": "proben/looks/fotos/meuro_photo.jpg",
+  "credit": "Foto: Friedrich Haag · CC BY-SA 4.0 · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:One_stands_out_002_2025_01_01.jpg",
+  "focus": null
+ },
+ "unicredit": {
+  "kind": "photo",
+  "file": "proben/looks/fotos/municredit_photo.jpg",
+  "credit": "Foto: Globetrotter19 · CC BY-SA 3.0 · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:UniCredit_Bank,_2019_Si%C3%B3fok.jpg",
+  "focus": null
+ }
+}
