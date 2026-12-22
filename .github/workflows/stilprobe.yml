@@ -1,12 +1,11 @@
 name: Stilprobe (nur ansehen)
-# Rendert proben/stil-*.json im neuen Stil v3. Postet nichts und schreibt nichts ins Repo.
+# Rendert proben/stil-*.json im neuen Stil v3. Postet nichts; das Ergebnis landet nur im selben Zweig unter proben/stil/.
 on:
   push:
     branches: ["claude/**"]
     paths: ["proben/stil-*.json"]
-  workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   probe:
     runs-on: ubuntu-latest
@@ -32,9 +31,15 @@ jobs:
           path: voices
           key: voice-${{ env.PIPER_VOICE }}
       - run: for f in proben/stil-*.json; do python engine/vorschau.py "$f"; done
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: stilprobe
-          path: out/
-          retention-days: 7
+      - name: Ergebnis in denselben Zweig legen
+        run: |
+          mkdir -p proben/stil
+          for d in out/UNGEPRUEFT-stil-*; do
+            n=$(basename "$d" | sed 's/^UNGEPRUEFT-//')
+            ffmpeg -y -loglevel error -i "$d/reel.mp4" -vf scale=720:1280 -c:v libx264 -preset slow -crf 25 -c:a copy -movflags +faststart "proben/stil/$n.mp4"
+          done
+          git config user.name "aktien-reels-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add proben/stil
+          git commit -q -m "Stilprobe gerendert" || exit 0
+          git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME"
