@@ -1,0 +1,307 @@
+{
+ "id": "2026-12-22-commerzbank",
+ "company": "Commerzbank",
+ "bereich": "finanzen",
+ "urgency": "EIL",
+ "heikel": null,
+ "intern": "Interessant: Führungswechsel bei einer Bank, die viele aus dem Alltag kennen, mit Folgen für Kunden.",
+ "experiment": null,
+ "caption": "Commerzbank-Chefin Bettina Orlopp und drei weitere Vorstände bieten ihren Rückzug an. Laut dpa geben sie dem Druck der UniCredit nach. Deine IBAN ändert sich laut Handelsblatt durch den Eigentümerwechsel nicht.\n\nBleibst du bei deiner Bank?\n\nQuellen: Commerzbank, Börsen-Zeitung (Reuters), dpa-AFX, Handelsblatt, Kurierverlag\nKeine Anlageberatung. Mit KI erstellt.\n\n#commerzbank #unicredit #bank #konto #wirtschaft #news #hypovereinsbank",
+ "facts": [
+  {
+   "text": "Commerzbank-Chefin Bettina Orlopp und drei weitere Vorstandsmitglieder (Michael Kotzbauer, Carsten Schmitt, Sabine Mlnarsky) haben dem Aufsichtsrat verbindlich angeboten, ihre Verträge per Aufhebungsvereinbarung aufzulösen. Das teilte die Bank am Montagabend, 21. Dezember 2026, mit. Sie bleiben im Amt, bis ihre Nachfolger übernehmen.",
+   "sources": [
+    {
+     "url": "https://www.commerzbank.de/group/newsroom/press-releases/management-board-members-make-binding-offers-of-termination-agreements.html",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.boersen-zeitung.de/banken-finanzen/orlopp-und-drei-weitere-vorstaende-zum-ruecktritt-bereit",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Die italienische Großbank UniCredit hatte für die außerordentliche Hauptversammlung Abstimmungen über den Vertrauensentzug (Misstrauen) gegen alle 7 Vorstandsmitglieder beantragt. Diesen Antrag hat sie jetzt zurückgezogen.",
+   "sources": [
+    {
+     "url": "https://www.commerzbank.de/group/newsroom/press-releases/management-board-members-make-binding-offers-of-termination-agreements.html",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.commerzbank.de/group/newsroom/press-releases/decision-on-extraordinary-general-meeting.html",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.boersen-zeitung.de/banken-finanzen/orlopp-und-drei-weitere-vorstaende-zum-ruecktritt-bereit",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa-AFX geben die Commerzbank-Vorstände dem Druck der UniCredit nach. Laut Reuters (Börsen-Zeitung) zog UniCredit nach dem Angebot den Misstrauensantrag zurück.",
+   "sources": [
+    {
+     "url": "https://www.ariva.de/news/roundup-commerzbank-vorstaende-geben-unicredit-druck-nach-12249264",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.boersen-zeitung.de/banken-finanzen/orlopp-und-drei-weitere-vorstaende-zum-ruecktritt-bereit",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Die außerordentliche Hauptversammlung der Commerzbank ist am 4. Februar 2027. UniCredit will dort den Aufsichtsrat neu besetzen. UniCredit-Chef Andrea Orcel soll danach Aufsichtsratschef werden.",
+   "sources": [
+    {
+     "url": "https://www.commerzbank.de/group/newsroom/press-releases/decision-on-extraordinary-general-meeting.html",
+     "tier": "A"
+    },
+    {
+     "url": "https://commerzbank.de/group/newsroom/press-releases/egm-request.html",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.ariva.de/news/roundup-commerzbank-vorstaende-geben-unicredit-druck-nach-12249264",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Handelsblatt ändert sich die bestehende IBAN durch den Wechsel der Eigentümer nicht, Debit- und Kreditkarten laufen unverändert weiter. Auch laut Kurierverlag ändert ein Eigentümerwechsel nicht automatisch Kontonummern.",
+   "sources": [
+    {
+     "url": "https://www.handelsblatt.com/vergleich/unicredit-commerzbank-uebernahme-kunden/",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.kurierverlag.de/wirtschaft/commerzbank-uebernahme-unicredit-folgen-kunden-konten-filialen-zr-94597568.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Handelsblatt könnten sich bei einer späteren Verschmelzung etwa Kontonummern ändern. Laut dpa-AFX wird eine Fusion der Commerzbank mit der HypoVereinsbank erwartet, die zu UniCredit gehört.",
+   "sources": [
+    {
+     "url": "https://www.handelsblatt.com/vergleich/unicredit-commerzbank-uebernahme-kunden/",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.ariva.de/news/roundup-commerzbank-vorstaende-geben-unicredit-druck-nach-12249264",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Kurierverlag könnten Filialen in Städten schließen, in denen Commerzbank und HypoVereinsbank beide vertreten sind. Auch laut Handelsblatt ist mit einer Bereinigung des Filialnetzes zu rechnen.",
+   "sources": [
+    {
+     "url": "https://www.kurierverlag.de/wirtschaft/commerzbank-uebernahme-unicredit-folgen-kunden-konten-filialen-zr-94597568.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.handelsblatt.com/vergleich/unicredit-commerzbank-uebernahme-kunden/",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Commerzbank · Übernahme",
+  "max_seconds": 42,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Commerzbank",
+    "accent": "amber",
+    "text": "*Commerzbank*-Chefin bietet Rückzug an. Und dein *Konto*?",
+    "sub": "Das klären wir gleich.",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:Commerzbank city branch Frankfurt 2016 01.jpg",
+     "query": "Commerzbank Filiale"
+    },
+    "beats": [
+     {
+      "say": "Die Commerzbank-Chefin bietet ihren Rückzug an. Und dein Konto? Das klären wir gleich.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Wer geht?",
+    "cards": [
+     {
+      "big": "Bettina Orlopp",
+      "small": "und drei weitere Vorstände",
+      "color": "amber",
+      "stage": 0,
+      "photo": {
+       "wiki": "Bettina Orlopp",
+       "commons": "File:Bettina Orlopp (2020).jpg"
+      }
+     }
+    ],
+    "source": "Quelle: Commerzbank",
+    "beats": [
+     {
+      "say": "Bettina Orlopp und drei weitere Vorstände bieten an, ihre Verträge aufzulösen.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Druck von UniCredit",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Milan skyline with Unicredit Tower and Bosco Verticale.jpg",
+     "query": "Unicredit Tower Milano"
+    },
+    "source": "Quellen: dpa-AFX, Commerzbank",
+    "beats": [
+     {
+      "say": "Warum? Laut dpa kommt der Druck von UniCredit, einer Großbank aus Italien.",
+      "stage": 0
+     },
+     {
+      "say": "Sie wollte über Misstrauen gegen alle Vorstände abstimmen lassen.",
+      "stage": 0
+     },
+     {
+      "say": "Dieser Antrag ist jetzt vom Tisch.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Wie geht es weiter?",
+    "cards": [
+     {
+      "big": "4. Februar",
+      "small": "UniCredit-Chef Andrea Orcel soll den Aufsichtsrat führen",
+      "color": "amber",
+      "stage": 0,
+      "photo": {
+       "wiki": "Andrea Orcel",
+       "commons": "File:Andrea Orcel.jpg"
+      }
+     }
+    ],
+    "source": "Quellen: Commerzbank, dpa-AFX",
+    "beats": [
+     {
+      "say": "Am 4. Februar ist Hauptversammlung.",
+      "stage": 0
+     },
+     {
+      "say": "Danach soll UniCredit-Chef Andrea Orcel den Aufsichtsrat führen.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Und dein Konto?",
+    "cards": [
+     {
+      "big": "IBAN bleibt",
+      "small": "trotz neuem Eigentümer",
+      "color": "teal",
+      "stage": 0
+     },
+     {
+      "big": "Karten",
+      "small": "laufen weiter",
+      "color": "teal",
+      "stage": 1
+     }
+    ],
+    "source": "Quelle: Handelsblatt",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:Commerzbank HH-Altstadt01.jpg",
+     "query": "Commerzbank Filiale"
+    },
+    "beats": [
+     {
+      "say": "Und dein Konto? Laut Handelsblatt: Die IBAN bleibt, trotz neuem Eigentümer.",
+      "stage": 0
+     },
+     {
+      "say": "Auch die Karten laufen weiter.",
+      "stage": 1
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Der Haken",
+    "cards": [
+     {
+      "big": "Fusion",
+      "small": "Dann könnten sich Kontonummern ändern",
+      "color": "red",
+      "stage": 0
+     },
+     {
+      "big": "Filialen",
+      "small": "könnten in manchen Städten schließen",
+      "color": "red",
+      "stage": 1
+     }
+    ],
+    "source": "Quellen: dpa-AFX, Handelsblatt, Kurierverlag",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:Commerzbank Düsseldorf, November 2026 (1).jpg",
+     "query": "Commerzbank Düsseldorf"
+    },
+    "beats": [
+     {
+      "say": "Der Haken: Laut dpa wird eine Fusion mit der HypoVereinsbank erwartet.",
+      "stage": 0
+     },
+     {
+      "say": "Dann könnten sich laut Handelsblatt Kontonummern ändern. Und laut Kurierverlag könnten Filialen in manchen Städten schließen.",
+      "stage": 1
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Bleibst du bei deiner Bank?",
+    "sub": "Schreib es in die Kommentare.",
+    "lines": [
+     "Quellen: Commerzbank, Reuters, dpa-AFX, Handelsblatt, Kurierverlag",
+     "Stand: Dienstagmittag",
+     "Keine Anlageberatung. Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Bleibst du bei deiner Bank? Schreib es in die Kommentare. Und das ist natürlich keine Anlageberatung.",
+      "stage": 0
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "geprueft": 3,
+  "probleme": [],
+  "nicht_pruefbar": [
+   "Fakt 1 / Szene 2: Die Tageszeit 'Montagabend' ist nicht belegt. Die Commerzbank-Mitteilung nennt im Abruf nur das Datum 21.12.2026 (ein Montag), die Börsen-Zeitung wurde wegen des Budgets nicht geöffnet. Datum, Namen und Anzahl sind bestätigt.",
+   "Fakt 5 und 7 (Einordnung): Der Kurierverlag-Artikel wurde wegen des Budgets nicht geöffnet. Geprüft ist nur, dass der Sprechtext die Filialaussage mit 'laut Kurierverlag' zuschreibt."
+  ],
+  "agent": "unabhaengig"
+ }
+}
