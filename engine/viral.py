@@ -5,14 +5,16 @@ Liest ueber die offizielle Instagram-Schnittstelle (business_discovery) die letz
 Konten aus config.json -> "vergleich_konten". Viral heisst hier: deutlich mehr Aufrufe als bei
 diesem Konto ueblich (Faktor gegen den Median). So zaehlt der Inhalt und nicht die Groesse des Kontos.
 
-Die staerksten Reels werden kurz heruntergeladen und vermessen: Laenge, Schnitte, gesprochener
-Einstieg, Bildbogen. Ins Repo kommen nur Zahlen, Link und der erste Satz (state/viral.json,
-state/viral.md). Bildbogen und Transkripte landen im Ordner --material, den der Workflow
-nur wenige Tage als Artefakt aufhebt. Fremde Videos werden nie weiterverwendet.
+Danach zwei Auswertungen:
+1. Vergleich je Konto: staerkstes gegen schwaechstes Viertel. Nur was sich dort unterscheidet, kann
+   den Erfolg miterklaeren (Merkmale aus Beitragstext, Schrift und Gesichtern im Titelbild, Uhrzeit).
+2. Videos, die Instagram herausgibt (nur ein kleiner Teil): Laenge, Bildwechsel, gesprochener Einstieg.
 
-  python3 engine/viral.py [--material <ordner>]
+Das Repo ist oeffentlich: Bilder und Videos anderer Konten werden nur im Speicher des Laufs gelesen
+und nie gespeichert. Ins Repo kommen Zahlen, Links und gekuerzte Textanfaenge.
+
+  python3 engine/viral.py
 """
-import json
 import os
 import re
 import statistics
@@ -20,6 +22,7 @@ import subprocess
 import sys
 import tempfile
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
@@ -31,8 +34,8 @@ from historie import load_json, note, save_json  # noqa: E402
 
 BERLIN = ZoneInfo("Europe/Berlin")
 LIMIT_CODES = (4, 17, 32, 613)
-STANDARD = {"tage": 45, "min_alter_stunden": 24, "min_faktor": 2.0, "min_aufrufe": 20000,
-            "min_reels_je_konto": 5, "min_basis_anteil": 0.05, "max_je_konto": 3, "liste": 30, "vermessen": 16}
+STANDARD = {"tage": 45, "min_alter_stunden": 24, "min_faktor": 2.5, "min_aufrufe": 20000,
+            "min_reels_je_konto": 5, "min_basis_anteil": 0.05, "max_je_konto": 3, "liste": 30, "max_videos": 40}
 FELDER = ("id,caption,like_count,comments_count,view_count,timestamp,permalink,"
           "media_type,media_product_type,media_url,thumbnail_url")
 
@@ -75,7 +78,7 @@ def reels_mit_faktor(name, konto, c, now):
         "aufrufe": m["view_count"], "faktor": round(m["view_count"] / basis, 1),
         "likes": m.get("like_count"), "kommentare": m.get("comments_count"),
         "kommentare_pro_1000": round(1000 * (m.get("comments_count") or 0) / m["view_count"], 1),
-        "text_anfang": erster_satz(m.get("caption")), "_url": m.get("media_url"), "_bild": m.get("thumbnail_url"), "_id": m["id"],
+        "text_anfang": erster_satz(m.get("caption")), "_url": m.get("media_url"), "_text": m.get("caption") or "", "_bild": m.get("thumbnail_url"),
     } for m in reels]
     return out, median
 
@@ -107,18 +110,6 @@ def schnitte(pfad):
     return [round(float(t), 1) for t in re.findall(r"pts_time:([\d.]+)", r.stderr) if float(t) > 0.2]
 
 
-def bildbogen(pfad, ziel, sekunden):
-    """Obere Reihe: die ersten 3 Sekunden im Halbsekundentakt. Darunter: das ganze Video verteilt."""
-    schritt = max(sekunden / 12, 0.5)
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", pfad, "-filter_complex",
-                    "[0:v]split[a][b];"
-                    "[a]trim=0:3,fps=2,scale=270:480:force_original_aspect_ratio=decrease,"
-                    "pad=270:480:(ow-iw)/2:(oh-ih)/2,tile=6x1[oben];"
-                    f"[b]fps=1/{schritt:.3f},scale=270:480:force_original_aspect_ratio=decrease,"
-                    "pad=270:480:(ow-iw)/2:(oh-ih)/2,tile=6x2[unten];"
-                    "[oben][unten]vstack", "-frames:v", "1", "-q:v", "4", ziel], check=True)
-
-
 _modell = None
 
 
@@ -140,56 +131,105 @@ def transkript(pfad):
     return [(round(t.start, 1), round(t.end, 1), t.text.strip()) for t in teile]
 
 
-def titelbilder(reels, ziel):
-    """Titelbilder als Tafel, 6 pro Reihe, in der Reihenfolge der Liste (leeres Feld = nicht abrufbar)."""
-    with tempfile.TemporaryDirectory() as tmp:
-        for i, r in enumerate(reels):
-            roh = os.path.join(tmp, "roh")
-            filter_ = "scale=270:480:force_original_aspect_ratio=decrease,pad=270:480:(ow-iw)/2:(oh-ih)/2"
-            try:
-                with urllib.request.urlopen(r["_bild"] or "", timeout=30) as q, open(roh, "wb") as f:
-                    f.write(q.read())
-                subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", roh, "-vf", filter_, "-frames:v", "1",
-                                os.path.join(tmp, f"{i:03d}.png")], check=True)
-            except (OSError, ValueError, subprocess.CalledProcessError):
-                subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "color=gray:s=270x480",
-                                "-frames:v", "1", os.path.join(tmp, f"{i:03d}.png")], check=True)
-        if reels:
-            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", os.path.join(tmp, "%03d.png"), "-vf",
-                            f"tile=6x{(len(reels) + 5) // 6}", "-frames:v", "1", "-q:v", "4", ziel], check=True)
+def titelbild(r):
+    """Liest die Schrift (Tesseract) und zaehlt Gesichter (OpenCV) im Titelbild."""
+    import cv2
+    import numpy as np
+    if not r.get("_bild"):
+        return
+    try:
+        with urllib.request.urlopen(r["_bild"], timeout=30) as q:
+            bild = cv2.imdecode(np.frombuffer(q.read(), np.uint8), cv2.IMREAD_GRAYSCALE)
+        if bild is None:
+            return
+        bild = cv2.resize(bild, (1080, round(bild.shape[0] * 1080 / bild.shape[1])))
+        erkenner = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+        r["gesichter"] = len(erkenner.detectMultiScale(bild, 1.1, 8, minSize=(110, 110)))
+        tsv = subprocess.run(["tesseract", "stdin", "stdout", "-l", "deu", "--psm", "11", "tsv"],
+                             input=cv2.imencode(".png", bild)[1].tobytes(), capture_output=True, check=True,
+                             env={**os.environ, "OMP_THREAD_LIMIT": "1"}).stdout.decode(errors="replace")
+    except (OSError, ValueError, subprocess.CalledProcessError) as e:
+        print(f"   Titelbild {r['konto']}: {type(e).__name__}")
+        return
+    woerter = []
+    for zeile in tsv.splitlines()[1:]:
+        f = zeile.split("\t")
+        # sicher erkannt, gross genug fuer eine Schlagzeile (kein Kleingedrucktes) und ein echtes Wort
+        if len(f) == 12 and float(f[10]) >= 70 and int(f[9]) >= 28 and re.search(r"\w{2,}", f[11]):
+            woerter.append(f[11].strip())
+    r["titelbild_woerter"] = len(woerter)
+    r["titelbild_text"] = " ".join(woerter[:12]) + (" …" if len(woerter) > 12 else "")
 
 
-def vermesse(r, nr, material):
+def merkmale(r):
+    """Ja/Nein-Merkmale fuer den Vergleich stark gegen schwach. None = nicht messbar."""
+    t = r["text_anfang"]
+    bild = r.get("titelbild_woerter")
+    return {
+        "Beitragstext beginnt mit Frage": "?" in t,
+        "Zahl im ersten Satz": bool(re.search(r"\d", t)),
+        "Direkte Ansprache (du, dein, ihr)": bool(re.search(r"\b(du|dir|dich|dein\w*|ihr|euch|eure?\w*)\b", t, re.I)),
+        "Zitat im ersten Satz": bool(re.search(r"[„“\"»]", t)),
+        "Gesicht im Titelbild": None if r.get("gesichter") is None else r["gesichter"] > 0,
+        "Titelbild ohne Schrift": None if bild is None else bild == 0,
+        "Titelbild mit 1 bis 7 Wörtern": None if bild is None else 1 <= bild <= 7,
+        "Titelbild mit mehr als 7 Wörtern": None if bild is None else bild > 7,
+        "Zahl im Titelbild": None if bild is None else bool(re.search(r"\d", r["titelbild_text"])),
+        "Gepostet 6 bis 11 Uhr": 6 <= int(r["gepostet"][11:13]) < 11,
+        "Gepostet 11 bis 17 Uhr": 11 <= int(r["gepostet"][11:13]) < 17,
+        "Gepostet 17 bis 23 Uhr": 17 <= int(r["gepostet"][11:13]) < 23,
+    }
+
+
+def viertel(alle):
+    """Je Konto staerkstes und schwaechstes Viertel. So vergleicht sich jedes Konto mit sich selbst."""
+    stark, schwach = [], []
+    for name in {r["konto"] for r in alle}:
+        reels = sorted((r for r in alle if r["konto"] == name), key=lambda x: -x["aufrufe"])
+        n = len(reels) // 4
+        if n:
+            stark += reels[:n]
+            schwach += reels[-n:]
+    return stark, schwach
+
+
+def vergleiche(stark, schwach):
+    out = []
+    for name in merkmale(stark[0]) if stark else []:
+        a = [m for m in (merkmale(r)[name] for r in stark) if m is not None]
+        b = [m for m in (merkmale(r)[name] for r in schwach) if m is not None]
+        if len(a) >= 20 and len(b) >= 20:
+            pa, pb = sum(a) / len(a), sum(b) / len(b)
+            p = (sum(a) + sum(b)) / (len(a) + len(b))
+            fehler = (p * (1 - p) * (1 / len(a) + 1 / len(b))) ** 0.5
+            out.append({"merkmal": name, "stark": round(pa, 3), "schwach": round(pb, 3),
+                        "deutlich": bool(fehler and abs(pa - pb) / fehler >= 2)})
+    return out
+
+
+def vermesse(r):
     with tempfile.TemporaryDirectory() as tmp:
         pfad = os.path.join(tmp, "v.mp4")
         try:
             with urllib.request.urlopen(r["_url"], timeout=120) as q, open(pfad, "wb") as f:
                 f.write(q.read())
-            r["dauer"] = dauer(pfad)
+            sekunden = dauer(pfad)
             s = schnitte(pfad)
-            r["schnitte"] = len(s)
-            r["schnitte_erste_3s"] = sum(1 for t in s if t <= 3)
-            r["sekunden_pro_bild"] = round(r["dauer"] / (len(s) + 1), 1)
-            try:
-                text = transkript(pfad)
-            except Exception as e:  # ohne Transkript bleiben Zahlen und Bildbogen trotzdem nutzbar
-                print(f"   Transkript fehlgeschlagen: {type(e).__name__}: {e}")
-                text = None
-            if text is not None:
-                woerter = sum(len(t[2].split()) for t in text)
-                r["gesprochen"] = woerter >= 10
-                if r["gesprochen"]:
-                    r["erster_satz"] = erster_satz(" ".join(t[2] for t in text))
-                    r["woerter_pro_sekunde"] = round(woerter / r["dauer"], 1)
-            if material:
-                name = f"{nr:02d}_{r['konto']}"
-                bildbogen(pfad, os.path.join(material, name + ".jpg"), r["dauer"])
-                if text:
-                    with open(os.path.join(material, name + ".txt"), "w", encoding="utf-8") as f:
-                        f.write(r["link"] + "\n\n" + "\n".join(f"{a:6.1f} {t}" for a, _, t in text) + "\n")
-            r["vermessen"] = "ok"
         except (OSError, ValueError, subprocess.CalledProcessError) as e:
-            r["vermessen"] = f"fehlgeschlagen ({type(e).__name__})"
+            print(f"   Video {r['konto']}: {type(e).__name__}")
+            return
+        r.update(dauer=sekunden, schnitte=len(s), schnitte_erste_3s=sum(1 for t in s if t <= 3),
+                 sekunden_pro_bild=round(sekunden / (len(s) + 1), 1))
+        try:
+            text = transkript(pfad)
+        except Exception as e:  # ohne Transkript bleiben die Zahlen trotzdem nutzbar
+            print(f"   Transkript {r['konto']}: {type(e).__name__}: {e}")
+            return
+        woerter = sum(len(t[2].split()) for t in text or [])
+        r["gesprochen"] = woerter >= 10
+        if r["gesprochen"]:
+            r["erster_satz"] = erster_satz(" ".join(t[2] for t in text))
+            r["woerter_pro_sekunde"] = round(woerter / sekunden, 1)
 
 
 def zahl(v):
@@ -198,29 +238,39 @@ def zahl(v):
     return f"{v / 1e6:.1f} Mio.".replace(".", ",", 1) if v >= 1e6 else f"{v / 1000:.0f} Tsd." if v >= 10000 else f"{v:.0f}"
 
 
-def bericht(treffer, konten, now):
+def reel_zeilen(reels):
+    L = []
+    for i, r in enumerate(reels, 1):
+        z = (f"{i}. **{r['konto']}** ({r['gepostet'][:10]}): {zahl(r['aufrufe'])} Aufrufe, "
+             f"{str(r['faktor']).replace('.', ',')}-fach")
+        if r.get("dauer"):
+            z += f", {r['dauer']:.0f} s, Bildwechsel alle {r['sekunden_pro_bild']:.1f} s"
+        L += [f"{z}. {r['link']}", f"   - Beitragstext: {r['text_anfang']}"]
+        if r.get("titelbild_text"):
+            L.append(f"   - Schrift im Titelbild (automatisch gelesen): {r['titelbild_text']}")
+        if r.get("erster_satz"):
+            L.append(f"   - Gesprochener Einstieg: {r['erster_satz']}")
+    return L
+
+
+def bericht(treffer, schwach_liste, vergleich, anzahl, videos, konten, now):
+    pz = lambda v: f"{v * 100:.0f} %"  # noqa: E731
     L = [f"# Virale Reels der Nische, Stand {now.astimezone(BERLIN):%d.%m.%Y}", "",
          "Automatisch aus engine/viral.py. Faktor = Aufrufe geteilt durch den Median des Kontos "
          "(mindestens 5 % der Follower). Aufrufe können bezahlte Werbung enthalten. "
-         "Prinzip übernehmen (Hook-Art, Aufbau, Auslöser zum Teilen), nie Text, Bild oder Ton.", ""]
-    gemessen = [r for r in treffer if r.get("vermessen") == "ok"]
-    if gemessen:
-        m = lambda k: statistics.median(r[k] for r in gemessen)  # noqa: E731
-        L += ["## Mittelwerte der vermessenen Reels (Median)", "",
-              f"- {len(gemessen)} Reels, Länge {m('dauer'):.0f} s, neues Bild alle {m('sekunden_pro_bild'):.1f} s, "
-              f"{m('schnitte_erste_3s'):.0f} Schnitte in den ersten 3 Sekunden", ""]
-    L += ["## Stärkste Ausreißer", ""]
-    for i, r in enumerate(treffer, 1):
-        zeile = (f"{i}. **{r['konto']}** ({r['gepostet'][:10]}): {r['faktor']}-fach, {zahl(r['aufrufe'])} Aufrufe, "
-                 f"{r['kommentare_pro_1000']} Kommentare je 1000")
-        if r.get("dauer"):
-            zeile += f", {r['dauer']:.0f} s, Bildwechsel alle {r['sekunden_pro_bild']} s"
-        L.append(zeile + f". {r['link']}")
-        if r.get("erster_satz"):
-            L.append(f"   - Gesprochener Einstieg: „{r['erster_satz']}“")
-        L.append(f"   - Beitragstext: „{r['text_anfang']}“")
-    if not treffer:
-        L.append("Keine Ausreißer im Zeitraum.")
+         "Prinzip übernehmen (Hook-Art, Aufbau, Auslöser zum Teilen), nie Text, Bild oder Ton.", "",
+         "## Was starke von schwachen Reels unterscheidet", "",
+         f"Je Konto stärkstes gegen schwächstes Viertel, zusammen {anzahl[0]} gegen {anzahl[1]} Reels. "
+         "Fett = Unterschied größer als der übliche Zufall. Ein Zusammenhang, kein Beweis für die Ursache.", ""]
+    for v in sorted(vergleich, key=lambda x: -abs(x["stark"] - x["schwach"])):
+        m = f"**{v['merkmal']}**" if v["deutlich"] else v["merkmal"]
+        L.append(f"- {m}: stark {pz(v['stark'])}, schwach {pz(v['schwach'])}")
+    if videos:
+        md = lambda k: statistics.median(r[k] for r in videos)  # noqa: E731
+        L += ["", f"Vermessene Videos: {len(videos)} (mehr gibt Instagram nicht heraus). Median: {md('dauer'):.0f} s lang, "
+              f"neues Bild alle {md('sekunden_pro_bild'):.1f} s."]
+    L += ["", "## Stärkste Ausreißer", ""] + (reel_zeilen(treffer) or ["Keine Ausreißer im Zeitraum."])
+    L += ["", "## Gegenprobe: schwächste Reels derselben Konten", ""] + reel_zeilen(schwach_liste)
     L += ["", "## Konten", ""]
     for name, k in konten.items():
         L.append(f"- {name}: " + (k["fehler"] if k.get("fehler") else
@@ -232,9 +282,6 @@ def main():
     if not graph.ready():
         note("ℹ️ Instagram-Zugang fehlt (IG_USER_ID/IG_ACCESS_TOKEN). Nichts zu tun.")
         return 0
-    material = sys.argv[sys.argv.index("--material") + 1] if "--material" in sys.argv else None
-    if material:
-        os.makedirs(material, exist_ok=True)
     cfg = load_json(os.path.join(ROOT, "config.json"), {})
     c = {**STANDARD, **cfg.get("viral", {})}
     now = datetime.now(timezone.utc)
@@ -260,35 +307,30 @@ def main():
         note("❌ Kein Konto abrufbar: " + next(iter(konten.values()))["fehler"])
         return 1
 
-    print(f"Von {len(alle)} Reels liefert die Schnittstelle {sum(1 for r in alle if r['_url'])} Videos "
-          f"und {sum(1 for r in alle if r['_bild'])} Titelbilder")
     heikel = re.compile(cfg.get("news", {}).get("heikel") or r"(?!)", re.I)
-    alle = [r for r in alle if not heikel.search(r["text_anfang"])]
+    alle = [r for r in alle if not heikel.search(r["_text"])]
     treffer = auswahl(alle, c)
-    # Instagram gibt nur einen Teil der Videos heraus. Fuer den Rest gibt es Titelbild, Text und Zahlen.
-    mit_video = [(i, r) for i, r in enumerate(treffer, 1) if r["_url"]]
-    for i, r in mit_video[: c["vermessen"]]:
-        vermesse(r, i, material)
-        print(f"{i:2} {r['konto']} {r['faktor']}x: {r['vermessen']}")
-    if material:
-        save_json(os.path.join(material, "alle.json"),
-                  [{k: v for k, v in r.items() if not k.startswith("_")} for r in alle])
-        # Gegenprobe: die schwaechsten Reels derselben Konten. Was dort genauso vorkommt, erklaert keinen Erfolg.
-        namen = {r["konto"] for r in treffer}
-        schwach = []
-        for name in sorted(namen):
-            schwach += sorted((r for r in alle if r["konto"] == name), key=lambda x: x["faktor"])[:2]
-        titelbilder(treffer, os.path.join(material, "titelbilder_viral.jpg"))
-        titelbilder(schwach, os.path.join(material, "titelbilder_schwach.jpg"))
-        with open(os.path.join(material, "schwach.txt"), "w", encoding="utf-8") as f:
-            for i, r in enumerate(schwach, 1):
-                f.write(f"{i}. {r['konto']} {r['faktor']}x, {zahl(r['aufrufe'])}: {r['text_anfang']} {r['link']}\n")
-    for r in treffer:
-        r.pop("_url"), r.pop("_bild"), r.pop("_id")
+    stark, schwach = viertel(alle)
+    schwach_liste = sorted(schwach, key=lambda x: x["faktor"])[:15]
+
+    # id() statt Liste: ein Reel kann in mehreren Gruppen stecken, soll aber nur einmal gelesen werden
+    bilder = list({id(r): r for r in treffer + stark + schwach}.values())
+    with ThreadPoolExecutor(4) as ex:
+        list(ex.map(titelbild, bilder))
+    mit_video = [r for r in alle if r["_url"]][: c["max_videos"]]
+    for r in mit_video:
+        vermesse(r)
+    videos = [r for r in mit_video if r.get("dauer")]
+    print(f"{sum(1 for r in bilder if r.get('titelbild_woerter') is not None)} von {len(bilder)} Titelbildern gelesen, "
+          f"{len(videos)} von {len(mit_video)} Videos vermessen")
+
+    vergleich = vergleiche(stark, schwach)
+    offen = lambda rs: [{k: v for k, v in r.items() if not k.startswith("_")} for r in rs]  # noqa: E731
     save_json(os.path.join(ROOT, "state", "viral.json"),
-              {"stand": now.isoformat(timespec="minutes"), "konten": konten, "reels": treffer})
+              {"stand": now.isoformat(timespec="minutes"), "vergleich": vergleich, "konten": konten,
+               "reels": offen(treffer), "schwach": offen(schwach_liste), "videos": offen(videos)})
     with open(os.path.join(ROOT, "state", "viral.md"), "w", encoding="utf-8") as f:
-        f.write(bericht(treffer, konten, now))
+        f.write(bericht(treffer, schwach_liste, vergleich, (len(stark), len(schwach)), videos, konten, now))
     note(f"🔥 {len(treffer)} virale Reels aus {sum(1 for k in konten.values() if not k.get('fehler'))} Konten "
          f"(von {len(alle)} geprüften Reels)")
     return 0
