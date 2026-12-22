@@ -189,6 +189,15 @@ def run(item):
         elif not reihe:
             warns.append("Feld reihe fehlt (siehe python3 engine/plan.py)")
 
+    ll = cfg.get("leitlinie") or {}
+    if ll and item["id"][:10] >= ll.get("ab", ""):
+        folge = item.get("folge")
+        if item.get("reihe") not in ll.get("ohne_folge", []):
+            if not isinstance(folge, dict) or not str(folge.get("satz", "")).strip():
+                errors.append('Leitlinie: Feld folge fehlt ({"satz": "Was es für Leute in Deutschland ändert", "fakt": Nummer})')
+            elif not (isinstance(folge.get("fakt"), int) and 1 <= folge["fakt"] <= len(item["facts"])):
+                errors.append("Leitlinie: folge.fakt muss die Nummer des Fakts sein, der die Folge belegt (ab 1)")
+
     pool = set()
     for i, fact in enumerate(item["facts"], 1):
         srcs = fact.get("sources", [])

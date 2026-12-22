@@ -31,6 +31,12 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 - Neuer Stil v3 (22.12.): Fotos füllen das ganze Bild. Jede Szene braucht ein echtes Foto zum Gesagten (Person, Firma, Ort, Produkt), auch bignumber und question über "bg". Lange Szenen mit zwei Sätzen lieber in zwei Szenen mit zwei Fotos teilen. Ausschnitt steuern, wenn das Motiv klein oder am Rand ist: im Foto "focus" [x, y] (0 bis 1) und "zoom" (1 bis 2) setzen. Eine Karte mit einer Person und Foto wird automatisch zum großen Porträt.
 - Globus-Stil v4 (Ivans Wahl 22.12., gilt für alle neuen Reels): Die Erde ist die Bühne, Fotos stehen als Karten davor, Untertitel oben. Spielt eine Szene in einem Land oder geht es um ein Land, `"ort"` in die Szene setzen: `{"land": "NL"}` (zweistelliges Kürzel oder "EU"), mit Punkt `{"land": "NL", "lon": 5.4, "lat": 51.4}`, mit Pfeil von Land zu Land `{"land": "US", "pfeil": "NL"}`. Nur setzen, wenn der Ort im Sprechtext vorkommt. Themen ohne Ort brauchen das Feld nicht. Jede Szene weiter mit echtem Foto; bei Personen `cards` mit einer Karte und Foto. Szenen mit `bars`, Diagramm, Screenshot oder Kartenbild kann v4 nicht, dann wird das ganze Reel in v3 gerendert.
 
+## Leitlinie (Ivan, 22.12.2026): "Was heute passiert ist und was es für dich bedeutet"
+- Vor jeder Themenwahl drei Fragen, bei einem Nein das nächste Thema nehmen: 1. Ist es neu, oder beginnt bald eine Frist? 2. Lässt sich in einem Satz belegen, was es für Leute in Deutschland ändert? 3. Versteht man es ohne Vorwissen?
+- Ausnahmen bei Frage 2: `marken` (bekannte Marke mit konkreter Änderung reicht), `kurios` (zählt, ob man es Freunden schickt), `woche`. Nie eine Folge konstruieren.
+- Auftrag bekommt `"folge": {"satz": "...", "fakt": <Nummer in facts, ab 1>}`. Die Folge wird gesprochen und bekommt eine eigene Szene, die eine andere ersetzt (Länge bleibt).
+- Reine Kursbewegungen sind kein Thema. Der Anlass dahinter (Übernahme, Stellenabbau, Führungswechsel) schon.
+
 ## Sendeplan (Ivan, 22.12.2026)
 - Vor der Themenwahl `python3 engine/plan.py` ausführen. Kandidaten mit `passt_zur_reihe` zuerst; ist keiner davon stark, das stärkste andere Thema mit der Reihe, die am besten passt.
 - Auftrag bekommt `"reihe": "<Schlüssel>"`, der Hook-`kicker` ist der Name der Reihe (nur bei EIL "Eilmeldung").

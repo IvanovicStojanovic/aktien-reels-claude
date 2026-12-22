@@ -202,7 +202,16 @@ def score_groups(items, cfg, now, history, cap_reached=False, eil_frei=True):
         age = (now - max(tss)).total_seconds() / 3600 if tss else 48.0
         rec = 3.0 if age < 3 else 2.0 if age < 6 else 1.0 if age < 12 else 0.0
         score = 2 * kscore + 1.2 * min(len(pubs), 8) + rec + (1.0 if c in interest else 0.0)
-        eil = len(eil_pubs) >= 2 and len(pubs) >= cfg.get("eil_min_sources", 3) and age < 12
+        km = cfg.get("kursmeldung") or {}
+        nur_kurs = False
+        if km:  # nur der Kurs bewegt sich, kein Anlass aus mindestens 2 Redaktionen
+            rx = re.compile(km["muster"], re.I)
+            anlass = {themen.pub_key(i["pub"]) for i in g if not rx.search(i["title"])
+                      and any(n in km["anlass"] for n, _, _ in i["kw"])}
+            nur_kurs = len(anlass) < 2 and sum(1 for i in g if rx.search(i["title"])) >= len(g) / 2
+            if nur_kurs:
+                score *= km["faktor"]
+        eil = not nur_kurs and len(eil_pubs) >= 2 and len(pubs) >= cfg.get("eil_min_sources", 3) and age < 12
         if (score < min_score or blocked or cap_reached) and not eil:
             continue
         if blocked and not wieder_ok:

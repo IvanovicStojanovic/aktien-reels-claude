@@ -44,6 +44,11 @@
   }
  },
  "alltagsmarken": ["Adidas", "Puma", "BMW", "Mercedes-Benz", "Volkswagen", "Porsche", "Tesla", "BYD", "Toyota", "Renault", "Stellantis", "Ferrari", "Commerzbank", "Deutsche Bank", "Allianz", "DHL Group", "Deutsche Telekom", "Beiersdorf", "Henkel", "Lufthansa", "Zalando", "Vonovia", "Apple", "Microsoft", "Alphabet", "Amazon", "Meta", "Netflix", "OpenAI", "Xiaomi", "Nestlé", "Rewe", "Edeka", "Aldi", "Lidl", "Kaufland", "Rossmann", "Toom", "Obi", "Hornbach", "Ikea", "Jysk", "MediaMarkt", "Deichmann", "H&M", "Zara", "Shein", "Temu", "Tchibo", "Galeria", "Birkenstock", "Haribo", "Ferrero", "Milka", "Coca-Cola", "McDonald's", "Burger King", "Starbucks", "Deutsche Bahn", "Flixbus", "Ryanair", "TUI", "Sparkasse", "PayPal", "Klarna", "Spotify", "Disney", "Nintendo", "Samsung", "Miele", "Lego", "WhatsApp", "dm", "Netto"],
+ "leitlinie": {
+  "_hinweis": "Was heute passiert ist und was es für dich bedeutet (Ivan, 22.12.2026). Diese Reihen brauchen keine Folge für den Zuschauer: 'ohne_folge'.",
+  "ab": "2026-12-23",
+  "ohne_folge": ["marken", "kurios", "woche"]
+ },
  "laenge": {
   "_hinweis": "Kürzere Reels (Ivan, 22.12.2026). Ziel 25 bis 30 Sekunden. Der Prüfer lehnt längere Aufträge ab (gilt für Aufträge ab dem Datum in 'ab').",
   "ab": "2026-12-23",
@@ -96,7 +101,18 @@
   "takeover bid billion",
   "shares surge record"
  ],
+ "kursmeldung": {
+  "_hinweis": "Reine Kursmeldungen zählen weniger (Leitlinie, Ivan, 22.12.2026). Hat der Kurs einen Anlass, den mindestens 2 Redaktionen melden, gibt es keinen Abzug.",
+  "faktor": 0.4,
+  "muster": "aktie|\\bkurs|\\bdax\\b|mdax|börse|anleger|charttechnik|short|analyst|\\bshares?\\b|\\bstocks?\\b",
+  "anlass": ["fuehrungswechsel", "rueckkehr", "gewinnwarnung", "insolvenz", "uebernahme", "stellenabbau", "rueckruf_streik_hack", "justiz", "marke_im_wandel"]
+ },
  "keywords": [
+  {
+   "name": "stellenabbau",
+   "weight": 4,
+   "pattern": "stellenabbau|streicht.{0,30}(?:stellen|jobs)|baut.{0,30}(?:stellen|jobs).{0,10} ab|werksschließung|kündigungswelle|job cuts|layoffs|lays off"
+  },
   {
    "name": "marke_im_wandel",
    "weight": 4,
@@ -128,13 +144,12 @@
   },
   {
    "name": "kurssturz",
-   "weight": 4,
-   "eil": true,
+   "weight": 1,
    "pattern": "bricht ein|stürzt ab|kurssturz|absturz|einbruch|plunge|tumble|sinks|crash"
   },
   {
    "name": "kurssprung",
-   "weight": 3,
+   "weight": 1,
    "pattern": "springt|schießt|rekordhoch|allzeithoch|soar|surge|record high|jump"
   },
   {
