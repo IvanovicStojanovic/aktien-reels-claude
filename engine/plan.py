@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+"""Sendeplan: zwei feste Plätze am Tag, jeder Platz hat je Wochentag eine Reihe (config.json -> "plan").
+
+  python3 engine/plan.py              -> Reihe für den nächsten Platz (JSON für den Gehirn-Lauf)
+  python3 engine/plan.py --zeit 2026-12-27T14:20:00+01:00
+
+Der Plan ist eine Vorliebe: Passt kein guter Kandidat zur Reihe, gewinnt das stärkste andere Thema.
+"""
+import glob
+import json
+import os
+import sys
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+from historie import load_json  # noqa: E402
+
+BERLIN = ZoneInfo("Europe/Berlin")
+TAGE = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
+
+
+def platz(cfg, now):
+    """Nächster Platz mit seiner Reihe, oder None ohne Plan. Morgens vor mittag_ab, danach Nachmittag;
+    nach ende_ab gilt schon der Morgen des nächsten Tages."""
+    p = cfg.get("plan") or {}
+    if not p.get("aktiv"):
+        return None
+    t = now.astimezone(BERLIN)
+    if t.hour >= p.get("ende_ab", 20):
+        t, name = t + timedelta(days=1), "morgen"
+    else:
+        name = "morgen" if t.hour < p.get("mittag_ab", 12) else "nachmittag"
+    tag = TAGE[t.weekday()]
+    key = p[name][tag]
+    r = p["reihen"][key]
+    return {"datum": t.strftime("%Y-%m-%d"), "tag": tag, "platz": name, "reihe": key,
+            "name": r["name"], "anleitung": r["anleitung"]}
+
+
+def passt(cfg, reihe, kandidat):
+    """Passt ein Scout-Kandidat zur Reihe? Finanzkandidaten nach Firma, News nach Kategorie."""
+    r = ((cfg.get("plan") or {}).get("reihen") or {}).get(reihe, {})
+    if kandidat.get("bereich") == "news":
+        return kandidat.get("kategorie") in r.get("kategorien", [])
+    if r.get("alltagsmarken"):
+        return kandidat.get("company") in cfg.get("alltagsmarken", [])
+    return bool(r.get("firmen"))
+
+
+def _ts(s):
+    return datetime.fromisoformat(s.replace("Z", "+00:00").replace("+0000", "+00:00"))
+
+
+def gepostet_seit(now, tage):
+    """Gepostete Aufträge der letzten Tage, älteste zuerst."""
+    out = []
+    for f in glob.glob(os.path.join(ROOT, "done", "*.json")):
+        item = load_json(f, {})
+        ts = (item.get("gepostet") or {}).get("ts")
+        if ts and now - timedelta(days=tage) <= _ts(ts) <= now:
+            out.append((_ts(ts), os.path.relpath(f, ROOT), item))
+    return sorted(out, key=lambda x: x[0])
+
+
+def eil_frei(cfg, now):
+    """Ist das Wochenkontingent für Eilmeldungen noch offen?"""
+    grenze = cfg.get("eil_max_pro_woche")
+    return grenze is None or sum(1 for _, _, i in gepostet_seit(now, 7) if i.get("urgency") == "EIL") < grenze
+
+
+def main():
+    cfg = load_json(os.path.join(ROOT, "config.json"), {})
+    now = (datetime.fromisoformat(sys.argv[sys.argv.index("--zeit") + 1]) if "--zeit" in sys.argv
+           else datetime.now(timezone.utc))
+    out = platz(cfg, now)
+    if out:
+        out["eilmeldung_moeglich"] = eil_frei(cfg, now)
+        if out["reihe"] == "woche":
+            out["reels_der_woche"] = [{"datei": f, "thema": i.get("company")} for _, f, i in gepostet_seit(now, 7)]
+    print(json.dumps(out, ensure_ascii=False, indent=1))
+
+
+if __name__ == "__main__":
+    main()

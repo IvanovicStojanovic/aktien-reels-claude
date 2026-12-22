@@ -63,5 +63,32 @@
   "status": "gepostet",
   "media_id": "17923969809538050",
   "bereich": "finanzen"
+ },
+ {
+  "company": "Govee",
+  "ts": "2026-12-22T14:01:10Z",
+  "status": "verworfen",
+  "grund": "Ivan: Thema unklar, betrifft zu wenige; bekannte Alltagsthemen nehmen",
+  "bereich": "news",
+  "tokens": [
+   "schwachst",
+   "govee",
+   "nutzerkon"
+  ]
+ },
+ {
+  "company": "Rezept-Zuzahlung",
+  "date": "2026-12-22",
+  "ts": "2026-12-22T14:28:17+00:00",
+  "id": "2026-12-22-zuzahlung",
+  "status": "entwurf",
+  "media_id": null,
+  "bereich": "news",
+  "tokens": [
+   "zuzahlung",
+   "rezept",
+   "apothek",
+   "medikament"
+  ]
  }
 ]

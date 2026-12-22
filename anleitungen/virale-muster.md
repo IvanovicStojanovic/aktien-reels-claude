@@ -35,7 +35,7 @@ Dann prüfen. Ein Nein bei den ersten beiden Fragen wirft den Hook raus:
 ## 4. Aufbau
 - Erstes gesprochenes Wort gehört zur Sache. Keine Begrüßung, kein "In diesem Video".
 - Alle 2 bis 4 Sekunden ändert sich etwas im Bild. Kein Bild länger als 5 Sekunden stehen lassen.
-- Eine offene Frage früh stellen und erst gegen Ende beantworten. Über 35 Sekunden in der Mitte neu ansetzen ("Und jetzt kommt der Haken").
+- Eine offene Frage früh stellen und erst gegen Ende beantworten. In der Mitte einmal neu ansetzen ("Und jetzt kommt der Haken").
 - Der letzte Satz ist wert, weitergeschickt zu werden: eine Folge, ein Datum oder eine klare Streitfrage.
 
 ## 5. Was wir nicht machen

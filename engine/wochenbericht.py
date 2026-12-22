@@ -52,7 +52,7 @@ def zeitfenster(uhr):
 def laenge(d):
     if not d:
         return "unbekannt"
-    return "unter 45 s" if d < 45 else "45-55 s" if d <= 55 else "über 55 s"
+    return "unter 20 s" if d < 20 else "20-30 s" if d <= 31 else "31-40 s" if d <= 40 else "über 40 s"
 
 
 def gruppen(rows, name, keyfn):
@@ -157,6 +157,7 @@ def main():
         L += gruppen(basis, "Uhrzeit", lambda r: zeitfenster(r["uhrzeit"]))
         L += gruppen(basis, "Länge", lambda r: laenge(r.get("dauer")))
         L += gruppen(basis, "Dringlichkeit", lambda r: r.get("dringlichkeit") or "?")
+        L += gruppen(basis, "Reihe", lambda r: r.get("reihe") or "ohne")
         L += gruppen(basis, "Kicker", lambda r: r.get("kicker") or "ohne")
 
     L += vergleich(cfg)

@@ -1,0 +1,244 @@
+{
+ "id": "2026-12-22-zuzahlung",
+ "company": "Rezept-Zuzahlung",
+ "bereich": "news",
+ "reihe": "geld",
+ "urgency": "HEUTE",
+ "heikel": null,
+ "themen_tokens": [
+  "zuzahlung",
+  "rezept",
+  "apothek",
+  "medikament"
+ ],
+ "intern": "Interessant: betrifft fast alle gesetzlich Versicherten, konkreter Stichtag, Tipp zum Weiterschicken.",
+ "experiment": null,
+ "caption": "Ab dem 1. Januar steigt die Zuzahlung für Medikamente auf Rezept: mindestens 7,50 Euro statt 5 Euro, höchstens 15 Euro statt 10 Euro. Das gilt für gesetzlich Versicherte. Kostet das Medikament weniger als der Mindestbetrag, zahlst du nur den Preis. Der Landesapothekerverband Baden-Württemberg rät, Rezepte noch im Dezember einzulösen.\n\nSchick das jemandem, der noch ein Rezept zu Hause liegen hat.\n\nQuellen: AOK, Techniker Krankenkasse, ABDA, Pharmazeutische Zeitung, aponet, Aponeo\nMit KI erstellt.\n\n#apotheke #rezept #zuzahlung #krankenkasse #geldsparen #verbraucher #news",
+ "erster_kommentar": "Hast du noch ein Rezept zu Hause liegen?",
+ "facts": [
+  {
+   "text": "Ab dem 1. Januar 2027 steigt die Mindest-Zuzahlung für Medikamente auf Rezept für gesetzlich Versicherte von 5 auf 7,50 Euro pro Medikament. Die Zuzahlung beträgt weiterhin zehn Prozent des Preises, mindestens aber 7,50 Euro. Kostet das Medikament weniger als der Mindestbetrag, zahlt man nur den tatsächlichen Preis.",
+   "sources": [
+    {
+     "url": "https://www.aok.de/pk/news/gkv-aenderungen-fuer-versicherte-ab-2027/",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.tk.de/techniker/versicherung/tk-leistungen/gesundheitsreform-2026-2027-zusammenfassung-2221204",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.aponet.de/artikel/medikamente-werden-2027-teurer-zuzahlung-steigt-um-50-prozent-34196",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Die Obergrenze der Zuzahlung steigt ab dem 1. Januar 2027 von 10 auf 15 Euro pro Medikament.",
+   "sources": [
+    {
+     "url": "https://www.aok.de/pk/news/gkv-aenderungen-fuer-versicherte-ab-2027/",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.tk.de/techniker/versicherung/tk-leistungen/gesundheitsreform-2026-2027-zusammenfassung-2221204",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.aponet.de/artikel/medikamente-werden-2027-teurer-zuzahlung-steigt-um-50-prozent-34196",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Ziel der höheren Zuzahlungen ist, die Beiträge der Krankenkassen zu stabilisieren.",
+   "sources": [
+    {
+     "url": "https://www.abda.de/fileadmin/user_upload/ABDA_Zuzahlungsflyer_Stand-260803_A5.pdf",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.aponet.de/artikel/medikamente-werden-2027-teurer-zuzahlung-steigt-um-50-prozent-34196",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Landesapothekerverband Baden-Württemberg (Pharmazeutische Zeitung) sollten Patienten ihre Rezepte noch im Dezember einlösen. Entscheidend ist das Datum der Einlösung in der Apotheke, nicht das Ausstellungsdatum. Das bestätigt die Apotheke Aponeo.",
+   "sources": [
+    {
+     "url": "https://www.pharmazeutische-zeitung.de/rezepte-im-dezember-einloesen-befreiung-neu-beantragen-172303/",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.aponeo.de/hilfe/rezepte/rezept-von-2026-eingeloest-2027-welche-zuzahlung-gilt/",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Dein Geld · Apotheke",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Dein Geld",
+    "accent": "red",
+    "text": "*Rezept* einlösen: Bald mindestens *7,50* statt 5 Euro",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:Pharmacy Germany.jpg",
+     "query": "Apotheke Deutschland"
+    },
+    "beats": [
+     {
+      "say": "Wenn du ein Rezept einlöst, zahlst du bald mindestens 7,50 statt 5 Euro.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Ab dem 1. Januar",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Ravensburg Engel-Apotheke Schild.jpg",
+     "query": "Apotheke Schild"
+    },
+    "source": "Quellen: AOK, Techniker Krankenkasse",
+    "beats": [
+     {
+      "say": "Das gilt ab dem 1. Januar für gesetzlich Versicherte.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Höchstens 15 Euro",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Euro coins in hand.jpg",
+     "query": "Euro coins hand"
+    },
+    "source": "Quellen: AOK, Techniker Krankenkasse",
+    "beats": [
+     {
+      "say": "Höchstens zahlst du dann 15 Euro pro Medikament. Bisher waren es 10 Euro.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Beiträge sollen stabil bleiben",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Pills in blister pack.jpg",
+     "query": "pills blister pack"
+    },
+    "source": "Quelle: ABDA",
+    "beats": [
+     {
+      "say": "Und was ist der Grund? Die Beiträge der Krankenkassen sollen stabil bleiben.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Noch im Dezember einlösen",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Pharmacist.jpg",
+     "query": "pharmacist pharmacy",
+     "focus": [
+      0.5,
+      0.0
+     ]
+    },
+    "source": "Quelle: Landesapothekerverband Baden-Württemberg",
+    "beats": [
+     {
+      "say": "Der Apothekerverband Baden-Württemberg rät: Rezepte noch im Dezember einlösen.",
+      "stage": 0
+     },
+     {
+      "say": "Dann gilt für dich noch der alte Betrag.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Findest du die höhere Zuzahlung fair?",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:Berlin akazienstrasse apothekenschild 25.09.2011 18-53-44.JPG",
+     "query": "Apotheke Berlin"
+    },
+    "lines": [
+     "Quellen: AOK, Techniker Krankenkasse, ABDA, Pharmazeutische Zeitung, aponet, Aponeo",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Findest du die höhere Zuzahlung fair?",
+      "stage": 0
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "probleme": [],
+  "agent": "unabhaengig",
+  "vorherige_runden": [
+   {
+    "ok": false,
+    "geprueft": 4,
+    "probleme": [
+     "Szene 2: 'alle' gesetzlich Versicherten übertrieben (gekürzt, behoben)",
+     "Fakt 4/Szene 5/Caption: Rat stammt vom Landesapothekerverband Baden-Württemberg (gekürzt, behoben)"
+    ],
+    "nicht_pruefbar": [],
+    "agent": "unabhaengig"
+   }
+  ]
+ },
+ "nach_faktencheck_geaendert": "Doppeltes 'Euro' im Hook gestrichen, Foto in Szene 2 getauscht, Ausschnitt in Szene 5. Keine neuen Angaben.",
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 6: photo -> photo"
+ ],
+ "cover_ms": 3909,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [],
+  "werte": {
+   "dauer": 27.4,
+   "groesse_mb": 14.4,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.8,
+   "spitze_dbfs": -4.3,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.7
+  }
+ },
+ "render": {
+  "run_id": "51081578220",
+  "artifact": "reels-30",
+  "ts": "2026-12-22T14:28:17+00:00"
+ }
+}

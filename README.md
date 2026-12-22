@@ -16,6 +16,9 @@ Von der Meldung bis zum fertigen Video vergeht typischerweise weniger als eine S
 `faktencheck`: `alle` (Probephase: ein unabhängiger KI-Agent prüft jedes Reel gegen die Quellen), `eil` (nur Eilmeldungen) oder `aus`. Der Prüfer lässt ohne bestandenen Faktencheck kein Video durch. Jeder Prüflauf kostet spürbar Tokens.
 `frische_stunden` (ab wann eine Meldung nicht mehr frisch ist), `max_pro_tag` (Reels pro Tag, EIL zählt nicht), `cooldown_days` (Sperre je Firma nach einem Reel, neue Entwicklungen kommen trotzdem durch), `skip_hours` (Sperre nach Verwerfen), `fueller_ab_stunde` (ab wann ein Lückenfüller erlaubt ist), `nachsuche` (gezielte Nachsuche für die heißesten Firmen).
 
+### Sendeplan
+Zwei feste Plätze am Tag, eingestellt in `config.json` → `plan`: morgens "Kurz erklärt", nachmittags je Wochentag "Marken im Wandel", "Dein Geld", "Kurios, aber wahr" oder "Die Woche in 30 Sekunden". `python3 engine/plan.py` zeigt die Reihe des nächsten Platzes. Der Scout sortiert passende Themen nach oben, erzwingt aber nichts. Eilmeldungen: `eil_max_pro_woche`, `eil_min_sources`, `news.eil_min_quellen`; dieselbe Firma oder dasselbe Thema frühestens nach `wiederholung_fruehestens_stunden`.
+
 ## Ordner
 - `engine/` Skripte: `scout.py`, `check.py` (Prüfer), `tts.py` (Stimme), `render.py`, `post_instagram.py`, `produce.py`
 - `config.json` Firmenliste, Suchbegriffe, Schwellen (hier kannst du Firmen ergänzen)
@@ -42,6 +45,8 @@ GitHub Actions: privat 2.000 Minuten im Monat gratis. Der Scout alle 30 Minuten 
 - **Renderer v2** (`engine/render.py`): echte Animation (einfahrende Karten, hochzählende Zahlen, Zoom,
   Fortschrittsbalken), Untertitel mit Wort-für-Wort-Hervorhebung, Text passt sich automatisch an,
   leise Musik und Soundeffekte (`--no-music` schaltet sie ab).
+- **Stil** (`config.json` → `stil`): `v4` = Globus als Bühne (`engine/globus.py`, Karten und Flaggen in `assets/globus/`),
+  `v3` = Fotos bildfüllend, `v2` = Tafeln. Kann v4 eine Szene nicht zeigen, wird automatisch v3 genommen.
 - **Layout-Prüfung** läuft im Prüfer (`check.py`) und einzeln mit `python3 engine/render.py spec.json --lint`.
   Texte, die nicht passen, werden schon vor dem Rendern gemeldet (zum Beispiel mehr als etwa 18 Wörter pro Beat).
 - **Stimme:** `engine/tts.py` bereitet Zahlen, Einheiten und Fachwörter für die Aussprache auf.

@@ -38,6 +38,36 @@ def _de_number(token):
     return words
 
 
+_WAEHRUNG = r"(Euro|Dollar)(?!\w)"
+_BETRAG = r"(?<![\d.,])(\d{1,3}(?:\.\d{3})+|\d+),(\d\d)(?!\d)"
+
+
+def _preise(text):
+    """Preise wie im Alltag (Ivan, 22.12.2026): '7,50 Euro' -> 'sieben Euro fünfzig', '7,50 statt 5 Euro' ->
+    'sieben fünfzig statt ...', '0,50 Euro' -> 'fünfzig Cent'. Andere Kommazahlen (Prozent, Millionen) bleiben."""
+    from num2words import num2words
+
+    def wort(n):
+        return "ein" if n == 1 else num2words(n, lang="de")
+
+    def mit_einheit(m):
+        ganz, cent, einheit = int(m.group(1).replace(".", "")), int(m.group(2)), m.group(3)
+        if not ganz and cent:
+            return f"{wort(cent)} Cent"
+        return f"{wort(ganz)} {einheit}" + (f" {num2words(cent, lang='de')}" if cent else "")
+
+    def ohne_einheit(m):
+        ganz, cent = int(m.group(1).replace(".", "")), int(m.group(2))
+        if not ganz and cent:
+            return f"{wort(cent)} Cent"
+        return num2words(ganz, lang="de") + (f" {num2words(cent, lang='de')}" if cent else "")
+
+    # Betrag ohne eigene Einheit, die Einheit folgt erst nach der zweiten Zahl
+    text = re.sub(_BETRAG + r"(?=\s+(?:statt|auf|bis|und|oder|zu|nach)\s+(?:bisher\s+|zu\s+)?\d[\d.,]*\s+" + _WAEHRUNG + ")",
+                  ohne_einheit, text)
+    return re.sub(_BETRAG + r"\s+" + _WAEHRUNG, mit_einheit, text)
+
+
 def sprechtext(text, dict_path=None):
     """Macht aus Anzeigetext Sprechtext: Fachwörter, Einheiten, Zahlen ausgeschrieben."""
     d = {}
@@ -51,6 +81,7 @@ def sprechtext(text, dict_path=None):
     text = text.replace("%", " Prozent").replace("€", " Euro").replace("$", " Dollar")
     text = re.sub(r"(?<![\w])[−–-](?=\d)", "minus ", text)
     text = re.sub(r"\+(?=\d)", "plus ", text)
+    text = _preise(text)
     text = re.sub(r"\d[\d.]*(?:,\d+)?", lambda m: _de_number(m.group(0).rstrip(".")) + ("." if m.group(0).endswith(".") else ""), text)
     return re.sub(r"\s+", " ", text).strip()
 
@@ -113,6 +144,21 @@ class Azure:
             f.write(r.read())
 
 
+def chirp_input(text):
+    """Eingabe fuer Chirp 3 HD: kurze Pause nach einer Frage, wenn danach noch etwas kommt
+    (die Frage klingt dann fragender), und eigene Aussprache aus assets/aussprache_ipa.json."""
+    markup = re.sub(r"\?\s+(?=\S)", "? [pause short] ", text) if os.environ.get("GOOGLE_FRAGEPAUSE", "1") == "1" else text
+    inp = {"markup": markup} if "[pause" in markup else {"text": markup}
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "aussprache_ipa.json")
+    if os.path.exists(path):
+        d = {k: v for k, v in json.load(open(path, encoding="utf-8")).items() if not k.startswith("_")}
+        hits = [{"phrase": k, "phonetic_encoding": "PHONETIC_ENCODING_IPA", "pronunciation": v}
+                for k, v in d.items() if re.search(r"(?<!\w)" + re.escape(k) + r"(?!\w)", markup)]
+        if hits:
+            inp["custom_pronunciations"] = {"pronunciations": hits}
+    return inp
+
+
 class Google:
     """Google Cloud Text-to-Speech, Chirp-3-HD-Stimmen (Gratiskontingent 1 Mio. Zeichen/Monat).
     Braucht GOOGLE_TTS_KEY (GitHub Secret)."""
@@ -139,7 +185,7 @@ class Google:
             if self.rate != 1.0:
                 body["audioConfig"]["speakingRate"] = self.rate
         else:
-            body = {"input": {"text": sprechtext(text)},
+            body = {"input": chirp_input(sprechtext(text)),
                     "voice": {"languageCode": "-".join(self.voice.split("-")[:2]), "name": self.voice},
                     "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": SR, "speakingRate": self.rate}}
         req = urllib.request.Request("https://texttospeech.googleapis.com/v1/text:synthesize",
@@ -159,8 +205,17 @@ class Google:
                 if attempt == 2:
                     raise RuntimeError(f"Google TTS nicht erreichbar: {e}") from None
             time.sleep(3 * (attempt + 1))
-        with open(path, "wb") as f:
+        # Kein De-Esser: damit lispelte die Stimme (Ivan 22.12.). Optionaler Filter nur per GOOGLE_FILTER.
+        filt = os.environ.get("GOOGLE_FILTER", "")
+        if not filt:
+            with open(path, "wb") as f:
+                f.write(audio)
+            return
+        raw = path + ".roh.wav"
+        with open(raw, "wb") as f:
             f.write(audio)
+        subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af", filt, path])
+        os.remove(raw)
 
 
 class Silence:
@@ -212,7 +267,113 @@ def synth(spec, out_dir, engine):
         return _synth(spec, out_dir, fallback())
 
 
+def _pausen(x, sr):
+    """Stille Stellen in einem Mono-Signal (int16-Array): Liste (Mitte s, Laenge s)."""
+    import numpy as np
+    hop = int(sr * 0.01)
+    n = len(x) // hop
+    rms = np.sqrt((x[:n * hop].astype(np.float32).reshape(n, hop) ** 2).mean(1))
+    still = rms < max(rms.max() * 0.04, 1.0)
+    out, start = [], None
+    for i, s in enumerate(list(still) + [False]):
+        if s and start is None:
+            start = i
+        elif not s and start is not None:
+            if i - start >= 8:  # mindestens 80 ms
+                out.append(((start + i) / 2 * 0.01, (i - start) * 0.01))
+            start = None
+    return out
+
+
+def _schnitte(texts, pausen, total):
+    """Ordnet jeder Grenze zwischen zwei Beats eine Pause zu (monoton, nah an der erwarteten Stelle
+    nach Textanteil, lange Pausen bevorzugt). Gibt Schnittzeiten zurueck."""
+    # Alle Satzenden ausrichten (nicht nur Beat-Grenzen): mehr Ankerpunkte, genauer.
+    saetze, grenze = [], []
+    for bi, t in enumerate(texts):
+        teile = [s for s in re.split(r"(?<=[.!?])\s+", t) if s]
+        for si, s in enumerate(teile):
+            saetze.append(len(sprechtext(s)))
+            grenze.append(si == len(teile) - 1 and bi < len(texts) - 1)
+    cum, s = [], 0
+    for L in saetze[:-1]:
+        s += L
+        cum.append(total * s / sum(saetze))
+    k, m = len(cum), len(pausen)
+    if k == 0:
+        return []
+    if m < k:
+        raise RuntimeError("zu wenige Pausen zum Schneiden")
+    INF = float("inf")
+    cost = [[INF] * (m + 1) for _ in range(k + 1)]
+    back = [[0] * (m + 1) for _ in range(k + 1)]
+    for j in range(m + 1):
+        cost[0][j] = 0.0
+    for i in range(1, k + 1):
+        for j in range(i, m + 1):
+            # Grenze i auf Pause j-1, oder Pause j-1 nicht benutzt
+            take = cost[i - 1][j - 1] + abs(pausen[j - 1][0] - cum[i - 1]) - 1.0 * pausen[j - 1][1]
+            skip = cost[i][j - 1]
+            if take <= skip:
+                cost[i][j], back[i][j] = take, 1
+            else:
+                cost[i][j], back[i][j] = skip, 0
+    res, i, j = [], k, m
+    while i > 0:
+        if back[i][j]:
+            res.append(pausen[j - 1][0])
+            i -= 1
+        j -= 1
+    res = res[::-1]
+    return [t for t, g in zip(res, grenze) if g]
+
+
+def _synth_am_stueck(spec, out_dir, engine, modus):
+    """Spricht den ganzen Text (modus "skript") oder jede Szene (modus "szene") in einem Aufruf,
+    fuer natuerlichen Rhythmus, und schneidet danach an den Pausen in Beats."""
+    import numpy as np
+    os.makedirs(out_dir, exist_ok=True)
+    scenes = [[b["say"] for b in sc["beats"]] for sc in spec["scenes"]]
+    gruppen = [sum(scenes, [])] if modus == "skript" else scenes
+    voice_wav = os.path.join(out_dir, "voice.wav")
+    gap = np.zeros(int(SR * GAP), dtype=np.int16)
+    teile, durs = [], []
+    for gi, texts in enumerate(gruppen):
+        raw = os.path.join(out_dir, f"g{gi:03d}_raw.wav")
+        norm = os.path.join(out_dir, f"g{gi:03d}.wav")
+        engine.say(" ".join(texts), raw)
+        subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", raw,
+                               "-ar", str(SR), "-ac", "1", "-sample_fmt", "s16", norm])
+        with wave.open(norm) as r:
+            x = np.frombuffer(r.readframes(r.getnframes()), dtype=np.int16)
+        os.remove(raw)
+        os.remove(norm)
+        cuts = [0] + [int(t * SR) for t in _schnitte(texts, _pausen(x, SR), len(x) / SR)] + [len(x)]
+        for a, b in zip(cuts, cuts[1:]):
+            teile.append(x[a:b])
+            durs.append((b - a) / SR)
+        if modus == "szene":
+            teile.append(gap)
+            durs[-1] += GAP
+    with wave.open(voice_wav, "wb") as out:
+        out.setnchannels(1)
+        out.setsampwidth(2)
+        out.setframerate(SR)
+        out.writeframes(np.concatenate(teile).tobytes())
+    dur_path = os.path.join(out_dir, "durations.json")
+    json.dump([round(d, 4) for d in durs], open(dur_path, "w"))
+    return voice_wav, dur_path
+
+
 def _synth(spec, out_dir, engine):
+    modus = os.environ.get("GOOGLE_AM_STUECK", "") if isinstance(engine, Google) else ""
+    if modus in ("skript", "szene"):
+        try:
+            return _synth_am_stueck(spec, out_dir, engine, modus)
+        except RuntimeError as e:
+            if "Pausen" not in str(e):
+                raise
+            print(f"Warnung: {e}, spreche Satz fuer Satz.", flush=True)
     os.makedirs(out_dir, exist_ok=True)
     texts = [b["say"] for sc in spec["scenes"] for b in sc["beats"]]
     voice_wav = os.path.join(out_dir, "voice.wav")

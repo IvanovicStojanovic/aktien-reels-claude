@@ -54,7 +54,7 @@ def meta(item):
         "format": "reel", "kicker": hook.get("kicker", ""), "hook": hook_text,
         "hook_frage": "?" in hook_text, "szenen": len(scenes),
         "dauer": (item.get("technik") or {}).get("werte", {}).get("dauer"),
-        "experiment": item.get("experiment"),
+        "experiment": item.get("experiment"), "reihe": item.get("reihe"),
     }
 
 
@@ -130,6 +130,7 @@ def main():
                 continue
             p = tr["posts"].get(item["id"]) or meta(item)
             p.setdefault("experiment", item.get("experiment"))
+            p.setdefault("reihe", item.get("reihe"))
             tr["posts"][item["id"]] = p
             age = now - _ts(p["gepostet"])
             for stage, after in STAGES:

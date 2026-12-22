@@ -13,19 +13,30 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 - Wenige Zahlen, eine Kernaussage pro Szene. "Millionen Euro" nur einmal pro Satz.
 - Natürliche Berichterstattung mit Fragen als Überleitung, nicht trocken.
 - Bildtext und Sprechtext passen Wort für Wort zusammen.
-- Stimme: Google Chirp 3 HD Charon (Ivans Wahl 22.12., Tempo 1,15); Ersatz Piper Thorsten nur bei Ausfall. Sätze kurz und mit Satzzeichen schreiben, Chirp betont danach.
-- Ziel 30 bis 40 Sekunden (seit 21.12.: kürzer, mehr Pepp). Nur das Wichtigste, Nebensätze streichen.
+- Stimme: Google Chirp 3 HD Charon (Ivans Wahl 22.12., Tempo 1,15, kein De-Esser: lispelt); Ersatz Piper Thorsten nur bei Ausfall. Sätze kurz und mit Satzzeichen schreiben, Chirp betont danach.
+- Fragen für die Stimme (Ivan 22.12.): nie Ein-Wort-Fragen wie "Warum?". Fragen mit 3 bis 5 Wörtern ("Und warum das Ganze?", "Was heißt das für dich?"); danach Antwort als neuer Satz (Code setzt eine kurze Pause). Kurze Schlüsselwörter wie "Frist" nicht allein ans Satzende ("darin steckt eine Frist für Verbündete" statt "... eine Frist."). Falsch klingende Wörter: assets/aussprache_ipa.json (IPA, nur Google) bzw. assets/aussprache.json.
+- Preise (Ivan 22.12.): gesprochen "sieben fünfzig", nie "sieben Komma fünf null". Macht der Code automatisch (engine/tts.py), im Skript einfach "7,50 Euro" oder "7,50 statt 5 Euro" schreiben.
+- Keine Einstreuer ohne Verb im Sprechtext (Ivan 22.12.: "331 zu 0 Stimmen.", "Das Ziel: China." kann die KI-Stimme nicht). Immer ganze Sätze: "Das Repräsentantenhaus stimmte mit 331 zu 0 dafür." Kurze Zahl-Schlagworte nur auf dem Bildschirm.
+- Länge (Ivan 22.12.: kürzer, die Leute schalten schnell ab): 25 bis 30 Sekunden, `max_seconds` 30, 65 bis 80 gesprochene Wörter, 5 bis 6 Szenen. Geht vor allen anderen Längenangaben, auch im Skill. Ein Thema, ein Grund, eine Folge für den Zuschauer. Kürzen heißt streichen, nicht schneller sprechen.
 - Sprechtempo zügig; langsam klang komisch. Lieber kürzer texten.
 - "vorher" klingt schlecht ("davor", "vor einem Jahr" nehmen).
 - Zu trocken, packt nicht (21.12.): Die ganze Länge muss Spannung halten, der Hook zählt am meisten.
 - Hook in 1 Sekunde: Konflikt, Folge für den Zuschauer oder Überraschung, konkret ("Ab Januar könnte bei VW das Band stillstehen"). Nie generisch ("Was heißt das?") und keine Behördensprache.
 - Offene Schleife: früh ankündigen, was noch kommt ("Und Punkt drei betrifft dich direkt"), und es später einlösen.
-- Kurze Sätze (höchstens 10 Wörter), alle 2 bis 3 Sekunden ein neuer Satz. Lieber 8 kurze Szenen als 6 lange.
+- Kurze Sätze (höchstens 10 Wörter), alle 2 bis 3 Sekunden ein neuer Satz. Lieber mehr kurze Szenen als wenige lange.
 - Gegensätze und Fragen als Antrieb ("Die IG Metall sagt ... Und VW?"), ohne Wertungen, die kein Fakt trägt.
 - Bilder passend zum Inhalt (21.12.): Firma genannt → Foto der Firma (bg), Person genannt → Portrait auf der Karte (cards[].photo {"wiki": "Name"}), Land → Karte. Möglichst jede Szene mit echtem Bild.
 - Cover = Hook-Bild (automatisch, Ende der ersten Szene). Hook deshalb als Titelbild denken: Schlagzeile kurz und groß, passendes Foto, wichtige Wörter in der Mitte (Profilraster schneidet oben und unten ab). drafts/<id>_cover.jpg in der Sichtkontrolle ansehen.
 
 - Neuer Stil v3 (22.12.): Fotos füllen das ganze Bild. Jede Szene braucht ein echtes Foto zum Gesagten (Person, Firma, Ort, Produkt), auch bignumber und question über "bg". Lange Szenen mit zwei Sätzen lieber in zwei Szenen mit zwei Fotos teilen. Ausschnitt steuern, wenn das Motiv klein oder am Rand ist: im Foto "focus" [x, y] (0 bis 1) und "zoom" (1 bis 2) setzen. Eine Karte mit einer Person und Foto wird automatisch zum großen Porträt.
+- Globus-Stil v4 (Ivans Wahl 22.12., gilt für alle neuen Reels): Die Erde ist die Bühne, Fotos stehen als Karten davor, Untertitel oben. Spielt eine Szene in einem Land oder geht es um ein Land, `"ort"` in die Szene setzen: `{"land": "NL"}` (zweistelliges Kürzel oder "EU"), mit Punkt `{"land": "NL", "lon": 5.4, "lat": 51.4}`, mit Pfeil von Land zu Land `{"land": "US", "pfeil": "NL"}`. Nur setzen, wenn der Ort im Sprechtext vorkommt. Themen ohne Ort brauchen das Feld nicht. Jede Szene weiter mit echtem Foto; bei Personen `cards` mit einer Karte und Foto. Szenen mit `bars`, Diagramm, Screenshot oder Kartenbild kann v4 nicht, dann wird das ganze Reel in v3 gerendert.
+
+## Sendeplan (Ivan, 22.12.2026)
+- Vor der Themenwahl `python3 engine/plan.py` ausführen. Kandidaten mit `passt_zur_reihe` zuerst; ist keiner davon stark, das stärkste andere Thema mit der Reihe, die am besten passt.
+- Auftrag bekommt `"reihe": "<Schlüssel>"`, der Hook-`kicker` ist der Name der Reihe (nur bei EIL "Eilmeldung").
+- EIL nur, wenn es viele Menschen in Deutschland direkt betrifft oder alle darüber reden, zwei verlässliche Redaktionen es bestätigen und `eilmeldung_moeglich` true ist. Sonst HEUTE.
+- Sonntagnachmittag: Reihe `woche` auch ohne passenden Kandidaten (Test, viermal). Heikle Themen darin weglassen.
+- Nach vier Wochen (Wochenbericht, Abschnitt "Reihe") Ivan die Reihen im Vergleich vorlegen.
 
 ## Aus viralen Videos der Nische (Annahmen, noch nicht mit eigenen Zahlen belegt)
 - Vor jedem Skript `anleitungen/virale-muster.md` lesen (Themenwahl, Hook, Titelbild, Aufbau). Beispiele: `state/viral.md`.
