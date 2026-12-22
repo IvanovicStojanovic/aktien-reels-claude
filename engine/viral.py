@@ -30,7 +30,7 @@ import graph  # noqa: E402
 from historie import load_json, note, save_json  # noqa: E402
 
 BERLIN = ZoneInfo("Europe/Berlin")
-STANDARD = {"tage": 45, "min_alter_stunden": 24, "min_faktor": 2.5, "min_aufrufe": 20000,
+STANDARD = {"tage": 45, "min_alter_stunden": 24, "min_faktor": 2.0, "min_aufrufe": 20000,
             "min_reels_je_konto": 5, "min_basis_anteil": 0.05, "max_je_konto": 3, "liste": 30, "vermessen": 12}
 FELDER = ("id,caption,like_count,comments_count,view_count,timestamp,permalink,"
           "media_type,media_product_type,media_url,thumbnail_url")
@@ -101,7 +101,7 @@ def dauer(pfad):
 def schnitte(pfad):
     """Zeitpunkte harter Bildwechsel."""
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", pfad, "-an", "-vf",
-                        "scale=270:-2,select='gt(scene,0.3)',showinfo", "-f", "null", "-"],
+                        "scale=270:-2,select='gt(scene,0.2)',showinfo", "-f", "null", "-"],
                        capture_output=True, text=True, check=True)
     return [round(float(t), 1) for t in re.findall(r"pts_time:([\d.]+)", r.stderr)]
 
@@ -130,14 +130,35 @@ def transkript(pfad):
         return None
     if _modell is None:
         _modell = WhisperModel("small", device="cpu", compute_type="int8")
-    teile, _ = _modell.transcribe(pfad, vad_filter=True)
+    import numpy as np
+    ton = subprocess.run(["ffmpeg", "-v", "error", "-i", pfad, "-vn", "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
+                         capture_output=True, check=True).stdout
+    if not ton:
+        return []
+    teile, _ = _modell.transcribe(np.frombuffer(ton, np.int16).astype(np.float32) / 32768, vad_filter=True)
     return [(round(t.start, 1), round(t.end, 1), t.text.strip()) for t in teile]
 
 
+def titelbilder(reels, ziel):
+    """Titelbilder als Tafel, 6 pro Reihe, in der Reihenfolge der Liste (leeres Feld = nicht abrufbar)."""
+    with tempfile.TemporaryDirectory() as tmp:
+        for i, r in enumerate(reels):
+            roh = os.path.join(tmp, "roh")
+            filter_ = "scale=270:480:force_original_aspect_ratio=decrease,pad=270:480:(ow-iw)/2:(oh-ih)/2"
+            try:
+                with urllib.request.urlopen(r["_bild"] or "", timeout=30) as q, open(roh, "wb") as f:
+                    f.write(q.read())
+                subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", roh, "-vf", filter_, "-frames:v", "1",
+                                os.path.join(tmp, f"{i:03d}.png")], check=True)
+            except (OSError, ValueError, subprocess.CalledProcessError):
+                subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "color=gray:s=270x480",
+                                "-frames:v", "1", os.path.join(tmp, f"{i:03d}.png")], check=True)
+        if reels:
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", os.path.join(tmp, "%03d.png"), "-vf",
+                            f"tile=6x{(len(reels) + 5) // 6}", "-frames:v", "1", "-q:v", "4", ziel], check=True)
+
+
 def vermesse(r, nr, material):
-    if not r.get("_url"):
-        r["vermessen"] = "kein Video abrufbar"
-        return
     with tempfile.TemporaryDirectory() as tmp:
         pfad = os.path.join(tmp, "v.mp4")
         try:
@@ -169,7 +190,7 @@ def vermesse(r, nr, material):
 def zahl(v):
     if v is None:
         return "–"
-    return f"{v / 1e6:.1f} Mio.".replace(".", ",", 1) if v >= 1e6 else f"{v / 1000:.0f} Tsd." if v >= 10000 else str(v)
+    return f"{v / 1e6:.1f} Mio.".replace(".", ",", 1) if v >= 1e6 else f"{v / 1000:.0f} Tsd." if v >= 10000 else f"{v:.0f}"
 
 
 def bericht(treffer, konten, now):
@@ -234,9 +255,22 @@ def main():
     heikel = re.compile(cfg.get("news", {}).get("heikel") or r"(?!)", re.I)
     alle = [r for r in alle if not heikel.search(r["text_anfang"])]
     treffer = auswahl(alle, c)
-    for i, r in enumerate(treffer[: c["vermessen"]], 1):
+    # Instagram gibt nur einen Teil der Videos heraus. Fuer den Rest gibt es Titelbild, Text und Zahlen.
+    mit_video = [(i, r) for i, r in enumerate(treffer, 1) if r["_url"]]
+    for i, r in mit_video[: c["vermessen"]]:
         vermesse(r, i, material)
         print(f"{i:2} {r['konto']} {r['faktor']}x: {r['vermessen']}")
+    if material:
+        # Gegenprobe: die schwaechsten Reels derselben Konten. Was dort genauso vorkommt, erklaert keinen Erfolg.
+        namen = {r["konto"] for r in treffer}
+        schwach = []
+        for name in sorted(namen):
+            schwach += sorted((r for r in alle if r["konto"] == name), key=lambda x: x["faktor"])[:2]
+        titelbilder(treffer, os.path.join(material, "titelbilder_viral.jpg"))
+        titelbilder(schwach, os.path.join(material, "titelbilder_schwach.jpg"))
+        with open(os.path.join(material, "schwach.txt"), "w", encoding="utf-8") as f:
+            for i, r in enumerate(schwach, 1):
+                f.write(f"{i}. {r['konto']} {r['faktor']}x, {zahl(r['aufrufe'])}: {r['text_anfang']} {r['link']}\n")
     for r in treffer:
         r.pop("_url"), r.pop("_bild"), r.pop("_id")
     save_json(os.path.join(ROOT, "state", "viral.json"),
