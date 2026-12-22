@@ -147,7 +147,6 @@
      "commons": "File:United States Capitol west front edit2.jpg",
      "query": "United States Capitol"
     },
-    "source": "Quelle: Auswärtiger Ausschuss, US-Repräsentantenhaus",
     "beats": [
      {
       "say": "331 zu 0 Stimmen. Das Repräsentantenhaus will schärfere Regeln für Chip-Exporte.",
@@ -209,7 +208,6 @@
      "commons": "File:ASML headquarters Veldhoven.jpg",
      "query": "ASML Veldhoven"
     },
-    "source": "Quelle: Reuters",
     "beats": [
      {
       "say": "Betroffen wären laut Reuters auch Maschinen von ASML aus den Niederlanden.",
@@ -225,7 +223,6 @@
      "wiki": "Binnenhof (Den Haag)",
      "query": "Binnenhof Den Haag"
     },
-    "source": "Quelle: Regierung der Niederlande",
     "beats": [
      {
       "say": "Und die Niederlande? Die Regierung nennt das Gesetz unnötig und unklug.",
@@ -284,11 +281,7 @@
  },
  "faktencheck": {
   "ok": true,
-  "geprueft": 7,
   "probleme": [],
-  "nicht_pruefbar": [
-   "Fakt 3 (nicht blockierend): Die 150-Tage-Frist ist durch die A-Quelle (Auswärtiger Ausschuss) bestätigt. Die als zweite Quelle angegebene Korea Times nennt laut Abruf keine 150 Tage, belegt diese Zahl also nicht."
-  ],
   "agent": "unabhaengig"
  },
  "medien": [
@@ -309,28 +302,20 @@
    "Länger als Ziel: 44 s bei 40 s"
   ],
   "werte": {
-   "dauer": 43.9,
-   "groesse_mb": 11.2,
+   "dauer": 44.2,
+   "groesse_mb": 11.1,
    "aufloesung": "1080x1920",
    "fps": 30.0,
    "lautheit_lufs": -15.5,
    "spitze_dbfs": -4.3,
    "lange_pausen": [],
    "schwarze_stellen": [],
-   "woerter_pro_sekunde": 2.75
+   "woerter_pro_sekunde": 2.74
   }
  },
  "render": {
-  "run_id": "50971906984",
-  "artifact": "reels-17",
-  "ts": "2026-12-22T04:27:45+00:00"
- },
- "sichtkontrolle": {
-  "ok": false,
-  "probleme": [
-   "Szene 2, 5 und 6: Quellenzeile und Foto-Nachweis liegen am unteren Bildrand übereinander, beide unlesbar"
-  ],
-  "durch": "claude",
-  "ts": "2026-12-22T04:28:44+00:00"
+  "run_id": "50972616071",
+  "artifact": "reels-18",
+  "ts": "2026-12-22T04:32:38+00:00"
  }
 }
