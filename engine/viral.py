@@ -30,6 +30,7 @@ import graph  # noqa: E402
 from historie import load_json, note, save_json  # noqa: E402
 
 BERLIN = ZoneInfo("Europe/Berlin")
+LIMIT_CODES = (4, 17, 32, 613)
 STANDARD = {"tage": 45, "min_alter_stunden": 24, "min_faktor": 2.0, "min_aufrufe": 20000,
             "min_reels_je_konto": 5, "min_basis_anteil": 0.05, "max_je_konto": 3, "liste": 30, "vermessen": 12}
 FELDER = ("id,caption,like_count,comments_count,view_count,timestamp,permalink,"
@@ -99,11 +100,11 @@ def dauer(pfad):
 
 
 def schnitte(pfad):
-    """Zeitpunkte harter Bildwechsel."""
+    """Zeitpunkte der Bildwechsel (Schwelle niedrig, damit auch weiche Blenden zaehlen)."""
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", pfad, "-an", "-vf",
-                        "scale=270:-2,select='gt(scene,0.2)',showinfo", "-f", "null", "-"],
+                        "scale=270:-2,select='gt(scene,0.1)',showinfo", "-f", "null", "-"],
                        capture_output=True, text=True, check=True)
-    return [round(float(t), 1) for t in re.findall(r"pts_time:([\d.]+)", r.stderr)]
+    return [round(float(t), 1) for t in re.findall(r"pts_time:([\d.]+)", r.stderr) if float(t) > 0.2]
 
 
 def bildbogen(pfad, ziel, sekunden):
@@ -169,7 +170,11 @@ def vermesse(r, nr, material):
             r["schnitte"] = len(s)
             r["schnitte_erste_3s"] = sum(1 for t in s if t <= 3)
             r["sekunden_pro_bild"] = round(r["dauer"] / (len(s) + 1), 1)
-            text = transkript(pfad)
+            try:
+                text = transkript(pfad)
+            except Exception as e:  # ohne Transkript bleiben Zahlen und Bildbogen trotzdem nutzbar
+                print(f"   Transkript fehlgeschlagen: {type(e).__name__}: {e}")
+                text = None
             if text is not None:
                 woerter = sum(len(t[2].split()) for t in text)
                 r["gesprochen"] = woerter >= 10
@@ -195,7 +200,8 @@ def zahl(v):
 
 def bericht(treffer, konten, now):
     L = [f"# Virale Reels der Nische, Stand {now.astimezone(BERLIN):%d.%m.%Y}", "",
-         "Automatisch aus engine/viral.py. Faktor = Aufrufe geteilt durch den Median des Kontos. "
+         "Automatisch aus engine/viral.py. Faktor = Aufrufe geteilt durch den Median des Kontos "
+         "(mindestens 5 % der Follower). Aufrufe können bezahlte Werbung enthalten. "
          "Prinzip übernehmen (Hook-Art, Aufbau, Auslöser zum Teilen), nie Text, Bild oder Ton.", ""]
     gemessen = [r for r in treffer if r.get("vermessen") == "ok"]
     if gemessen:
@@ -241,6 +247,10 @@ def main():
             if graph.token_expired(e):
                 note("❌ Instagram-Token abgelaufen oder ungültig.")
                 return 1
+            if e.code in LIMIT_CODES:  # gilt fuer die ganze App, also auch fuers Posten: sofort aufhoeren
+                note(f"⏸️ Aufruflimit der Instagram-App erreicht, Abbruch nach {len(konten)} Konten. "
+                     "state/viral.md bleibt auf dem alten Stand.")
+                return 1
             konten[name] = {"fehler": f"nicht abrufbar ({str(e)[:120]})"}
             continue
         reels, median = reels_mit_faktor(name, k, c, now)
@@ -261,6 +271,8 @@ def main():
         vermesse(r, i, material)
         print(f"{i:2} {r['konto']} {r['faktor']}x: {r['vermessen']}")
     if material:
+        save_json(os.path.join(material, "alle.json"),
+                  [{k: v for k, v in r.items() if not k.startswith("_")} for r in alle])
         # Gegenprobe: die schwaechsten Reels derselben Konten. Was dort genauso vorkommt, erklaert keinen Erfolg.
         namen = {r["konto"] for r in treffer}
         schwach = []
