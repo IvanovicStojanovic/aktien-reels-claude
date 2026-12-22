@@ -1,4 +1,6 @@
 {
+ "titelbild": "A",
+ "_titelbild": "Eigenes Titelbild (engine/titelbild.py, Ivan wählte A am 22.12.2026): A = Reihe groß, B = Zahl oder Name groß, C = Foto füllt alles, aus = Standbild aus dem Video.",
  "stil": "v4",
  "_stil": "v4 = Globus als Bühne (Ivan, 22.12.2026). Zurück: v3 = Fotos bildfüllend, v2 = Tafeln.",
  "plan": {
