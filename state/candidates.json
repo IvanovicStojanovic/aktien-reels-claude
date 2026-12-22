@@ -1,117 +1,45 @@
 {
- "stand": "2026-12-22 12:30 UTC",
- "aufgabe": "EIL",
- "heute_produziert": 1,
- "feeds_ok": 29,
- "feeds_fehler": 0,
- "meldungen": 1741,
+ "stand": "2026-12-22 14:01 UTC",
+ "aufgabe": "HEUTE",
+ "sendeplatz": {
+  "datum": "2026-12-22",
+  "tag": "Di",
+  "platz": "nachmittag",
+  "reihe": "geld",
+  "name": "Dein Geld",
+  "anleitung": "Preise, Fristen, Steuern, Rente, Verträge: was sich im Geldbeutel ändert und ab wann. Keine Anlagetipps."
+ },
+ "heute_produziert": 2,
+ "feeds_ok": 31,
+ "feeds_fehler": 10,
+ "meldungen": 1393,
  "trends": {
   "google": [
-   "roblox",
-   "akademiker",
-   "nvidia",
-   "schneeberg",
-   "krankenhaus",
-   "marelli",
-   "andrew hayes",
-   "notarzt weimar",
-   "sylvester stallone",
-   "xbox störung"
+   "küchenschlacht heute",
+   "hilfsmittel",
+   "dividende",
+   "thrillerserie",
+   "regensburg",
+   "moabit",
+   "merlsheim",
+   "königsfamilie",
+   "jackpot",
+   "skifahrer"
   ],
   "x": [
    "Säuberung",
    "Kirche",
    "Weihnachten",
    "Opus 5.6",
-   "Lesch",
    "#ThaiSELECTxPondPhuwin",
    "Sternsinger",
    "PPP FAMILY THAI SELECT",
-   "Christmas",
-   "Happy Yalda"
+   "Merz",
+   "Lesch",
+   "Christmas"
   ]
  },
  "kandidaten": [
-  {
-   "company": "Commerzbank",
-   "score": 26.5,
-   "urgency": "EIL",
-   "sources": 48,
-   "keywords": [
-    "fuehrungswechsel",
-    "rueckruf_streik_hack",
-    "uebernahme"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Commerzbank-Vorstand räumt das Feld - Wirtschaft - SZ.de",
-     "p": "SZ.de",
-     "h": 0.2
-    },
-    {
-     "t": "Commerzbank-Übernahme: Vier Vorstände bieten Rücktritt an",
-     "p": "LTO.de",
-     "h": 0.5
-    },
-    {
-     "t": "Polizeieinsatz Commerzbank Gütersloh",
-     "p": "Neue Westfälische",
-     "h": 0.6
-    },
-    {
-     "t": "Commerzbank-Aktie: Orlopp bietet Abgang an – wer führt die Bank nach dem 4. Februar?",
-     "p": "AktienCheck.de",
-     "h": 0.8
-    },
-    {
-     "t": "DAX am Mittag, 22.12.: Commerzbank dreht auf, Infineon ab",
-     "p": "AktienCheck.de",
-     "h": 1.0
-    }
-   ],
-   "bereich": "finanzen"
-  },
-  {
-   "company": "Infineon",
-   "score": 24.4,
-   "urgency": "HEUTE",
-   "sources": 18,
-   "keywords": [
-    "gewinnwarnung",
-    "politik",
-    "zahlen"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Infineon-Aktie: Es geht wieder stark bergab",
-     "p": "WELT",
-     "h": 0.6
-    },
-    {
-     "t": "Infineon Aktie: PVA-Warnung belastet Branche",
-     "p": "Börse Global",
-     "h": 0.7
-    },
-    {
-     "t": "Infineon-Aktie: Unterschätzt die Börse das Milliardenpotenzial?",
-     "p": "sharedeals.de",
-     "h": 0.8
-    },
-    {
-     "t": "GER40 heute, 22.12.2026: 26.000 geknackt, Infineon fällt",
-     "p": "Admirals",
-     "h": 0.9
-    },
-    {
-     "t": "DAX am Mittag, 22.12.: Commerzbank dreht auf, Infineon ab",
-     "p": "AktienCheck.de",
-     "h": 1.0
-    }
-   ],
-   "bereich": "finanzen"
-  },
   {
    "company": "MTU Aero Engines",
    "score": 23.0,
@@ -126,248 +54,338 @@
     {
      "t": "MTU Aero Engines-Aktie: Kurs erholt sich",
      "p": "WELT",
-     "h": 0.6
+     "h": 2.1
     },
     {
      "t": "MTU Aktie: Point72 erhöht Short-Wette auf 0,84%",
      "p": "AktienCheck.de",
-     "h": 2.4
+     "h": 3.9
     },
     {
      "t": "MTU Aero Engines-Aktie: Mit deutlich positivem Signal in den Handel",
      "p": "WELT",
-     "h": 2.5
+     "h": 4.0
     },
     {
      "t": "DAX und MDAX schlagen US-Börsen: MTU und Salzgitter stark",
      "p": "Dosya Haber",
-     "h": 2.7
+     "h": 4.2
     },
     {
      "t": "MTU Aktie am 22.12.: Was ein Melrose-Kauf kosten würde",
      "p": "AktienCheck.de",
-     "h": 3.2
+     "h": 4.7
     }
    ],
-   "bereich": "finanzen"
-  },
-  {
-   "company": "SAP",
-   "score": 21.2,
-   "urgency": "HEUTE",
-   "sources": 39,
-   "keywords": [
-    "uebernahme",
-    "zahlen"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "SAP will Pariser KI-Startup Pigment für 3 Mrd. Dollar kaufen",
-     "p": "Trending Topics",
-     "h": 0.1
-    },
-    {
-     "t": "SAP-Aktie: Gleichbleibend",
-     "p": "WELT",
-     "h": 0.4
-    },
-    {
-     "t": "SAP und Pigment: SAP will französisches KI-Start-up Pigment übernehmen",
-     "p": "DIE ZEIT",
-     "h": 0.5
-    },
-    {
-     "t": "Der Börsen-Tag: SAP greift nach französischem KI-Startup",
-     "p": "n-tv.de",
-     "h": 0.8
-    },
-    {
-     "t": "SAP SE Aktie News: SAP SE zeigt sich am Mittag fester",
-     "p": "Finanzen.ch",
-     "h": 1.0
-    }
-   ],
-   "bereich": "finanzen"
+   "bereich": "finanzen",
+   "passt_zur_reihe": false
   },
   {
    "company": "Amazon",
-   "score": 18.6,
+   "score": 19.8,
    "urgency": "HEUTE",
-   "sources": 42,
+   "sources": 45,
    "keywords": [
-    "kurssprung"
+    "kurssprung",
+    "politik"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Amazon verkauft neuen Blitzerwarner tausendfach – für 100 Euro",
-     "p": "n-tv.de",
-     "h": 0.1
+     "t": "Zelda: Ocarina of Time für die Switch 2: So funktioniert der legale Import-Trick über Amazon Japan",
+     "p": "Netzwelt",
+     "h": 0.3
     },
     {
-     "t": "Gelber Sticker auf dem Amazon-Paket: Was hinter den rätselhaften Codes steckt",
-     "p": "CHIP",
-     "h": 0.1
+     "t": "iPhone 17 bei Amazon: Salbei und Weiß kosten jetzt jeweils 999 Euro",
+     "p": "BornCity",
+     "h": 0.4
     },
     {
-     "t": "Amazon Aktie: Vistra liefert 1.872 MW erst 2029!",
-     "p": "Börse Global",
+     "t": "Amazon Prime Video im Dezember: Diese Titel müssen nach Weihnachten gehen",
+     "p": "BILD",
+     "h": 0.5
+    },
+    {
+     "t": "«Wir bei Amazon suchen Allzweckroboter»",
+     "p": "Finanz und Wirtschaft",
      "h": 0.6
     },
     {
-     "t": "Vistra nach Amazon-Deal: Cashflow schlägt Zukunftsmusik",
-     "p": "Investor-Verlag",
-     "h": 0.6
-    },
-    {
-     "t": "Matter-Steckdosen mit Strommessung (4 Stk.) nur rund 8 Euro pro Stück bei Amazon",
-     "p": "Golem.de",
-     "h": 0.7
+     "t": "Amazon Aktie: Morgan Stanley taxiert den Atomstrom-Preis",
+     "p": "Finanztrends",
+     "h": 1.0
     }
    ],
-   "bereich": "finanzen"
+   "bereich": "finanzen",
+   "passt_zur_reihe": false
   },
   {
-   "company": "Deutsche Bank",
-   "score": 18.3,
+   "company": "SAP",
+   "score": 14.8,
    "urgency": "HEUTE",
-   "sources": 2,
-   "keywords": [
-    "fuehrungswechsel",
-    "rueckruf_streik_hack",
-    "uebernahme"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Deutsche Bank Stock: Price Rises 1.5%, Rival Undergoes Restructuring",
-     "p": "AktienCheck.de",
-     "h": 3.0
-    },
-    {
-     "t": "CEO der Commerzbank tritt zurück, während UniCredit die Kontrolle über die deutsche Bank übernimmt",
-     "p": "IDNFinancials",
-     "h": 9.2
-    },
-    {
-     "t": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall – Was heißt das für Commerzbank Aktie, Deutsche Bank Aktie und Banka",
-     "p": "AktienCheck.de",
-     "h": 15.4
-    },
-    {
-     "t": "Bankaktien 21.12.: Deutsche Bank und Commerzbank gleichauf",
-     "p": "AktienCheck.de",
-     "h": 26.9
-    }
-   ],
-   "bereich": "finanzen"
-  },
-  {
-   "bereich": "news",
-   "thema": "Govee: Schwachstellen erlaubten Übernahme von 14,8 Millionen Nutzerkonten",
-   "kategorie": "Wirtschaft",
-   "score": 13.9,
-   "urgency": "WOCHE",
-   "sources": 3,
-   "trend": [],
-   "heikel": null,
-   "tokens": [
-    "stell",
-    "übernahm",
-    "schwachst",
-    "govee",
-    "erlaubt",
-    "nutzerkon",
-    "rkont",
-    "wohnmobil"
-   ],
-   "stichworte": [
-    "Übernahme",
-    "Schwachstellen",
-    "Govee",
-    "erlaubten",
-    "Nutzerkonten"
-   ],
+   "sources": 4,
    "keywords": [
     "uebernahme"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Govee: Schwachstellen erlaubten Übernahme von 14,8 Millionen Nutzerkonten",
-     "p": "heise.de",
-     "h": 1.4,
-     "u": "https://www.heise.de/news/Govee-Schwachstellen-erlaubten-Uebernahme-von-14-8-Millionen-Nutzerkonten-11569273.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+     "t": "SAP plant Milliardenübernahme – Abschluss bereits in Kürze?",
+     "p": "wallstreetONLINE",
+     "h": 4.1
     },
     {
-     "t": "Govee: Schwachstellen erlaubten Übernahme von 14,8 Millionen Nutzerkonten",
-     "p": "heise online",
-     "h": 1.4
+     "t": "SAP Aktie: Konzern will Milliarden-Start-up Pigment kaufen",
+     "p": "AktienCheck.de",
+     "h": 4.9
     },
     {
-     "t": "Übernahme: Noch ein Wohnmobilhersteller aus Schwaben geht in die USA",
-     "p": "faz.net",
-     "h": 20.2,
-     "u": "https://www.faz.net/aktuell/wirtschaft/unternehmen/carthago-soll-zu-thor-karl-heinz-schuler-verkauft-seinen-wohnmobilhersteller-an-us-konzern-201795662.html"
+     "t": "SAP ADR Aktie: SAP verhandelt exklusiv über Pigment-Übernahme",
+     "p": "Goldesel.de",
+     "h": 6.4
+    },
+    {
+     "t": "SAP-Aktie: Was unterschätzt die Börse bei diesem DAX-Riesen?",
+     "p": "sharedeals.de",
+     "h": 27.3
     }
-   ]
+   ],
+   "bereich": "finanzen",
+   "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Bundesratsbeschluss - Bundeskanzler Merz lehnt Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren ab",
+   "thema": "Bundesratsbeschluss - SPD kritisiert Merz' Nein zur Prüfung von AfD-Verbotsantrag durch Bund-Länder-Gruppe",
    "kategorie": "Politik Deutschland",
-   "score": 12.2,
+   "score": 13.4,
    "urgency": "WOCHE",
-   "sources": 3,
+   "sources": 4,
    "trend": [
     "X-Trend: Merz"
    ],
    "heikel": null,
    "tokens": [
-    "bund-länd",
     "merz",
-    "kanzl",
+    "bund-länd",
     "afd-verbo",
-    "lehnt",
-    "bundesrat",
+    "prüfung",
+    "nein",
     "schlus",
-    "bundeskan"
+    "bundesrat",
+    "kritisier"
    ],
    "stichworte": [
-    "Bund-Länder-AG",
     "Merz",
-    "Kanzler",
-    "AfD-Verbotsverfahren",
-    "lehnt",
-    "Bundesratsbeschluss"
+    "Bund-Länder-Gruppe",
+    "AfD-Verbot",
+    "Prüfung",
+    "Nein"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
+     "p": "zeit.de",
+     "h": 0.0,
+     "u": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-friedrich-merz-bundesrat-cdu"
+    },
+    {
+     "t": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
+     "p": "zeit.de",
+     "h": 0.0,
+     "u": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-friedrich-merz-bundesrat-cdu"
+    },
+    {
+     "t": "Bundesratsbeschluss - SPD kritisiert Merz' Nein zur Prüfung von AfD-Verbotsantrag durch Bund-Länder-Gruppe",
+     "p": "Deutschlandfunk",
+     "h": 0.9
+    },
+    {
      "t": "\"Nach Ruhe sieht das nicht aus\", Nicole Kohnert, ARD Berlin, zu Kanzler Merz' Nein zu Bund-Länder-AG für AfD-Prüfung",
      "p": "tagesschau.de",
-     "h": 1.2,
+     "h": 2.8,
      "u": "https://www.tagesschau.de/video/video-1705370.html"
     },
     {
-     "t": "Bundesratsbeschluss - Bundeskanzler Merz lehnt Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren ab",
-     "p": "Deutschlandfunk",
-     "h": 3.5
-    },
-    {
-     "t": "Bundesratsbeschluss - Bundeskanzler Merz lehnt Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren ab",
-     "p": "Deutschlandfunk",
-     "h": 3.5
-    },
-    {
-     "t": "\"Kein Defizit an Erkenntnissen\": Merz: Bund-Länder-AG zu AfD-Verbot \"wird es nicht geben\"",
-     "p": "n-tv.de",
-     "h": 9.4,
-     "u": "https://www.n-tv.de/politik/Merz-Bund-Laender-AG-zu-AfD-Verbot-wird-es-nicht-geben-id31670245.html"
+     "t": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
+     "p": "tagesschau.de",
+     "h": 4.8,
+     "u": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
     }
-   ]
+   ],
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Sebastian Kisters, ARD Madrid, zur spanischen Weihnachtslotterie \"El Gordo\"",
+   "kategorie": "Wirtschaft",
+   "score": 10.9,
+   "urgency": "WOCHE",
+   "sources": 3,
+   "trend": [],
+   "heikel": null,
+   "tokens": [
+    "gordo",
+    "spanisch",
+    "otteri",
+    "weihnacht",
+    "sebastia",
+    "kister",
+    "ard",
+    "madrid"
+   ],
+   "stichworte": [
+    "Gordo",
+    "spanischen",
+    "Weihnachtslotterie",
+    "Sebastian",
+    "Kisters"
+   ],
+   "keywords": [
+    "zahlen"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Sebastian Kisters, ARD Madrid, zur spanischen Weihnachtslotterie \"El Gordo\"",
+     "p": "tagesschau.de",
+     "h": 0.2,
+     "u": "https://www.tagesschau.de/video/video-1705466.html"
+    },
+    {
+     "t": "„El Gordo“ 2026: Provinzstadt räumt 800 Millionen Euro bei Weihnachtslotterie ab",
+     "p": "faz.net",
+     "h": 0.4,
+     "u": "https://www.faz.net/aktuell/gesellschaft/trends-nischen/spanische-weihnachtslotterie-provinzstadt-aranda-de-duero-raeumt-el-gordo-ab-201799402.html"
+    },
+    {
+     "t": "Lotterie \"El Gordo\" versetzt spanische Stadt in Freudentaumel",
+     "p": "tagesschau.de",
+     "h": 0.5,
+     "u": "https://www.tagesschau.de/ausland/europa/spanien-lotterie-elgordo-100.html"
+    },
+    {
+     "t": "El Gordo 2026: Uhrzeit, Livestream und Gewinnzahlen der spanischen Weihnachtslotterie",
+     "p": "RND.de",
+     "h": 2.9
+    }
+   ],
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "7.500 Kamikaze-Drohnen an einem Tag: Ukraine meldet massive russische Angriffe und hohe Verluste",
+   "kategorie": "Geopolitik",
+   "score": 10.9,
+   "urgency": "WOCHE",
+   "sources": 4,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "tokens": [
+    "angriff",
+    "meldet",
+    "iran",
+    "kuwait",
+    "verlust",
+    "ukrain",
+    "massiv",
+    "kamikaze-"
+   ],
+   "stichworte": [
+    "Angriffe",
+    "meldet",
+    "Iran",
+    "Kuwait",
+    "Verluste",
+    "Ukraine"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
+     "p": "tagesschau.de",
+     "h": 5.9,
+     "u": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html"
+    },
+    {
+     "t": "Drohnenangriff im Irak: Iran schwört nach mutmaßlichem US-Angriff im Irak »Rache«",
+     "p": "DIE ZEIT",
+     "h": 6.5
+    },
+    {
+     "t": "Iran greift erneut US-Militärbasis in Kuwait an",
+     "p": "n-tv.de",
+     "h": 12.5
+    },
+    {
+     "t": "7.500 Kamikaze-Drohnen an einem Tag: Ukraine meldet massive russische Angriffe und hohe Verluste",
+     "p": "Frankfurter Rundschau",
+     "h": 29.8
+    },
+    {
+     "t": "7.500 Kamikaze-Drohnen an einem Tag: Ukraine meldet massive russische Angriffe und hohe Verluste",
+     "p": "Frankfurter Rundschau",
+     "h": 29.8
+    }
+   ],
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Anschlag auf Rüstungsfirma befürchtet: Festnahmen in Südbaden",
+   "kategorie": "Geopolitik",
+   "score": 10.7,
+   "urgency": "WOCHE",
+   "sources": 3,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "tokens": [
+    "anschlag",
+    "gsfirma",
+    "rüstungsf",
+    "festnahm",
+    "befürchte",
+    "südbad",
+    "vereitelt",
+    "rgründ"
+   ],
+   "stichworte": [
+    "Anschlag",
+    "Rüstungsfirma",
+    "Festnahmen",
+    "befürchtet",
+    "Südbaden"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Anschlag auf Rüstungsfirma befürchtet: Festnahmen in Südbaden",
+     "p": "tagesschau.de",
+     "h": 1.3,
+     "u": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/baden-festnahme-anschlagsplaene-ruestungsfirma-100.html"
+    },
+    {
+     "t": "Anschlag auf Rüstungsfirma befürchtet: Festnahmen in Südbaden",
+     "p": "tagesschau.de",
+     "h": 3.0
+    },
+    {
+     "t": "Hintergründe noch unklar: Anschlag auf Rüstungsfirma vereitelt - zwei Männer festgenommen",
+     "p": "n-tv.de",
+     "h": 3.9,
+     "u": "https://www.n-tv.de/politik/Anschlag-auf-Ruestungsfirma-vereitelt-zwei-Maenner-festgenommen-id31671241.html"
+    },
+    {
+     "t": "Festnahmen in Polen Geheimdienst vereitelt Anschlag auf Lagerhalle – Russland unter Verdacht",
+     "p": "Der Tagesspiegel",
+     "h": 28.3
+    }
+   ],
+   "passt_zur_reihe": false
   }
  ]
 }
