@@ -18,6 +18,8 @@ import json
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 
@@ -62,6 +64,16 @@ def news_urls(cfg):
 
 def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (aktien-reels scout)"})
+    google = "news.google.com" in url
+    if google:
+        time.sleep(0.4)  # Google News drosselt bei zu vielen Abrufen hintereinander
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return r.read()
+    except urllib.error.HTTPError as e:
+        if e.code != 429 or not google:
+            raise
+    time.sleep(4)
     with urllib.request.urlopen(req, timeout=20) as r:
         return r.read()
 
@@ -310,7 +322,12 @@ def main():
             c["passt_zur_reihe"] = plan.passt(cfg, platz["reihe"], c)
         rang = {"EIL": 0, "HEUTE": 1, "WOCHE": 2}
         cands.sort(key=lambda c: (rang[c["urgency"]], not c["passt_zur_reihe"]))
-    cands = cands[: cfg.get("top_n_gesamt", 8)]
+    n = cfg.get("top_n_gesamt", 8)
+    if platz and len(cands) > n:  # bis zu 3 passende Themen bleiben drin, auch wenn andere mehr Punkte haben
+        fest = [c for c in cands if c["passt_zur_reihe"]][:3]
+        rest = [c for c in cands if not any(c is f for f in fest)][: n - len(fest)]
+        cands = [c for c in cands if any(c is x for x in fest + rest)]
+    cands = cands[:n]
 
     urg = {c["urgency"] for c in cands}
     if "EIL" in urg:
