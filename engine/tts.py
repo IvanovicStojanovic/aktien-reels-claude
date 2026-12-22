@@ -117,19 +117,31 @@ class Google:
     """Google Cloud Text-to-Speech, Chirp-3-HD-Stimmen (Gratiskontingent 1 Mio. Zeichen/Monat).
     Braucht GOOGLE_TTS_KEY (GitHub Secret)."""
 
-    def __init__(self, voice, rate=1.1):
+    def __init__(self, voice, rate=1.1, model="", prompt=""):
         self.key = os.environ.get("GOOGLE_TTS_KEY", "").strip()
         if not self.key:
             raise RuntimeError("TTS_ENGINE=google braucht das Secret GOOGLE_TTS_KEY")
-        self.voice, self.rate = voice, float(rate)
+        # model leer = Chirp 3 HD (voice z. B. de-DE-Chirp3-HD-Charon).
+        # model z. B. gemini-2.5-flash-tts = Gemini-TTS (voice z. B. Charon, prompt = Sprechanweisung).
+        self.voice, self.rate, self.model, self.prompt = voice, float(rate), model, prompt
 
     def say(self, text, path):
         import base64
         import urllib.error
         import urllib.request
-        body = {"input": {"text": sprechtext(text)},
-                "voice": {"languageCode": "-".join(self.voice.split("-")[:2]), "name": self.voice},
-                "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": SR, "speakingRate": self.rate}}
+        if self.model:
+            lang = os.environ.get("GOOGLE_LANG", "de-DE")
+            body = {"input": {"text": sprechtext(text)},
+                    "voice": {"languageCode": lang, "name": self.voice, "model_name": self.model},
+                    "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": SR}}
+            if self.prompt:
+                body["input"]["prompt"] = self.prompt
+            if self.rate != 1.0:
+                body["audioConfig"]["speakingRate"] = self.rate
+        else:
+            body = {"input": {"text": sprechtext(text)},
+                    "voice": {"languageCode": "-".join(self.voice.split("-")[:2]), "name": self.voice},
+                    "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": SR, "speakingRate": self.rate}}
         req = urllib.request.Request("https://texttospeech.googleapis.com/v1/text:synthesize",
                                      data=json.dumps(body).encode(),
                                      headers={"X-Goog-Api-Key": self.key, "Content-Type": "application/json"})
@@ -160,7 +172,8 @@ def make_engine(name, voice="de_DE-thorsten-high", voices_dir="voices", ref=None
         eng.cfg.noise_w_scale = float(os.environ.get("PIPER_NOISE_W", "0.55"))
         return eng
     if name == "google":
-        return Google(os.environ.get("GOOGLE_VOICE", "de-DE-Chirp3-HD-Charon"), os.environ.get("GOOGLE_RATE", "1.1"))
+        return Google(os.environ.get("GOOGLE_VOICE", "de-DE-Chirp3-HD-Charon"), os.environ.get("GOOGLE_RATE", "1.1"),
+                      os.environ.get("GOOGLE_MODEL", ""), os.environ.get("GOOGLE_PROMPT", ""))
     if name == "azure":
         return Azure(os.environ.get("AZURE_VOICE", "de-DE-ConradNeural"), os.environ.get("AZURE_RATE", "+15%"))
     if name == "chatterbox":

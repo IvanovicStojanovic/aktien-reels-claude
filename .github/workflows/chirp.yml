@@ -1,4 +1,4 @@
-name: Chirp-Stimmen testen
+name: Google-Stimmen testen (Chirp und Gemini)
 # Erzeugt Hoerproben mit Google Chirp 3 HD. Braucht das Secret GOOGLE_TTS_KEY.
 on:
   workflow_dispatch:
