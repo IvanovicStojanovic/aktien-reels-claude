@@ -2,15 +2,13 @@
 import json, os, sys
 sys.path.insert(0, "engine")
 import media
-Z = {"tower": {"commons": "File:Commerzbank Tower and Frankfurt banking skyline (2025).jpg"},
-     "orcel": {"commons": "File:Andrea Orcel.jpg", "wiki": "Andrea Orcel", "portrait": True},
-     "filiale": {"commons": "File:Commerzbank HH-Altstadt01.jpg"},
-     "duesseldorf": {"commons": "File:Commerzbank Düsseldorf, November 2026 (1).jpg"},
-     "karte": {"query": "girocard Bankkarte"}, "karten2": {"query": "credit cards close-up"},
-     "automat": {"query": "Geldautomat Commerzbank"}, "hvb": {"query": "HypoVereinsbank Filiale"},
-     "hvb2": {"query": "Hypo-Haus München"}, "euro": {"query": "Euro banknotes"}, "unicredit": {"query": "UniCredit Bank branch"}}
+Z = {"kapitol": {"commons": "File:United States Capitol west front edit2.jpg"},
+     "trump": {"wiki": "Donald Trump", "portrait": True}, "asml": {"commons": "File:ASML headquarters Veldhoven.jpg"},
+     "binnenhof": {"wiki": "Binnenhof (Den Haag)", "query": "Binnenhof Den Haag"},
+     "euflaggen": {"commons": "File:European Union Flags 2.jpg"}, "labor": {"commons": "File:Silicon wafer researcher.jpg"},
+     "wafer": {"commons": "File:Silicon Wafer 20190210.jpg"}, "weisseshaus": {"query": "White House north facade"}}
 os.makedirs("proben/looks/fotos", exist_ok=True)
-out = {}
+out = json.load(open('proben/looks/fotos.json')) if os.path.exists('proben/looks/fotos.json') else {}
 for n, (k, m) in enumerate(Z.items()):
     try:
         r = media.photo(m, "proben/looks/fotos", k)
