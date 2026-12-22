@@ -21,6 +21,7 @@ import statistics
 import subprocess
 import sys
 import tempfile
+import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
@@ -33,9 +34,9 @@ import graph  # noqa: E402
 from historie import load_json, note, save_json  # noqa: E402
 
 BERLIN = ZoneInfo("Europe/Berlin")
-LIMIT_CODES = (4, 17, 32, 613)
 STANDARD = {"tage": 45, "min_alter_stunden": 24, "min_faktor": 2.5, "min_aufrufe": 20000,
-            "min_reels_je_konto": 5, "min_basis_anteil": 0.05, "min_anteil": 0.005, "max_je_konto": 3, "liste": 30, "max_videos": 40}
+            "min_reels_je_konto": 5, "min_basis_anteil": 0.05, "min_anteil": 0.005, "max_je_konto": 3, "liste": 30, "max_videos": 40,
+            "konten_pro_lauf": 7, "beitraege_je_konto": 25, "pause_sekunden": 20}
 FELDER = ("id,caption,like_count,comments_count,view_count,timestamp,permalink,"
           "media_type,media_product_type,media_url,thumbnail_url")
 
@@ -52,9 +53,17 @@ def erster_satz(text, woerter=14):
     return " ".join(teile[:woerter]) + (" …" if len(teile) > woerter else "")
 
 
-def hole_konto(name):
+def konten_heute(konten, c, now):
+    """Pro Woche nur ein Teil der Konten, reihum. Alle Workflows teilen sich eine App: Viele Abfragen am Stück
+    haben am 22.12.2026 zweimal das Aufruflimit ausgelöst, danach war der Zugang gesperrt."""
+    n = min(c["konten_pro_lauf"], len(konten))
+    start = (now.date().toordinal() // 7) * n
+    return [konten[(start + i) % len(konten)] for i in range(n)]
+
+
+def hole_konto(name, beitraege):
     r = graph.get(graph.user_id(), fields=(
-        f"business_discovery.username({name}){{followers_count,media_count,media.limit(50){{{FELDER}}}}}"))
+        f"business_discovery.username({name}){{followers_count,media_count,media.limit({beitraege}){{{FELDER}}}}}"))
     return r.get("business_discovery", {})
 
 
@@ -291,16 +300,18 @@ def main():
     c = {**STANDARD, **cfg.get("viral", {})}
     now = datetime.now(timezone.utc)
     alle, konten = [], {}
-    for name in cfg.get("vergleich_konten", []):
+    for name in konten_heute(cfg.get("vergleich_konten", []), c, now):
         name = name.strip().lstrip("@")
+        if konten:
+            time.sleep(c["pause_sekunden"])
         try:
-            k = hole_konto(name)
+            k = hole_konto(name, c["beitraege_je_konto"])
         except graph.GraphError as e:
             if graph.token_expired(e):
                 note("❌ Instagram-Token abgelaufen oder ungültig.")
                 return 1
-            if e.code in LIMIT_CODES:  # gilt fuer die ganze App, also auch fuers Posten: sofort aufhoeren
-                note(f"⏸️ Aufruflimit der Instagram-App erreicht, Abbruch nach {len(konten)} Konten. "
+            if graph.limit_erreicht(e):  # gilt fuer die ganze App, also auch fuers Posten: sofort aufhoeren
+                note(f"⏸️ Aufruflimit oder Sperre der Instagram-App, Abbruch nach {len(konten)} Konten. "
                      "state/viral.md bleibt auf dem alten Stand.")
                 return 1
             konten[name] = {"fehler": f"nicht abrufbar ({str(e)[:120]})"}

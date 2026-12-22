@@ -92,6 +92,8 @@ def vergleich(cfg):
                        f"({fmt(top.get('like_count'))} Likes, {fmt(top.get('comments_count'))} Kommentare) {top.get('permalink', '')}")
         except graph.GraphError as e:
             out.append(f"- {name}: nicht abrufbar ({e})")
+            if graph.limit_erreicht(e):
+                break
     return out + [""]
 
 

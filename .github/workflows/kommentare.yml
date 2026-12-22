@@ -33,8 +33,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Token prüfen
-        run: python3 engine/tokencheck.py
+      - name: Token prüfen (nur montags, spart Abfragen)
+        run: if [ "$(TZ=Europe/Berlin date +%u)" = 1 ]; then python3 engine/tokencheck.py; fi
       - name: Offene Kommentare
         if: always()
         run: python3 engine/kommentare.py abruf

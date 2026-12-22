@@ -94,16 +94,22 @@ def offene(now=None):
     Wort hatte. Antwortet jemand auf unsere Antwort, zählt die neueste fremde Nachricht als offen.
     "_faden" und "_name" (oberster Kommentar, Nutzername) sind nur intern und dürfen nie ins Log."""
     now = now or datetime.now(timezone.utc)
-    ich = graph.get(graph.user_id(), fields="username")["username"].lower()
+    felder = "id,text,timestamp,username,hidden,replies.limit(50){id,text,timestamp,username,hidden}"
+    # Alles in einer Abfrage, weil sich alle Workflows das Aufruflimit teilen (höchstens 4 Reels pro Tag)
+    r = graph.get(graph.user_id(), fields=(
+        f"username,media.limit(30){{id,caption,timestamp,comments_count,permalink,comments.limit(50){{{felder}}}}}"))
+    ich = r["username"].lower()
     out = []
-    for m in graph.get(f"{graph.user_id()}/media", fields="id,caption,timestamp,comments_count,permalink",
-                       limit=50).get("data", []):
+    for m in r.get("media", {}).get("data", []):
         alt = now - datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00"))
         if alt > timedelta(days=RULES["tage"]) or not m.get("comments_count"):
             continue
-        for c in seiten(f"{m['id']}/comments", fields="id,text,timestamp,username,hidden,"
-                        "replies.limit(50){id,text,timestamp,username,hidden}",
-                        limit=50):
+        teil = m.get("comments")
+        if teil is None or teil.get("paging", {}).get("next"):  # nicht mitgeliefert oder mehr als 50
+            kommentare = seiten(f"{m['id']}/comments", fields=felder, limit=50)
+        else:
+            kommentare = teil.get("data", [])
+        for c in kommentare:
             if c.get("hidden"):
                 continue
             verlauf = sorted((x for x in c.get("replies", {}).get("data", []) if not x.get("hidden")),
