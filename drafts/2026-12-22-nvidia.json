@@ -324,5 +324,13 @@
   "run_id": "50971906984",
   "artifact": "reels-17",
   "ts": "2026-12-22T04:27:45+00:00"
+ },
+ "sichtkontrolle": {
+  "ok": false,
+  "probleme": [
+   "Szene 2, 5 und 6: Quellenzeile und Foto-Nachweis liegen am unteren Bildrand übereinander, beide unlesbar"
+  ],
+  "durch": "claude",
+  "ts": "2026-12-22T04:28:44+00:00"
  }
 }
