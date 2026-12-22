@@ -19,7 +19,7 @@
     },
     "beats": [
      {
-      "say": "Der US-Kongress macht Druck auf Europa. Warum? Es geht um Chips.",
+      "say": "Der US-Kongress macht Druck auf Europa. Und warum das Ganze? Es geht um Chips.",
       "stage": 0
      }
     ]
@@ -38,7 +38,7 @@
       "stage": 0
      },
      {
-      "say": "Und darin steckt eine Frist.",
+      "say": "Und darin steckt eine Frist für Verbündete.",
       "stage": 0
      }
     ]
@@ -192,6 +192,6 @@
    }
   ]
  },
- "id": "stil-charon-chip",
+ "id": "ton-chip",
  "hinweis_probe": "Nur Stilprobe, wird nie gepostet (Fassung 3)"
 }
