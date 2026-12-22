@@ -124,8 +124,8 @@
     "sub": "Das klären wir gleich.",
     "bg": {
      "kind": "photo",
-     "commons": "File:Commerzbank city branch Frankfurt 2016 01.jpg",
-     "query": "Commerzbank Filiale"
+     "commons": "File:Commerzbank Tower and Frankfurt banking skyline (2025).jpg",
+     "query": "Commerzbank Tower Frankfurt"
     },
     "beats": [
      {
@@ -165,18 +165,17 @@
      "commons": "File:Milan skyline with Unicredit Tower and Bosco Verticale.jpg",
      "query": "Unicredit Tower Milano"
     },
-    "source": "Quellen: dpa-AFX, Commerzbank",
     "beats": [
      {
-      "say": "Warum? Laut dpa kommt der Druck von UniCredit, einer Großbank aus Italien.",
+      "say": "Warum? Laut dpa kommt der Druck von UniCredit aus Italien.",
       "stage": 0
      },
      {
-      "say": "Sie wollte über Misstrauen gegen alle Vorstände abstimmen lassen.",
+      "say": "Die Großbank wollte über Misstrauen gegen alle Vorstände abstimmen lassen.",
       "stage": 0
      },
      {
-      "say": "Dieser Antrag ist jetzt vom Tisch.",
+      "say": "Der Antrag ist jetzt vom Tisch.",
       "stage": 0
      }
     ]
@@ -237,7 +236,7 @@
       "stage": 0
      },
      {
-      "say": "Auch die Karten laufen weiter.",
+      "say": "Die Karten laufen weiter.",
       "stage": 1
      }
     ]
@@ -248,18 +247,18 @@
     "cards": [
      {
       "big": "Fusion",
-      "small": "Dann könnten sich Kontonummern ändern",
+      "small": "mit der HypoVereinsbank erwartet",
       "color": "red",
       "stage": 0
      },
      {
-      "big": "Filialen",
-      "small": "könnten in manchen Städten schließen",
+      "big": "Kontonummern",
+      "small": "könnten sich dann ändern",
       "color": "red",
       "stage": 1
      }
     ],
-    "source": "Quellen: dpa-AFX, Handelsblatt, Kurierverlag",
+    "source": "Quellen: dpa-AFX, Handelsblatt",
     "bg": {
      "kind": "photo",
      "commons": "File:Commerzbank Düsseldorf, November 2026 (1).jpg",
@@ -271,7 +270,7 @@
       "stage": 0
      },
      {
-      "say": "Dann könnten sich laut Handelsblatt Kontonummern ändern. Und laut Kurierverlag könnten Filialen in manchen Städten schließen.",
+      "say": "Dann könnten sich laut Handelsblatt Kontonummern ändern.",
       "stage": 1
      }
     ]
@@ -296,44 +295,19 @@
  },
  "faktencheck": {
   "ok": true,
-  "geprueft": 3,
   "probleme": [],
-  "nicht_pruefbar": [
-   "Fakt 1 / Szene 2: Die Tageszeit 'Montagabend' ist nicht belegt. Die Commerzbank-Mitteilung nennt im Abruf nur das Datum 21.12.2026 (ein Montag), die Börsen-Zeitung wurde wegen des Budgets nicht geöffnet. Datum, Namen und Anzahl sind bestätigt.",
-   "Fakt 5 und 7 (Einordnung): Der Kurierverlag-Artikel wurde wegen des Budgets nicht geöffnet. Geprüft ist nur, dass der Sprechtext die Filialaussage mit 'laut Kurierverlag' zuschreibt."
-  ],
-  "agent": "unabhaengig"
- },
- "medien": [
-  "Szene 3: photo -> photo",
-  "Szene 1: photo -> photo",
-  "Szene 5: photo -> photo",
-  "Szene 6: photo -> photo",
-  "Szene 2: Karte 1 Foto -> ok",
-  "Szene 4: Karte 1 Foto -> ok"
- ],
- "cover_ms": 4420,
- "technik": {
-  "ok": true,
-  "fehler": [],
-  "hinweise": [
-   "Länger als Ziel: 47 s bei 42 s"
-  ],
-  "werte": {
-   "dauer": 47.1,
-   "groesse_mb": 10.5,
-   "aufloesung": "1080x1920",
-   "fps": 30.0,
-   "lautheit_lufs": -15.6,
-   "spitze_dbfs": -4.3,
-   "lange_pausen": [],
-   "schwarze_stellen": [],
-   "woerter_pro_sekunde": 2.69
-  }
- },
- "render": {
-  "run_id": "51063021699",
-  "artifact": "reels-19",
-  "ts": "2026-12-22T12:58:19+00:00"
+  "agent": "unabhaengig",
+  "vorherige_runden": [
+   {
+    "ok": true,
+    "geprueft": 3,
+    "probleme": [],
+    "nicht_pruefbar": [
+     "Fakt 1 / Szene 2: Die Tageszeit 'Montagabend' ist nicht belegt. Die Commerzbank-Mitteilung nennt im Abruf nur das Datum 21.12.2026 (ein Montag), die Börsen-Zeitung wurde wegen des Budgets nicht geöffnet. Datum, Namen und Anzahl sind bestätigt.",
+     "Fakt 5 und 7 (Einordnung): Der Kurierverlag-Artikel wurde wegen des Budgets nicht geöffnet. Geprüft ist nur, dass der Sprechtext die Filialaussage mit 'laut Kurierverlag' zuschreibt."
+    ],
+    "agent": "unabhaengig"
+   }
+  ]
  }
 }
