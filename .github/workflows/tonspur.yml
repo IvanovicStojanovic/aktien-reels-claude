@@ -2,7 +2,7 @@ name: Tonspur (nur ansehen)
 on:
   push:
     branches: ["claude/**"]
-    paths: ["proben/ton-*.json", "engine/tts.py"]
+    paths: ["proben/ton-*.json", "engine/tts.py", "engine/tonspur.py"]
 permissions:
   contents: write
 jobs:
