@@ -224,7 +224,7 @@ def run(item):
             if m:
                 warns.append(f"{where}: bitte prüfen '{m.group()}'")
         if t in {r.get("name") for r in reihen.values()}:
-            continue  # Name der Reihe ("Die Woche in 45 Sekunden") ist keine Faktenangabe
+            continue  # Name der Reihe ("Die Woche in 30 Sekunden") ist keine Faktenangabe
         for s, n in numbers(t):
             if n not in pool:
                 errors.append(f"{where}: Zahl '{s}' steht in keinem belegten Fakt")
@@ -247,6 +247,14 @@ def run(item):
     beats = [b for sc in scenes for b in sc.get("beats", [])]
     est = sum(len(b.get("say", "").split()) for b in beats) / WPS + 0.25 * len(beats)
     limit = item["spec"].get("max_seconds", 70)
+    lg = cfg.get("laenge") or {}
+    if lg and item["id"][:10] >= lg.get("ab", ""):
+        woerter = sum(len(b.get("say", "").split()) for b in beats)
+        if limit > lg["max_sekunden"]:
+            errors.append(f"spec.max_seconds höchstens {lg['max_sekunden']} (steht auf {limit})")
+        if woerter > lg["max_woerter"]:
+            errors.append(f"Zu lang: {woerter} gesprochene Wörter (Grenze {lg['max_woerter']}). "
+                          "Nebensachen streichen, nicht schneller sprechen")
     if est > limit + 3:
         errors.append(f"Zu lang: ca. {est:.0f} s (Grenze {limit} s)")
 

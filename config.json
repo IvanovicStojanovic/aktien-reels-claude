@@ -32,13 +32,19 @@
     "kategorien": ["Gesellschaft & Kurioses", "Wissenschaft & Raumfahrt"]
    },
    "woche": {
-    "name": "Die Woche in 45 Sekunden",
-    "anleitung": "Die drei wichtigsten Nachrichten der Woche, je höchstens zwei Szenen, höchstens 45 Sekunden. Die wichtigsten zählen, nicht unsere eigenen Reels; belegte Fakten aus reels_der_woche dürfen nach einem Aktualitätscheck wiederverwendet werden. company = \"Wochenrückblick\", bereich = \"news\".",
+    "name": "Die Woche in 30 Sekunden",
+    "anleitung": "Die drei wichtigsten Nachrichten der Woche, je eine Szene mit zwei kurzen Sätzen, höchstens 30 Sekunden. Die wichtigsten zählen, nicht unsere eigenen Reels; belegte Fakten aus reels_der_woche dürfen nach einem Aktualitätscheck wiederverwendet werden. company = \"Wochenrückblick\", bereich = \"news\".",
     "kategorien": []
    }
   }
  },
  "alltagsmarken": ["Adidas", "Puma", "BMW", "Mercedes-Benz", "Volkswagen", "Porsche", "Tesla", "BYD", "Toyota", "Renault", "Stellantis", "Ferrari", "Commerzbank", "Deutsche Bank", "Allianz", "DHL Group", "Deutsche Telekom", "Beiersdorf", "Henkel", "Lufthansa", "Zalando", "Vonovia", "Apple", "Microsoft", "Alphabet", "Amazon", "Meta", "Netflix", "OpenAI", "Xiaomi", "Nestlé", "Rewe", "Edeka", "Aldi", "Lidl", "Kaufland", "Rossmann", "Toom", "Obi", "Hornbach", "Ikea", "Jysk", "MediaMarkt", "Deichmann", "H&M", "Zara", "Shein", "Temu", "Tchibo", "Galeria", "Birkenstock", "Haribo", "Ferrero", "Milka", "Coca-Cola", "McDonald's", "Burger King", "Starbucks", "Deutsche Bahn", "Flixbus", "Ryanair", "TUI", "Sparkasse", "PayPal", "Klarna", "Spotify", "Disney", "Nintendo", "Samsung", "Miele", "Lego", "WhatsApp", "dm", "Netto"],
+ "laenge": {
+  "_hinweis": "Kürzere Reels (Ivan, 22.12.2026). Ziel 25 bis 30 Sekunden. Der Prüfer lehnt längere Aufträge ab (gilt für Aufträge ab dem Datum in 'ab').",
+  "ab": "2026-12-23",
+  "max_sekunden": 30,
+  "max_woerter": 80
+ },
  "faktencheck": "alle",
  "min_score": 10,
  "eil_min_sources": 6,
@@ -565,8 +571,8 @@
     "name": "Länge",
     "standard": "normal",
     "varianten": {
-     "normal": "45 bis 50 Sekunden",
-     "kurz": "25 bis 35 Sekunden, nur Hook, Kernfakt, eine Einordnung, Frage"
+     "normal": "25 bis 30 Sekunden",
+     "kurz": "15 bis 20 Sekunden, nur Hook, Kernfakt, Folge für den Zuschauer"
     }
    },
    "bildmix": {
