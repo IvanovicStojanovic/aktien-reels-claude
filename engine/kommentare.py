@@ -109,6 +109,9 @@ def offene(now=None):
             kommentare = seiten(f"{m['id']}/comments", fields=felder, limit=50)
         else:
             kommentare = teil.get("data", [])
+        kommentare = list(kommentare)
+        gelesen = sum(1 + len(c.get("replies", {}).get("data", [])) for c in kommentare)
+        print(f"Gelesen: {gelesen} von {m['comments_count']} Kommentaren unter {m.get('permalink')}")
         for c in kommentare:
             if c.get("hidden"):
                 continue
