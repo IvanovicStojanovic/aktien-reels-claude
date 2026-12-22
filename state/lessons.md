@@ -28,6 +28,13 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 
 - Neuer Stil v3 (22.12.): Fotos füllen das ganze Bild. Jede Szene braucht ein echtes Foto zum Gesagten (Person, Firma, Ort, Produkt), auch bignumber und question über "bg". Lange Szenen mit zwei Sätzen lieber in zwei Szenen mit zwei Fotos teilen. Ausschnitt steuern, wenn das Motiv klein oder am Rand ist: im Foto "focus" [x, y] (0 bis 1) und "zoom" (1 bis 2) setzen. Eine Karte mit einer Person und Foto wird automatisch zum großen Porträt.
 
+## Sendeplan (Ivan, 22.12.2026)
+- Vor der Themenwahl `python3 engine/plan.py` ausführen. Kandidaten mit `passt_zur_reihe` zuerst; ist keiner davon stark, das stärkste andere Thema mit der Reihe, die am besten passt.
+- Auftrag bekommt `"reihe": "<Schlüssel>"`, der Hook-`kicker` ist der Name der Reihe (nur bei EIL "Eilmeldung").
+- EIL nur, wenn es viele Menschen in Deutschland direkt betrifft oder alle darüber reden, zwei verlässliche Redaktionen es bestätigen und `eilmeldung_moeglich` true ist. Sonst HEUTE.
+- Sonntagnachmittag: Reihe `woche` auch ohne passenden Kandidaten (Test, viermal). Heikle Themen darin weglassen.
+- Nach vier Wochen (Wochenbericht, Abschnitt "Reihe") Ivan die Reihen im Vergleich vorlegen.
+
 ## Aus viralen Videos der Nische (Annahmen, noch nicht mit eigenen Zahlen belegt)
 - Vor jedem Skript `anleitungen/virale-muster.md` lesen (Themenwahl, Hook, Titelbild, Aufbau). Beispiele: `state/viral.md`.
 - Alltagsnamen mit konkretem Wandel oder Duell liefen weit über dem Üblichen: Toom wird Obi (36-fach), Jysk gegen Ikea (10-fach), BYD-Werk (8-fach), McKinsey-Betriebsrat (6-fach).

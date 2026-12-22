@@ -177,6 +177,18 @@ def run(item):
     if bereich not in ("finanzen", "news"):
         errors.append(f"Unbekannter bereich '{bereich}' (finanzen oder news)")
 
+    reihen = (cfg.get("plan") or {}).get("reihen") or {}
+    if reihen:
+        reihe = item.get("reihe")
+        if reihe and reihe not in reihen:
+            errors.append(f"Unbekannte Reihe '{reihe}' ({', '.join(reihen)})")
+        elif reihe and item.get("urgency") != "EIL":
+            hook = next((s for s in item["spec"].get("scenes", []) if s.get("type") == "hook"), {})
+            if hook.get("kicker") != reihen[reihe]["name"]:
+                errors.append(f"Hook: kicker muss der Name der Reihe sein ('{reihen[reihe]['name']}')")
+        elif not reihe:
+            warns.append("Feld reihe fehlt (siehe python3 engine/plan.py)")
+
     pool = set()
     for i, fact in enumerate(item["facts"], 1):
         srcs = fact.get("sources", [])
@@ -211,6 +223,8 @@ def run(item):
             m = re.search(p, low)
             if m:
                 warns.append(f"{where}: bitte prüfen '{m.group()}'")
+        if t in {r.get("name") for r in reihen.values()}:
+            continue  # Name der Reihe ("Die Woche in 45 Sekunden") ist keine Faktenangabe
         for s, n in numbers(t):
             if n not in pool:
                 errors.append(f"{where}: Zahl '{s}' steht in keinem belegten Fakt")

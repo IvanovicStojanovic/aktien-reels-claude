@@ -22,6 +22,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import plan  # noqa: E402
 import themen  # noqa: E402
 from datetime import datetime, timedelta, timezone
 from urllib.parse import quote_plus, urlparse
@@ -55,6 +56,7 @@ def news_urls(cfg):
     if nc.get("gnews_top", True):
         urls.append(f"https://news.google.com/rss?{loc}")
     urls += [f"https://news.google.com/rss/headlines/section/topic/{r}?{loc}" for r in nc.get("gnews_rubriken", [])]
+    urls += [gnews(q, "de", "1d") for q in nc.get("gnews_suche", [])]
     return urls
 
 
@@ -144,7 +146,7 @@ def last_entries(history):
     return last
 
 
-def score_groups(items, cfg, now, history, cap_reached=False):
+def score_groups(items, cfg, now, history, cap_reached=False, eil_frei=True):
     comps, kws = build_matchers(cfg)
     max_age = timedelta(hours=cfg.get("max_age_hours", 48))
     min_score = cfg.get("min_score", 10)
@@ -164,13 +166,14 @@ def score_groups(items, cfg, now, history, cap_reached=False):
     interest = set(cfg.get("interest", []))
     out = []
     for c, g in groups.items():
-        blocked = False
+        blocked, wieder_ok = False, True
         if c in last:
             lts, status = last[c]
             hold = (timedelta(days=cfg.get("cooldown_days", 14)) if status in WORK_STATUS
                     else timedelta(hours=cfg.get("skip_hours", 12)))
             if now - lts < hold:
                 blocked = True
+                wieder_ok = now - lts >= timedelta(hours=cfg.get("wiederholung_fruehestens_stunden", 0))
                 g = [i for i in g if i["ts"] and i["ts"] > lts]  # nur neue Entwicklungen zaehlen
                 if not g:
                     continue
@@ -190,6 +193,12 @@ def score_groups(items, cfg, now, history, cap_reached=False):
         eil = len(eil_pubs) >= 2 and len(pubs) >= cfg.get("eil_min_sources", 3) and age < 12
         if (score < min_score or blocked or cap_reached) and not eil:
             continue
+        if blocked and not wieder_ok:
+            continue  # kein zweites Reel zur selben Firma kurz nach dem ersten
+        if eil and not eil_frei:  # Wochenkontingent voll: laeuft als normales Tagesthema
+            if cap_reached:
+                continue
+            eil, score = False, max(score, min_score + 4)
         fresh = age < cfg.get("frische_stunden", 12)
         urg = "EIL" if eil else ("HEUTE" if fresh and score >= min_score + 4 else "WOCHE")
         g.sort(key=lambda i: i["ts"] or (now - max_age), reverse=True)
@@ -236,7 +245,8 @@ def main():
     done_today = sum(1 for h in history if h.get("status") in WORK_STATUS
                      and entry_ts(h).astimezone(BERLIN).date() == local_now.date())
     cap = done_today >= cfg.get("max_pro_tag", 4)
-    cands = score_groups(items, cfg, now, history, cap)
+    eil_frei = plan.eil_frei(cfg, now)
+    cands = score_groups(items, cfg, now, history, cap, eil_frei)
 
     # Nachsuche: fuer die heissesten Firmen gezielt frische Meldungen holen (kostenlos, ohne KI)
     if not a.files and cands:
@@ -246,7 +256,7 @@ def main():
                 items += parse_rss(fetch(gnews(f'"{name}"', "de", "1d")))
             except Exception as e:
                 print(f"Nachsuche-Fehler {name}: {e}", file=sys.stderr)
-        cands = score_groups(items, cfg, now, history, cap)
+        cands = score_groups(items, cfg, now, history, cap, eil_frei)
 
     for c in cands:
         c["bereich"] = "finanzen"
@@ -278,7 +288,7 @@ def main():
     if news_items:
         comps, kws = build_matchers(cfg)
         ncands = themen.score_clusters(news_items, cfg, now, history, kws, trends_g, trends_x,
-                                       company_rx=lambda t: bool(match_companies(t, comps)))
+                                       company_rx=lambda t: bool(match_companies(t, comps)), eil_frei=eil_frei)
         if cap:
             ncands = [c for c in ncands if c["urgency"] == "EIL"]
         # Abwechslung: je Dringlichkeit Finanzen und News im Wechsel, beginnend mit dem Bereich,
@@ -292,7 +302,15 @@ def main():
             b_ = [c for c in cands + ncands if c["urgency"] == u and c.get("bereich") == second]
             for k in range(max(len(a_), len(b_))):
                 merged += a_[k:k + 1] + b_[k:k + 1]
-        cands = merged[: cfg.get("top_n_gesamt", 8)]
+        cands = merged
+    # Sendeplan: innerhalb derselben Dringlichkeit zuerst, was zur Reihe des naechsten Platzes passt
+    platz = plan.platz(cfg, now)
+    if platz:
+        for c in cands:
+            c["passt_zur_reihe"] = plan.passt(cfg, platz["reihe"], c)
+        rang = {"EIL": 0, "HEUTE": 1, "WOCHE": 2}
+        cands.sort(key=lambda c: (rang[c["urgency"]], not c["passt_zur_reihe"]))
+    cands = cands[: cfg.get("top_n_gesamt", 8)]
 
     urg = {c["urgency"] for c in cands}
     if "EIL" in urg:
@@ -304,8 +322,11 @@ def main():
     else:
         task = "NICHTS"
 
+    if task == "NICHTS" and platz and platz["reihe"] == "woche" and not cap:
+        task = "FUELLER"  # der Wochenrueckblick braucht keinen Kandidaten
+
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
-    json.dump({"stand": now.strftime("%Y-%m-%d %H:%M UTC"), "aufgabe": task, "heute_produziert": done_today,
+    json.dump({"stand": now.strftime("%Y-%m-%d %H:%M UTC"), "aufgabe": task, "sendeplatz": platz, "heute_produziert": done_today,
                "feeds_ok": ok, "feeds_fehler": bad, "meldungen": len(items) + len(news_items),
                "trends": {"google": [t for t, _ in trends_g[:10]], "x": trends_x[:10]}, "kandidaten": cands},
               open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
