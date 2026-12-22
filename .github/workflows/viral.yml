@@ -1,0 +1,44 @@
+name: Virale Videos
+# Sucht einmal pro Woche die Ausreißer der Vergleichskonten und vermisst die stärksten.
+# Kein Claude, keine Tokens. Bildbögen und Transkripte bleiben nur 7 Tage als Artefakt.
+on:
+  schedule:
+    - cron: "17 17 * * 0"   # Sonntagabend, vor dem Wochenrückblick am Montag
+  workflow_dispatch: {}
+  push:
+    branches: [claude/project-thread-7tnpdi]
+    paths: [engine/viral.py, config.json, .github/workflows/viral.yml]
+permissions:
+  contents: write
+concurrency:
+  group: viral
+  cancel-in-progress: false
+jobs:
+  viral:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_LOGIN_TYPE: ${{ vars.IG_LOGIN_TYPE || 'facebook' }}
+      GRAPH_VERSION: ${{ vars.GRAPH_VERSION || 'v25.0' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Werkzeuge
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q faster-whisper
+      - name: Suchen und vermessen
+        run: python engine/viral.py --material material
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: viral-material
+          path: material
+          if-no-files-found: ignore
+          retention-days: 7
+      - name: Ergebnis speichern
+        run: bash engine/commit_state.sh "Virale Videos ${{ github.run_number }}"

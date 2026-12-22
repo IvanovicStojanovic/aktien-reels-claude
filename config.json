@@ -342,7 +342,7 @@
   },
   "_hinweis": "2 Posts pro Tag (Ivan, 21.12.2026). Mindestens 4 Stunden Abstand, Ruhe 22 bis 7 Uhr."
  },
- "vergleich_konten": [],
+ "vergleich_konten": ["finanzfluss", "handelsblatt", "wirtschaftswoche", "managermagazin", "finanztip", "boerse.de", "deraktionaer", "aktienmitkopf", "hedgefonds.henning", "madamemoneypenny", "fortunalista", "traderepublic", "scalable.capital", "onvista", "capitalmagazin", "businessinsiderde", "gruenderszene", "t3n_magazin", "wiso_zdf", "zdfwiso", "tagesschau", "zdfheute", "spiegelmagazin", "zeit", "ntv.de", "ntv_de", "welt", "faz", "sz", "focusonline", "br24", "dw_deutsch", "derstandardat", "nzz", "mrwissen2go", "news_wg", "dertagesspiegel", "stern", "rtlaktuell", "simplicissimusyt", "boersevorachtard", "finanzen.net", "finanzenzero", "extraetf", "justetf", "morningcrunch", "pioneerbriefing"],
  "_vergleich_hinweis": "Instagram-Nutzernamen großer Finanz-Seiten (Creator- oder Business-Konten) für den Wochenvergleich, ohne @",
  "top_n_gesamt": 8,
  "news": {
