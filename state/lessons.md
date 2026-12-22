@@ -34,6 +34,7 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 ## Sendeplan (Ivan, 22.12.2026)
 - Vor der Themenwahl `python3 engine/plan.py` ausführen. Kandidaten mit `passt_zur_reihe` zuerst; ist keiner davon stark, das stärkste andere Thema mit der Reihe, die am besten passt.
 - Auftrag bekommt `"reihe": "<Schlüssel>"`, der Hook-`kicker` ist der Name der Reihe (nur bei EIL "Eilmeldung").
+- Geopolitik (Ivan, 22.12.): eigene Reihe `welt` morgens Di, Do, Sa, an anderen Tagen auch in `erklaert`. Erst was passiert ist, dann was es hier bedeutet (nur, wenn ein Fakt es trägt). Neutral, beide Seiten mit "laut ...", Globus mit Flaggen. Heikles (Krieg, Opfer) nur mit Ivans Ok: nicht für den festen Platz nehmen, sondern in der Abschlussmeldung vorschlagen.
 - EIL nur, wenn es viele Menschen in Deutschland direkt betrifft oder alle darüber reden, zwei verlässliche Redaktionen es bestätigen und `eilmeldung_moeglich` true ist. Sonst HEUTE.
 - Sonntagnachmittag: Reihe `woche` auch ohne passenden Kandidaten (Test, viermal). Heikle Themen darin weglassen.
 - Nach vier Wochen (Wochenbericht, Abschnitt "Reihe") Ivan die Reihen im Vergleich vorlegen.
