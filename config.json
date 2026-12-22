@@ -489,6 +489,7 @@
   "start": "2026-12-22",
   "folgen_pro_tag": 2,
   "beitraege_pro_tag": 5,
+  "abfragen_pro_tag": 15,
   "max_alter_stunden": 30,
   "konten": [
    "finanztip",

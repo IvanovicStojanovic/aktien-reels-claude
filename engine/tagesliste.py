@@ -72,12 +72,23 @@ def folgen(konten, heute):
     return konten[i:i + n] if i >= 0 else []
 
 
+def auswahl(konten, heute):
+    """Konten für heute: ein Fenster, das täglich weiterrückt, plus die Folgen-Vorschläge. Ein Aufruf je Konto,
+    das Aufruflimit der App teilen sich alle Workflows."""
+    n = min(AKT.get("abfragen_pro_tag", 15), len(konten))
+    i = heute.toordinal() * n
+    fenster = [konten[(i + k) % len(konten)] for k in range(n)]
+    return list(dict.fromkeys(folgen(konten, heute) + fenster))
+
+
 def main():
     if not graph.ready():
         note("❌ IG_USER_ID oder IG_ACCESS_TOKEN fehlt")
         return 1
     now = datetime.now(timezone.utc)
-    namen = AKT.get("konten", [])
+    heute = now.astimezone(ZoneInfo("Europe/Berlin")).date()
+    alle = AKT.get("konten", [])
+    namen = alle if "--pruefen" in sys.argv else auswahl(alle, heute)
     treffer, daten = [], {}
     for name in namen:
         try:
@@ -85,6 +96,9 @@ def main():
         except graph.GraphError as e:
             if graph.token_expired(e):
                 raise
+            if graph.limit_erreicht(e):
+                note("⚠️ Aufruflimit der App erreicht, Abfrage abgebrochen")
+                break
             print(f"NICHT ABRUFBAR {name}: {e}")
             continue
         if "--pruefen" in sys.argv:
@@ -99,7 +113,7 @@ def main():
             treffer.append(b)
     for b in sorted(treffer, key=lambda b: -b["punkte"])[:AKT.get("beitraege_pro_tag", 5)]:
         print("BEITRAG " + json.dumps(b, ensure_ascii=False))
-    for name in folgen(namen, now.astimezone(ZoneInfo("Europe/Berlin")).date()):
+    for name in folgen(alle, heute):
         bd = daten.get(name)
         if bd:
             print("FOLGEN " + json.dumps({"konto": name, "name": bd.get("name"), "follower": bd.get("followers_count"),

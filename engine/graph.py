@@ -79,3 +79,8 @@ def rechte():
 
 def token_expired(err):
     return isinstance(err, GraphError) and err.code in (190, 102)
+
+
+def limit_erreicht(err):
+    """Aufruflimit der App. Gilt auch für Posten und Lernen, deshalb dann sofort aufhören."""
+    return isinstance(err, GraphError) and err.code in (4, 17, 32, 613)
