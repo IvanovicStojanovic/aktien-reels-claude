@@ -1,0 +1,294 @@
+{
+ "id": "2026-12-22-nvidia",
+ "company": "Nvidia",
+ "bereich": "news",
+ "urgency": "EIL",
+ "heikel": null,
+ "themen_tokens": [
+  "nvidia",
+  "chip",
+  "export",
+  "exportkon",
+  "kongress",
+  "asml"
+ ],
+ "intern": "Interessant: Neuer Stand zum Reel vom 21.12.: Gesetz ist durch den Kongress und trifft jetzt Verbündete in Europa.",
+ "experiment": {
+  "dimension": "bildmix",
+  "variante": "fotos",
+  "standard": "gemischt",
+  "anleitung": "Möglichst viele echte Fotos (Commons) als Hintergrund und Bildtafel"
+ },
+ "caption": "331 zu 0: Das US-Repräsentantenhaus hat am Montag schärfere Regeln für Chip-Exporte beschlossen. Verbündete sollen beim Druck auf China mitziehen. Die Niederlande halten das Gesetz für unnötig und unklug.\n\nSoll Europa mitziehen?\n\nQuellen: Auswärtiger Ausschuss des US-Repräsentantenhauses, Regierung der Niederlande, Reuters, Benzinga\nMit KI erstellt.\n\n#news #usa #china #europa #chips #asml #wirtschaft",
+ "facts": [
+  {
+   "text": "Das US-Repräsentantenhaus hat am Montag, 21. Dezember 2026, den Export Controls Modernization Act, ein Gesetzespaket mit schärferen Regeln für Chip-Exporte nach China, mit 331 zu 0 Stimmen beschlossen. Das Gesetz geht jetzt an Präsident Donald Trump.",
+   "sources": [
+    {
+     "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.thedailystar.net/news/world/united-states/news/us-house-approves-broad-chips-export-control-legislation-sends-bill-trump-4366741",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Laut Auswärtigem Ausschuss des Repräsentantenhauses stoppt der enthaltene MATCH Act den Verkauf besonders wichtiger Maschinen für die Chip-Herstellung (chokepoint chipmaking equipment) an China und drängt Verbündete, gleiche Kontrollen einzuführen.",
+   "sources": [
+    {
+     "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.koreatimes.co.kr/world/20261222/us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Ziehen Verbündete nicht innerhalb von 150 Tagen mit, führt die US-Regierung laut Auswärtigem Ausschuss selbst entsprechende Exportkontrollen ein, und zwar für Chip-Maschinen mit US-Technik, die in den USA und in verbündeten Ländern hergestellt werden.",
+   "sources": [
+    {
+     "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
+     "tier": "A"
+    },
+    {
+     "url": "https://investinglive.com/news/us-chip-bill-puts-asml-in-the-firing-line-four-ways-china-could-hit-back",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Reuters würde das Gesetz Verbündete wie die Niederlande und Japan zu schärferen Exportkontrollen zwingen; betroffen wären auch Maschinen des niederländischen Herstellers ASML. Laut Benzinga könnten die Beschränkungen ASML treffen.",
+   "sources": [
+    {
+     "url": "https://www.koreatimes.co.kr/world/20261222/us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.benzinga.com/markets/tech/26/12/64364146/chip-export-bill-china-eu-trump",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Die Regierung der Niederlande bedauert die Verabschiedung des MATCH Act, nennt das Gesetz unnötig und unklug (unnecessary and ill-advised) und will mit ihren EU-Partnern weiter gegen die Umsetzung arbeiten.",
+   "sources": [
+    {
+     "url": "https://www.government.nl/documents/2026/12/21/statement-by-the-netherlands-on-the-passage-of-the-match-act",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.koreatimes.co.kr/world/20261222/us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Reuters kritisierte auch die EU-Kommission das Gesetz. Laut Benzinga bedauert die EU-Kommission die Verabschiedung und sieht noch Zeit für eine Einigung zwischen der EU und den USA.",
+   "sources": [
+    {
+     "url": "https://www.koreatimes.co.kr/world/20261222/us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.benzinga.com/markets/tech/26/12/64364146/chip-export-bill-china-eu-trump",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Reuters und Benzinga antwortete das Weiße Haus zunächst nicht auf die Frage, ob Trump das Gesetz unterschreiben will.",
+   "sources": [
+    {
+     "url": "https://www.thedailystar.net/news/world/united-states/news/us-house-approves-broad-chips-export-control-legislation-sends-bill-trump-4366741",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.benzinga.com/markets/tech/26/12/64364146/chip-export-bill-china-eu-trump",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Weltlage · Chip-Streit",
+  "hinweis": "",
+  "max_seconds": 40,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Eilmeldung",
+    "accent": "red",
+    "text": "US-Kongress macht *Druck* auf *Europa*. Warum?",
+    "sub": "Es geht um Chips.",
+    "bg": {
+     "kind": "photo",
+     "wiki": "Berlaymont-Gebäude",
+     "query": "Berlaymont building"
+    },
+    "beats": [
+     {
+      "say": "Der US-Kongress macht Druck auf Europa. Warum? Es geht um Chips.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "331 zu 0 Stimmen",
+    "media": {
+     "kind": "photo",
+     "commons": "File:United States Capitol west front edit2.jpg",
+     "query": "United States Capitol"
+    },
+    "source": "Quelle: Auswärtiger Ausschuss, US-Repräsentantenhaus",
+    "beats": [
+     {
+      "say": "331 zu 0 Stimmen. Das Repräsentantenhaus will schärfere Regeln für Chip-Exporte.",
+      "stage": 0
+     },
+     {
+      "say": "Und darin steckt eine Frist.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Das Ziel: China",
+    "media": {
+     "kind": "map",
+     "countries": [
+      "CHN"
+     ],
+     "focus": "CHN",
+     "label": "China"
+    },
+    "source": "Quelle: Auswärtiger Ausschuss, US-Repräsentantenhaus",
+    "beats": [
+     {
+      "say": "Das Ziel: China. Dorthin sollen besonders wichtige Chip-Maschinen nicht mehr verkauft werden.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "bignumber",
+    "label": "Frist für Verbündete",
+    "value": "150 Tage",
+    "value_color": "amber",
+    "sub": "Sonst greifen die USA selbst ein",
+    "bg": {
+     "kind": "photo",
+     "wiki": "Wafer",
+     "query": "silicon wafer"
+    },
+    "source": "Quelle: Auswärtiger Ausschuss, US-Repräsentantenhaus",
+    "beats": [
+     {
+      "say": "Die Frist für Verbündete: 150 Tage. Dann sollen sie mitziehen.",
+      "stage": 0
+     },
+     {
+      "say": "Sonst greifen die USA selbst ein. Auch bei Maschinen von dort, wenn US-Technik drinsteckt.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Betroffen: auch ASML",
+    "media": {
+     "kind": "photo",
+     "commons": "File:ASML headquarters Veldhoven.jpg",
+     "query": "ASML Veldhoven"
+    },
+    "source": "Quelle: Reuters",
+    "beats": [
+     {
+      "say": "Betroffen wären laut Reuters auch Maschinen von ASML aus den Niederlanden.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Unnötig und unklug",
+    "media": {
+     "kind": "photo",
+     "wiki": "Binnenhof (Den Haag)",
+     "query": "Binnenhof Den Haag"
+    },
+    "source": "Quelle: Regierung der Niederlande",
+    "beats": [
+     {
+      "say": "Und die Niederlande? Die Regierung nennt das Gesetz unnötig und unklug.",
+      "stage": 0
+     },
+     {
+      "say": "Mit EU-Partnern will sie dagegenhalten.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Und jetzt?",
+    "cards": [
+     {
+      "big": "Donald Trump",
+      "small": "Unterschreibt er? Das Weiße Haus antwortete zunächst nicht",
+      "color": "amber",
+      "stage": 0,
+      "photo": {
+       "wiki": "Donald Trump",
+       "query": "Donald Trump official portrait"
+      }
+     }
+    ],
+    "source": "Quelle: Reuters",
+    "beats": [
+     {
+      "say": "Jetzt liegt es bei Donald Trump. Unterschreibt er?",
+      "stage": 0
+     },
+     {
+      "say": "Das Weiße Haus antwortete laut Reuters zunächst nicht.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Soll Europa mitziehen?",
+    "sub": "Schreib es in die Kommentare.",
+    "lines": [
+     "Quellen: US-Repräsentantenhaus, Regierung der Niederlande, Reuters, Benzinga",
+     "Stand: Dienstagmorgen",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Soll Europa mitziehen? Schreib es in die Kommentare.",
+      "stage": 0
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "geprueft": 7,
+  "probleme": [],
+  "nicht_pruefbar": [
+   "Fakt 3 (nicht blockierend): Die 150-Tage-Frist ist durch die A-Quelle (Auswärtiger Ausschuss) bestätigt. Die als zweite Quelle angegebene Korea Times nennt laut Abruf keine 150 Tage, belegt diese Zahl also nicht."
+  ],
+  "agent": "unabhaengig"
+ }
+}

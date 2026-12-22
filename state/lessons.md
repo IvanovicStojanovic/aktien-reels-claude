@@ -31,3 +31,4 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 ## Verlauf
 - 2026-12-21: Datei angelegt.
 - 2026-12-21: 2 Posts pro Tag, Neugier-Modus eingeführt (Ivan).
+- KW 52: Bericht noch ohne Posts mit 24-Stunden-Zahlen, daher keine Muster. Test bleibt der Neugier-Modus.
