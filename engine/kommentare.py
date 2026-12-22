@@ -32,6 +32,8 @@ RULES = {"automatisch": False, "max_pro_lauf": 10, "tage": 14}
 RULES.update({k: v for k, v in load_json(os.path.join(ROOT, "config.json"), {}).get("kommentare", {}).items()
               if not k.startswith("_")})
 MAX_ZEICHEN = 300
+ERSATZFRAGEN = ["Was ist eure Meinung dazu? 👇", "Wie seht ihr das? Schreibt es gern in die Kommentare.",
+                "Was denkt ihr, wie geht das weiter?", "Findet ihr das richtig oder falsch? 👇"]
 VERBOTEN = [
     (r"https?://|www\.", "enthält einen Link"),
     (r"\b(?:kauft?|verkauft?|kaufen|verkaufen|einsteigen|aussteigen|nachkaufen)\b.{0,30}\b(?:jetzt|sofort|unbedingt)\b"
@@ -54,6 +56,25 @@ def text_fehler(text):
         if re.search(muster, text, re.I):
             return grund
     return None
+
+
+def erster_text(item):
+    """Frage für den ersten eigenen Kommentar: aus dem Auftrag ("erster_kommentar"), sonst eine allgemeine.
+    Bei heiklen Themen nie die allgemeine."""
+    text = (item.get("erster_kommentar") or "").strip()
+    if text and not text_fehler(text):
+        return text
+    if item.get("heikel"):
+        return None
+    return ERSATZFRAGEN[sum(map(ord, item.get("id", ""))) % len(ERSATZFRAGEN)]
+
+
+def erster_kommentar(item, media_id):
+    """Kommentiert das eigene, gerade gepostete Reel. Gibt die Kommentar-ID zurück oder None."""
+    text = erster_text(item)
+    if RULES.get("erster_kommentar") is not True or not text:
+        return None
+    return graph.post(f"{media_id}/comments", message=text).get("id")
 
 
 def seiten(path, **params):
