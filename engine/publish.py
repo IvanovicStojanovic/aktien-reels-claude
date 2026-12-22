@@ -146,6 +146,12 @@ def titelbild_url(item):
     datei, repo = item.get("titelbild_datei"), os.environ.get("GITHUB_REPOSITORY")
     if not datei or not repo or not os.path.exists(os.path.join(ROOT, datei)):
         return None
+    tag = item.get("titelbild_tag")
+    if tag:  # Steht ein Datum im Bild und wird später gepostet, die Fassung ohne Datum nehmen.
+        if tag != datetime.now(BERLIN).date().isoformat():
+            datei = datei.replace("_titelbild.jpg", "_titelbild_ohne.jpg")
+            if not os.path.exists(os.path.join(ROOT, datei)):
+                return None
     return f"https://raw.githubusercontent.com/{repo}/main/{datei}"
 
 

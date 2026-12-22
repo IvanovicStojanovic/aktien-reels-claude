@@ -37,7 +37,8 @@ def publish_preview(item_id, out):
     dest = os.path.join(ROOT, "drafts")
     os.makedirs(dest, exist_ok=True)
     for src, name in (("reel_vorschau.mp4", f"{item_id}_vorschau.mp4"), ("reel_bogen.jpg", f"{item_id}_bogen.jpg"),
-                      ("reel_cover.jpg", f"{item_id}_cover.jpg"), ("reel_titelbild.jpg", f"{item_id}_titelbild.jpg")):
+                      ("reel_cover.jpg", f"{item_id}_cover.jpg"), ("reel_titelbild.jpg", f"{item_id}_titelbild.jpg"),
+                      ("reel_titelbild_ohne.jpg", f"{item_id}_titelbild_ohne.jpg")):
         if os.path.exists(os.path.join(out, src)):
             shutil.copy(os.path.join(out, src), os.path.join(dest, name))
     # nur die neuesten 8 Vorschauen behalten, damit das Repo klein bleibt
@@ -45,7 +46,7 @@ def publish_preview(item_id, out):
     for f in old:
         os.remove(f)
         for jpg in (f.replace("_vorschau.mp4", "_bogen.jpg"), f.replace("_vorschau.mp4", "_cover.jpg"),
-                    f.replace("_vorschau.mp4", "_titelbild.jpg")):
+                    f.replace("_vorschau.mp4", "_titelbild.jpg"), f.replace("_vorschau.mp4", "_titelbild_ohne.jpg")):
             if os.path.exists(jpg):
                 os.remove(jpg)
 
@@ -111,7 +112,10 @@ def titelbild_bauen(item, spec, out):
             raise RuntimeError("Foto zum Umriss nicht gefunden")
     if not fotos:
         raise RuntimeError("kein Foto vorhanden")
-    titelbild.bauen(item, fotos[0]["file"], os.path.join(out, "reel_titelbild.jpg"), variante)
+    tag = titelbild.heute()
+    titelbild.bauen(item, fotos[0]["file"], os.path.join(out, "reel_titelbild.jpg"), variante, tag,
+                    os.path.join(out, "reel_titelbild_ohne.jpg"))
+    item["titelbild_tag"] = tag.isoformat() if variante == "A" else ""
     item["titelbild_datei"] = f"drafts/{item['id']}_titelbild.jpg"
     nachweis = str(fotos[0].get("credit") or "")
     zeile = "Titelbild: " + nachweis.replace("Foto: ", "Foto von ")

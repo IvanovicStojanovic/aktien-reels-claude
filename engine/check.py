@@ -65,7 +65,10 @@ def domain(url):
 
 def visible_texts(item):
     texts = [("Caption", ln) for ln in item.get("caption", "").splitlines()
-             if not ln.strip().lower().startswith("quellen")]
+             if not ln.strip().lower().startswith(("quellen", "titelbild: foto von"))]
+    if isinstance(item.get("titelbild"), dict):
+        tb = item["titelbild"]
+        texts += [("Titelbild", str(x).replace("*", "")) for x in [tb.get("oben") or ""] + list(tb.get("zeilen") or []) if x]
     if item.get("erster_kommentar"):
         texts.append(("Erster Kommentar", str(item["erster_kommentar"])))
     for i, sc in enumerate(item["spec"]["scenes"], 1):

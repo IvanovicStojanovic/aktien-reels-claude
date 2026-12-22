@@ -21,6 +21,7 @@ import json
 import os
 import sys
 import urllib.request
+from zoneinfo import ZoneInfo
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
@@ -190,7 +191,12 @@ def pruefen(tb, variante="B"):
     return p
 
 
-def bauen(item, foto, ziel, variante="B", heute=None):
+def heute():
+    return datetime.datetime.now(ZoneInfo("Europe/Berlin")).date()
+
+
+def bauen(item, foto, ziel, variante="B", tag=None, ohne=None):
+    """Baut das Titelbild. ohne = zweiter Pfad für dieselbe Fassung ohne Datum (nur Variante A)."""
     tb = item["titelbild"]
     probleme = pruefen(tb, variante)
     if probleme:
@@ -210,7 +216,7 @@ def bauen(item, foto, ziel, variante="B", heute=None):
     else:
         o = nach_umriss(src, tb["umriss"]) if tb.get("umriss") else None if tb.get("person") else freistellen(src)
         im = verlauf(globus(tb.get("land") or []), [(0, .55), (420, .35), (620, 0), (1200, .05), (1420, .75), (H, .98)])
-        tag = heute or datetime.date.today()
+        tag = tag or heute()
         oben = (reihe, farbe, f"{TAGE[tag.weekday()]}, {tag.day}. {MONATE[tag.month - 1]}") if variante == "A" else \
             (str(tb["oben"]).upper(), GELB, reihe)
         if o is None:  # Foto unverändert, läuft oben und unten ins Dunkle aus
@@ -221,8 +227,14 @@ def bauen(item, foto, ziel, variante="B", heute=None):
             im.alpha_composite(f, (0, 500))
         else:
             motiv_setzen(im, o)
-        kopf(im, *oben)
-        im = verlauf(im, [(0, 0), (1180, 0), (1400, .72), (1560, .93), (H, .98)])
+        fassungen = [(ziel, oben)] + ([(ohne, (*oben[:2], ""))] if ohne and variante == "A" else [])
+        for pfad, o3 in fassungen:
+            x = im.copy()
+            kopf(x, *o3)
+            x = verlauf(x, [(0, 0), (1180, 0), (1400, .72), (1560, .93), (H, .98)])
+            schlagzeile(x, tb["zeilen"])
+            x.convert("RGB").save(pfad, quality=92)
+        return ziel
     schlagzeile(im, tb["zeilen"])
     im.convert("RGB").save(ziel, quality=92)
     return ziel
