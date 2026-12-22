@@ -32,7 +32,7 @@ from historie import load_json, note, save_json  # noqa: E402
 BERLIN = ZoneInfo("Europe/Berlin")
 LIMIT_CODES = (4, 17, 32, 613)
 STANDARD = {"tage": 45, "min_alter_stunden": 24, "min_faktor": 2.0, "min_aufrufe": 20000,
-            "min_reels_je_konto": 5, "min_basis_anteil": 0.05, "max_je_konto": 3, "liste": 30, "vermessen": 12}
+            "min_reels_je_konto": 5, "min_basis_anteil": 0.05, "max_je_konto": 3, "liste": 30, "vermessen": 16}
 FELDER = ("id,caption,like_count,comments_count,view_count,timestamp,permalink,"
           "media_type,media_product_type,media_url,thumbnail_url")
 
