@@ -152,7 +152,7 @@
     "kicker": "Kurz erklärt",
     "accent": "red",
     "text": "Hängen bei dir *Govee-Lichter?* Fremde hätten sie *steuern* können.",
-    "sub": "Und nicht nur die Lichter.",
+    "sub": "Das gilt nicht nur für Lichter.",
     "bg": {
      "kind": "photo",
      "commons": "File:Christmas lights galore.jpg",
@@ -165,7 +165,7 @@
     },
     "beats": [
      {
-      "say": "Hängen bei dir Govee-Lichter? Fremde hätten sie steuern können. Und nicht nur die Lichter.",
+      "say": "Hängen bei dir Govee-Lichter? Fremde hätten sie steuern können. Das gilt nicht nur für Lichter.",
       "stage": 0
      }
     ]
@@ -235,7 +235,7 @@
     "source": "Quelle: Bericht des Forschers (GitHub)",
     "beats": [
      {
-      "say": "Darunter auch Heizgeräte und Wasserkocher.",
+      "say": "Darunter sind auch Heizgeräte und Wasserkocher.",
       "stage": 0
      }
     ]
@@ -251,7 +251,7 @@
     "source": "Quellen: Bericht des Forschers, Android Authority",
     "beats": [
      {
-      "say": "Die gute Nachricht: Die Hauptursache ist seit November behoben.",
+      "say": "Die gute Nachricht ist: Die Hauptursache wurde im November behoben.",
       "stage": 0
      },
      {
@@ -327,38 +327,6 @@
    }
   ]
  },
- "nach_faktencheck_geaendert": "Nur gekürzt (Szene 3: 'geheimer' gestrichen und Sätze zusammengezogen, Szene 5: 'Lampen, aber' gestrichen) und Fotos in Szene 1, 6, 8 getauscht. Keine neuen Angaben. Kicker auf Reihenname geändert, Hervorhebung im Hook korrigiert, Fotos in Szene 1 und 8 angepasst. 37,6 Millionen auf 'mehr als 37 Millionen' abgerundet (exakt laut Quelle: 37.614.802), damit die Stimme es sauber spricht.",
- "reihe": "erklaert",
- "medien": [
-  "Szene 2: photo -> photo",
-  "Szene 3: photo -> photo",
-  "Szene 5: photo -> photo",
-  "Szene 6: photo -> photo",
-  "Szene 7: photo -> photo",
-  "Szene 1: photo -> photo",
-  "Szene 4: photo -> photo",
-  "Szene 8: photo -> photo"
- ],
- "cover_ms": 5440,
- "technik": {
-  "ok": true,
-  "fehler": [],
-  "hinweise": [],
-  "werte": {
-   "dauer": 42.8,
-   "groesse_mb": 12.7,
-   "aufloesung": "1080x1920",
-   "fps": 30.0,
-   "lautheit_lufs": -15.9,
-   "spitze_dbfs": -4.2,
-   "lange_pausen": [],
-   "schwarze_stellen": [],
-   "woerter_pro_sekunde": 2.68
-  }
- },
- "render": {
-  "run_id": "51070696194",
-  "artifact": "reels-25",
-  "ts": "2026-12-22T13:35:25+00:00"
- }
+ "nach_faktencheck_geaendert": "Nur gekürzt (Szene 3: 'geheimer' gestrichen und Sätze zusammengezogen, Szene 5: 'Lampen, aber' gestrichen) und Fotos in Szene 1, 6, 8 getauscht. Keine neuen Angaben. Kicker auf Reihenname geändert, Hervorhebung im Hook korrigiert, Fotos in Szene 1 und 8 angepasst. 37,6 Millionen auf 'mehr als 37 Millionen' abgerundet (exakt laut Quelle: 37.614.802), damit die Stimme es sauber spricht. Drei Sätze mit Verb versehen (Ivans Regel), Inhalt gleich.",
+ "reihe": "erklaert"
 }
