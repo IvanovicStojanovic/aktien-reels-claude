@@ -1,0 +1,53 @@
+name: Kommentare
+# Abruf: offene Kommentare unter den eigenen Reels und die Tagesliste, nur lesend, Ergebnis steht im Log.
+# Antworten: postet Antworten aus antworten/ unter den eigenen Reels (ohne Freigabe nur mit kommentare.automatisch=true).
+on:
+  push:
+    branches: [main]
+    paths: ["antworten/*.json"]
+  workflow_dispatch:
+    inputs:
+      aufgabe:
+        description: "Was tun?"
+        type: choice
+        options: [abruf, antworten]
+        default: abruf
+      freigeben:
+        description: "Antworten aus antworten/ freigeben und posten"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+env:
+  IG_USER_ID: ${{ secrets.IG_USER_ID }}
+  IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+  IG_LOGIN_TYPE: ${{ vars.IG_LOGIN_TYPE || 'facebook' }}
+  GRAPH_VERSION: ${{ vars.GRAPH_VERSION || 'v25.0' }}
+jobs:
+  abruf:
+    if: github.event_name == 'workflow_dispatch' && inputs.aufgabe == 'abruf'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tagesliste
+        run: python3 engine/tagesliste.py
+      - name: Offene Kommentare
+        if: always()
+        run: python3 engine/kommentare.py abruf
+  antworten:
+    if: github.event_name == 'push' || inputs.aufgabe == 'antworten'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    concurrency:
+      group: repo-write
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - name: Antworten posten
+        run: python3 engine/kommentare.py antworten ${{ inputs.freigeben && '--freigeben' || '' }}
+      - name: Status speichern
+        if: always()
+        run: bash engine/commit_state.sh "Kommentare ${{ github.run_number }}"
