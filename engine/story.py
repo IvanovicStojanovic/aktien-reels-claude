@@ -49,13 +49,13 @@ def container(url):
 
 def hochladen(url):
     cid = container(url)
-    for _ in range(30):
+    for _ in range(12):  # wenige Abfragen, damit Meta uns nicht für auffällig hält
+        time.sleep(30)
         st = graph.get(cid, fields="status_code,status")
         if st.get("status_code") == "FINISHED":
             return cid
         if st.get("status_code") in ("ERROR", "EXPIRED"):
             raise RuntimeError(f"Verarbeitung fehlgeschlagen: {st}")
-        time.sleep(10)
     raise RuntimeError("Verarbeitung dauert zu lange")
 
 
