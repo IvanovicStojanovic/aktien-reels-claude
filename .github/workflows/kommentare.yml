@@ -30,11 +30,22 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Token prüfen
-        run: python3 engine/tokencheck.py
-      - name: Offene Kommentare
-        if: always()
-        run: python3 engine/kommentare.py abruf
+      - name: Genau ein Lesezugriff
+        run: |
+          python3 - <<'PY'
+          import sys, urllib.request, urllib.error
+          sys.path.insert(0, "engine")
+          import graph
+          host, ver, ig, tok = graph.conf()
+          r = urllib.request.Request(f"{host}/{ver}/{ig}?fields=username", headers={"Authorization": f"Bearer {tok}"})
+          try:
+              a = urllib.request.urlopen(r, timeout=60); print("OK", a.status)
+          except urllib.error.HTTPError as e:
+              a = e; print("FEHLER", e.code, e.read().decode(errors="replace").replace(tok, "***"))
+          for k, v in a.headers.items():
+              if k.lower() in ("x-app-usage", "x-business-use-case-usage", "www-authenticate", "x-fb-trace-id"):
+                  print(k, v)
+          PY
   antworten:
     if: github.event_name == 'push' || inputs.aufgabe == 'antworten'
     runs-on: ubuntu-latest
