@@ -35,7 +35,7 @@ from historie import load_json, note, save_json  # noqa: E402
 BERLIN = ZoneInfo("Europe/Berlin")
 LIMIT_CODES = (4, 17, 32, 613)
 STANDARD = {"tage": 45, "min_alter_stunden": 24, "min_faktor": 2.5, "min_aufrufe": 20000,
-            "min_reels_je_konto": 5, "min_basis_anteil": 0.05, "max_je_konto": 3, "liste": 30, "max_videos": 40}
+            "min_reels_je_konto": 5, "min_basis_anteil": 0.05, "min_anteil": 0.005, "max_je_konto": 3, "liste": 30, "max_videos": 40}
 FELDER = ("id,caption,like_count,comments_count,view_count,timestamp,permalink,"
           "media_type,media_product_type,media_url,thumbnail_url")
 
@@ -60,9 +60,13 @@ def hole_konto(name):
 
 def reels_mit_faktor(name, konto, c, now):
     """Reels des Kontos im Zeitraum, jeweils mit Faktor gegen den Median des Kontos."""
+    # Test-Reels (nur Nicht-Followern gezeigt, oft unter 200 Aufrufe) wuerden Median und Vergleich verzerren
+    untergrenze = c["min_anteil"] * (konto.get("followers_count") or 0)
     reels = []
     for m in konto.get("media", {}).get("data", []):
         if m.get("media_product_type") != "REELS" or not m.get("view_count") or not m.get("timestamp"):
+            continue
+        if m["view_count"] < untergrenze:
             continue
         alter = now - ts(m["timestamp"])
         if timedelta(hours=c["min_alter_stunden"]) <= alter <= timedelta(days=c["tage"]):
@@ -114,7 +118,7 @@ _modell = None
 
 
 def transkript(pfad):
-    """Gesprochener Text als Liste (Start, Ende, Text). Ohne faster-whisper: None."""
+    """Gesprochener Text der ersten 40 Sekunden als Liste (Start, Ende, Text). Ohne faster-whisper: None."""
     global _modell
     try:
         from faster_whisper import WhisperModel
@@ -123,7 +127,7 @@ def transkript(pfad):
     if _modell is None:
         _modell = WhisperModel("small", device="cpu", compute_type="int8")
     import numpy as np
-    ton = subprocess.run(["ffmpeg", "-v", "error", "-i", pfad, "-vn", "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
+    ton = subprocess.run(["ffmpeg", "-v", "error", "-i", pfad, "-t", "40", "-vn", "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
                          capture_output=True, check=True).stdout
     if not ton:
         return []
@@ -229,7 +233,7 @@ def vermesse(r):
         r["gesprochen"] = woerter >= 10
         if r["gesprochen"]:
             r["erster_satz"] = erster_satz(" ".join(t[2] for t in text))
-            r["woerter_pro_sekunde"] = round(woerter / sekunden, 1)
+            r["woerter_pro_sekunde"] = round(woerter / min(sekunden, 40), 1)
 
 
 def zahl(v):
@@ -257,7 +261,8 @@ def bericht(treffer, schwach_liste, vergleich, anzahl, videos, konten, now):
     pz = lambda v: f"{v * 100:.0f} %"  # noqa: E731
     L = [f"# Virale Reels der Nische, Stand {now.astimezone(BERLIN):%d.%m.%Y}", "",
          "Automatisch aus engine/viral.py. Faktor = Aufrufe geteilt durch den Median des Kontos "
-         "(mindestens 5 % der Follower). Aufrufe können bezahlte Werbung enthalten. "
+         "(mindestens 5 % der Follower). Reels mit Aufrufen unter 0,5 % der Follower gelten als "
+         "Test-Reels und zählen nicht. Aufrufe können bezahlte Werbung enthalten. "
          "Prinzip übernehmen (Hook-Art, Aufbau, Auslöser zum Teilen), nie Text, Bild oder Ton.", "",
          "## Was starke von schwachen Reels unterscheidet", "",
          f"Je Konto stärkstes gegen schwächstes Viertel, zusammen {anzahl[0]} gegen {anzahl[1]} Reels. "
