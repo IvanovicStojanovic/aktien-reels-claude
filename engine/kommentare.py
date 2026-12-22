@@ -3,6 +3,7 @@
 
   abruf                    offene Kommentare als Zeilen "KOMMENTAR {json}" ins Log schreiben
   antworten [--freigeben]  Antworten aus antworten/*.json posten
+  erster --id ID           fehlenden ersten Kommentar unter einem geposteten Reel nachholen
 
 Das Repo ist öffentlich: Nutzernamen und Kommentartexte werden deshalb nie gespeichert, im Log steht
 nur der Text ohne Namen und @-Erwähnungen. Kommentiert wird ausschließlich unter eigenen Beiträgen.
@@ -200,11 +201,37 @@ def cmd_antworten(freigeben):
     return 1 if fehler else 0
 
 
+def cmd_erster(item_id):
+    """Holt den ersten eigenen Kommentar nach, wenn er beim Posten gefehlt hat. Nie zweimal."""
+    datei = os.path.join(ROOT, "done", os.path.basename(item_id) + ".json")
+    item = load_json(datei, None)
+    if not item or not (item.get("gepostet") or {}).get("media_id"):
+        note(f"❌ {item_id}: kein gepostetes Reel")
+        return 1
+    if item["gepostet"].get("erster_kommentar_id"):
+        note(f"{item_id}: Erster Kommentar steht schon")
+        return 0
+    if not bereit():
+        return 1
+    kid = erster_kommentar(item, item["gepostet"]["media_id"])
+    if not kid:
+        note(f"{item_id}: kein erster Kommentar (Schalter aus oder heikles Thema)")
+        return 0
+    item["gepostet"]["erster_kommentar_id"] = kid
+    save_json(datei, item)
+    note(f"💬 {item_id}: Erster Kommentar nachgeholt")
+    return 0
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("abruf")
     p = sub.add_parser("antworten")
     p.add_argument("--freigeben", action="store_true")
+    e = sub.add_parser("erster")
+    e.add_argument("--id", required=True)
     args = ap.parse_args()
+    if args.cmd == "erster":
+        sys.exit(cmd_erster(args.id))
     sys.exit(cmd_abruf() if args.cmd == "abruf" else cmd_antworten(args.freigeben))

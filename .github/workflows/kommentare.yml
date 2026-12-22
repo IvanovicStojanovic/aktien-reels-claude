@@ -10,12 +10,15 @@ on:
       aufgabe:
         description: "Was tun?"
         type: choice
-        options: [abruf, antworten]
+        options: [abruf, antworten, erster]
         default: abruf
       freigeben:
         description: "Antworten aus antworten/ freigeben und posten"
         type: boolean
         default: false
+      id:
+        description: "Nur bei erster: ID des Reels (Dateiname in done/ ohne .json)"
+        default: ""
 permissions:
   contents: read
 env:
@@ -36,7 +39,7 @@ jobs:
         if: always()
         run: python3 engine/kommentare.py abruf
   antworten:
-    if: github.event_name == 'push' || inputs.aufgabe == 'antworten'
+    if: github.event_name == 'push' || inputs.aufgabe == 'antworten' || inputs.aufgabe == 'erster'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -46,7 +49,13 @@ jobs:
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
+      - name: Ersten Kommentar nachholen
+        if: inputs.aufgabe == 'erster'
+        env:
+          REEL_ID: ${{ inputs.id }}
+        run: python3 engine/kommentare.py erster --id "$REEL_ID"
       - name: Antworten posten
+        if: inputs.aufgabe != 'erster'
         run: python3 engine/kommentare.py antworten ${{ inputs.freigeben && '--freigeben' || '' }}
       - name: Status speichern
         if: always()
