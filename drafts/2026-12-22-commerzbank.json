@@ -303,5 +303,37 @@
    "Fakt 5 und 7 (Einordnung): Der Kurierverlag-Artikel wurde wegen des Budgets nicht geöffnet. Geprüft ist nur, dass der Sprechtext die Filialaussage mit 'laut Kurierverlag' zuschreibt."
   ],
   "agent": "unabhaengig"
+ },
+ "medien": [
+  "Szene 3: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 2: Karte 1 Foto -> ok",
+  "Szene 4: Karte 1 Foto -> ok"
+ ],
+ "cover_ms": 4420,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Länger als Ziel: 47 s bei 42 s"
+  ],
+  "werte": {
+   "dauer": 47.1,
+   "groesse_mb": 10.5,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.6,
+   "spitze_dbfs": -4.3,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.69
+  }
+ },
+ "render": {
+  "run_id": "51063021699",
+  "artifact": "reels-19",
+  "ts": "2026-12-22T12:58:19+00:00"
  }
 }
