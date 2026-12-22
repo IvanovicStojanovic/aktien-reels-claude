@@ -1070,15 +1070,15 @@ def schatten_text(lines, f, fill, gap=1.1):
 def layout_voll(sc):
     if not sc.get("text"):
         return [], []
-    f, lines, ok = fit_lines(sc["text"], "xbold", sizes(112, 60), 940, 2)
+    f, lines, ok = fit_lines(sc["text"], "xbold", sizes(112, 44), 940, 2)
     return [El(0, 350, schatten_text(lines, f, COL["white"]), anim="slam")], [] if ok else ["Überschrift zu lang"]
 
 
 def layout_person(sc):
     """Name und Aussage gross unter dem bildfuellenden Portraet."""
     c, issues = sc["cards"][0], []
-    f, lines, ok = fit_lines(c["big"], "xbold", sizes(128, 60), 940, 2)
-    f2, l2, ok2 = fit_lines(c["small"], "bold", sizes(50, 34, 2), 900, 3)
+    f, lines, ok = fit_lines(c["big"], "xbold", sizes(128, 42), 940, 2)
+    f2, l2, ok2 = fit_lines(c["small"], "bold", sizes(50, 30, 2), 900, 4)
     if not (ok and ok2):
         issues.append("Text zur Person zu lang")
     a = schatten_text(lines, f, color(c.get("color", "white")))
