@@ -185,6 +185,15 @@ def cmd_posten(a):
     os.remove(path)
     remember(item, "gepostet", mid)
     note(f"✅ {a.id} gepostet: {info.get('permalink', mid)}")
+    try:  # erst nach dem Speichern: Ein Fehler hier darf den Post nie als gescheitert erscheinen lassen
+        import kommentare
+        kid = kommentare.erster_kommentar(item, mid)
+        if kid:
+            item["gepostet"]["erster_kommentar_id"] = kid
+            save_json(os.path.join(ROOT, "done", a.id + ".json"), item)
+            note("💬 Erster Kommentar steht unter dem Reel")
+    except Exception as e:  # noqa: BLE001
+        note(f"⚠️ {a.id}: Erster Kommentar nicht gepostet (Reel ist online): {e}")
     return 0
 
 

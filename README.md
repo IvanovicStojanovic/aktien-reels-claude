@@ -68,4 +68,5 @@ Für die Zahlen braucht der Token zusätzlich die Berechtigung `instagram_manage
 ## Kommentare
 
 - **Antworten auf eigene Kommentare** (Workflow *Kommentare*, `engine/kommentare.py`): `abruf` schreibt offene Kommentare unter den eigenen Reels ins Log (ohne Nutzernamen, das Repo ist öffentlich). Claude legt Antworten als `antworten/<datum>.json` ab, der Workflow postet sie. Ohne Einzelfreigabe nur mit `config.json` → `kommentare.automatisch: true`, heikle Kommentare immer nur per Freigabe (Run workflow → *antworten* + *freigeben*).
+- **Erster Kommentar:** Direkt nach dem Posten kommentiert der Kanal das eigene Reel mit der Frage aus dem Auftrag (`erster_kommentar`), sonst mit einer allgemeinen. Ein Fehler dabei stört das Posten nicht. Schalter: `config.json` → `kommentare.erster_kommentar`.
 - Der Token braucht dafür zusätzlich `instagram_manage_comments`.

@@ -66,6 +66,8 @@ def domain(url):
 def visible_texts(item):
     texts = [("Caption", ln) for ln in item.get("caption", "").splitlines()
              if not ln.strip().lower().startswith("quellen")]
+    if item.get("erster_kommentar"):
+        texts.append(("Erster Kommentar", str(item["erster_kommentar"])))
     for i, sc in enumerate(item["spec"]["scenes"], 1):
         where = f"Szene {i}"
         texts += [(where, sc[k]) for k in KEYS if isinstance(sc.get(k), str)]
@@ -248,6 +250,8 @@ def run(item):
         errors.append("Caption länger als 2200 Zeichen")
     if cap.count("#") > 10:
         warns.append("mehr als 10 Hashtags")
+    if not item.get("erster_kommentar"):
+        warns.append("Feld erster_kommentar fehlt: Unter dem Reel erscheint nur eine allgemeine Frage")
 
     return {"ok": not errors, "errors": list(dict.fromkeys(errors)),
             "warnings": list(dict.fromkeys(warns)), "sekunden_geschaetzt": round(est)}

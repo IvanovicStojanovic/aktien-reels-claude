@@ -30,7 +30,8 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 - Alltagsnamen mit konkretem Wandel oder Duell liefen weit über dem Üblichen: Toom wird Obi (36-fach), Jysk gegen Ikea (10-fach), BYD-Werk (8-fach), McKinsey-Betriebsrat (6-fach).
 - Geld im Alltag zieht: 10 Euro auf dem Weihnachtsmarkt, Urlaub 2027 ohne Ferien, 90.000 im Depot ohne Steuer.
 - Kuriose Tagesmeldungen (Auto im Stuttgarter Bahntunnel) liefen bei drei Nachrichtenkonten gleichzeitig stark.
-- Titelbild (80 starke gegen 80 schwache Reels): mehr als 7 Wörter (40 zu 15 %) und Zahl im Bild (24 zu 8 %) öfter bei starken, ohne Schrift (9 zu 22 %) und Gesicht (59 zu 74 %) seltener. Uhrzeit und Frage im Text: kein klarer Unterschied.
+- Titelbild (80 starke gegen 80 schwache Reels): mehr als 7 Wörter (40 zu 15 %) und Zahl im Bild (24 zu 8 %) öfter bei starken, ohne Schrift (9 zu 22 %) und Gesicht (59 zu 74 %) seltener. Uhrzeit und Frage im Text: kein klarer Unterschied.- Erster Kommentar (Ivan, 22.12.): Jeder Auftrag bekommt das Feld "erster_kommentar": eine kurze Frage zum Thema, die zum Antworten einlädt (höchstens 150 Zeichen, neutral, jedes Mal anders, nicht die Frage aus der Caption). Wird nach dem Posten automatisch unter das Reel gesetzt.
+
 ## Test dieser Woche (immer nur eine Sache)
 - Neugier-Modus aktiv (seit 21.12.2026): vor jedem Skript `python3 engine/neugier.py vorschlag --id <id>` ausführen und das Ergebnis als Feld "experiment" übernehmen. Auswertung in state/experimente.md.
 
