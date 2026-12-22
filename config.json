@@ -7,7 +7,7 @@
   "mittag_ab": 12,
   "ende_ab": 20,
   "morgen": {"Mo": "erklaert", "Di": "welt", "Mi": "erklaert", "Do": "welt", "Fr": "erklaert", "Sa": "welt", "So": "erklaert"},
-  "nachmittag": {"Mo": "marken", "Di": "geld", "Mi": "marken", "Do": "geld", "Fr": "marken", "Sa": "kurios", "So": "woche"},
+  "nachmittag": {"Mo": "marken", "Di": "welt", "Mi": "marken", "Do": "geld", "Fr": "marken", "Sa": "kurios", "So": "woche"},
   "reihen": {
    "erklaert": {
     "name": "Kurz erklärt",
