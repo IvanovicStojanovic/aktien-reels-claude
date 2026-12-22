@@ -1,4 +1,6 @@
 {
+ "titelbild": "A",
+ "_titelbild": "Eigenes Titelbild (engine/titelbild.py, Ivan wählte A am 22.12.2026): A = Reihe groß, B = Zahl oder Name groß, C = Foto füllt alles, aus = Standbild aus dem Video.",
  "stil": "v4",
  "_stil": "v4 = Globus als Bühne (Ivan, 22.12.2026). Zurück: v3 = Fotos bildfüllend, v2 = Tafeln.",
  "plan": {
@@ -6,7 +8,7 @@
   "_hinweis": "Sendeplan (Ivan, 22.12.2026). Vorliebe, kein Zwang: Ohne gutes Thema für die Reihe gewinnt das stärkste andere. Siehe engine/plan.py.",
   "mittag_ab": 12,
   "ende_ab": 20,
-  "morgen": {"Mo": "erklaert", "Di": "erklaert", "Mi": "erklaert", "Do": "erklaert", "Fr": "erklaert", "Sa": "erklaert", "So": "erklaert"},
+  "morgen": {"Mo": "erklaert", "Di": "welt", "Mi": "erklaert", "Do": "welt", "Fr": "erklaert", "Sa": "welt", "So": "erklaert"},
   "nachmittag": {"Mo": "marken", "Di": "geld", "Mi": "marken", "Do": "geld", "Fr": "marken", "Sa": "kurios", "So": "woche"},
   "reihen": {
    "erklaert": {
@@ -14,6 +16,11 @@
     "anleitung": "Die wichtigste Nachricht des Tages, verständlich erklärt, immer mit der Folge für den Zuschauer.",
     "kategorien": ["Geopolitik", "Wirtschaft", "Tech & KI", "Auto & Mobilität", "Wissenschaft & Raumfahrt", "Politik Deutschland", "Klima & Wetter", "Geld & Alltag"],
     "firmen": true
+   },
+   "welt": {
+    "name": "Was die Welt bewegt",
+    "anleitung": "Geopolitik (Ivan, 22.12.2026): In den ersten Sekunden sagen, was passiert ist, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit 'laut ...', jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Heikle Themen (Krieg, Opfer) nicht für diesen Platz nehmen, sondern nur in der Abschlussmeldung vorschlagen.",
+    "kategorien": ["Geopolitik"]
    },
    "marken": {
     "name": "Marken im Wandel",
@@ -39,6 +46,11 @@
   }
  },
  "alltagsmarken": ["Adidas", "Puma", "BMW", "Mercedes-Benz", "Volkswagen", "Porsche", "Tesla", "BYD", "Toyota", "Renault", "Stellantis", "Ferrari", "Commerzbank", "Deutsche Bank", "Allianz", "DHL Group", "Deutsche Telekom", "Beiersdorf", "Henkel", "Lufthansa", "Zalando", "Vonovia", "Apple", "Microsoft", "Alphabet", "Amazon", "Meta", "Netflix", "OpenAI", "Xiaomi", "Nestlé", "Rewe", "Edeka", "Aldi", "Lidl", "Kaufland", "Rossmann", "Toom", "Obi", "Hornbach", "Ikea", "Jysk", "MediaMarkt", "Deichmann", "H&M", "Zara", "Shein", "Temu", "Tchibo", "Galeria", "Birkenstock", "Haribo", "Ferrero", "Milka", "Coca-Cola", "McDonald's", "Burger King", "Starbucks", "Deutsche Bahn", "Flixbus", "Ryanair", "TUI", "Sparkasse", "PayPal", "Klarna", "Spotify", "Disney", "Nintendo", "Samsung", "Miele", "Lego", "WhatsApp", "dm", "Netto"],
+ "leitlinie": {
+  "_hinweis": "Was heute passiert ist und was es für dich bedeutet (Ivan, 22.12.2026). Diese Reihen brauchen keine Folge für den Zuschauer: 'ohne_folge'.",
+  "ab": "2026-12-23",
+  "ohne_folge": ["marken", "kurios", "woche"]
+ },
  "laenge": {
   "_hinweis": "Kürzere Reels (Ivan, 22.12.2026). Ziel 25 bis 30 Sekunden. Der Prüfer lehnt längere Aufträge ab (gilt für Aufträge ab dem Datum in 'ab').",
   "ab": "2026-12-23",
@@ -91,11 +103,22 @@
   "takeover bid billion",
   "shares surge record"
  ],
+ "kursmeldung": {
+  "_hinweis": "Reine Kursmeldungen zählen weniger (Leitlinie, Ivan, 22.12.2026). Hat der Kurs einen Anlass, den mindestens 2 Redaktionen melden, gibt es keinen Abzug.",
+  "faktor": 0.4,
+  "muster": "aktie|\\bkurs|\\bdax\\b|mdax|börse|anleger|charttechnik|short|analyst|\\bshares?\\b|\\bstocks?\\b",
+  "anlass": ["fuehrungswechsel", "rueckkehr", "gewinnwarnung", "insolvenz", "uebernahme", "stellenabbau", "rueckruf_streik_hack", "justiz", "marke_im_wandel"]
+ },
  "keywords": [
+  {
+   "name": "stellenabbau",
+   "weight": 4,
+   "pattern": "stellenabbau|streicht.{0,30}(?:stellen|jobs)|baut.{0,30}(?:stellen|jobs).{0,10} ab|werksschließung|kündigungswelle|job cuts|layoffs|lays off"
+  },
   {
    "name": "marke_im_wandel",
    "weight": 4,
-   "pattern": "neuer name|umbenenn|umbenannt|heißt (?:jetzt|künftig|bald)|verschwindet|filialen|schließt.{0,30}(?:laden|läden|geschäft|märkte|werk|standort)|schließung|neuer eigentümer|preiserhöhung|wird teurer|erhöht.{0,20}preise|senkt.{0,20}preise|neues konzept|ende für|\\baus für"
+   "pattern": "neuer name|umbenenn|umbenannt|heißt (?:jetzt|künftig|bald)|verschwindet|filialen|schließt.{0,30}(?:laden|läden|geschäft|märkte|werk|standort)|\\bschließung|neuer eigentümer|preiserhöhung|wird teurer|erhöht.{0,20}preise|senkt.{0,20}preise|neues konzept|ende für|\\baus für"
   },
   {
    "name": "fuehrungswechsel",
@@ -123,13 +146,12 @@
   },
   {
    "name": "kurssturz",
-   "weight": 4,
-   "eil": true,
+   "weight": 1,
    "pattern": "bricht ein|stürzt ab|kurssturz|absturz|einbruch|plunge|tumble|sinks|crash"
   },
   {
    "name": "kurssprung",
-   "weight": 3,
+   "weight": 1,
    "pattern": "springt|schießt|rekordhoch|allzeithoch|soar|surge|record high|jump"
   },
   {
@@ -451,6 +473,7 @@
   "_hinweis": "Allgemeine Nachrichten. X dient nur als Trend-Signal, nie als Quelle.",
   "feeds": [
    "https://www.tagesschau.de/index~rss2.xml",
+   "https://www.tagesschau.de/ausland/index~rss2.xml",
    "https://www.spiegel.de/schlagzeilen/index.rss",
    "https://newsfeed.zeit.de/index",
    "https://www.n-tv.de/rss",
@@ -462,14 +485,14 @@
   ],
   "gnews_top": true,
   "gnews_suche": [
-   "Verbraucher Änderung ab Januar",
-   "Verbraucherzentrale warnt",
-   "Preise steigen Verbraucher",
-   "Rente Steuern Änderung",
-   "Krankenkasse Beitrag Zuzahlung",
-   "Deutschlandticket Preis",
-   "Strompreis Gaspreis Haushalte",
-   "kurios Meldung"
+   "Verbraucherzentrale OR Verbraucher",
+   "Rente OR Kindergeld OR Mindestlohn OR Steuererklärung",
+   "Strompreis OR Gaspreis OR Deutschlandticket OR Krankenkasse",
+   "kurios OR skurril",
+   "Sanktionen OR Zölle OR Handelsstreit",
+   "Gipfeltreffen OR Waffenruhe OR Friedensgespräche",
+   "Ölpreis OR Hormus OR OPEC",
+   "NATO OR Taiwan OR Außenminister"
   ],
   "gnews_rubriken": [
    "WORLD",
@@ -485,7 +508,7 @@
   "min_score": 10,
   "eil_min_quellen": 6,
   "cooldown_stunden": 72,
-  "top_n": 6,
+  "top_n": 12,
   "kategorien": {
    "Geld & Alltag": {
     "gewicht": 4,
@@ -493,7 +516,7 @@
    },
    "Geopolitik": {
     "gewicht": 3,
-    "muster": "\\bchina|taiwan|russland|putin|ukrain|selenskyj|\\bnato\\b|\\biran|israel|gaza|nordkorea|\\busa\\b|trump|weißes haus|white house|sanktion|zölle|\\bzoll|grönland|\\bg7\\b|\\bg20\\b|vereinte nationen|\\bun-|militär|marine|waffenruhe|\\bkrieg\\b|kreml|peking"
+    "muster": "\\bchina|taiwan|handelsstreit|gipfel|eu-kommission|eu-außenminister|außenminister|diplomat|friedensgespräch|friedensplan|freihandel|straße von hormus|\\bopec|syrien|türkei|erdogan|\\bindien|venezuela|saudi|russland|putin|ukrain|selenskyj|\\bnato\\b|\\biran|israel|gaza|nordkorea|\\busa\\b|trump|weißes haus|white house|sanktion|zölle|\\bzoll|grönland|\\bg7\\b|\\bg20\\b|vereinte nationen|\\bun-|militär|marine|waffenruhe|\\bkrieg\\b|kreml|peking"
    },
    "Wirtschaft": {
     "gewicht": 3,
