@@ -1,217 +1,113 @@
 {
- "stand": "2026-12-22 04:21 UTC",
+ "stand": "2026-12-22 12:30 UTC",
  "aufgabe": "EIL",
- "heute_produziert": 0,
- "feeds_ok": 28,
- "feeds_fehler": 1,
- "meldungen": 1501,
+ "heute_produziert": 1,
+ "feeds_ok": 29,
+ "feeds_fehler": 0,
+ "meldungen": 1741,
  "trends": {
   "google": [
-   "lakers – pacers",
-   "besoldung",
-   "bauer sucht frau bauern",
-   "fussball bundesliga",
-   "chiefs",
-   "richard portnow",
-   "magic – kings",
-   "rtl+",
-   "vollmond dezember 2026",
-   "chiefs – patriots"
+   "roblox",
+   "akademiker",
+   "nvidia",
+   "schneeberg",
+   "krankenhaus",
+   "marelli",
+   "andrew hayes",
+   "notarzt weimar",
+   "sylvester stallone",
+   "xbox störung"
   ],
   "x": [
-   "Lesch",
-   "Opus 5.6",
-   "Weihnachten",
-   "Happy Yalda",
+   "Säuberung",
    "Kirche",
+   "Weihnachten",
+   "Opus 5.6",
+   "Lesch",
+   "#ThaiSELECTxPondPhuwin",
+   "Sternsinger",
+   "PPP FAMILY THAI SELECT",
    "Christmas",
-   "#bauersuchtfrau",
-   "wochenstart",
-   "#s04bmg",
-   "#dasperfektedinner"
+   "Happy Yalda"
   ]
  },
  "kandidaten": [
   {
-   "company": "Nvidia",
-   "score": 32.9,
+   "company": "Commerzbank",
+   "score": 26.5,
    "urgency": "EIL",
-   "sources": 26,
+   "sources": 48,
    "keywords": [
     "fuehrungswechsel",
-    "kapital",
-    "kurssprung",
-    "politik",
-    "rueckkehr",
-    "uebernahme",
-    "zahlen"
-   ],
-   "neue_entwicklung": true,
-   "headlines": [
-    {
-     "t": "KI-Aktien wie NVIDIA im Umbruch: Morningstar sieht 2027 als Schicksalsjahr für KI-Werte",
-     "p": "Finanzen.ch",
-     "h": 1.8
-    },
-    {
-     "t": "Nvidia Aktie: Gesetz geht zu Trump",
-     "p": "Börse Express",
-     "h": 2.0
-    },
-    {
-     "t": "Chinesische Aufsichtsbehörde will Fintech-Unternehmen wegen Offenlegung des Kaufs von Nvidia-Chips bestrafen",
-     "p": "MarketScreener Deutschland",
-     "h": 2.6
-    },
-    {
-     "t": "Chinesische Aufsichtsbehörde will Fintech-Unternehmen wegen der Offenlegung des Kaufs von Nvidia-Chips mit einer Strafe belegen",
-     "p": "TradingView",
-     "h": 2.6
-    },
-    {
-     "t": "Davido Claims He Made Over $1 Million on NVIDIA Stocks After Jensen Huang Was Reinstated as CEO",
-     "p": "Complex",
-     "h": 3.3
-    }
-   ],
-   "bereich": "finanzen"
-  },
-  {
-   "bereich": "news",
-   "thema": "Vereinte Nationen: UN-Sicherheitsrat nominiert vorläufige Generalsekretärin",
-   "kategorie": "Geopolitik",
-   "score": 14.6,
-   "urgency": "HEUTE",
-   "sources": 6,
-   "trend": [],
-   "heikel": null,
-   "tokens": [
-    "vorläufig",
-    "un-sicher",
-    "generalse",
-    "retäri",
-    "nominiert",
-    "nation",
-    "vereint",
-    "einigt"
-   ],
-   "stichworte": [
-    "vorläufige",
-    "UN-Sicherheitsrat",
-    "Generalsekretärin",
-    "nominiert",
-    "Nationen"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Vereinte Nationen: UN-Sicherheitsrat nominiert vorläufige Generalsekretärin",
-     "p": "zeit.de",
-     "h": 1.9,
-     "u": "https://www.zeit.de/politik/ausland/2026-12/un-generalsekretaer-nachfolge-catherine-pollard-antonio-guterres"
-    },
-    {
-     "t": "Vereinte Nationen: UN-Sicherheitsrat nominiert vorläufige Generalsekretärin",
-     "p": "DIE ZEIT",
-     "h": 1.9
-    },
-    {
-     "t": "Vereinte Nationen: UN-Sicherheitsrat nominiert vorläufige Generalsekretärin",
-     "p": "DIE ZEIT",
-     "h": 1.9
-    },
-    {
-     "t": "Kommissarische UN-Generalsekretärin: Sie soll als erste Frau an der Spitze der Vereinten Nationen stehen",
-     "p": "sueddeutsche.de",
-     "h": 5.4,
-     "u": "https://www.sueddeutsche.de/politik/catherine-pollard-un-kommissarische-generalsekretaerin-portraet-sicherheitsrat-vereinte-nationen-li.3599756"
-    },
-    {
-     "t": "Zweimonatige Zwischenlösung: UN-Sicherheitsrat einigt sich auf vorläufige Guterres-Nachfolge",
-     "p": "n-tv.de",
-     "h": 6.2,
-     "u": "https://www.n-tv.de/politik/UN-Sicherheitsrat-einigt-sich-auf-vorlaeufige-Guterres-Nachfolge-id31669961.html"
-    }
-   ]
-  },
-  {
-   "company": "Palantir",
-   "score": 25.9,
-   "urgency": "HEUTE",
-   "sources": 17,
-   "keywords": [
-    "fuehrungswechsel",
-    "kapital",
-    "kurssprung",
-    "zahlen"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Suche nach Unifil-Nachfolge im Libanon + Nato-Befehlshaber fordert europäisches Palantir-Pendant",
-     "p": "Table.Briefings",
-     "h": 0.1
-    },
-    {
-     "t": "Palantir Technologies Aktie: ARKK verkauft 11.451 Aktien",
-     "p": "Goldesel.de",
-     "h": 2.3
-    },
-    {
-     "t": "Palantir Aktie: CFO verkauft Aktien",
-     "p": "Börse Global",
-     "h": 2.4
-    },
-    {
-     "t": "Palantir-CFO verkauft Aktien im Wert von $1,68 Millionen",
-     "p": "Investing.com Deutsch",
-     "h": 2.8
-    },
-    {
-     "t": "Militär-Software: Nato-Befehlshaber wirbt für europäische Alternative zu Palantir",
-     "p": "Table.Briefings",
-     "h": 8.3
-    }
-   ],
-   "bereich": "finanzen"
-  },
-  {
-   "company": "Ferrari",
-   "score": 23.9,
-   "urgency": "HEUTE",
-   "sources": 22,
-   "keywords": [
-    "kapital",
-    "rueckkehr",
+    "rueckruf_streik_hack",
     "uebernahme"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Arrowhead Pharmaceuticals: Verwaltungsratsmitglied Mauro Ferrari veräußert Aktien im Wert von knapp 145.000 US-Dollar",
-     "p": "Investing.com Deutsch",
+     "t": "Commerzbank-Vorstand räumt das Feld - Wirtschaft - SZ.de",
+     "p": "SZ.de",
+     "h": 0.2
+    },
+    {
+     "t": "Commerzbank-Übernahme: Vier Vorstände bieten Rücktritt an",
+     "p": "LTO.de",
+     "h": 0.5
+    },
+    {
+     "t": "Polizeieinsatz Commerzbank Gütersloh",
+     "p": "Neue Westfälische",
+     "h": 0.6
+    },
+    {
+     "t": "Commerzbank-Aktie: Orlopp bietet Abgang an – wer führt die Bank nach dem 4. Februar?",
+     "p": "AktienCheck.de",
+     "h": 0.8
+    },
+    {
+     "t": "DAX am Mittag, 22.12.: Commerzbank dreht auf, Infineon ab",
+     "p": "AktienCheck.de",
      "h": 1.0
+    }
+   ],
+   "bereich": "finanzen"
+  },
+  {
+   "company": "Infineon",
+   "score": 24.4,
+   "urgency": "HEUTE",
+   "sources": 18,
+   "keywords": [
+    "gewinnwarnung",
+    "politik",
+    "zahlen"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Infineon-Aktie: Es geht wieder stark bergab",
+     "p": "WELT",
+     "h": 0.6
     },
     {
-     "t": "Ferrari F40 als Retro-Hypercar: Uygar entwirft einen Partner für den F80",
-     "p": "Tuningblog",
-     "h": 2.3
+     "t": "Infineon Aktie: PVA-Warnung belastet Branche",
+     "p": "Börse Global",
+     "h": 0.7
     },
     {
-     "t": "What is Ferrari's setback in replacing Vasseur? Rivola rejected a job-share with Coletta",
-     "p": "Nacionale",
-     "h": 2.7
+     "t": "Infineon-Aktie: Unterschätzt die Börse das Milliardenpotenzial?",
+     "p": "sharedeals.de",
+     "h": 0.8
     },
     {
-     "t": "Ayao Komatsu (Haas) als möglicher neuer Ferrari-Teamchef im Gespräch",
-     "p": "Motorcycle Sports",
-     "h": 4.5
+     "t": "GER40 heute, 22.12.2026: 26.000 geknackt, Infineon fällt",
+     "p": "Admirals",
+     "h": 0.9
     },
     {
-     "t": "Massimo Rivola tritt als MSMA-Präsident zurück – Spekulationen um Ferrari wachsen",
-     "p": "Motorcycle Sports",
-     "h": 6.1
+     "t": "DAX am Mittag, 22.12.: Commerzbank dreht auf, Infineon ab",
+     "p": "AktienCheck.de",
+     "h": 1.0
     }
    ],
    "bereich": "finanzen"
@@ -220,7 +116,7 @@
    "company": "MTU Aero Engines",
    "score": 23.0,
    "urgency": "HEUTE",
-   "sources": 25,
+   "sources": 17,
    "keywords": [
     "kurssturz",
     "uebernahme"
@@ -228,157 +124,250 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "MTU Aero Engines Aktie: Melrose öffnet die Bücher!",
-     "p": "Börse Express",
-     "h": 1.6
+     "t": "MTU Aero Engines-Aktie: Kurs erholt sich",
+     "p": "WELT",
+     "h": 0.6
     },
     {
-     "t": "DAX: MTU treibt Wochenauftakt",
-     "p": "Kapitalmarktexperten",
-     "h": 4.9
-    },
-    {
-     "t": "MTU Aktie Prognose: Konsens-Kursziel rund 407 Euro, höchstes Ziel 530 – wie viel Melrose-Risiko preisen Analysten ein?",
+     "t": "MTU Aktie: Point72 erhöht Short-Wette auf 0,84%",
      "p": "AktienCheck.de",
-     "h": 6.0
+     "h": 2.4
     },
     {
-     "t": "MTU Aero Engines Aktie: Rennen um GKN Aerospace",
-     "p": "AktienCheck.de",
-     "h": 7.1
+     "t": "MTU Aero Engines-Aktie: Mit deutlich positivem Signal in den Handel",
+     "p": "WELT",
+     "h": 2.5
     },
     {
-     "t": "MTU Aktie plus 7 Prozent: Bietet der Konzern für Melrose?",
+     "t": "DAX und MDAX schlagen US-Börsen: MTU und Salzgitter stark",
+     "p": "Dosya Haber",
+     "h": 2.7
+    },
+    {
+     "t": "MTU Aktie am 22.12.: Was ein Melrose-Kauf kosten würde",
      "p": "AktienCheck.de",
-     "h": 7.3
+     "h": 3.2
     }
    ],
    "bereich": "finanzen"
   },
   {
-   "company": "Microsoft",
-   "score": 14.0,
+   "company": "SAP",
+   "score": 21.2,
    "urgency": "HEUTE",
-   "sources": 5,
+   "sources": 39,
+   "keywords": [
+    "uebernahme",
+    "zahlen"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "SAP will Pariser KI-Startup Pigment für 3 Mrd. Dollar kaufen",
+     "p": "Trending Topics",
+     "h": 0.1
+    },
+    {
+     "t": "SAP-Aktie: Gleichbleibend",
+     "p": "WELT",
+     "h": 0.4
+    },
+    {
+     "t": "SAP und Pigment: SAP will französisches KI-Start-up Pigment übernehmen",
+     "p": "DIE ZEIT",
+     "h": 0.5
+    },
+    {
+     "t": "Der Börsen-Tag: SAP greift nach französischem KI-Startup",
+     "p": "n-tv.de",
+     "h": 0.8
+    },
+    {
+     "t": "SAP SE Aktie News: SAP SE zeigt sich am Mittag fester",
+     "p": "Finanzen.ch",
+     "h": 1.0
+    }
+   ],
+   "bereich": "finanzen"
+  },
+  {
+   "company": "Amazon",
+   "score": 18.6,
+   "urgency": "HEUTE",
+   "sources": 42,
    "keywords": [
     "kurssprung"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Cloudflare Soars 6% as Microsoft CEO Warns AI Cyber Costs Could Be a “Permanent Tax”",
-     "p": "TIKR.com",
-     "h": 4.6
+     "t": "Amazon verkauft neuen Blitzerwarner tausendfach – für 100 Euro",
+     "p": "n-tv.de",
+     "h": 0.1
     },
     {
-     "t": "Microsoft Aktie am 21.12.: Wieder mehr wert als Nvidia",
+     "t": "Gelber Sticker auf dem Amazon-Paket: Was hinter den rätselhaften Codes steckt",
+     "p": "CHIP",
+     "h": 0.1
+    },
+    {
+     "t": "Amazon Aktie: Vistra liefert 1.872 MW erst 2029!",
+     "p": "Börse Global",
+     "h": 0.6
+    },
+    {
+     "t": "Vistra nach Amazon-Deal: Cashflow schlägt Zukunftsmusik",
+     "p": "Investor-Verlag",
+     "h": 0.6
+    },
+    {
+     "t": "Matter-Steckdosen mit Strommessung (4 Stk.) nur rund 8 Euro pro Stück bei Amazon",
+     "p": "Golem.de",
+     "h": 0.7
+    }
+   ],
+   "bereich": "finanzen"
+  },
+  {
+   "company": "Deutsche Bank",
+   "score": 18.3,
+   "urgency": "HEUTE",
+   "sources": 2,
+   "keywords": [
+    "fuehrungswechsel",
+    "rueckruf_streik_hack",
+    "uebernahme"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Deutsche Bank Stock: Price Rises 1.5%, Rival Undergoes Restructuring",
      "p": "AktienCheck.de",
-     "h": 6.2
+     "h": 3.0
     },
     {
-     "t": "Cybersecurity Stocks Stand to Benefit From Microsoft CEO’s AI Warning",
-     "p": "Barron's",
-     "h": 13.4
+     "t": "CEO der Commerzbank tritt zurück, während UniCredit die Kontrolle über die deutsche Bank übernimmt",
+     "p": "IDNFinancials",
+     "h": 9.2
     },
     {
-     "t": "Microsoft nach dem Kursrutsch: Warum die KI-Story stärker ist als der Aktienkurs",
-     "p": "Finanzen.net",
-     "h": 15.8
-    },
-    {
-     "t": "Nvidia, Microsoft, Apple: Das Risiko der wenigen Großkunden",
+     "t": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall – Was heißt das für Commerzbank Aktie, Deutsche Bank Aktie und Banka",
      "p": "AktienCheck.de",
-     "h": 17.1
+     "h": 15.4
+    },
+    {
+     "t": "Bankaktien 21.12.: Deutsche Bank und Commerzbank gleichauf",
+     "p": "AktienCheck.de",
+     "h": 26.9
     }
    ],
    "bereich": "finanzen"
   },
   {
    "bereich": "news",
-   "thema": "Mecklenburg-Vorpommern: Flughafen Rostock-Laage muss durch vorläufiges Insolvenzverfahren",
-   "kategorie": "Auto & Mobilität",
-   "score": 13.2,
+   "thema": "Govee: Schwachstellen erlaubten Übernahme von 14,8 Millionen Nutzerkonten",
+   "kategorie": "Wirtschaft",
+   "score": 13.9,
    "urgency": "WOCHE",
    "sources": 3,
    "trend": [],
    "heikel": null,
    "tokens": [
-    "flughaf",
-    "rostock-l",
-    "insolvenz",
-    "rfahr",
-    "angeordne",
-    "äufig",
-    "mecklenbu",
-    "vorläufig"
+    "stell",
+    "übernahm",
+    "schwachst",
+    "govee",
+    "erlaubt",
+    "nutzerkon",
+    "rkont",
+    "wohnmobil"
    ],
    "stichworte": [
-    "Flughafen",
-    "Rostock-Laage",
-    "Insolvenzverfahren",
-    "angeordnet"
+    "Übernahme",
+    "Schwachstellen",
+    "Govee",
+    "erlaubten",
+    "Nutzerkonten"
    ],
    "keywords": [
-    "insolvenz"
+    "uebernahme"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Insolvenzverfahren für Flughafen Rostock-Laage angeordnet",
-     "p": "tagesschau.de",
-     "h": 8.6,
-     "u": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/flughafen-rostock-laage-gericht-ordnet-insolvenzverfahren-an,flughafen-558.html"
+     "t": "Govee: Schwachstellen erlaubten Übernahme von 14,8 Millionen Nutzerkonten",
+     "p": "heise.de",
+     "h": 1.4,
+     "u": "https://www.heise.de/news/Govee-Schwachstellen-erlaubten-Uebernahme-von-14-8-Millionen-Nutzerkonten-11569273.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
     },
     {
-     "t": "Mecklenburg-Vorpommern: Flughafen Rostock-Laage muss durch vorläufiges Insolvenzverfahren",
-     "p": "spiegel.de",
-     "h": 10.6,
-     "u": "https://www.spiegel.de/wirtschaft/unternehmen/mecklenburg-vorpommern-flughafen-rostock-laage-muss-durch-vorlaeufiges-insolvenzverfahren-a-a19df261-6be5-40bf-aff5-0776036d04ed#ref=rss"
+     "t": "Govee: Schwachstellen erlaubten Übernahme von 14,8 Millionen Nutzerkonten",
+     "p": "heise online",
+     "h": 1.4
     },
     {
-     "t": "Ziviler Flugbetrieb eingestellt: Flughafen Rostock-Laage ist insolvent - Frau des Windparkbetrügers Holt involviert?",
-     "p": "n-tv.de",
-     "h": 13.5
+     "t": "Übernahme: Noch ein Wohnmobilhersteller aus Schwaben geht in die USA",
+     "p": "faz.net",
+     "h": 20.2,
+     "u": "https://www.faz.net/aktuell/wirtschaft/unternehmen/carthago-soll-zu-thor-karl-heinz-schuler-verkauft-seinen-wohnmobilhersteller-an-us-konzern-201795662.html"
     }
    ]
   },
   {
-   "company": "AMD",
-   "score": 13.0,
+   "bereich": "news",
+   "thema": "Bundesratsbeschluss - Bundeskanzler Merz lehnt Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren ab",
+   "kategorie": "Politik Deutschland",
+   "score": 12.2,
    "urgency": "WOCHE",
-   "sources": 5,
-   "keywords": [
-    "kurssprung"
+   "sources": 3,
+   "trend": [
+    "X-Trend: Merz"
    ],
+   "heikel": null,
+   "tokens": [
+    "bund-länd",
+    "merz",
+    "kanzl",
+    "afd-verbo",
+    "lehnt",
+    "bundesrat",
+    "schlus",
+    "bundeskan"
+   ],
+   "stichworte": [
+    "Bund-Länder-AG",
+    "Merz",
+    "Kanzler",
+    "AfD-Verbotsverfahren",
+    "lehnt",
+    "Bundesratsbeschluss"
+   ],
+   "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Cathie Wood's ARK Boosted Its AMD Stake by 14% in Two Weeks. The Chip Stock Just Fell 3% Today After an 18% Weekly Surge",
-     "p": "24/7 Wall St.",
-     "h": 10.4
+     "t": "\"Nach Ruhe sieht das nicht aus\", Nicole Kohnert, ARD Berlin, zu Kanzler Merz' Nein zu Bund-Länder-AG für AfD-Prüfung",
+     "p": "tagesschau.de",
+     "h": 1.2,
+     "u": "https://www.tagesschau.de/video/video-1705370.html"
     },
     {
-     "t": "Mini-PCs statt Grafikkarten: Palit bringt kleine PCs mit Nvidia RTX Spark und AMD-Chips",
-     "p": "ComputerBase",
-     "h": 14.8
+     "t": "Bundesratsbeschluss - Bundeskanzler Merz lehnt Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren ab",
+     "p": "Deutschlandfunk",
+     "h": 3.5
     },
     {
-     "t": "Söllner: 10x KI-Chance 2027! Meine 3 Favoriten + Nvidia, IonQ, Bitcoin, Bloom, Meta, AMD!",
-     "p": "Der Aktionär",
-     "h": 16.5
+     "t": "Bundesratsbeschluss - Bundeskanzler Merz lehnt Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren ab",
+     "p": "Deutschlandfunk",
+     "h": 3.5
     },
     {
-     "t": "AMD Aktie: Teuer trotz Rücksetzer",
-     "p": "Kapitalmarktexperten",
-     "h": 40.7
-    },
-    {
-     "t": "AMD Stock Falls Nearly 36% From High: Can It Return to $600 by 2027?",
-     "p": "HK MoneyClub",
-     "h": 47.2
+     "t": "\"Kein Defizit an Erkenntnissen\": Merz: Bund-Länder-AG zu AfD-Verbot \"wird es nicht geben\"",
+     "p": "n-tv.de",
+     "h": 9.4,
+     "u": "https://www.n-tv.de/politik/Merz-Bund-Laender-AG-zu-AfD-Verbot-wird-es-nicht-geben-id31670245.html"
     }
-   ],
-   "bereich": "finanzen"
+   ]
   }
  ]
 }
