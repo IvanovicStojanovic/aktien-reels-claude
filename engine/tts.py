@@ -174,12 +174,16 @@ class Google:
                 if attempt == 2:
                     raise RuntimeError(f"Google TTS nicht erreichbar: {e}") from None
             time.sleep(3 * (attempt + 1))
+        # Kein De-Esser: damit lispelte die Stimme (Ivan 22.12.). Optionaler Filter nur per GOOGLE_FILTER.
+        filt = os.environ.get("GOOGLE_FILTER", "")
+        if not filt:
+            with open(path, "wb") as f:
+                f.write(audio)
+            return
         raw = path + ".roh.wav"
         with open(raw, "wb") as f:
             f.write(audio)
-        # De-Esser: S- und T-Laute weniger scharf (Ivan: "Frist" klang zu scharf)
-        subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af",
-                               os.environ.get("GOOGLE_FILTER", "deesser=i=0.6:m=0.5:f=0.5"), path])
+        subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af", filt, path])
         os.remove(raw)
 
 
