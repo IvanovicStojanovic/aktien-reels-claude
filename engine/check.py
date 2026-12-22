@@ -65,7 +65,10 @@ def domain(url):
 
 def visible_texts(item):
     texts = [("Caption", ln) for ln in item.get("caption", "").splitlines()
-             if not ln.strip().lower().startswith("quellen")]
+             if not ln.strip().lower().startswith(("quellen", "titelbild: foto von"))]
+    if isinstance(item.get("titelbild"), dict):
+        tb = item["titelbild"]
+        texts += [("Titelbild", str(x).replace("*", "")) for x in [tb.get("oben") or ""] + list(tb.get("zeilen") or []) if x]
     if item.get("erster_kommentar"):
         texts.append(("Erster Kommentar", str(item["erster_kommentar"])))
     for i, sc in enumerate(item["spec"]["scenes"], 1):
@@ -189,6 +192,15 @@ def run(item):
         elif not reihe:
             warns.append("Feld reihe fehlt (siehe python3 engine/plan.py)")
 
+    ll = cfg.get("leitlinie") or {}
+    if ll and item["id"][:10] >= ll.get("ab", ""):
+        folge = item.get("folge")
+        if item.get("reihe") not in ll.get("ohne_folge", []):
+            if not isinstance(folge, dict) or not str(folge.get("satz", "")).strip():
+                errors.append('Leitlinie: Feld folge fehlt ({"satz": "Was es für Leute in Deutschland ändert", "fakt": Nummer})')
+            elif not (isinstance(folge.get("fakt"), int) and 1 <= folge["fakt"] <= len(item["facts"])):
+                errors.append("Leitlinie: folge.fakt muss die Nummer des Fakts sein, der die Folge belegt (ab 1)")
+
     pool = set()
     for i, fact in enumerate(item["facts"], 1):
         srcs = fact.get("sources", [])
@@ -272,6 +284,10 @@ def run(item):
         errors.append("Caption länger als 2200 Zeichen")
     if cap.count("#") > 10:
         warns.append("mehr als 10 Hashtags")
+    if item.get("titelbild"):
+        import titelbild
+        variante = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8")).get("titelbild", "aus")
+        warns += titelbild.pruefen(item["titelbild"], variante)
     if not item.get("erster_kommentar"):
         warns.append("Feld erster_kommentar fehlt: Unter dem Reel erscheint nur eine allgemeine Frage")
 

@@ -141,6 +141,20 @@ def cmd_waehlen(a):
     return 0
 
 
+def titelbild_url(item):
+    """Öffentliche Adresse des eigenen Titelbilds im Repo, sonst None (dann gilt das Standbild aus dem Video)."""
+    datei, repo = item.get("titelbild_datei"), os.environ.get("GITHUB_REPOSITORY")
+    if not datei or not repo or not os.path.exists(os.path.join(ROOT, datei)):
+        return None
+    tag = item.get("titelbild_tag")
+    if tag:  # Steht ein Datum im Bild und wird später gepostet, die Fassung ohne Datum nehmen.
+        if tag != datetime.now(BERLIN).date().isoformat():
+            datei = datei.replace("_titelbild.jpg", "_titelbild_ohne.jpg")
+            if not os.path.exists(os.path.join(ROOT, datei)):
+                return None
+    return f"https://raw.githubusercontent.com/{repo}/main/{datei}"
+
+
 def cmd_posten(a):
     path = os.path.join(ROOT, "drafts", a.id + ".json")
     item = load_json(path, None)
@@ -160,7 +174,8 @@ def cmd_posten(a):
 
     import post_instagram
     try:
-        mid = post_instagram.post_reel(a.video, item["caption"], thumb_ms=item.get("cover_ms"))
+        mid = post_instagram.post_reel(a.video, item["caption"], thumb_ms=item.get("cover_ms"),
+                                       cover_url=titelbild_url(item))
     except Exception as e:  # noqa: BLE001
         item["post_fehler"] = item.get("post_fehler", []) + [f"{datetime.now(timezone.utc):%Y-%m-%d %H:%M} {e}"]
         if len(item["post_fehler"]) >= 3:
