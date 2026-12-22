@@ -1,5 +1,5 @@
 name: Stilprobe (nur ansehen)
-# Rendert proben/stil-*.json im neuen Stil v3. Postet nichts; das Ergebnis landet nur im selben Zweig unter proben/stil/.
+# Rendert proben/stil-*.json im Globus-Stil v4. Postet nichts; das Ergebnis landet nur im selben Zweig unter proben/stil/.
 on:
   push:
     branches: ["claude/**"]
@@ -16,7 +16,7 @@ jobs:
       PIPER_SPEED: ${{ vars.PIPER_SPEED || '1.18' }}
       PIPER_NOISE: ${{ vars.PIPER_NOISE || '0.45' }}
       PIPER_NOISE_W: ${{ vars.PIPER_NOISE_W || '0.55' }}
-      REEL_STIL: v3
+      REEL_STIL: v4
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

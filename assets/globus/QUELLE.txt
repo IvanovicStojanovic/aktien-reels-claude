@@ -1,0 +1,3 @@
+erde.jpg: Natural Earth II mit Relief und Gewässern (gemeinfrei, naturalearthdata.com), Farben angepasst.
+flaggen/: flag-icons (MIT-Lizenz, siehe flaggen/LIZENZ.txt), als PNG gespeichert.
+iso.json: Zuordnung der zweistelligen Länderkürzel zu assets/karten/laender.json.
