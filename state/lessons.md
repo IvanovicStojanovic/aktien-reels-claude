@@ -15,13 +15,14 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 - Bildtext und Sprechtext passen Wort für Wort zusammen.
 - Stimme: Google Chirp 3 HD Charon (Ivans Wahl 22.12., Tempo 1,15, kein De-Esser: lispelt); Ersatz Piper Thorsten nur bei Ausfall. Sätze kurz und mit Satzzeichen schreiben, Chirp betont danach.
 - Fragen für die Stimme (Ivan 22.12.): nie Ein-Wort-Fragen wie "Warum?". Fragen mit 3 bis 5 Wörtern ("Und warum das Ganze?", "Was heißt das für dich?"); danach Antwort als neuer Satz (Code setzt eine kurze Pause). Kurze Schlüsselwörter wie "Frist" nicht allein ans Satzende ("darin steckt eine Frist für Verbündete" statt "... eine Frist."). Falsch klingende Wörter: assets/aussprache_ipa.json (IPA, nur Google) bzw. assets/aussprache.json.
-- Ziel 30 bis 40 Sekunden (seit 21.12.: kürzer, mehr Pepp). Nur das Wichtigste, Nebensätze streichen.
+- Keine Einstreuer ohne Verb im Sprechtext (Ivan 22.12.: "331 zu 0 Stimmen.", "Das Ziel: China." kann die KI-Stimme nicht). Immer ganze Sätze: "Das Repräsentantenhaus stimmte mit 331 zu 0 dafür." Kurze Zahl-Schlagworte nur auf dem Bildschirm.
+- Länge (Ivan 22.12.: kürzer, die Leute schalten schnell ab): 25 bis 30 Sekunden, `max_seconds` 30, 65 bis 80 gesprochene Wörter, 5 bis 6 Szenen. Geht vor allen anderen Längenangaben, auch im Skill. Ein Thema, ein Grund, eine Folge für den Zuschauer. Kürzen heißt streichen, nicht schneller sprechen.
 - Sprechtempo zügig; langsam klang komisch. Lieber kürzer texten.
 - "vorher" klingt schlecht ("davor", "vor einem Jahr" nehmen).
 - Zu trocken, packt nicht (21.12.): Die ganze Länge muss Spannung halten, der Hook zählt am meisten.
 - Hook in 1 Sekunde: Konflikt, Folge für den Zuschauer oder Überraschung, konkret ("Ab Januar könnte bei VW das Band stillstehen"). Nie generisch ("Was heißt das?") und keine Behördensprache.
 - Offene Schleife: früh ankündigen, was noch kommt ("Und Punkt drei betrifft dich direkt"), und es später einlösen.
-- Kurze Sätze (höchstens 10 Wörter), alle 2 bis 3 Sekunden ein neuer Satz. Lieber 8 kurze Szenen als 6 lange.
+- Kurze Sätze (höchstens 10 Wörter), alle 2 bis 3 Sekunden ein neuer Satz. Lieber mehr kurze Szenen als wenige lange.
 - Gegensätze und Fragen als Antrieb ("Die IG Metall sagt ... Und VW?"), ohne Wertungen, die kein Fakt trägt.
 - Bilder passend zum Inhalt (21.12.): Firma genannt → Foto der Firma (bg), Person genannt → Portrait auf der Karte (cards[].photo {"wiki": "Name"}), Land → Karte. Möglichst jede Szene mit echtem Bild.
 - Cover = Hook-Bild (automatisch, Ende der ersten Szene). Hook deshalb als Titelbild denken: Schlagzeile kurz und groß, passendes Foto, wichtige Wörter in der Mitte (Profilraster schneidet oben und unten ab). drafts/<id>_cover.jpg in der Sichtkontrolle ansehen.

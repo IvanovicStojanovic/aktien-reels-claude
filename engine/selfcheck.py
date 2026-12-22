@@ -70,7 +70,7 @@ def check_video(path, max_seconds=None, preview=False):
     if dur < MIN_SEC:
         fehler.append(f"Zu kurz ({dur:.1f} s)")
     if max_seconds:
-        if dur > max_seconds + 8:
+        if dur > max_seconds + 5:
             fehler.append(f"Zu lang: {dur:.0f} s bei Ziel {max_seconds} s")
         elif dur > max_seconds + 2:
             hinweise.append(f"Länger als Ziel: {dur:.0f} s bei {max_seconds} s")
