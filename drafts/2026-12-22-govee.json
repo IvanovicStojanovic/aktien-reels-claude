@@ -320,5 +320,39 @@
     "agent": "unabhaengig"
    }
   ]
+ },
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 7: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 8: photo -> photo"
+ ],
+ "cover_ms": 4700,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Länger als Ziel: 45 s bei 42 s"
+  ],
+  "werte": {
+   "dauer": 45.4,
+   "groesse_mb": 15.1,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.9,
+   "spitze_dbfs": -4.1,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.62
+  }
+ },
+ "render": {
+  "run_id": "51068822622",
+  "artifact": "reels-21",
+  "ts": "2026-12-22T13:27:02+00:00"
  }
 }
