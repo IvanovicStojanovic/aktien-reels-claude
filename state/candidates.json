@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-23 19:15 UTC",
+ "stand": "2026-12-23 23:26 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2026-12-24",
@@ -9,219 +9,490 @@
   "name": "Was die Welt bewegt",
   "anleitung": "Geopolitik (Ivan, 22.12.2026): In den ersten Sekunden sagen, was passiert ist, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit 'laut ...', jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Heikle Themen (Krieg, Opfer) nicht für diesen Platz nehmen, sondern nur in der Abschlussmeldung vorschlagen."
  },
- "heute_produziert": 2,
- "feeds_ok": 42,
+ "heute_produziert": 0,
+ "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 2070,
+ "meldungen": 2235,
  "trends": {
   "google": [
-   "new york cosmos",
-   "macaulay culkin",
-   "harry potter serie hbo",
-   "fernsehen heute",
-   "max verstappen",
-   "1. fc nürnberg",
-   "heute im tv",
-   "pressearchiv gelöscht sachsen anhalt",
-   "1 fc saarbrücken",
-   "herford"
+   "george clooney",
+   "dax",
+   "kissinger",
+   "chisnall darts",
+   "in the line of fire",
+   "nicole kidman",
+   "michael douglas",
+   "lukas podolski",
+   "catherine zeta-jones",
+   "melissa naschenweng"
   ],
   "x": [
    "Weihnachten",
-   "Clint Eastwood",
    "Christmas",
-   "Feiertage",
+   "Clint Eastwood",
+   "#jkvsp7",
    "Kirche",
    "#ThaiSELECTxPondPhuwin",
    "Dirty Harry",
-   "Opus 5.6",
    "PPP FAMILY THAI SELECT",
-   "Säuberung"
+   "Opus 5.6",
+   "Gran Torino"
   ]
  },
  "kandidaten": [
   {
    "bereich": "news",
-   "thema": "Russlands Novak: Aufgrund der Probleme in der Straße von Hormus herrscht globaler Ölmangel",
+   "thema": "Zollstreit: Trump: Handelsstreit-Pause mit China sechs Monate verlängert",
    "kategorie": "Geopolitik",
-   "score": 15.1,
+   "score": 21.0,
    "urgency": "HEUTE",
-   "sources": 7,
+   "sources": 14,
    "trend": [],
    "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "sechs",
+    "china",
+    "monat",
+    "verlänger",
+    "handelsst",
+    "trump",
+    "zollstrei",
+    "ngerung"
+   ],
+   "stichworte": [
+    "sechs",
+    "China",
+    "Monate",
+    "verlängert",
+    "Handelsstreit-Pause",
+    "Trump"
+   ],
+   "keywords": [
+    "politik"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Zollstreit: USA pausieren Strafzölle gegen China für weitere sechs Monate",
+     "p": "spiegel.de",
+     "h": 0.6,
+     "u": "https://www.spiegel.de/ausland/zollstreit-usa-pausieren-strafzoelle-gegen-china-fuer-weitere-sechs-monate-a-f3179b32-17cb-4f8f-a18d-1e4be373c680#ref=rss"
+    },
+    {
+     "t": "Zollstreit: USA pausieren Strafzölle gegen China für weitere sechs Monate",
+     "p": "Spiegel",
+     "h": 0.6
+    },
+    {
+     "t": "Um sechs Monate: Trump kündigt Verlängerung der Handelsstreit-Pause mit China an",
+     "p": "Der Tagesspiegel",
+     "h": 0.9
+    },
+    {
+     "t": "Zollstreit: Trump: Handelsstreit-Pause mit China sechs Monate verlängert",
+     "p": "DIE ZEIT",
+     "h": 0.9
+    },
+    {
+     "t": "Trump: Handelsstreit-Pause mit China sechs Monate verlängert",
+     "p": "blue News",
+     "h": 1.2
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Kiew und Moskau melden massive Luftangriffe vor Waffenruhe",
+   "kategorie": "Geopolitik",
+   "score": 19.0,
+   "urgency": "HEUTE",
+   "sources": 12,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "kiew",
+    "waffenruh",
+    "moskau",
+    "massiv",
+    "luftangri",
+    "ngriff",
+    "meld",
+    "bruch"
+   ],
+   "stichworte": [
+    "Kiew",
+    "Waffenruhe",
+    "Moskau",
+    "massive",
+    "Luftangriffe"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
+     "p": "tagesschau.de",
+     "h": 0.7,
+     "u": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html"
+    },
+    {
+     "t": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
+     "p": "tagesschau.de",
+     "h": 0.7,
+     "u": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html"
+    },
+    {
+     "t": "Kiew und Moskau melden massive Luftangriffe vor Waffenruhe",
+     "p": "Der Patriot",
+     "h": 6.9
+    },
+    {
+     "t": "Ukraine-Krieg: Kiew und Moskau melden massive Luftangriffe vor Waffenruhe",
+     "p": "TAG24",
+     "h": 9.0
+    },
+    {
+     "t": "Kiew und Moskau melden massive Luftangriffe vor Waffenruhe",
+     "p": "come-on.de",
+     "h": 9.9
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Russland greift die Ukraine vor verabredeter Waffenruhe massiv an",
+   "kategorie": "Geopolitik",
+   "score": 16.4,
+   "urgency": "HEUTE",
+   "sources": 8,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "ukrain",
+    "russland",
+    "waffenruh",
+    "greift",
+    "massiv",
+    "redet",
+    "verabrede",
+    "getret"
+   ],
+   "stichworte": [
+    "Ukraine",
+    "Russland",
+    "Waffenruhe",
+    "greift",
+    "massiv"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Krieg gegen die Ukraine: Russland greift Rote-Kreuz-Büros in Kyjiw an",
+     "p": "zeit.de",
+     "h": 0.1,
+     "u": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog"
+    },
+    {
+     "t": "Russland greift die Ukraine vor verabredeter Waffenruhe massiv an",
+     "p": "tagesschau.de",
+     "h": 0.9,
+     "u": "https://www.tagesschau.de/tagesthemen/video-1706408.html"
+    },
+    {
+     "t": "Russland greift die Ukraine vor verabredeter Waffenruhe massiv an",
+     "p": "tagesschau.de",
+     "h": 0.9
+    },
+    {
+     "t": "Waffenruhe zwischen Russland und Ukraine in Kraft getreten",
+     "p": "Der Standard",
+     "h": 3.1
+    },
+    {
+     "t": "Massive Angriffe auf Ukraine vor Waffenruhe",
+     "p": "WDR",
+     "h": 4.3
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Russlands Novak: Aufgrund der Probleme in der Straße von Hormus herrscht globaler Ölmangel",
+   "kategorie": "Geopolitik",
+   "score": 15.4,
+   "urgency": "HEUTE",
+   "sources": 8,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
    "tokens": [
     "straß",
     "hormu",
-    "russland",
-    "novak",
-    "problem",
     "herrscht",
-    "ölmangel",
-    "global"
+    "russland",
+    "problem",
+    "aufgrund",
+    "global",
+    "ölmangel"
    ],
    "stichworte": [
     "Straße",
     "Hormus",
+    "herrscht",
     "Russlands",
-    "Novak",
     "Probleme",
-    "herrscht"
+    "Aufgrund"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
      "t": "Ehemaliger US-Diplomat: Iran wird Straße von Hormus lange halten",
-     "p": "Yahoo Nachrichten",
-     "h": 1.2
+     "p": "Euronews.com",
+     "h": 5.4
     },
     {
      "t": "Irans Revolutionsgarden: Vier Öltanker nahe der Straße von Hormus in Brand geraten, berichten Staatsmedien",
-     "p": "MarketScreener Schweiz",
-     "h": 1.7
+     "p": "MarketScreener Deutschland",
+     "h": 5.9
     },
     {
      "t": "Brand auf einem dritten, gegen Vorschriften verstoßenden Öltanker östlich der Straße von Hormus",
      "p": "وكالة سبأ",
-     "h": 2.1
+     "h": 6.3
+    },
+    {
+     "t": "Russlands Nowak: Wegen der Probleme in der Straße von Hormus herrscht weltweit Ölknappheit",
+     "p": "www.tmgm.com",
+     "h": 12.9
     },
     {
      "t": "Russlands Novak: Aufgrund der Probleme in der Straße von Hormus herrscht globaler Ölmangel",
      "p": "TradingView",
-     "h": 9.0
-    },
-    {
-     "t": "Russlands Novak: Aufgrund der Probleme in der Straße von Hormus herrscht globaler Ölmangel",
-     "p": "TradingView",
-     "h": 9.0
+     "h": 13.2
     }
    ],
+   "gross": true,
    "passt_zur_reihe": true
   },
   {
    "bereich": "news",
-   "thema": "Krieg in der Ukraine: Finnland schießt unbemanntes Flugobjekt ab",
-   "kategorie": "Geopolitik",
-   "score": 14.2,
+   "thema": "Ricarda Lang bittet bei Friedrich Merz um Entschuldigung",
+   "kategorie": "Politik Deutschland",
+   "score": 17.8,
    "urgency": "HEUTE",
-   "sources": 5,
+   "sources": 10,
    "trend": [],
    "heikel": null,
+   "kleinteilig": false,
    "tokens": [
-    "flugobjek",
-    "schießt",
-    "finnisch",
-    "luftwaff",
-    "finnland",
-    "mannt",
-    "unbemannt",
-    "krieg"
+    "lang",
+    "merz",
+    "ricarda",
+    "entschuld",
+    "bittet",
+    "friedrich",
+    "huldigt",
+    "ldigung"
    ],
    "stichworte": [
-    "Flugobjekt",
-    "schießt",
-    "Finnische",
-    "Luftwaffe",
-    "Finnland"
+    "Lang",
+    "Merz",
+    "Ricarda",
+    "entschuldigt",
+    "bittet",
+    "Friedrich"
    ],
-   "keywords": [
-    "kurssprung"
-   ],
+   "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Krieg in der Ukraine: Finnland schießt unbemanntes Flugobjekt ab",
-     "p": "sueddeutsche.de",
-     "h": 2.9,
-     "u": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-finnland-drohne-rakete-abschuss-li.3597521"
+     "t": "Ricarda Lang bittet bei Friedrich Merz um Entschuldigung",
+     "p": "spiegel.de",
+     "h": 6.8,
+     "u": "https://www.spiegel.de/politik/deutschland/ricarda-lang-entschuldigt-sich-bei-friedrich-merz-a-dd7366eb-f847-41eb-a522-7530aa41e3aa#ref=rss"
     },
     {
-     "t": "Finnische Luftwaffe schießt Flugobjekt ab",
-     "p": "tagesschau.de",
-     "h": 3.0,
-     "u": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html"
+     "t": "Ricarda Lang bittet bei Friedrich Merz um Entschuldigung",
+     "p": "Spiegel",
+     "h": 6.8
     },
     {
-     "t": "Finnische Luftwaffe schießt Flugobjekt ab",
-     "p": "tagesschau.de",
-     "h": 3.0,
-     "u": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html"
+     "t": "\"Blöde Aktion\": Ricarda Lang entschuldigt sich bei Merz für Therapie-Witz",
+     "p": "n-tv.de",
+     "h": 7.1,
+     "u": "https://www.n-tv.de/politik/Ricarda-Lang-entschuldigt-sich-bei-Merz-fuer-Therapie-Witz-id31676072.html"
     },
     {
-     "t": "Finnische Luftwaffe schießt Flugobjekt ab",
-     "p": "tagesschau.de",
-     "h": 3.0
+     "t": "\"Blöde Aktion\": Ricarda Lang entschuldigt sich bei Merz für Therapie-Witz",
+     "p": "n-tv.de",
+     "h": 7.1
     },
     {
-     "t": "Finnische Luftwaffe schießt Flugobjekt ab",
-     "p": "tagesschau.de",
-     "h": 3.0
+     "t": "„Blöde Aktion“: Ricarda Lang entschuldigt sich bei Friedrich Merz",
+     "p": "Berliner Zeitung",
+     "h": 8.0
     }
    ],
-   "passt_zur_reihe": true
+   "gross": true,
+   "passt_zur_reihe": false
   },
   {
-   "company": "SAP",
-   "score": 21.2,
+   "bereich": "news",
+   "thema": "\"Der Wille ist da\": Joachim Gauck vermisst Führungsstärke bei Friedrich Merz",
+   "kategorie": "Politik Deutschland",
+   "score": 17.4,
    "urgency": "HEUTE",
-   "sources": 27,
-   "keywords": [
-    "uebernahme",
-    "zahlen"
+   "sources": 8,
+   "trend": [
+    "X-Trend: Gauck"
    ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "merz",
+    "gauck",
+    "friedrich",
+    "führungss",
+    "joachim",
+    "wille",
+    "sstärk",
+    "kritisier"
+   ],
+   "stichworte": [
+    "Merz",
+    "Gauck",
+    "Friedrich",
+    "Führungsstärke",
+    "Joachim",
+    "Wille"
+   ],
+   "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "SAP Aktienanalyse: Cloud wächst um 26 Prozent, Pigment-Deal in Verhandlung – wie viel KI-Wende steckt in der SAP Aktie?",
-     "p": "AktienCheck.de",
-     "h": 0.4
+     "t": "„Der Wille ist da“: Gauck sieht Merz ohne Führungsstärke",
+     "p": "Audimax.de",
+     "h": 8.1
     },
     {
-     "t": "SAP Aktie: Pigment könnte 2027 an Bord sein",
-     "p": "Börse Express",
-     "h": 0.7
+     "t": "\"Der Wille ist da\": Joachim Gauck vermisst Führungsstärke bei Friedrich Merz",
+     "p": "n-tv.de",
+     "h": 8.9
     },
     {
-     "t": "SAP-Aktie: Vierter Tag mit großen Gewinnen",
+     "t": "Joachim Gauck: Knallharte Abrechnung mit Friedrich Merz – Ex-Bundespräsident spricht von Führungsschwäche",
+     "p": "News.de",
+     "h": 9.8
+    },
+    {
+     "t": "Insa-Chef Hermann Binkert sieht Friedrich Merz im Umfragetief und bezweifelt einen erneuten Wahlsieg der CDU/CSU",
      "p": "WELT",
-     "h": 3.1
+     "h": 10.9
     },
     {
-     "t": "Hysterie, KI-Energiehunger und Tech-Bubble! Anthropic, Oracle, SAP und HPQ Silicon im Fokus",
-     "p": "Kapitalerhöhungen.de",
-     "h": 3.3
-    },
-    {
-     "t": "SAP SE Aktie News: SAP SE präsentiert sich am Nachmittag fester",
-     "p": "finanzen.ch",
-     "h": 3.8
+     "t": "\"Der Wille ist erkennbar, das Vermögen bislang nicht\": Gauck bezweifelt Führungskraft von Merz",
+     "p": "Joyn",
+     "h": 11.8
     }
    ],
-   "bereich": "finanzen",
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Kurz vor erster Feuerpause: Rotes Kreuz in Kiew steht nach russischen Angriffen in Flammen - „blinde Boshaftig",
+   "kategorie": "Geopolitik",
+   "score": 19.8,
+   "urgency": "HEUTE",
+   "sources": 20,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "kleinteilig": false,
+   "tokens": [
+    "waffenruh",
+    "kurz",
+    "angriff",
+    "kiew",
+    "russisch",
+    "ukrain",
+    "rotes",
+    "kreuz"
+   ],
+   "stichworte": [
+    "Waffenruhe",
+    "Kurz",
+    "Angriffen",
+    "Kiew",
+    "russischen",
+    "Ukraine"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Kurz vor erster Feuerpause: Rotes Kreuz in Kiew steht nach russischen Angriffen in Flammen - „blinde Boshaftigkeit“",
+     "p": "Frankfurter Rundschau",
+     "h": 1.9
+    },
+    {
+     "t": "Kurz vor Waffenruhe - Rotkreuz-Sitz in Kiew nach Angriff in Flammen",
+     "p": "Kronen Zeitung",
+     "h": 2.0
+    },
+    {
+     "t": "Erste von drei Waffenruhen in Kraft – kurz vorher trifft russische Drohne Rotes Kreuz in Kiew",
+     "p": "RND.de",
+     "h": 2.2
+    },
+    {
+     "t": "Russland-Ukraine-Krieg: Luftangriff auf Rotes Kreuz in Kyjiw vor Waffenruhe",
+     "p": "spiegel.de",
+     "h": 2.3,
+     "u": "https://www.spiegel.de/ausland/russland-ukraine-krieg-luftangriff-auf-rotes-kreuz-in-kyjiw-vor-waffenruhe-a-938f3c0a-9a2a-43a7-b3ea-06ae40da6c3e#ref=rss"
+    },
+    {
+     "t": "Russland-Ukraine-Krieg: Luftangriff auf Rotes Kreuz in Kyjiw vor Waffenruhe",
+     "p": "Spiegel",
+     "h": 2.3
+    }
+   ],
+   "gross": true,
    "passt_zur_reihe": false
   },
   {
    "bereich": "news",
    "thema": "\"Tappen wir nicht in Putins Falle\": NATO-Chef Rutte warnt den Westen",
    "kategorie": "Geopolitik",
-   "score": 17.7,
+   "score": 15.7,
    "urgency": "HEUTE",
    "sources": 9,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "kleinteilig": false,
    "tokens": [
-    "nato-chef",
     "putin",
+    "nato-chef",
     "warnt",
     "rutte",
     "falle",
     "tapp",
     "strategi",
-    "zwei"
+    "west"
    ],
    "stichworte": [
-    "Nato-Chef",
     "Putins",
+    "Nato-Chef",
     "warnt",
     "Rutte",
     "Falle",
@@ -233,267 +504,31 @@
     {
      "t": "\"Tappen wir nicht in Putins Falle\": NATO-Chef Rutte warnt den Westen",
      "p": "Joyn",
-     "h": 2.9
+     "h": 7.1
     },
     {
      "t": "Nato-Chef Rutte warnt vor dieser perfiden Strategie Putins",
      "p": "blue News",
-     "h": 3.8
-    },
-    {
-     "t": "Nato-Chef Rutte warnt vor Putins Falle",
-     "p": "Der Patriot",
-     "h": 7.2
+     "h": 8.0
     },
     {
      "t": "„Putin weiß das“: Nato-Chef schließt direkten Krieg mit Russland derzeit aus",
      "p": "Nordkurier",
-     "h": 10.7
+     "h": 14.9
     },
     {
      "t": "Nato-Chef Rutte warnt Putin: Das Bündnis ist viel stärker – doch die Sabotagegefahr wächst",
      "p": "Frankfurter Rundschau",
-     "h": 10.8
+     "h": 14.9
+    },
+    {
+     "t": "\"Tappen wir nicht in Putins Falle\": Nato-Chef warnt vor russischer Strategie",
+     "p": "GMX",
+     "h": 15.5
     }
    ],
+   "gross": true,
    "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Schauspieler, Regisseur, Hollywood-Legende: Clint Eastwood ist tot",
-   "kategorie": "Promi & Unterhaltung",
-   "score": 17.5,
-   "urgency": "HEUTE",
-   "sources": 9,
-   "trend": [
-    "X-Trend: Clint Eastwood"
-   ],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "tokens": [
-    "clint",
-    "eastwood",
-    "regisseur",
-    "spiel",
-    "schauspie",
-    "hollywood",
-    "kein",
-    "harry"
-   ],
-   "stichworte": [
-    "Clint",
-    "Eastwood",
-    "Regisseur",
-    "Schauspieler",
-    "Hollywood"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Zum Tod von Clint Eastwood – von „Dirty Harry“ zur Nato",
-     "p": "Freie Presse",
-     "h": 0.1
-    },
-    {
-     "t": "Clint Eastwood: »Ich liebe das Risiko, es ist der einzige Weg, sich selbst herauszufordern«",
-     "p": "spiegel.de",
-     "h": 0.8,
-     "u": "https://www.spiegel.de/kultur/clint-eastwood-ich-liebe-das-risiko-es-ist-der-einzige-weg-sich-selbst-herauszufordern-a-4150a637-d2b0-4773-96f7-8deb3e3b2122#ref=rss"
-    },
-    {
-     "t": "Tod einer Legende: Clint Eastwood wäre ein besserer Präsident gewesen",
-     "p": "faz.net",
-     "h": 1.6,
-     "u": "https://www.faz.net/aktuell/politik/usa-unter-trump/clint-eastwood-schauspieler-regisseur-und-fast-praesident-201802707.html"
-    },
-    {
-     "t": "Nachruf auf Schauspieler und Regisseur Clint Eastwood",
-     "p": "tagesschau.de",
-     "h": 2.3,
-     "u": "https://www.tagesschau.de/video/video-1706184.html"
-    },
-    {
-     "t": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-     "p": "bbc.co.uk",
-     "h": 3.2,
-     "u": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Das ändert sich 2027 beim Krankengeld für Versicherte",
-   "kategorie": "Geld & Alltag",
-   "score": 15.5,
-   "urgency": "HEUTE",
-   "sources": 5,
-   "trend": [],
-   "heikel": null,
-   "tokens": [
-    "ändert",
-    "beim",
-    "ichert",
-    "versicher",
-    "enkass",
-    "krankenka",
-    "krankenge",
-    "kengeld"
-   ],
-   "stichworte": [
-    "ändert",
-    "beim",
-    "Versicherte",
-    "Krankenkasse"
-   ],
-   "keywords": [
-    "uebernahme"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Das ändert sich 2027 beim Krankengeld für Versicherte",
-     "p": "WEB.DE",
-     "h": 6.3
-    },
-    {
-     "t": "Das ändert sich 2027 beim Krankengeld für Versicherte",
-     "p": "WEB.DE",
-     "h": 6.3
-    },
-    {
-     "t": "Techniker Krankenkasse setzt auf d-you: Was sich für Versicherte ändert",
-     "p": "CHIP",
-     "h": 6.8
-    },
-    {
-     "t": "Achtung beim Skiurlaub: Diese Kosten übernimmt die Krankenkasse nicht",
-     "p": "5 Minuten",
-     "h": 9.5
-    },
-    {
-     "t": "Höhere Zuzahlungen und geringere Zuschüsse beim Zahnersatz: Das ändert sich für Kassenpatienten",
-     "p": "Joyn",
-     "h": 11.9
-    }
-   ],
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Schwere russische Angriffe auf Ukraine kurz vor vereinbarter Waffenruhe",
-   "kategorie": "Geopolitik",
-   "score": 15.1,
-   "urgency": "HEUTE",
-   "sources": 7,
-   "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "tokens": [
-    "ukrain",
-    "waffenruh",
-    "angriff",
-    "kurz",
-    "russisch",
-    "tote",
-    "schwer",
-    "sieb"
-   ],
-   "stichworte": [
-    "Ukraine",
-    "Waffenruhe",
-    "Angriffe",
-    "Kurz",
-    "russische",
-    "Tote"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Erneut schwere russische Angriffe auf die Ukraine",
-     "p": "tagesschau.de",
-     "h": 2.4,
-     "u": "https://www.tagesschau.de/video/video-1706190.html"
-    },
-    {
-     "t": "Schwere russische Angriffe auf Ukraine kurz vor vereinbarter Waffenruhe",
-     "p": "tagesschau.de",
-     "h": 7.8
-    },
-    {
-     "t": "Vor Weihnachts-Feuerpause: Selenskyj berichtet von schweren Angriffen vor Waffenruhe",
-     "p": "Tagesspiegel",
-     "h": 10.1
-    },
-    {
-     "t": "Russische Angriffe: Kurz vor Waffenruhe: Tote in der Ukraine",
-     "p": "ZDFheute",
-     "h": 11.6
-    },
-    {
-     "t": "Sieben Tote in der Ukraine kurz vor Inkrafttreten der vorübergehenden Waffenruhe",
-     "p": "KOHA.net",
-     "h": 11.8
-    }
-   ],
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Sanktionen gegen Russland: Russische Biathleten bleiben vom Weltcup ausgeschlossen",
-   "kategorie": "Geopolitik",
-   "score": 13.7,
-   "urgency": "WOCHE",
-   "sources": 3,
-   "trend": [],
-   "heikel": null,
-   "tokens": [
-    "bleib",
-    "ausgeschl",
-    "hloss",
-    "weltcup",
-    "biathlet",
-    "russisch",
-    "sanktion",
-    "russland"
-   ],
-   "stichworte": [
-    "bleiben",
-    "ausgeschlossen",
-    "Weltcup",
-    "Biathleten",
-    "Russische"
-   ],
-   "keywords": [
-    "justiz",
-    "politik"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Cas weist Antrag Ab: Russische Biathleten bleiben vom Weltcup ausgeschlossen",
-     "p": "faz.net",
-     "h": 1.5,
-     "u": "https://www.faz.net/aktuell/sport/wintersport/russische-biathleten-bleiben-vom-weltcup-ausgeschlossen-cas-weist-klage-ab-201803379.html"
-    },
-    {
-     "t": "Klage abgewiesen: Russen bleiben vom Biathlon-Weltcup ausgeschlossen",
-     "p": "n-tv.de",
-     "h": 1.5,
-     "u": "https://www.n-tv.de/sport/Wintersport/Russen-bleiben-vom-Biathlon-Weltcup-ausgeschlossen-id31676334.html"
-    },
-    {
-     "t": "Sanktionen gegen Russland: Russische Biathleten bleiben vom Weltcup ausgeschlossen",
-     "p": "DIE ZEIT",
-     "h": 2.2
-    },
-    {
-     "t": "Sanktionen gegen Russland: Russische Biathleten bleiben vom Weltcup ausgeschlossen",
-     "p": "DIE ZEIT",
-     "h": 2.2
-    }
-   ],
-   "passt_zur_reihe": true
   }
  ]
 }
