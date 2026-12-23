@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22 19:51 UTC",
+ "stand": "2026-12-23 00:15 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2026-12-23",
@@ -9,42 +9,42 @@
   "name": "Kurz erklärt",
   "anleitung": "Die wichtigste Nachricht des Tages, verständlich erklärt, immer mit der Folge für den Zuschauer."
  },
- "heute_produziert": 3,
+ "heute_produziert": 0,
  "feeds_ok": 42,
  "feeds_fehler": 0,
- "meldungen": 2050,
+ "meldungen": 2067,
  "trends": {
   "google": [
-   "inter vs lazio",
-   "schlosshotel hugenpoet",
-   "darts heute spielplan",
-   "inter – lazio",
-   "charles leclerc",
-   "frankenpost",
-   "arte",
-   "bahrenfeld",
-   "van barneveld",
-   "julia roberts"
+   "bitcoin kurs",
+   "paw patrol",
+   "mühlhausen/thüringen",
+   "50 cent",
+   "chris hemsworth",
+   "gta6",
+   "weihnachten",
+   "claudia schiffer",
+   "iron man 4",
+   "günther jauch"
   ],
   "x": [
    "Kirche",
    "Säuberung",
    "Weihnachten",
-   "Opus 5.6",
    "Christmas",
+   "Opus 5.6",
+   "#bauersuchtfrau",
    "Sternsinger",
+   "#TVTotal",
    "Ganondorf",
-   "#ThaiSELECTxPondPhuwin",
-   "Pressearchiv",
    "PPP FAMILY THAI SELECT"
   ]
  },
  "kandidaten": [
   {
    "company": "Galeria",
-   "score": 23.0,
+   "score": 25.0,
    "urgency": "HEUTE",
-   "sources": 10,
+   "sources": 8,
    "keywords": [
     "insolvenz",
     "marke_im_wandel"
@@ -52,29 +52,29 @@
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Galeria macht Gutscheine wieder gültig – warum Kunden sie vor Weihnachten bald einlösen sollten",
+     "p": "Allgemeine Zeitung",
+     "h": 2.1
+    },
+    {
      "t": "Wieder insolvent: Wie geht es mit der Galeria-Filiale am Erfurter Anger weiter?",
      "p": "TAG24",
-     "h": 7.1
+     "h": 11.5
     },
     {
      "t": "Freiburg: 283 Weihnachtswünsche und viele Freiburger, die Freude schenken - Gemeinsam mit GALERIA brachten Malteser und zahlreiche engagiert",
      "p": "RegioTrends.de",
-     "h": 7.2
+     "h": 11.6
     },
     {
      "t": "Sprunghaft mehr Arbeitslose durch Galeria-Lager Auf einen freien Job kommen sechs Fiege-Leute",
      "p": "Hellweger Anzeiger",
-     "h": 7.9
-    },
-    {
-     "t": "Galeria macht Gutscheine wieder gültig – warum Kunden sie vor Weihnachten bald einlösen sollten",
-     "p": "Allgemeine Zeitung",
-     "h": 9.8
+     "h": 12.3
     },
     {
      "t": "Galeria muss zu Weihnachten zittern – diese Details lassen wenig Hoffnung",
      "p": "DerWesten",
-     "h": 11.4
+     "h": 15.8
     }
    ],
    "bereich": "finanzen",
@@ -82,7 +82,7 @@
   },
   {
    "company": "SAP",
-   "score": 20.6,
+   "score": 19.6,
    "urgency": "HEUTE",
    "sources": 44,
    "keywords": [
@@ -91,29 +91,29 @@
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "SAP plant milliardenschwere Übernahme von KI-Spezialisten",
+     "p": "ECOreporter.de",
+     "h": 4.2
+    },
+    {
+     "t": "SAP verhandelt exklusiv über Kauf des KI-Start-ups Pigment",
+     "p": "aktien.news",
+     "h": 4.3
+    },
+    {
+     "t": "SAP übernimmt Pigment für 3 Milliarden Dollar im KI-Wettlauf",
+     "p": "aktien.news",
+     "h": 4.4
+    },
+    {
      "t": "SAP-Aktie bei 187,48 Euro – 2,26 % gestiegen",
      "p": "IT Journal",
-     "h": 0.9
+     "h": 5.3
     },
     {
-     "t": "SAP in exklusiven Gesprächen über Übernahme der KI-Planungsplattform Pigment",
-     "p": "MarketScreener Deutschland",
-     "h": 1.7
-    },
-    {
-     "t": "Beste DAX-Aktien 22.12.: SAP rutscht in die Flop 10",
-     "p": "AktienCheck.de",
-     "h": 1.8
-    },
-    {
-     "t": "SAP Aktie DAX Verlierer: Pigment-Deal und Tech-Schwäche drücken – Zahlt SAP zu viel für den KI-Schub?",
-     "p": "AktienCheck.de",
-     "h": 2.7
-    },
-    {
-     "t": "Neuer Kursturbo für die SAP-Aktie? KI-Übernahme könnte das Geschäft mit Bestandskunden ankurbeln",
-     "p": "Börse Online",
-     "h": 2.9
+     "t": "Borschawa für nichts: SAP-Beschlüsse führten zu 12-mal billigerem Landverkauf",
+     "p": "Spilno",
+     "h": 5.9
     }
    ],
    "bereich": "finanzen",
@@ -121,76 +121,11 @@
   },
   {
    "bereich": "news",
-   "thema": "Bundesratsbeschluss - SPD kritisiert Merz' Nein zur Prüfung von AfD-Verbotsantrag durch Bund-Länder-Gruppe",
-   "kategorie": "Politik Deutschland",
-   "score": 17.4,
-   "urgency": "HEUTE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Merz"
-   ],
-   "heikel": null,
-   "tokens": [
-    "afd-verbo",
-    "merz",
-    "prüfung",
-    "bund-länd",
-    "kritisier",
-    "kanzl",
-    "absag",
-    "bundesrat"
-   ],
-   "stichworte": [
-    "AfD-Verbotsantrag",
-    "Merz",
-    "Prüfung",
-    "Bund-Länder-Gruppe",
-    "kritisiert",
-    "Kanzler"
-   ],
-   "keywords": [
-    "marke_im_wandel"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Kanzler Merz lehnt Prüfung eines AfD-Verbotsverfahrens durch Bund-Länder-AG ab",
-     "p": "tagesschau.de",
-     "h": 0.2,
-     "u": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705746.html"
-    },
-    {
-     "t": "Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz",
-     "p": "tagesschau.de",
-     "h": 1.9,
-     "u": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html"
-    },
-    {
-     "t": "Absage an Bund-Länder-Gruppe: Ist ein AfD-Verbotsantrag jetzt vom Tisch?",
-     "p": "tagesschau.de",
-     "h": 3.2,
-     "u": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-bund-laender-100.html"
-    },
-    {
-     "t": "Debatte um AfD-Verbot: Friedrich Merz stellt sich gegen Ministerpräsidenten",
-     "p": "FAZ",
-     "h": 4.1
-    },
-    {
-     "t": "Bundesratsbeschluss - SPD kritisiert Merz' Nein zur Prüfung von AfD-Verbotsantrag durch Bund-Länder-Gruppe",
-     "p": "Deutschlandfunk",
-     "h": 5.7
-    }
-   ],
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
    "thema": "EU und Großbritannien verschieben Zölle auf Elektrofahrzeuge um zwei Jahre",
    "kategorie": "Geopolitik",
-   "score": 16.1,
+   "score": 14.6,
    "urgency": "HEUTE",
-   "sources": 7,
+   "sources": 6,
    "trend": [],
    "heikel": null,
    "tokens": [
@@ -198,17 +133,17 @@
     "großbrita",
     "tanni",
     "zölle",
-    "verschieb",
     "zwei",
-    "elektroau",
-    "roauto"
+    "verschieb",
+    "wend",
+    "e-auto"
    ],
    "stichworte": [
     "EU",
     "Großbritannien",
     "Zölle",
-    "verschieben",
-    "zwei"
+    "zwei",
+    "verschieben"
    ],
    "keywords": [
     "politik"
@@ -218,85 +153,27 @@
     {
      "t": "EU und Großbritannien verschieben Zölle auf Elektrofahrzeuge um zwei Jahre",
      "p": "aktien.news",
-     "h": 5.8
+     "h": 10.2
     },
     {
      "t": "Großbritannien und EU verschieben Zölle auf Elektroautos erneut bis 2028",
      "p": "IDNFinancials",
-     "h": 8.5
+     "h": 12.9
     },
     {
      "t": "EU und Großbritannien setzen E-Auto-Zölle für zwei Jahre aus",
      "p": "aktien.news",
-     "h": 10.3
+     "h": 14.7
     },
     {
      "t": "Abkommen zwischen der EU und dem Vereinigten Königreich zur Verschiebung der Zölle auf Elektroautos und Batterien um zwei Jahre",
      "p": "Informat.ro",
-     "h": 11.6
+     "h": 16.0
     },
     {
      "t": "E-Autos: EU und Großbritannien wenden Zölle vorerst ab",
      "p": "Logistik Heute",
-     "h": 13.0
-    }
-   ],
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Kindergeld 2027: Im Januar gibt es nur 259 Euro statt 267 Euro, wann das Geld nachkommen soll",
-   "kategorie": "Geld & Alltag",
-   "score": 15.1,
-   "urgency": "HEUTE",
-   "sources": 7,
-   "trend": [],
-   "heikel": null,
-   "tokens": [
-    "geld",
-    "kindergel",
-    "januar",
-    "wann",
-    "konto",
-    "statt",
-    "rente",
-    "dezemb"
-   ],
-   "stichworte": [
-    "Geld",
-    "Kindergeld",
-    "Januar",
-    "Wann",
-    "Konto",
-    "statt"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Kindergeld 2027: Im Januar gibt es nur 259 Euro statt 267 Euro, wann das Geld nachkommen soll",
-     "p": "Frankfurter Rundschau",
-     "h": 4.0
-    },
-    {
-     "t": "Rente im Dezember 2026: Wann ist das Geld in diesem Monat auf dem Konto?",
-     "p": "RND.de",
-     "h": 6.9
-    },
-    {
-     "t": "Kindergeld-Auszahlung Januar 2027: An diesen Tagen ist es so weit",
-     "p": "DerWesten",
-     "h": 7.2
-    },
-    {
-     "t": "Mehr Geld bei Rente, Kindergeld und Mindestlohn im neuen Jahr – was 2027 teurer wird",
-     "p": "SOL.DE",
-     "h": 8.5
-    },
-    {
-     "t": "259 statt 267 Euro: Warum Eltern im Januar weniger Kindergeld als geplant bekommen",
-     "p": "CHIP",
-     "h": 8.7
+     "h": 17.4
     }
    ],
    "passt_zur_reihe": true
@@ -313,19 +190,18 @@
    "tokens": [
     "reich",
     "atomkraft",
-    "hofft",
     "isteri",
-    "energieve",
-    "cdu",
+    "hofft",
     "sorgung",
-    "bundeswir"
+    "bundeswir",
+    "energieve",
+    "cdu"
    ],
    "stichworte": [
     "Reiche",
     "Atomkraft",
     "hofft",
-    "Energieversorgung",
-    "CDU"
+    "Bundeswirtschaftsministerin"
    ],
    "keywords": [
     "rueckkehr"
@@ -335,23 +211,23 @@
     {
      "t": "Energieversorgung - Bundeswirtschaftsministerin Reiche (CDU) hofft auf Rückkehr zur Atomkraft",
      "p": "Deutschlandfunk",
-     "h": 1.0
+     "h": 1.8
     },
     {
      "t": "Wirtschaftsministerin Reiche: Mit Energie anecken",
      "p": "tagesschau.de",
-     "h": 4.3,
+     "h": 8.7,
      "u": "https://www.tagesschau.de/inland/innenpolitik/reiche-wirtschaftsministerin-bilanz-100.html"
     },
     {
      "t": "Atomkraft-Comeback in Deutschland: Ministerin Reiche drängt auf „Umkehr“",
      "p": "Merkur.de",
-     "h": 6.1
+     "h": 10.5
     },
     {
      "t": "Kleine modulare Reaktoren: Reiche hofft auf baldige Atomkraft-Wende",
      "p": "faz.net",
-     "h": 9.0,
+     "h": 13.5,
      "u": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/warum-katherina-reiche-auf-eine-baldige-atomkraft-wende-hofft-accg-201798987.html"
     }
    ],
@@ -359,126 +235,239 @@
   },
   {
    "bereich": "news",
-   "thema": "Ukraine-Krieg: Wolodymyr Selenskyj meldet Volltreffer mit heimisch produzierter Rakete FP-7",
+   "thema": "Krieg in der Ukraine: Rutte sieht vor Waffenruhe Russland am Zug",
    "kategorie": "Geopolitik",
-   "score": 18.2,
+   "score": 18.5,
    "urgency": "HEUTE",
-   "sources": 5,
+   "sources": 9,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "tokens": [
-    "selenskyj",
-    "raket",
-    "ukraine-k",
-    "chaft",
-    "botschaft",
-    "londo",
-    "wolodymyr",
-    "treff"
+    "waffenruh",
+    "ukrain",
+    "russisch",
+    "attack",
+    "kurz",
+    "rutte",
+    "sieht",
+    "russland"
    ],
    "stichworte": [
-    "Selenskyj",
-    "Rakete",
-    "Ukraine-Krieg",
-    "Botschafter",
-    "London"
+    "Waffenruhe",
+    "Ukraine",
+    "russische",
+    "Attacken",
+    "Kurz",
+    "Rutte"
    ],
-   "keywords": [
-    "fuehrungswechsel"
-   ],
+   "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Ukraine-Krieg: Wolodymyr Selenskyj meldet Volltreffer mit heimisch produzierter Rakete FP-7",
-     "p": "spiegel.de",
-     "h": 0.5,
-     "u": "https://www.spiegel.de/wissenschaft/technik/ukraine-krieg-wolodymyr-selenskyj-meldet-volltreffer-mit-heimisch-produzierter-rakete-fp-7-a-e40f19e3-9199-471f-860e-eeab569fb175#ref=rss"
+     "t": "Rutte sieht vor Waffenruhe Russland am Zug",
+     "p": "SWI swissinfo.ch",
+     "h": 0.5
     },
     {
-     "t": "Neue Patriotraketen? Selenskyj zuversichtlich nach Telefonat mit Trump | Ukraine-News",
-     "p": "T-Online",
-     "h": 3.4
+     "t": "Krieg in der Ukraine: Rutte sieht vor Waffenruhe Russland am Zug",
+     "p": "News.de",
+     "h": 0.6
     },
     {
-     "t": "Ukraine-Krieg: Selenskyj irritiert über Rücktritt von ukrainischem Botschafter in London",
-     "p": "WELT",
-     "h": 3.8
+     "t": "Krieg in der Ukraine: Rutte sieht vor Waffenruhe Russland am Zug",
+     "p": "News.de",
+     "h": 0.6
     },
     {
-     "t": "Ukraine-Krieg: Selenskyj irritiert über Rücktritt von ukrainischem Botschafter in London",
-     "p": "WELT",
-     "h": 3.8
+     "t": "Kurz vor Waffenruhe massive russische Attacken auf Ukraine",
+     "p": "Tiroler Tageszeitung",
+     "h": 1.1
     },
     {
-     "t": "Ukraine – Wolodymyr Selenskyj: Andrij Janewskyj ersetzt Walerij Saluschnyj als Botschafter in London",
-     "p": "spiegel.de",
-     "h": 4.7,
-     "u": "https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-andrij-janewskyj-ersetzt-walerij-saluschnyj-als-botschafter-in-london-a-10187130-dfa7-4f41-8498-a68e5fb32f3f#ref=rss"
+     "t": "Kurz vor Waffenruhe massive russische Attacken auf Kiew",
+     "p": "Kurier",
+     "h": 2.0
     }
    ],
    "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
+   "thema": "Nach Explosion in Serbien: Polens TNT-Werk im Fokus der NATO",
    "kategorie": "Geopolitik",
-   "score": 14.8,
+   "score": 14.6,
    "urgency": "HEUTE",
-   "sources": 5,
+   "sources": 6,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "tokens": [
-    "angriff",
-    "hormu",
-    "straß",
-    "iran",
-    "meldet",
-    "öltank",
-    "us-ziel",
-    "kuwait"
+    "serbi",
+    "explosio",
+    "nato",
+    "polen",
+    "russland",
+    "katastrop",
+    "folg",
+    "hint"
    ],
    "stichworte": [
-    "Angriff",
-    "Hormus",
-    "Straße",
-    "Iran",
-    "meldet",
-    "Öltanker"
+    "Serbien",
+    "Explosion",
+    "NATO",
+    "Polens",
+    "Russland",
+    "Katastrophe"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Nach Explosion in Serbien: Polens TNT-Werk im Fokus der NATO",
+     "p": "Dosya Haber",
+     "h": 2.5
+    },
+    {
+     "t": "Nach Explosion in Serbien: Wie sicher ist Polens TNT-Produktion?",
+     "p": "dw.com",
+     "h": 5.5,
+     "u": "https://www.dw.com/de/nach-explosion-in-serbien-wie-sicher-ist-polens-tnt-produktion/a-80276857?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "t": "Folgen der Katastrophe in Serbien: Ist die Waffenproduktion der Nato in Gefahr?",
+     "p": "Schwarzwälder Bote",
+     "h": 9.4
+    },
+    {
+     "t": "Explosion in Serbien: Sicherheitsexperte Hans-Jakob Schindler über russischen Sabotageverdacht und mögliche Folgen für die Nato",
+     "p": "WELT",
+     "h": 14.0
+    },
+    {
+     "t": "Polens Wandel nach dem Kommunismus: Vom Umbruch zu NATO, EU und wirtschaftlichem Aufschwung",
+     "p": "112.ua",
+     "h": 18.1
+    }
+   ],
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "EU-Sanktionen: Streit um russische Sportler: Mehrere Fecht-Weltcups verlegt",
+   "kategorie": "Geopolitik",
+   "score": 12.5,
+   "urgency": "WOCHE",
+   "sources": 5,
+   "trend": [],
+   "heikel": null,
+   "tokens": [
+    "russisch",
+    "sportl",
+    "eu-sankti",
+    "mehrer",
+    "streit",
+    "fecht-wel",
+    "verlegt",
+    "paris"
+   ],
+   "stichworte": [
+    "russische",
+    "Sportler",
+    "EU-Sanktionen",
+    "Mehrere",
+    "Streit",
+    "Fecht-Weltcups"
    ],
    "keywords": [
-    "rueckruf_streik_hack"
+    "politik"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Nahost-Konflikt: Erneuter Angriff in Straße von Hormus",
-     "p": "TAG24",
-     "h": 4.1
+     "t": "EU-Sanktionen: Streit um russische Sportler: Mehrere Fecht-Weltcups verlegt",
+     "p": "Tagesspiegel",
+     "h": 6.5
     },
     {
-     "t": "Wieder Angriff in Strasse von Hormus",
-     "p": "Cash",
-     "h": 9.8
+     "t": "Streit um russische Sportler: Fecht-Weltcup nicht in Paris",
+     "p": "Westdeutsche Zeitung",
+     "h": 12.9
     },
     {
-     "t": "Iran: Zwei Öltanker in Straße von Hormus auf Minen gelaufen",
-     "p": "国际在线",
-     "h": 10.4
+     "t": "«So etwas hat selbst Hitler sich nicht erlaubt»: Russlands Sportminister kritisiert EU-Sanktionen gegen russische Sportler",
+     "p": "Die Weltwoche",
+     "h": 20.2
     },
     {
-     "t": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
+     "t": "DOSB warnt vor EU-Sanktionen gegen den russischen Sport",
+     "p": "KarloBag.eu",
+     "h": 20.8
+    },
+    {
+     "t": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
      "p": "tagesschau.de",
-     "h": 11.7,
-     "u": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html"
-    },
-    {
-     "t": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
-     "p": "tagesschau.de",
-     "h": 11.7,
-     "u": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html"
+     "h": 34.5,
+     "u": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html"
     }
    ],
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "„Den Boden für eine militärische Aggression bereiten“ – Europa in der Eskalationsfalle",
+   "kategorie": "Geopolitik",
+   "score": 11.9,
+   "urgency": "WOCHE",
+   "sources": 4,
+   "trend": [],
+   "heikel": null,
+   "tokens": [
+    "europa",
+    "eskalatio",
+    "russland",
+    "militäris",
+    "sabotagek",
+    "nsstuf",
+    "gekrieg",
+    "boden"
+   ],
+   "stichworte": [
+    "Europa",
+    "Eskalationsstufe",
+    "Russlands",
+    "militärische",
+    "Sabotagekrieg"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "„Den Boden für eine militärische Aggression bereiten“ – Europa in der Eskalationsfalle",
+     "p": "WELT",
+     "h": 0.0
+    },
+    {
+     "t": "Russlands Sabotagekrieg in Europa - eine neue Eskalationsstufe?",
+     "p": "dw.com",
+     "h": 4.6
+    },
+    {
+     "t": "Russland warnt vor einem Szenario, in dem Europa auf einen militärischen Konflikt vorbereitet ist.",
+     "p": "Vietnam.vn",
+     "h": 21.9
+    },
+    {
+     "t": "Russlands Sabotagekrieg in Europa - eine neue Eskalationsstufe?",
+     "p": "dw.com",
+     "h": 27.6,
+     "u": "https://www.dw.com/de/russlands-sabotagekrieg-in-europa-eine-neue-eskalationsstufe/a-80272780?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "t": "Tut Russland bald „etwas sehr Dummes” in Europa? Diplomaten warnen vor Eskalation durch paranoiden Putin",
+     "p": "Tagesspiegel",
+     "h": 35.0
+    }
+   ],
+   "passt_zur_reihe": true
   }
  ]
 }
