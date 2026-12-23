@@ -1,0 +1,263 @@
+{
+ "id": "2026-12-23-galeria",
+ "company": "Galeria",
+ "bereich": "news",
+ "reihe": "marken",
+ "urgency": "HEUTE",
+ "heikel": null,
+ "themen_tokens": [
+  "galeria",
+  "gutschein",
+  "insolvenz",
+  "warenhaus"
+ ],
+ "intern": "Interessant: bekannte Marke, direkte Folge für alle mit Gutschein, kurz vor Weihnachten.",
+ "experiment": {
+  "dimension": "hook",
+  "variante": "zahl",
+  "standard": "frage",
+  "anleitung": "Hook startet mit der stärksten Zahl groß im Bild (\"18 Monate.\")"
+ },
+ "folge": {
+  "satz": "Wer einen Galeria-Gutschein hat, sollte ihn laut Verbraucherzentrale möglichst bald einlösen.",
+  "fakt": 4
+ },
+ "caption": "4 Insolvenzen in sechs Jahren: Gilt dein Galeria-Gutschein noch? Im Moment ja. Laut dpa wird das Insolvenzverfahren aber voraussichtlich zum Jahreswechsel eröffnet. Die Verbraucherzentrale Sachsen empfiehlt, vorhandene Gutscheine möglichst zeitnah einzulösen, solange das angeboten wird.\n\nSchick das jemandem, der noch einen zu Hause hat.\n\nQuellen: Verbraucherzentrale Sachsen, Galeria, dpa, Newstime, Monsterdealz\nStand: Mittwochnachmittag. Mit KI erstellt.\n\n#galeria #gutschein #weihnachten #insolvenz #verbraucher #news",
+ "erster_kommentar": "Verschenkst du noch Gutscheine oder lieber etwas zum Auspacken?",
+ "story": {
+  "text": "Liegt bei dir noch ein *Gutschein* von Galeria?",
+  "land": "DE"
+ },
+ "titelbild": {
+  "zeilen": [
+   "GALERIA-GUTSCHEIN",
+   "GILT ER *NOCH?*"
+  ],
+  "land": [
+   "DE"
+  ],
+  "foto": {
+   "kind": "photo",
+   "commons": "File:Galeria Kaufhof Köln (4022-24).jpg",
+   "query": "Galeria Kaufhof"
+  }
+ },
+ "facts": [
+  {
+   "text": "Galeria steckt zum vierten Mal innerhalb von sechs Jahren in der Insolvenz, das sind 4 Insolvenzen.",
+   "sources": [
+    {
+     "url": "https://www.verbraucherzentrale-sachsen.de/pressemitteilungen/galeriainsolvenz-was-wird-aus-meinem-geld-126755",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-insolvenz-was-wird-aus-galeria-16441191.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Galeria hatte die Annahme von Gutscheinen im Oktober 2026 zeitweise gestoppt. Seit der Woche vor dem 27. Oktober können Gutscheine wieder eingelöst werden (Galeria-Mitteilung vom 27. Oktober), laut Monsterdealz seit dem 20. Oktober. Das galt auch laut Monsterdealz mit Stand 22. Dezember 2026.",
+   "sources": [
+    {
+     "url": "https://www.galeria.de/unternehmen/presse/pressemitteilung-26",
+     "tier": "A"
+    },
+    {
+     "url": "https://newstime.joyn.de/themen/insolvenz/galeria-insolvenz-aufschwung-gutschein-207992",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.monsterdealz.de/magazin/galeria-insolvenz",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa (21. Dezember 2026) wird die Eröffnung des Insolvenzverfahrens durch das Amtsgericht Düsseldorf voraussichtlich zum Jahreswechsel erwartet. Bisher läuft ein vorläufiges Verfahren.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-insolvenz-was-wird-aus-galeria-16441191.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://ad-hoc-news.de/wirtschaft/galeria-mehrere-investoren-bieten-filialentscheid-faellt-im-januar/70693003",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Laut Verbraucherzentrale Sachsen bleibt für ältere Forderungen nach der Verfahrenseröffnung häufig nur die Anmeldung zur Insolvenztabelle, auch ein vollständiger Verlust ist möglich. Sie empfiehlt, vorhandene Gutscheine möglichst zeitnah einzulösen, solange dies angeboten wird. Wer einen Gutschein verschenkt, gibt das Risiko an die beschenkte Person weiter.",
+   "sources": [
+    {
+     "url": "https://www.verbraucherzentrale-sachsen.de/pressemitteilungen/galeriainsolvenz-was-wird-aus-meinem-geld-126755",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.monsterdealz.de/magazin/galeria-insolvenz",
+     "tier": "B"
+    },
+    {
+     "url": "https://perduss.de/galeria-nimmt-gutscheine-wieder-an-warum-du-dein-guthaben-trotzdem-bald-einloesen-solltest/",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Marken im Wandel · Galeria",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Marken im Wandel",
+    "accent": "red",
+    "text": "*4 Insolvenzen.* Gilt dein *Galeria*-Gutschein noch?",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:Galeria Kaufhof Köln (4022-24).jpg",
+     "query": "Galeria Kaufhof"
+    },
+    "beats": [
+     {
+      "say": "4 Insolvenzen in sechs Jahren.",
+      "stage": 0
+     },
+     {
+      "say": "Gilt dein Galeria-Gutschein noch?",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Im Moment wieder einlösen",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Berlin - Galeria Kaufhof am Alexanderplatz2.jpg",
+     "query": "Galeria Kaufhof Alexanderplatz"
+    },
+    "source": "Quellen: Galeria, Newstime, Monsterdealz",
+    "beats": [
+     {
+      "say": "Ja, im Moment kannst du ihn wieder einlösen.",
+      "stage": 0
+     },
+     {
+      "say": "Im Oktober hatte Galeria das gestoppt.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Verfahren zum Jahreswechsel",
+    "ort": {
+     "land": "DE",
+     "lon": 6.78,
+     "lat": 51.23
+    },
+    "media": {
+     "kind": "photo",
+     "query": "Amtsgericht Düsseldorf"
+    },
+    "source": "Quelle: dpa",
+    "beats": [
+     {
+      "say": "Jetzt kommt der Haken.",
+      "stage": 0
+     },
+     {
+      "say": "Laut dpa eröffnet das Gericht in Düsseldorf das Verfahren voraussichtlich zum Jahreswechsel.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Vollständiger Verlust möglich",
+    "media": {
+     "kind": "photo",
+     "query": "empty wallet"
+    },
+    "source": "Quelle: Verbraucherzentrale Sachsen",
+    "beats": [
+     {
+      "say": "Danach kannst du dein Geld häufig nur noch anmelden.",
+      "stage": 0
+     },
+     {
+      "say": "Laut Verbraucherzentrale ist auch ein vollständiger Verlust möglich.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Möglichst bald einlösen",
+    "media": {
+     "kind": "photo",
+     "query": "Christmas gifts wrapped"
+    },
+    "source": "Quelle: Verbraucherzentrale Sachsen",
+    "beats": [
+     {
+      "say": "Was heißt das für dich?",
+      "stage": 0
+     },
+     {
+      "say": "Die Verbraucherzentrale rät: Gutscheine möglichst bald einlösen.",
+      "stage": 0
+     },
+     {
+      "say": "Wer einen verschenkt, gibt das Risiko weiter.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Hast du noch einen Galeria-Gutschein?",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:Köln - Galeria Kaufhof Köln Hohe Straße.jpg",
+     "query": "Galeria Kaufhof Köln"
+    },
+    "lines": [
+     "Quellen: Verbraucherzentrale Sachsen, Galeria, dpa, Newstime, Monsterdealz",
+     "Stand: Mittwochnachmittag",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Hast du noch einen Galeria-Gutschein?",
+      "stage": 0
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "probleme": [
+   "Hinweis, nicht blockierend: Szene 2 sagt 'im Moment kannst du ihn wieder einlösen', die Karte nennt als Quellen aber nur Galeria und Newstime. Den aktuellen Stand (22. Dezember) belegt laut Fakt 2 nur Monsterdealz (Tier B). Vorschlag für das Quellenfeld: 'Quellen: Galeria, Monsterdealz'. In Schlusskarte und Caption ist Monsterdealz bereits genannt."
+  ],
+  "agent": "unabhaengig",
+  "vorherige_runden": [
+   {
+    "ok": false,
+    "geprueft": 4,
+    "probleme": [
+     "Fakt 2: Das Datum 20. Oktober wird der Galeria-Mitteilung vom 27. Oktober zugeschrieben, steht dort aber nicht. Laut Abruf heißt es dort nur, Gutscheine könnten \"seit vergangener Woche wieder eingelöst und erworben werden\". Den 20. Oktober 2026 nennt von den abgerufenen Quellen nur Monsterdealz (Tier B), Newstime nennt kein Datum. Korrektur: \"Seit der Woche vor dem 27. Oktober können Gutscheine wieder eingelöst werden (Galeria-Mitteilung vom 27. Oktober), laut Monsterdealz seit dem 20. Oktober.\" Sprechtexte, Karten und Caption nennen das Datum nicht und sind davon nicht betroffen."
+    ],
+    "nicht_pruefbar": [
+     "Fakt 2: Dass der Gutscheinstopp zeitlich NACH dem Insolvenzantrag kam, geht aus den Abrufen nicht ausdrücklich hervor. Belegt sind nur der Antrag Anfang Oktober und die zeitweise Sperre im Oktober."
+    ],
+    "agent": "unabhaengig"
+   }
+  ]
+ },
+ "nach_faktencheck_geaendert": "Szene 2: Monsterdealz in der Quellenzeile ergänzt, wie vom Prüfer vorgeschlagen."
+}
