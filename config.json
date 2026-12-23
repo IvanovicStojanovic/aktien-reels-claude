@@ -578,7 +578,7 @@
     "muster": "promi|\\bstar\\b|sängerin|sänger|schauspieler|netflix|kinofilm|\\bserie\\b|dschungelcamp|gntm|royals|prinz|prinzessin|könig|influencer|tv-show"
    }
   },
-  "heikel": "\\btote\\b|todesopfer|getötet|tötet|ermordet|\\bmord|leiche|\\bstirbt|gestorben|\\btod\\b|\\btot\\b|verletzte|anschlag|terror|attentat|amok|schüsse|erschossen|messerangriff|explosion|\\babsturz|vermisst|geiselnahme|\\bkrieg\\b|(?<!cyber)(?<!hacker)angriff|greift.{0,40}\\ban\\b|luftschl|drohnen|in flammen|bombe|raketenangriff|festgenommen|prozess gegen|urteil gegen|\\bdead\\b|killed|shooting|\\battack",
+  "heikel": "\\btote\\b|todesopfer|getötet|tötet|ermordet|\\bmord|leiche|\\bstirbt|gestorben|\\btod\\b|\\btot\\b|verletzte|anschlag|terror|attentat|amok|schüsse|erschossen|messerangriff|explosion|\\babsturz|vermisst|geiselnahme|\\bkrieg\\b|(?<!cyber)(?<!hacker)angriff|greift.{0,90}\\ban\\b|luftschl|drohnen|in flammen|bombe|raketenangriff|festgenommen|prozess gegen|urteil gegen|\\bdead\\b|killed|shooting|\\battack",
   "sperre": "suizid|selbstmord|nimmt sich das leben|kindesmissbrauch|kinderporno|missbrauch von kindern|sexuell(?:er|en)? missbrauch|vergewaltig",
   "ausschluss_titel": "^(?:news|nachrichten|liveblog|live-ticker|liveticker|ticker|newsblog|podcast|der tag|die lage|morning briefing|briefing|presseschau|kommentar|meinung|quiz|horoskop|rätsel|wetter)\\b|wetter deutschland|newsletter"
  },
