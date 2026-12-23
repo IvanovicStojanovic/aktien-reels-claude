@@ -1,0 +1,295 @@
+{
+ "id": "2026-12-23-kindergeld",
+ "company": "Kindergeld",
+ "bereich": "news",
+ "reihe": "erklaert",
+ "urgency": "HEUTE",
+ "heikel": null,
+ "themen_tokens": [
+  "kindergel",
+  "geld",
+  "januar",
+  "konto",
+  "familienkasse"
+ ],
+ "intern": "Interessant: betrifft Millionen Eltern direkt, überraschend und zum Weiterschicken.",
+ "experiment": null,
+ "folge": {
+  "satz": "Das Kindergeld bleibt im Januar vorerst bei 259 Euro, bei zwei Kindern sind das 16 Euro im Monat weniger als geplant.",
+  "fakt": 2
+ },
+ "caption": "Das Kindergeld steigt im Januar doch nicht. Geplant waren 267 Euro pro Kind und Monat, vorerst bleibt es bei 259 Euro. Die Erhöhung steckt in der Steuerreform, und über die streiten Union und SPD laut ZDF noch. Möglich ist laut Stuttgarter Nachrichten, dass die Reform rückwirkend zum 1. Januar beschlossen wird. Sicher ist das nicht.\n\nSchick das Eltern, die schon mit dem Geld rechnen.\n\nQuellen: Bundesregierung, Bundestag, Einkommensteuergesetz, Stuttgarter Nachrichten, Mannheim24, ZDFheute\nMit KI erstellt.\nTitelbild: Foto von QuinceMedia on Pixabay · CC0 · Wikimedia Commons\n\n#kindergeld #familie #eltern #steuerreform #geld #news",
+ "erster_kommentar": "Hattest du die Erhöhung für Januar schon eingeplant?",
+ "story": {
+  "text": "Rechnest du im Januar mit mehr *Kindergeld*?",
+  "land": "DE"
+ },
+ "titelbild": {
+  "zeilen": [
+   "KINDERGELD",
+   "JANUAR: *KEIN PLUS*"
+  ],
+  "land": [
+   "DE"
+  ],
+  "foto": {
+   "commons": "File:Piggy bank on pink background.jpg",
+   "query": "piggy bank"
+  }
+ },
+ "facts": [
+  {
+   "text": "Nach dem Gesetzentwurf der Bundesregierung (Einkommensteuerreform 2027) soll das Kindergeld ab Januar 2027 von 259 auf 267 Euro je Kind und Monat steigen. Die Reform war für den 1. Januar 2027 geplant, ist aber noch nicht beschlossen: Sie ist noch im parlamentarischen Verfahren, Bundestag und Bundesrat müssen noch zustimmen. Die Kindergelderhöhung ist Teil dieser Reform.",
+   "sources": [
+    {
+     "url": "https://www.bundesregierung.de/breg-de/aktuelles/einkommensteuerreform-2027-2451192",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1221672",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.stuttgarter-nachrichten.de/wirtschaft/kindergeld-erhoehung-auf-267-verzoegert-sich-79872017.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Das Kindergeld beträgt nach geltendem Gesetz 259 Euro im Monat je Kind. Im Januar 2027 zahlt die Familienkasse zunächst weiter 259 Euro. Gegenüber den geplanten 267 Euro sind das 8 Euro weniger pro Kind und 16 Euro weniger bei zwei Kindern im Monat.",
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/estg/__66.html",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.stuttgarter-nachrichten.de/wirtschaft/kindergeld-erhoehung-auf-267-verzoegert-sich-79872017.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.mannheim24.de/politik-wirtschaft/kindergeld-2027-im-januar-gibt-es-nur-259-euro-statt-267-euro-wann-das-geld-nachkommen-soll-zr-94650468.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut ZDF streiten Union und SPD über die Steuerreform: Sie haben sich vor Weihnachten nicht auf die Einkommensteuerreform geeinigt. Die Union will ihre Zustimmung an Änderungen im Arbeitsrecht koppeln, die SPD lehnt die Verknüpfung ab.",
+   "sources": [
+    {
+     "url": "https://zdfheute.de/politik/deutschland/reformen-pflege-gesundheit-rente-buergergeld-2027-100.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.stuttgarter-nachrichten.de/wirtschaft/kindergeld-erhoehung-auf-267-verzoegert-sich-79872017.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Stuttgarter Nachrichten ist es möglich, dass die Reform mit der Kindergelderhöhung rückwirkend zum 1. Januar 2027 beschlossen wird. Sicher ist das nicht.",
+   "sources": [
+    {
+     "url": "https://www.stuttgarter-nachrichten.de/wirtschaft/kindergeld-erhoehung-auf-267-verzoegert-sich-79872017.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://zdfheute.de/politik/deutschland/reformen-pflege-gesundheit-rente-buergergeld-2027-100.html",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Kurz erklärt · Kindergeld",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Kurz erklärt",
+    "accent": "red",
+    "text": "Dein *Kindergeld* steigt im Januar doch *nicht*",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:Kids walking on park path (Unsplash).jpg",
+     "query": "children walking park"
+    },
+    "beats": [
+     {
+      "say": "Dein Kindergeld steigt im Januar doch nicht.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "267 Euro waren geplant",
+    "media": {
+     "kind": "photo",
+     "commons": "File:20 Euro banknotes.jpg",
+     "query": "euro banknotes"
+    },
+    "source": "Quelle: Bundesregierung",
+    "beats": [
+     {
+      "say": "Geplant waren 267 Euro pro Kind und Monat.",
+      "stage": 0
+     },
+     {
+      "say": "Es bleibt vorerst bei 259 Euro.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "16 Euro weniger als geplant",
+    "media": {
+     "kind": "photo",
+     "commons": "File:BabyCarriage 20210711 130332.jpg",
+     "query": "baby stroller"
+    },
+    "source": "Quellen: Einkommensteuergesetz, Mannheim24",
+    "beats": [
+     {
+      "say": "Bei zwei Kindern sind das 16 Euro im Monat weniger als geplant.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Union und SPD streiten",
+    "ort": {
+     "land": "DE"
+    },
+    "media": {
+     "kind": "photo",
+     "commons": "File:Berlin Reichstag BW 1.jpg",
+     "query": "Reichstag Berlin"
+    },
+    "source": "Quellen: ZDFheute, Bundesregierung",
+    "beats": [
+     {
+      "say": "Laut ZDF streiten Union und SPD über die Steuerreform.",
+      "stage": 0
+     },
+     {
+      "say": "Darin steckt auch das höhere Kindergeld.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Rückwirkend zum 1. Januar?",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Bundestag Plenarsaal 24.06.2023 2.jpg",
+     "query": "Bundestag Plenarsaal"
+    },
+    "source": "Quelle: Stuttgarter Nachrichten",
+    "beats": [
+     {
+      "say": "Kommt das Geld noch?",
+      "stage": 0
+     },
+     {
+      "say": "Laut Stuttgarter Nachrichten ist das möglich, rückwirkend zum 1. Januar.",
+      "stage": 0
+     },
+     {
+      "say": "Sicher ist es aber nicht.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Sollte das Kindergeld unabhängig von der Steuerreform steigen?",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:Euro coins and banknotes.jpg",
+     "query": "euro coins banknotes"
+    },
+    "lines": [
+     "Quellen: Bundesregierung, Bundestag, Einkommensteuergesetz, Stuttgarter Nachrichten, Mannheim24, ZDFheute",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Sollte das Kindergeld unabhängig von der Steuerreform steigen?",
+      "stage": 0
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "probleme": [],
+  "agent": "unabhaengig",
+  "vorherige_runden": [
+   {
+    "ok": false,
+    "geprueft": 4,
+    "probleme": [
+     "Fakt 3 / Szene 4 (Karte 'Union und SPD streiten'): Der Sprechtext 'Darin steckt auch das höhere Kindergeld.' steht unter der Quellenzeile 'Quelle: ZDFheute', und Fakt 3 schreibt diese Aussage ebenfalls 'laut ZDF' zu. Laut WebFetch-Auswertung erwähnt der ZDF-Artikel (22.12.2026) das Kindergeld aber nicht. Inhaltlich stimmt die Aussage, belegt ist sie durch Bundesregierung, Stuttgarter Nachrichten und Mannheim24. Korrektur: Quellenzeile z. B. 'Quellen: ZDFheute, Bundesregierung', und in Fakt 3 den Kindergeld-Bezug nicht dem ZDF zuschreiben."
+    ],
+    "nicht_pruefbar": [
+     "Die Bundestag-Quelle (hib-Kurzmeldung 1221672) zu Fakt 1 wurde wegen des Budgets von 5 WebFetch nicht geöffnet. Alle Zahlen in Fakt 1 und 2 sind durch andere Quellen belegt; offen ist nur, ob die Nennung 'Bundestag' in Caption und Schlusskarte durch diese Seite gedeckt ist."
+    ],
+    "agent": "unabhaengig"
+   }
+  ]
+ },
+ "nach_faktencheck_geaendert": "Überleitungsfrage in Szene 4 gestrichen (Länge), Titelbild: anderes Foto und Zeile 'JANUAR: KEIN PLUS' statt 'STEIGT NICHT'. Keine neuen Angaben.",
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 6: photo -> photo"
+ ],
+ "cover_ms": 1960,
+ "titelbild_tag": "2026-12-23",
+ "titelbild_datei": "drafts/2026-12-23-kindergeld_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [],
+  "werte": {
+   "dauer": 29.0,
+   "groesse_mb": 16.3,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.9,
+   "spitze_dbfs": -4.2,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.65
+  }
+ },
+ "render": {
+  "run_id": "51248458527",
+  "artifact": "reels-32",
+  "ts": "2026-12-23T04:39:43+00:00"
+ },
+ "sichtkontrolle": {
+  "ok": true,
+  "probleme": [],
+  "durch": "claude",
+  "ts": "2026-12-23T04:40:36+00:00"
+ },
+ "gepostet": {
+  "media_id": "18289828039295632",
+  "ts": "2026-12-23T06:08:56+00:00",
+  "permalink": "https://www.instagram.com/reel/DhR8uEgPUWw/",
+  "timestamp": "2026-12-23T06:08:46+0000",
+  "erster_kommentar_id": "18119899862521150"
+ }
+}

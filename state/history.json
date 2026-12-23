@@ -79,16 +79,47 @@
  {
   "company": "Rezept-Zuzahlung",
   "date": "2026-12-22",
-  "ts": "2026-12-22T14:28:17+00:00",
+  "ts": "2026-12-22T15:29:36+00:00",
   "id": "2026-12-22-zuzahlung",
-  "status": "entwurf",
-  "media_id": null,
+  "status": "gepostet",
+  "media_id": "18346047703272608",
   "bereich": "news",
   "tokens": [
    "zuzahlung",
    "rezept",
    "apothek",
    "medikament"
+  ]
+ },
+ {
+  "company": "Kindergeld",
+  "date": "2026-12-23",
+  "ts": "2026-12-23T06:08:56+00:00",
+  "id": "2026-12-23-kindergeld",
+  "status": "gepostet",
+  "media_id": "18289828039295632",
+  "bereich": "news",
+  "tokens": [
+   "kindergel",
+   "geld",
+   "januar",
+   "konto",
+   "familienkasse"
+  ]
+ },
+ {
+  "company": "Galeria",
+  "date": "2026-12-23",
+  "ts": "2026-12-23T13:45:49+00:00",
+  "id": "2026-12-23-galeria",
+  "status": "gepostet",
+  "media_id": "18025291640970021",
+  "bereich": "news",
+  "tokens": [
+   "galeria",
+   "gutschein",
+   "insolvenz",
+   "warenhaus"
   ]
  }
 ]

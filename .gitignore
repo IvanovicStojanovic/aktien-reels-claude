@@ -2,3 +2,4 @@ out/
 voices/
 __pycache__/
 *.pyc
+modelle/

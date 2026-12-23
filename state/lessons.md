@@ -3,7 +3,7 @@
 Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 Zeilen. Der Gehirn-Lauf liest sie vor jedem Skript. Nur Muster aufnehmen, die auf mehreren Posts beruhen.
 
 ## Was gut ankommt (belegt durch Zahlen)
-- Noch keine Daten.
+- Erstes Zeichen, noch kein Muster (je 1 Post, nach 24 Stunden): VW-Warnstreik 245 Aufrufe und 9 Kommentare (darunter eigene Antworten), Druck der USA auf Europa 177, Chip-Exportkontrollen 63.
 
 ## Was schwach ankommt (belegt durch Zahlen)
 - Noch keine Daten.
@@ -30,10 +30,19 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 
 - Neuer Stil v3 (22.12.): Fotos füllen das ganze Bild. Jede Szene braucht ein echtes Foto zum Gesagten (Person, Firma, Ort, Produkt), auch bignumber und question über "bg". Lange Szenen mit zwei Sätzen lieber in zwei Szenen mit zwei Fotos teilen. Ausschnitt steuern, wenn das Motiv klein oder am Rand ist: im Foto "focus" [x, y] (0 bis 1) und "zoom" (1 bis 2) setzen. Eine Karte mit einer Person und Foto wird automatisch zum großen Porträt.
 - Globus-Stil v4 (Ivans Wahl 22.12., gilt für alle neuen Reels): Die Erde ist die Bühne, Fotos stehen als Karten davor, Untertitel oben. Spielt eine Szene in einem Land oder geht es um ein Land, `"ort"` in die Szene setzen: `{"land": "NL"}` (zweistelliges Kürzel oder "EU"), mit Punkt `{"land": "NL", "lon": 5.4, "lat": 51.4}`, mit Pfeil von Land zu Land `{"land": "US", "pfeil": "NL"}`. Nur setzen, wenn der Ort im Sprechtext vorkommt. Themen ohne Ort brauchen das Feld nicht. Jede Szene weiter mit echtem Foto; bei Personen `cards` mit einer Karte und Foto. Szenen mit `bars`, Diagramm, Screenshot oder Kartenbild kann v4 nicht, dann wird das ganze Reel in v3 gerendert.
+- Eigenes Titelbild (Ivans Wahl 22.12., Variante A: Reihe groß oben, ein großes Motiv vor dem Globus, unten die Schlagzeile). Jeder Auftrag bekommt neben "spec" das Feld `"titelbild"`: `{"zeilen": ["REZEPT WIRD", "*TEURER*"], "land": ["DE"]}`. Zusammen 2 bis 5 Wörter in ein oder zwei Zeilen, höchstens 18 Zeichen je Zeile, genau ein `*Wort*` im gelben Kasten, keine Behauptung, die nicht in den Fakten steht. `"land"` nur, wenn das Thema ein Land hat. Motiv ist sonst das Foto der ersten Szene; besser ein eigenes `"foto"` (`commons`/`query`) mit EINEM klaren, großen Gegenstand oder Gebäude vor ruhigem Hintergrund. Bei Personen `"person": true` setzen, dann bleibt das Foto unverändert. Wird schlecht freigestellt, `"umriss"` mit Punkten von 0 bis 1 angeben. Ergebnis ist `drafts/<id>_titelbild.jpg`: in der Sichtkontrolle ansehen. Fehlt das Feld, nimmt Instagram wie bisher das Bild am Ende des Hooks.
+
+## Leitlinie (Ivan, 22.12.2026): "Was heute passiert ist und was es für dich bedeutet"
+- **Große Nachrichten zuerst (Ivan, 24.12.: "Die letzten sind fast schon belanglos", VW-Warnstreik war das beste Reel).** Vor jeder Themenwahl drei Fragen: 1. Reden heute viele Leute in Deutschland darüber? Zeichen: `gross` true, viele Redaktionen, Trend. 2. Gibt es einen Konflikt, eine Wende oder viele Betroffene (Streik, Stellenabbau, Machtkampf, Entscheidung in der Politik, bekannte Marke vor dem Umbruch)? 3. Versteht man es ohne Vorwissen? Kandidaten mit `gross` true gewinnen gegen alles, auch gegen die Reihe.
+- Nicht mehr nehmen: Service-Kleinkram wie Rezept-Zuzahlung, Gutscheine, Freibeträge, Krankengeld, "Das ändert sich ab ...". Auch bei großen Themen den Kern erzählen (Galeria: 4. Insolvenz und die Jobs, nicht der Gutschein). Ausnahme: Geldthemen, über die das ganze Land streitet (Rente, Deutschlandticket).
+- Kein `gross` in der Liste: selbst bis zu 2 Suchen nach dem Aufmacher des Tages (tagesschau, ZDFheute, Spiegel) machen, bevor ein kleines Thema genommen wird.
+- Auftrag bekommt `"gespraech"`: ein Satz, warum heute viele darüber reden. `"folge": {"satz": "...", "fakt": <Nummer>}` nur, wenn ein Fakt sie trägt, sonst null. Nie eine Folge konstruieren.
+- Reine Kursbewegungen sind kein Thema. Der Anlass dahinter (Übernahme, Stellenabbau, Führungswechsel) schon.
 
 ## Sendeplan (Ivan, 22.12.2026)
-- Vor der Themenwahl `python3 engine/plan.py` ausführen. Kandidaten mit `passt_zur_reihe` zuerst; ist keiner davon stark, das stärkste andere Thema mit der Reihe, die am besten passt.
+- Vor der Themenwahl `python3 engine/plan.py` ausführen. Reihenfolge: `gross` vor `passt_zur_reihe` vor dem Rest. Ein großes Thema bekommt die Reihe, die am besten passt, meist `erklaert` oder `welt`.
 - Auftrag bekommt `"reihe": "<Schlüssel>"`, der Hook-`kicker` ist der Name der Reihe (nur bei EIL "Eilmeldung").
+- Geopolitik (Ivan, 22.12.): eigene Reihe `welt` morgens Di, Do, Sa, an anderen Tagen auch in `erklaert`. Erst was passiert ist, dann was es hier bedeutet (nur, wenn ein Fakt es trägt). Neutral, beide Seiten mit "laut ...", Globus mit Flaggen. Heikles (Krieg, Opfer) nur mit Ivans Ok: nicht für den festen Platz nehmen, sondern in der Abschlussmeldung vorschlagen.
 - EIL nur, wenn es viele Menschen in Deutschland direkt betrifft oder alle darüber reden, zwei verlässliche Redaktionen es bestätigen und `eilmeldung_moeglich` true ist. Sonst HEUTE.
 - Sonntagnachmittag: Reihe `woche` auch ohne passenden Kandidaten (Test, viermal). Heikle Themen darin weglassen.
 - Nach vier Wochen (Wochenbericht, Abschnitt "Reihe") Ivan die Reihen im Vergleich vorlegen.
@@ -41,7 +50,8 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 ## Aus viralen Videos der Nische (Annahmen, noch nicht mit eigenen Zahlen belegt)
 - Vor jedem Skript `anleitungen/virale-muster.md` lesen (Themenwahl, Hook, Titelbild, Aufbau). Beispiele: `state/viral.md`.
 - Alltagsnamen mit konkretem Wandel oder Duell liefen weit über dem Üblichen: Toom wird Obi (36-fach), Jysk gegen Ikea (10-fach), BYD-Werk (8-fach), McKinsey-Betriebsrat (6-fach).
-- Geld im Alltag zieht: 10 Euro auf dem Weihnachtsmarkt, Urlaub 2027 ohne Ferien, 90.000 im Depot ohne Steuer.
+- Streit und Wendungen bringen die meisten Kommentare: AfD-Ministerpräsident und 160 Jobs (31-fach, 3.118 Kommentare), Selenskyj bietet Rücktritt an (6-fach, 2.088), Trump beim G20-Gipfel (9-fach, 1.372). Reine Service-Erklärung lief schwach: Freistellungsauftrag bei ZDFheute 0,2-fach.
+- Geld im Alltag zieht nur mit Überraschung: 10 Euro auf dem Weihnachtsmarkt, Urlaub 2027 ohne Ferien, 90.000 im Depot ohne Steuer.
 - Kuriose Tagesmeldungen (Auto im Stuttgarter Bahntunnel) liefen bei drei Nachrichtenkonten gleichzeitig stark.
 - Titelbild (80 starke gegen 80 schwache Reels): mehr als 7 Wörter (40 zu 15 %) und Zahl im Bild (24 zu 8 %) öfter bei starken, ohne Schrift (9 zu 22 %) und Gesicht (59 zu 74 %) seltener. Uhrzeit und Frage im Text: kein klarer Unterschied.- Erster Kommentar (Ivan, 22.12.): Jeder Auftrag bekommt das Feld "erster_kommentar": eine kurze Frage zum Thema, die zum Antworten einlädt (höchstens 150 Zeichen, neutral, jedes Mal anders, nicht die Frage aus der Caption). Wird nach dem Posten automatisch unter das Reel gesetzt.
 
@@ -52,3 +62,4 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 - 2026-12-21: Datei angelegt.
 - 2026-12-21: 2 Posts pro Tag, Neugier-Modus eingeführt (Ivan).
 - KW 52: Bericht noch ohne Posts mit 24-Stunden-Zahlen, daher keine Muster. Test bleibt der Neugier-Modus.
+- Teaser-Story (Ivan, 22.12.): Jeder Auftrag bekommt das Feld "story": {"text": "Hast du noch ein *Rezept* zu Hause?", "land": "DE"}. Nur anteasern, das Ergebnis nicht verraten, höchstens 90 Zeichen, ein Wort mit * hervorheben. "land" ist das Land, um das es geht. In der Sichtkontrolle auch drafts/<id>_story.jpg ansehen.

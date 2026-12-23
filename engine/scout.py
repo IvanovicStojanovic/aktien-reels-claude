@@ -18,6 +18,8 @@ import json
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 
@@ -62,6 +64,16 @@ def news_urls(cfg):
 
 def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (aktien-reels scout)"})
+    google = "news.google.com" in url
+    if google:
+        time.sleep(0.4)  # Google News drosselt bei zu vielen Abrufen hintereinander
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return r.read()
+    except urllib.error.HTTPError as e:
+        if e.code != 429 or not google:
+            raise
+    time.sleep(4)
     with urllib.request.urlopen(req, timeout=20) as r:
         return r.read()
 
@@ -190,7 +202,16 @@ def score_groups(items, cfg, now, history, cap_reached=False, eil_frei=True):
         age = (now - max(tss)).total_seconds() / 3600 if tss else 48.0
         rec = 3.0 if age < 3 else 2.0 if age < 6 else 1.0 if age < 12 else 0.0
         score = 2 * kscore + 1.2 * min(len(pubs), 8) + rec + (1.0 if c in interest else 0.0)
-        eil = len(eil_pubs) >= 2 and len(pubs) >= cfg.get("eil_min_sources", 3) and age < 12
+        km = cfg.get("kursmeldung") or {}
+        nur_kurs = False
+        if km:  # nur der Kurs bewegt sich, kein Anlass aus mindestens 2 Redaktionen
+            rx = re.compile(km["muster"], re.I)
+            anlass = {themen.pub_key(i["pub"]) for i in g if not rx.search(i["title"])
+                      and any(n in km["anlass"] for n, _, _ in i["kw"])}
+            nur_kurs = len(anlass) < 2 and sum(1 for i in g if rx.search(i["title"])) >= len(g) / 2
+            if nur_kurs:
+                score *= km["faktor"]
+        eil = not nur_kurs and len(eil_pubs) >= 2 and len(pubs) >= cfg.get("eil_min_sources", 3) and age < 12
         if (score < min_score or blocked or cap_reached) and not eil:
             continue
         if blocked and not wieder_ok:
@@ -303,14 +324,21 @@ def main():
             for k in range(max(len(a_), len(b_))):
                 merged += a_[k:k + 1] + b_[k:k + 1]
         cands = merged
-    # Sendeplan: innerhalb derselben Dringlichkeit zuerst, was zur Reihe des naechsten Platzes passt
+    # Große Nachrichten zuerst, dann was zur Reihe des nächsten Platzes passt, dann nach Dringlichkeit.
+    # Heikle Themen stehen hinten, weil sie nur mit Freigabe gepostet werden.
     platz = plan.platz(cfg, now)
-    if platz:
-        for c in cands:
-            c["passt_zur_reihe"] = plan.passt(cfg, platz["reihe"], c)
-        rang = {"EIL": 0, "HEUTE": 1, "WOCHE": 2}
-        cands.sort(key=lambda c: (rang[c["urgency"]], not c["passt_zur_reihe"]))
-    cands = cands[: cfg.get("top_n_gesamt", 8)]
+    rang = {"EIL": 0, "HEUTE": 1, "WOCHE": 2}
+    for c in cands:
+        c["gross"] = plan.gross(cfg, c)
+        c["passt_zur_reihe"] = bool(platz) and plan.passt(cfg, platz["reihe"], c)
+    cands.sort(key=lambda c: (c["urgency"] != "EIL", bool(c.get("heikel")), not c["gross"],
+                              not c["passt_zur_reihe"], rang[c["urgency"]]))
+    n = cfg.get("top_n_gesamt", 8)
+    if len(cands) > n:  # bis zu 2 große heikle Themen bleiben sichtbar, damit Ivan sie freigeben kann
+        fest = [c for c in cands if c["gross"] and c.get("heikel")][:2]
+        rest = [c for c in cands if not any(c is f for f in fest)][: n - len(fest)]
+        cands = [c for c in cands if any(c is x for x in fest + rest)]
+    cands = cands[:n]
 
     urg = {c["urgency"] for c in cands}
     if "EIL" in urg:
@@ -337,7 +365,7 @@ def main():
         print("  News-Thema (Punkte, Redaktionen, Kategorie, Alter h, Trends, Titel):", d)
     for c in cands:
         print(f"  {c['urgency']:5} {c['score']:5} {c.get('bereich')}: {c.get('company') or c.get('thema')}"
-              + (f" [{c.get('kategorie')}]" if c.get("kategorie") else "") + (" HEIKEL" if c.get("heikel") else "")
+              + (f" [{c.get('kategorie')}]" if c.get("kategorie") else "") + (" GROSS" if c.get("gross") else "") + (" HEIKEL" if c.get("heikel") else "")
               + (f" {c['trend']}" if c.get("trend") else ""))
     return 0 if ok else 2
 

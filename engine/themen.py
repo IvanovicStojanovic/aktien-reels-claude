@@ -237,13 +237,17 @@ def score_clusters(items, cfg, now, history, kws, trends_g, trends_x, company_rx
         kscore = max((w for w, _ in kwmap.values()), default=0.0)
         score = (1.3 * min(len(pubs), 10) + 0.15 * min(coverage, 40) + rec + (4.0 if gt else 0.0)
                  + (3.0 if xt else 0.0) + kw_w + kscore)
+        kl = cfg.get("kleinteilig") or {}
+        klein = bool(kl) and sum(1 for t in titles if re.search(kl["muster"], t, re.I)) >= len(titles) / 2
+        if klein:
+            score *= kl["faktor"]
         heikel = None
         if heikel_rx:
             hits = [t for t in titles if heikel_rx.search(t)]
             if len(hits) >= max(1, math.ceil(len(titles) / 3)):
                 heikel = "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe"
         eil = (len(pubs) >= nc.get("eil_min_quellen", 6) and age < 6
-               and (gt or xt or len(eil_pubs) >= 2) and kw_w >= 0)
+               and (gt or xt or len(eil_pubs) >= 2) and kw_w >= 0 and not klein)
         min_score = nc.get("min_score", 14)
         if blocked and not (eil and wieder_ok):
             continue  # dasselbe Thema nur bei einer echten Wendung und nicht kurz nach dem ersten Reel
@@ -269,7 +273,7 @@ def score_clusters(items, cfg, now, history, kws, trends_g, trends_x, company_rx
             heads.append(h)
         trend = [f"Google-Suche: {t}" for t in gt[:2]] + [f"X-Trend: {t}" for t in xt[:2]]
         out.append({"bereich": "news", "thema": label[:110], "kategorie": kat, "score": round(score, 1),
-                    "urgency": urg, "sources": len(pubs), "trend": trend, "heikel": heikel,
+                    "urgency": urg, "sources": len(pubs), "trend": trend, "heikel": heikel, "kleinteilig": klein,
                     "tokens": top, "stichworte": [orig[s].most_common(1)[0][0] for s in top[:6] if s in orig],
                     "keywords": sorted(kwmap), "neue_entwicklung": blocked, "headlines": heads})
     order = {"EIL": 0, "HEUTE": 1, "WOCHE": 2}

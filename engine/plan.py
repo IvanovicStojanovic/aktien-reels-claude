@@ -43,11 +43,27 @@ def platz(cfg, now):
 def passt(cfg, reihe, kandidat):
     """Passt ein Scout-Kandidat zur Reihe? Finanzkandidaten nach Firma, News nach Kategorie."""
     r = ((cfg.get("plan") or {}).get("reihen") or {}).get(reihe, {})
+    if kandidat.get("heikel"):
+        return False  # wird nie automatisch gepostet, der Platz bliebe leer
     if kandidat.get("bereich") == "news":
         return kandidat.get("kategorie") in r.get("kategorien", [])
     if r.get("alltagsmarken"):
         return kandidat.get("company") in cfg.get("alltagsmarken", [])
     return bool(r.get("firmen"))
+
+
+def gross(cfg, kandidat):
+    """Große Nachricht: viele Redaktionen berichten. Bei Firmen zusätzlich ein starker Anlass und ein bekannter Name."""
+    g = cfg.get("gross") or {}
+    if not g or kandidat.get("kleinteilig"):
+        return False
+    n = kandidat.get("sources", 0)
+    if kandidat.get("bereich") == "news":
+        if kandidat.get("kategorie") in ("Sport", "Promi & Unterhaltung"):
+            return False
+        return n >= g["news_quellen"] or (bool(kandidat.get("trend")) and n >= g["news_quellen_mit_trend"])
+    return (n >= g["firma_quellen"] and kandidat.get("company") in cfg.get("alltagsmarken", [])
+            and any(k in g["firma_anlass"] for k in kandidat.get("keywords", [])))
 
 
 def _ts(s):

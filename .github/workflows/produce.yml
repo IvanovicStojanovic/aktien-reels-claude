@@ -49,6 +49,11 @@ jobs:
         with:
           path: voices
           key: voice-${{ env.PIPER_VOICE }}
+      - name: Freistell-Modell aus dem Zwischenspeicher
+        uses: actions/cache@v4
+        with:
+          path: modelle
+          key: freistellen-isnet-1
       - name: Produzieren
         run: python engine/produce.py
       - name: Videos sichern
@@ -58,6 +63,7 @@ jobs:
           name: reels-${{ github.run_number }}
           path: |
             out/*/reel.mp4
+            out/*/story.mp4
             out/*/reel_zeitplan.json
             out/*/caption.txt
           if-no-files-found: ignore

@@ -37,16 +37,41 @@ def publish_preview(item_id, out):
     dest = os.path.join(ROOT, "drafts")
     os.makedirs(dest, exist_ok=True)
     for src, name in (("reel_vorschau.mp4", f"{item_id}_vorschau.mp4"), ("reel_bogen.jpg", f"{item_id}_bogen.jpg"),
-                      ("reel_cover.jpg", f"{item_id}_cover.jpg")):
+                      ("reel_cover.jpg", f"{item_id}_cover.jpg"), ("story_bild.jpg", f"{item_id}_story.jpg"),
+                      ("reel_titelbild.jpg", f"{item_id}_titelbild.jpg"),
+                      ("reel_titelbild_ohne.jpg", f"{item_id}_titelbild_ohne.jpg")):
         if os.path.exists(os.path.join(out, src)):
             shutil.copy(os.path.join(out, src), os.path.join(dest, name))
     # nur die neuesten 8 Vorschauen behalten, damit das Repo klein bleibt
     old = sorted(glob.glob(os.path.join(dest, "*_vorschau.mp4")), key=os.path.getmtime)[:-8]
     for f in old:
         os.remove(f)
-        for jpg in (f.replace("_vorschau.mp4", "_bogen.jpg"), f.replace("_vorschau.mp4", "_cover.jpg")):
+        for jpg in (f.replace("_vorschau.mp4", "_bogen.jpg"), f.replace("_vorschau.mp4", "_cover.jpg"),
+                    f.replace("_vorschau.mp4", "_story.jpg"),
+                    f.replace("_vorschau.mp4", "_titelbild.jpg"), f.replace("_vorschau.mp4", "_titelbild_ohne.jpg")):
             if os.path.exists(jpg):
                 os.remove(jpg)
+
+
+def teaser_story(item, spec, out):
+    """Teaser-Story zum Reel (engine/teaser.py). Ein Fehler hier hält das Reel nie auf, dann gibt es keine Story."""
+    item.pop("story_video", None)
+    if not (json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8")).get("storys") or {}).get("aktiv"):
+        return
+    erste = spec["scenes"][0]
+    foto = next((m for m in (erste.get("bg"), erste.get("media")) if isinstance(m, dict) and m.get("resolved")
+                 and m.get("kind", "photo") == "photo"), None)
+    if foto:
+        json.dump(foto, open(os.path.join(out, "story_foto.json"), "w", encoding="utf-8"), ensure_ascii=False)
+    try:
+        ziel = os.path.join(out, "story.mp4")
+        subprocess.check_call([sys.executable, os.path.join(HERE, "teaser.py"), os.path.join(out, "auftrag.json"), ziel]
+                              + (["--foto-json", os.path.join(out, "story_foto.json")] if foto else []), timeout=600)
+        subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-ss", "2.5", "-i", ziel, "-frames:v", "1",
+                               "-vf", "scale=540:960", os.path.join(out, "story_bild.jpg")])
+        item["story_video"] = True
+    except (OSError, subprocess.SubprocessError) as e:
+        note(f"⚠️ {item['id']}: Teaser-Story nicht erstellt, das Reel ist davon nicht betroffen: {e}")
 
 
 def build(item, engine):
@@ -64,6 +89,7 @@ def build(item, engine):
         if bad:
             note(f"🖼️ {item['id']}: " + "; ".join(bad) + " (Szene ohne Bild gerendert)")
     spec_path = os.path.join(out, "spec.json")
+    json.dump(item, open(os.path.join(out, "auftrag.json"), "w", encoding="utf-8"), ensure_ascii=False)
     json.dump(spec, open(spec_path, "w", encoding="utf-8"), ensure_ascii=False)
     voice, durs = tts.synth(item["spec"], out, engine)
     mp4 = os.path.join(out, "reel.mp4")
@@ -81,8 +107,48 @@ def build(item, engine):
                                "-frames:v", "1", "-vf", "scale=540:960", os.path.join(out, "reel_cover.jpg")])
     except Exception as e:  # noqa: BLE001
         print("Cover nicht bestimmt:", e)
+    item.pop("titelbild_datei", None)
+    try:
+        titelbild_bauen(item, spec, out)
+    except Exception as e:  # noqa: BLE001  Ein Fehler hier darf das Reel nicht aufhalten.
+        note(f"🖼️ {item['id']}: Eigenes Titelbild nicht möglich ({type(e).__name__}: {e}), nehme das Standbild aus dem Video")
+    teaser_story(item, spec, out)
     publish_preview(item["id"], out)
     return mp4
+
+
+def titelbild_bauen(item, spec, out):
+    """Eigenes Titelbild (engine/titelbild.py) nach out/, wenn eingeschaltet und im Auftrag beschrieben."""
+    variante = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8")).get("titelbild", "aus")
+    tb = item.get("titelbild")
+    if variante not in ("A", "B", "C") or not tb:
+        return
+    import titelbild
+    fotos = [m for sc in spec["scenes"] for m in [sc.get("bg"), sc.get("media")] + [c.get("photo") for c in sc.get("cards") or []]
+             if isinstance(m, dict) and m.get("resolved") and m.get("file") and m.get("kind", "photo") == "photo"]
+    if isinstance(tb.get("foto"), dict):
+        import media
+        ordner = os.path.join(out, "titelbild")
+        os.makedirs(ordner, exist_ok=True)
+        eigenes = media.photo(tb["foto"], ordner, 0)
+        if eigenes:
+            fotos.insert(0, eigenes)
+        elif tb.get("umriss"):
+            raise RuntimeError("Foto zum Umriss nicht gefunden")
+    if not fotos:
+        raise RuntimeError("kein Foto vorhanden")
+    tag = titelbild.heute()
+    titelbild.bauen(item, fotos[0]["file"], os.path.join(out, "reel_titelbild.jpg"), variante, tag,
+                    os.path.join(out, "reel_titelbild_ohne.jpg"))
+    item["titelbild_tag"] = tag.isoformat() if variante == "A" else ""
+    item["titelbild_datei"] = f"drafts/{item['id']}_titelbild.jpg"
+    nachweis = str(fotos[0].get("credit") or "")
+    zeile = "Titelbild: " + nachweis.replace("Foto: ", "Foto von ")
+    if nachweis and zeile not in item["caption"]:  # im Titelbild selbst steht kein Bildnachweis
+        teile = item["caption"].rstrip().rsplit("\n\n", 1)
+        item["caption"] = f"{teile[0]}\n{zeile}\n\n{teile[1]}" if len(teile) == 2 and teile[1].startswith("#") \
+            else item["caption"].rstrip() + "\n" + zeile
+        open(os.path.join(out, "caption.txt"), "w", encoding="utf-8").write(item["caption"])
 
 
 def main():

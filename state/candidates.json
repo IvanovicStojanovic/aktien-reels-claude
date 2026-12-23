@@ -1,391 +1,499 @@
 {
- "stand": "2026-12-22 14:01 UTC",
+ "stand": "2026-12-23 19:15 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
-  "datum": "2026-12-22",
-  "tag": "Di",
-  "platz": "nachmittag",
-  "reihe": "geld",
-  "name": "Dein Geld",
-  "anleitung": "Preise, Fristen, Steuern, Rente, Verträge: was sich im Geldbeutel ändert und ab wann. Keine Anlagetipps."
+  "datum": "2026-12-24",
+  "tag": "Do",
+  "platz": "morgen",
+  "reihe": "welt",
+  "name": "Was die Welt bewegt",
+  "anleitung": "Geopolitik (Ivan, 22.12.2026): In den ersten Sekunden sagen, was passiert ist, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit 'laut ...', jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Heikle Themen (Krieg, Opfer) nicht für diesen Platz nehmen, sondern nur in der Abschlussmeldung vorschlagen."
  },
  "heute_produziert": 2,
- "feeds_ok": 31,
- "feeds_fehler": 10,
- "meldungen": 1393,
+ "feeds_ok": 42,
+ "feeds_fehler": 0,
+ "meldungen": 2070,
  "trends": {
   "google": [
-   "küchenschlacht heute",
-   "hilfsmittel",
-   "dividende",
-   "thrillerserie",
-   "regensburg",
-   "moabit",
-   "merlsheim",
-   "königsfamilie",
-   "jackpot",
-   "skifahrer"
+   "new york cosmos",
+   "macaulay culkin",
+   "harry potter serie hbo",
+   "fernsehen heute",
+   "max verstappen",
+   "1. fc nürnberg",
+   "heute im tv",
+   "pressearchiv gelöscht sachsen anhalt",
+   "1 fc saarbrücken",
+   "herford"
   ],
   "x": [
-   "Säuberung",
-   "Kirche",
    "Weihnachten",
-   "Opus 5.6",
+   "Clint Eastwood",
+   "Christmas",
+   "Feiertage",
+   "Kirche",
    "#ThaiSELECTxPondPhuwin",
-   "Sternsinger",
+   "Dirty Harry",
+   "Opus 5.6",
    "PPP FAMILY THAI SELECT",
-   "Merz",
-   "Lesch",
-   "Christmas"
+   "Säuberung"
   ]
  },
  "kandidaten": [
   {
-   "company": "MTU Aero Engines",
-   "score": 23.0,
-   "urgency": "HEUTE",
-   "sources": 17,
-   "keywords": [
-    "kurssturz",
-    "uebernahme"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "MTU Aero Engines-Aktie: Kurs erholt sich",
-     "p": "WELT",
-     "h": 2.1
-    },
-    {
-     "t": "MTU Aktie: Point72 erhöht Short-Wette auf 0,84%",
-     "p": "AktienCheck.de",
-     "h": 3.9
-    },
-    {
-     "t": "MTU Aero Engines-Aktie: Mit deutlich positivem Signal in den Handel",
-     "p": "WELT",
-     "h": 4.0
-    },
-    {
-     "t": "DAX und MDAX schlagen US-Börsen: MTU und Salzgitter stark",
-     "p": "Dosya Haber",
-     "h": 4.2
-    },
-    {
-     "t": "MTU Aktie am 22.12.: Was ein Melrose-Kauf kosten würde",
-     "p": "AktienCheck.de",
-     "h": 4.7
-    }
-   ],
-   "bereich": "finanzen",
-   "passt_zur_reihe": false
-  },
-  {
-   "company": "Amazon",
-   "score": 19.8,
-   "urgency": "HEUTE",
-   "sources": 45,
-   "keywords": [
-    "kurssprung",
-    "politik"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Zelda: Ocarina of Time für die Switch 2: So funktioniert der legale Import-Trick über Amazon Japan",
-     "p": "Netzwelt",
-     "h": 0.3
-    },
-    {
-     "t": "iPhone 17 bei Amazon: Salbei und Weiß kosten jetzt jeweils 999 Euro",
-     "p": "BornCity",
-     "h": 0.4
-    },
-    {
-     "t": "Amazon Prime Video im Dezember: Diese Titel müssen nach Weihnachten gehen",
-     "p": "BILD",
-     "h": 0.5
-    },
-    {
-     "t": "«Wir bei Amazon suchen Allzweckroboter»",
-     "p": "Finanz und Wirtschaft",
-     "h": 0.6
-    },
-    {
-     "t": "Amazon Aktie: Morgan Stanley taxiert den Atomstrom-Preis",
-     "p": "Finanztrends",
-     "h": 1.0
-    }
-   ],
-   "bereich": "finanzen",
-   "passt_zur_reihe": false
-  },
-  {
-   "company": "SAP",
-   "score": 14.8,
-   "urgency": "HEUTE",
-   "sources": 4,
-   "keywords": [
-    "uebernahme"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "SAP plant Milliardenübernahme – Abschluss bereits in Kürze?",
-     "p": "wallstreetONLINE",
-     "h": 4.1
-    },
-    {
-     "t": "SAP Aktie: Konzern will Milliarden-Start-up Pigment kaufen",
-     "p": "AktienCheck.de",
-     "h": 4.9
-    },
-    {
-     "t": "SAP ADR Aktie: SAP verhandelt exklusiv über Pigment-Übernahme",
-     "p": "Goldesel.de",
-     "h": 6.4
-    },
-    {
-     "t": "SAP-Aktie: Was unterschätzt die Börse bei diesem DAX-Riesen?",
-     "p": "sharedeals.de",
-     "h": 27.3
-    }
-   ],
-   "bereich": "finanzen",
-   "passt_zur_reihe": false
-  },
-  {
    "bereich": "news",
-   "thema": "Bundesratsbeschluss - SPD kritisiert Merz' Nein zur Prüfung von AfD-Verbotsantrag durch Bund-Länder-Gruppe",
-   "kategorie": "Politik Deutschland",
-   "score": 13.4,
-   "urgency": "WOCHE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Merz"
-   ],
+   "thema": "Russlands Novak: Aufgrund der Probleme in der Straße von Hormus herrscht globaler Ölmangel",
+   "kategorie": "Geopolitik",
+   "score": 15.1,
+   "urgency": "HEUTE",
+   "sources": 7,
+   "trend": [],
    "heikel": null,
    "tokens": [
-    "merz",
-    "bund-länd",
-    "afd-verbo",
-    "prüfung",
-    "nein",
-    "schlus",
-    "bundesrat",
-    "kritisier"
+    "straß",
+    "hormu",
+    "russland",
+    "novak",
+    "problem",
+    "herrscht",
+    "ölmangel",
+    "global"
    ],
    "stichworte": [
-    "Merz",
-    "Bund-Länder-Gruppe",
-    "AfD-Verbot",
-    "Prüfung",
-    "Nein"
+    "Straße",
+    "Hormus",
+    "Russlands",
+    "Novak",
+    "Probleme",
+    "herrscht"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
-     "p": "zeit.de",
-     "h": 0.0,
-     "u": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-friedrich-merz-bundesrat-cdu"
+     "t": "Ehemaliger US-Diplomat: Iran wird Straße von Hormus lange halten",
+     "p": "Yahoo Nachrichten",
+     "h": 1.2
     },
     {
-     "t": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
-     "p": "zeit.de",
-     "h": 0.0,
-     "u": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-friedrich-merz-bundesrat-cdu"
+     "t": "Irans Revolutionsgarden: Vier Öltanker nahe der Straße von Hormus in Brand geraten, berichten Staatsmedien",
+     "p": "MarketScreener Schweiz",
+     "h": 1.7
     },
     {
-     "t": "Bundesratsbeschluss - SPD kritisiert Merz' Nein zur Prüfung von AfD-Verbotsantrag durch Bund-Länder-Gruppe",
-     "p": "Deutschlandfunk",
-     "h": 0.9
+     "t": "Brand auf einem dritten, gegen Vorschriften verstoßenden Öltanker östlich der Straße von Hormus",
+     "p": "وكالة سبأ",
+     "h": 2.1
     },
     {
-     "t": "\"Nach Ruhe sieht das nicht aus\", Nicole Kohnert, ARD Berlin, zu Kanzler Merz' Nein zu Bund-Länder-AG für AfD-Prüfung",
-     "p": "tagesschau.de",
-     "h": 2.8,
-     "u": "https://www.tagesschau.de/video/video-1705370.html"
+     "t": "Russlands Novak: Aufgrund der Probleme in der Straße von Hormus herrscht globaler Ölmangel",
+     "p": "TradingView",
+     "h": 9.0
     },
     {
-     "t": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
-     "p": "tagesschau.de",
-     "h": 4.8,
-     "u": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
+     "t": "Russlands Novak: Aufgrund der Probleme in der Straße von Hormus herrscht globaler Ölmangel",
+     "p": "TradingView",
+     "h": 9.0
     }
    ],
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
   },
   {
    "bereich": "news",
-   "thema": "Sebastian Kisters, ARD Madrid, zur spanischen Weihnachtslotterie \"El Gordo\"",
-   "kategorie": "Wirtschaft",
-   "score": 10.9,
-   "urgency": "WOCHE",
-   "sources": 3,
+   "thema": "Krieg in der Ukraine: Finnland schießt unbemanntes Flugobjekt ab",
+   "kategorie": "Geopolitik",
+   "score": 14.2,
+   "urgency": "HEUTE",
+   "sources": 5,
    "trend": [],
    "heikel": null,
    "tokens": [
-    "gordo",
-    "spanisch",
-    "otteri",
-    "weihnacht",
-    "sebastia",
-    "kister",
-    "ard",
-    "madrid"
+    "flugobjek",
+    "schießt",
+    "finnisch",
+    "luftwaff",
+    "finnland",
+    "mannt",
+    "unbemannt",
+    "krieg"
    ],
    "stichworte": [
-    "Gordo",
-    "spanischen",
-    "Weihnachtslotterie",
-    "Sebastian",
-    "Kisters"
+    "Flugobjekt",
+    "schießt",
+    "Finnische",
+    "Luftwaffe",
+    "Finnland"
    ],
    "keywords": [
+    "kurssprung"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Krieg in der Ukraine: Finnland schießt unbemanntes Flugobjekt ab",
+     "p": "sueddeutsche.de",
+     "h": 2.9,
+     "u": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-finnland-drohne-rakete-abschuss-li.3597521"
+    },
+    {
+     "t": "Finnische Luftwaffe schießt Flugobjekt ab",
+     "p": "tagesschau.de",
+     "h": 3.0,
+     "u": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html"
+    },
+    {
+     "t": "Finnische Luftwaffe schießt Flugobjekt ab",
+     "p": "tagesschau.de",
+     "h": 3.0,
+     "u": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html"
+    },
+    {
+     "t": "Finnische Luftwaffe schießt Flugobjekt ab",
+     "p": "tagesschau.de",
+     "h": 3.0
+    },
+    {
+     "t": "Finnische Luftwaffe schießt Flugobjekt ab",
+     "p": "tagesschau.de",
+     "h": 3.0
+    }
+   ],
+   "passt_zur_reihe": true
+  },
+  {
+   "company": "SAP",
+   "score": 21.2,
+   "urgency": "HEUTE",
+   "sources": 27,
+   "keywords": [
+    "uebernahme",
     "zahlen"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Sebastian Kisters, ARD Madrid, zur spanischen Weihnachtslotterie \"El Gordo\"",
-     "p": "tagesschau.de",
-     "h": 0.2,
-     "u": "https://www.tagesschau.de/video/video-1705466.html"
+     "t": "SAP Aktienanalyse: Cloud wächst um 26 Prozent, Pigment-Deal in Verhandlung – wie viel KI-Wende steckt in der SAP Aktie?",
+     "p": "AktienCheck.de",
+     "h": 0.4
     },
     {
-     "t": "„El Gordo“ 2026: Provinzstadt räumt 800 Millionen Euro bei Weihnachtslotterie ab",
-     "p": "faz.net",
-     "h": 0.4,
-     "u": "https://www.faz.net/aktuell/gesellschaft/trends-nischen/spanische-weihnachtslotterie-provinzstadt-aranda-de-duero-raeumt-el-gordo-ab-201799402.html"
+     "t": "SAP Aktie: Pigment könnte 2027 an Bord sein",
+     "p": "Börse Express",
+     "h": 0.7
     },
     {
-     "t": "Lotterie \"El Gordo\" versetzt spanische Stadt in Freudentaumel",
-     "p": "tagesschau.de",
-     "h": 0.5,
-     "u": "https://www.tagesschau.de/ausland/europa/spanien-lotterie-elgordo-100.html"
+     "t": "SAP-Aktie: Vierter Tag mit großen Gewinnen",
+     "p": "WELT",
+     "h": 3.1
     },
     {
-     "t": "El Gordo 2026: Uhrzeit, Livestream und Gewinnzahlen der spanischen Weihnachtslotterie",
-     "p": "RND.de",
-     "h": 2.9
+     "t": "Hysterie, KI-Energiehunger und Tech-Bubble! Anthropic, Oracle, SAP und HPQ Silicon im Fokus",
+     "p": "Kapitalerhöhungen.de",
+     "h": 3.3
+    },
+    {
+     "t": "SAP SE Aktie News: SAP SE präsentiert sich am Nachmittag fester",
+     "p": "finanzen.ch",
+     "h": 3.8
     }
    ],
+   "bereich": "finanzen",
    "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "7.500 Kamikaze-Drohnen an einem Tag: Ukraine meldet massive russische Angriffe und hohe Verluste",
+   "thema": "\"Tappen wir nicht in Putins Falle\": NATO-Chef Rutte warnt den Westen",
    "kategorie": "Geopolitik",
-   "score": 10.9,
-   "urgency": "WOCHE",
-   "sources": 4,
+   "score": 17.7,
+   "urgency": "HEUTE",
+   "sources": 9,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "tokens": [
-    "angriff",
-    "meldet",
-    "iran",
-    "kuwait",
-    "verlust",
-    "ukrain",
-    "massiv",
-    "kamikaze-"
+    "nato-chef",
+    "putin",
+    "warnt",
+    "rutte",
+    "falle",
+    "tapp",
+    "strategi",
+    "zwei"
    ],
    "stichworte": [
-    "Angriffe",
-    "meldet",
-    "Iran",
-    "Kuwait",
-    "Verluste",
-    "Ukraine"
+    "Nato-Chef",
+    "Putins",
+    "warnt",
+    "Rutte",
+    "Falle",
+    "Tappen"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
-     "p": "tagesschau.de",
-     "h": 5.9,
-     "u": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html"
+     "t": "\"Tappen wir nicht in Putins Falle\": NATO-Chef Rutte warnt den Westen",
+     "p": "Joyn",
+     "h": 2.9
     },
     {
-     "t": "Drohnenangriff im Irak: Iran schwört nach mutmaßlichem US-Angriff im Irak »Rache«",
-     "p": "DIE ZEIT",
-     "h": 6.5
+     "t": "Nato-Chef Rutte warnt vor dieser perfiden Strategie Putins",
+     "p": "blue News",
+     "h": 3.8
     },
     {
-     "t": "Iran greift erneut US-Militärbasis in Kuwait an",
-     "p": "n-tv.de",
-     "h": 12.5
+     "t": "Nato-Chef Rutte warnt vor Putins Falle",
+     "p": "Der Patriot",
+     "h": 7.2
     },
     {
-     "t": "7.500 Kamikaze-Drohnen an einem Tag: Ukraine meldet massive russische Angriffe und hohe Verluste",
+     "t": "„Putin weiß das“: Nato-Chef schließt direkten Krieg mit Russland derzeit aus",
+     "p": "Nordkurier",
+     "h": 10.7
+    },
+    {
+     "t": "Nato-Chef Rutte warnt Putin: Das Bündnis ist viel stärker – doch die Sabotagegefahr wächst",
      "p": "Frankfurter Rundschau",
-     "h": 29.8
-    },
-    {
-     "t": "7.500 Kamikaze-Drohnen an einem Tag: Ukraine meldet massive russische Angriffe und hohe Verluste",
-     "p": "Frankfurter Rundschau",
-     "h": 29.8
+     "h": 10.8
     }
    ],
    "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Anschlag auf Rüstungsfirma befürchtet: Festnahmen in Südbaden",
+   "thema": "Schauspieler, Regisseur, Hollywood-Legende: Clint Eastwood ist tot",
+   "kategorie": "Promi & Unterhaltung",
+   "score": 17.5,
+   "urgency": "HEUTE",
+   "sources": 9,
+   "trend": [
+    "X-Trend: Clint Eastwood"
+   ],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "tokens": [
+    "clint",
+    "eastwood",
+    "regisseur",
+    "spiel",
+    "schauspie",
+    "hollywood",
+    "kein",
+    "harry"
+   ],
+   "stichworte": [
+    "Clint",
+    "Eastwood",
+    "Regisseur",
+    "Schauspieler",
+    "Hollywood"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Zum Tod von Clint Eastwood – von „Dirty Harry“ zur Nato",
+     "p": "Freie Presse",
+     "h": 0.1
+    },
+    {
+     "t": "Clint Eastwood: »Ich liebe das Risiko, es ist der einzige Weg, sich selbst herauszufordern«",
+     "p": "spiegel.de",
+     "h": 0.8,
+     "u": "https://www.spiegel.de/kultur/clint-eastwood-ich-liebe-das-risiko-es-ist-der-einzige-weg-sich-selbst-herauszufordern-a-4150a637-d2b0-4773-96f7-8deb3e3b2122#ref=rss"
+    },
+    {
+     "t": "Tod einer Legende: Clint Eastwood wäre ein besserer Präsident gewesen",
+     "p": "faz.net",
+     "h": 1.6,
+     "u": "https://www.faz.net/aktuell/politik/usa-unter-trump/clint-eastwood-schauspieler-regisseur-und-fast-praesident-201802707.html"
+    },
+    {
+     "t": "Nachruf auf Schauspieler und Regisseur Clint Eastwood",
+     "p": "tagesschau.de",
+     "h": 2.3,
+     "u": "https://www.tagesschau.de/video/video-1706184.html"
+    },
+    {
+     "t": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+     "p": "bbc.co.uk",
+     "h": 3.2,
+     "u": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Das ändert sich 2027 beim Krankengeld für Versicherte",
+   "kategorie": "Geld & Alltag",
+   "score": 15.5,
+   "urgency": "HEUTE",
+   "sources": 5,
+   "trend": [],
+   "heikel": null,
+   "tokens": [
+    "ändert",
+    "beim",
+    "ichert",
+    "versicher",
+    "enkass",
+    "krankenka",
+    "krankenge",
+    "kengeld"
+   ],
+   "stichworte": [
+    "ändert",
+    "beim",
+    "Versicherte",
+    "Krankenkasse"
+   ],
+   "keywords": [
+    "uebernahme"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Das ändert sich 2027 beim Krankengeld für Versicherte",
+     "p": "WEB.DE",
+     "h": 6.3
+    },
+    {
+     "t": "Das ändert sich 2027 beim Krankengeld für Versicherte",
+     "p": "WEB.DE",
+     "h": 6.3
+    },
+    {
+     "t": "Techniker Krankenkasse setzt auf d-you: Was sich für Versicherte ändert",
+     "p": "CHIP",
+     "h": 6.8
+    },
+    {
+     "t": "Achtung beim Skiurlaub: Diese Kosten übernimmt die Krankenkasse nicht",
+     "p": "5 Minuten",
+     "h": 9.5
+    },
+    {
+     "t": "Höhere Zuzahlungen und geringere Zuschüsse beim Zahnersatz: Das ändert sich für Kassenpatienten",
+     "p": "Joyn",
+     "h": 11.9
+    }
+   ],
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Schwere russische Angriffe auf Ukraine kurz vor vereinbarter Waffenruhe",
    "kategorie": "Geopolitik",
-   "score": 10.7,
+   "score": 15.1,
+   "urgency": "HEUTE",
+   "sources": 7,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "tokens": [
+    "ukrain",
+    "waffenruh",
+    "angriff",
+    "kurz",
+    "russisch",
+    "tote",
+    "schwer",
+    "sieb"
+   ],
+   "stichworte": [
+    "Ukraine",
+    "Waffenruhe",
+    "Angriffe",
+    "Kurz",
+    "russische",
+    "Tote"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Erneut schwere russische Angriffe auf die Ukraine",
+     "p": "tagesschau.de",
+     "h": 2.4,
+     "u": "https://www.tagesschau.de/video/video-1706190.html"
+    },
+    {
+     "t": "Schwere russische Angriffe auf Ukraine kurz vor vereinbarter Waffenruhe",
+     "p": "tagesschau.de",
+     "h": 7.8
+    },
+    {
+     "t": "Vor Weihnachts-Feuerpause: Selenskyj berichtet von schweren Angriffen vor Waffenruhe",
+     "p": "Tagesspiegel",
+     "h": 10.1
+    },
+    {
+     "t": "Russische Angriffe: Kurz vor Waffenruhe: Tote in der Ukraine",
+     "p": "ZDFheute",
+     "h": 11.6
+    },
+    {
+     "t": "Sieben Tote in der Ukraine kurz vor Inkrafttreten der vorübergehenden Waffenruhe",
+     "p": "KOHA.net",
+     "h": 11.8
+    }
+   ],
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Sanktionen gegen Russland: Russische Biathleten bleiben vom Weltcup ausgeschlossen",
+   "kategorie": "Geopolitik",
+   "score": 13.7,
    "urgency": "WOCHE",
    "sources": 3,
    "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "heikel": null,
    "tokens": [
-    "anschlag",
-    "gsfirma",
-    "rüstungsf",
-    "festnahm",
-    "befürchte",
-    "südbad",
-    "vereitelt",
-    "rgründ"
+    "bleib",
+    "ausgeschl",
+    "hloss",
+    "weltcup",
+    "biathlet",
+    "russisch",
+    "sanktion",
+    "russland"
    ],
    "stichworte": [
-    "Anschlag",
-    "Rüstungsfirma",
-    "Festnahmen",
-    "befürchtet",
-    "Südbaden"
+    "bleiben",
+    "ausgeschlossen",
+    "Weltcup",
+    "Biathleten",
+    "Russische"
    ],
-   "keywords": [],
+   "keywords": [
+    "justiz",
+    "politik"
+   ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Anschlag auf Rüstungsfirma befürchtet: Festnahmen in Südbaden",
-     "p": "tagesschau.de",
-     "h": 1.3,
-     "u": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/baden-festnahme-anschlagsplaene-ruestungsfirma-100.html"
+     "t": "Cas weist Antrag Ab: Russische Biathleten bleiben vom Weltcup ausgeschlossen",
+     "p": "faz.net",
+     "h": 1.5,
+     "u": "https://www.faz.net/aktuell/sport/wintersport/russische-biathleten-bleiben-vom-weltcup-ausgeschlossen-cas-weist-klage-ab-201803379.html"
     },
     {
-     "t": "Anschlag auf Rüstungsfirma befürchtet: Festnahmen in Südbaden",
-     "p": "tagesschau.de",
-     "h": 3.0
-    },
-    {
-     "t": "Hintergründe noch unklar: Anschlag auf Rüstungsfirma vereitelt - zwei Männer festgenommen",
+     "t": "Klage abgewiesen: Russen bleiben vom Biathlon-Weltcup ausgeschlossen",
      "p": "n-tv.de",
-     "h": 3.9,
-     "u": "https://www.n-tv.de/politik/Anschlag-auf-Ruestungsfirma-vereitelt-zwei-Maenner-festgenommen-id31671241.html"
+     "h": 1.5,
+     "u": "https://www.n-tv.de/sport/Wintersport/Russen-bleiben-vom-Biathlon-Weltcup-ausgeschlossen-id31676334.html"
     },
     {
-     "t": "Festnahmen in Polen Geheimdienst vereitelt Anschlag auf Lagerhalle – Russland unter Verdacht",
-     "p": "Der Tagesspiegel",
-     "h": 28.3
+     "t": "Sanktionen gegen Russland: Russische Biathleten bleiben vom Weltcup ausgeschlossen",
+     "p": "DIE ZEIT",
+     "h": 2.2
+    },
+    {
+     "t": "Sanktionen gegen Russland: Russische Biathleten bleiben vom Weltcup ausgeschlossen",
+     "p": "DIE ZEIT",
+     "h": 2.2
     }
    ],
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
   }
  ]
 }
