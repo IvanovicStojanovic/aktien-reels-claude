@@ -90,5 +90,21 @@
    "apothek",
    "medikament"
   ]
+ },
+ {
+  "company": "Kindergeld",
+  "date": "2026-12-23",
+  "ts": "2026-12-23T04:34:07+00:00",
+  "id": "2026-12-23-kindergeld",
+  "status": "entwurf",
+  "media_id": null,
+  "bereich": "news",
+  "tokens": [
+   "kindergel",
+   "geld",
+   "januar",
+   "konto",
+   "familienkasse"
+  ]
  }
 ]
