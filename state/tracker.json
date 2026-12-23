@@ -93,7 +93,21 @@
     "standard": "gemischt",
     "anleitung": "Möglichst viele echte Fotos (Commons) als Hintergrund und Bildtafel"
    },
-   "reihe": null
+   "reihe": null,
+   "h24": {
+    "views": 177,
+    "reach": 160,
+    "likes": 2,
+    "comments": 0,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 9134,
+    "ig_reels_video_view_total_time": 1552847,
+    "haltequote": 0.207,
+    "teilen_speichern_pro_1000": 6.2,
+    "abgerufen": "2026-12-23T06:32+00:00"
+   }
   },
   "2026-12-22-commerzbank": {
    "id": "2026-12-22-commerzbank",
@@ -132,7 +146,26 @@
    "dauer": 27.4,
    "experiment": null,
    "reihe": "geld"
+  },
+  "2026-12-23-kindergeld": {
+   "id": "2026-12-23-kindergeld",
+   "media_id": "18289828039295632",
+   "permalink": "https://www.instagram.com/reel/DhR8uEgPUWw/",
+   "gepostet": "2026-12-23T06:08+00:00",
+   "datum": "2026-12-23",
+   "uhrzeit": "07:08",
+   "wochentag": "Mi",
+   "firma": "Kindergeld",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Kurz erklärt",
+   "hook": "Dein Kindergeld steigt im Januar doch nicht",
+   "hook_frage": false,
+   "szenen": 6,
+   "dauer": 29.0,
+   "experiment": null,
+   "reihe": "erklaert"
   }
  },
- "stand": "2026-12-22T23:32+00:00"
+ "stand": "2026-12-23T06:32+00:00"
 }
