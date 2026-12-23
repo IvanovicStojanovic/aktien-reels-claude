@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-23 00:15 UTC",
+ "stand": "2026-12-23 04:21 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2026-12-23",
@@ -12,69 +12,68 @@
  "heute_produziert": 0,
  "feeds_ok": 42,
  "feeds_fehler": 0,
- "meldungen": 2067,
+ "meldungen": 2060,
  "trends": {
   "google": [
+   "tierkreiszeichen",
+   "tesla assisted driving",
+   "clint eastwood",
+   "sarah kuttner",
    "bitcoin kurs",
+   "50 cent",
    "paw patrol",
    "mühlhausen/thüringen",
-   "50 cent",
    "chris hemsworth",
-   "gta6",
-   "weihnachten",
-   "claudia schiffer",
-   "iron man 4",
-   "günther jauch"
+   "gta6"
   ],
   "x": [
+   "Clint Eastwood",
    "Kirche",
    "Säuberung",
-   "Weihnachten",
    "Christmas",
+   "Weihnachten",
    "Opus 5.6",
-   "#bauersuchtfrau",
+   "#BauersuchtFrau",
    "Sternsinger",
-   "#TVTotal",
-   "Ganondorf",
+   "#ThaiSELECTxPondPhuwin",
    "PPP FAMILY THAI SELECT"
   ]
  },
  "kandidaten": [
   {
    "company": "Galeria",
-   "score": 25.0,
+   "score": 22.6,
    "urgency": "HEUTE",
    "sources": 8,
    "keywords": [
-    "insolvenz",
-    "marke_im_wandel"
+    "insolvenz"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Bremer Galeria-Weihnachtsbaum: Tradition seit den 50er-Jahren",
+     "p": "Weser Kurier",
+     "h": 0.4
+    },
+    {
      "t": "Galeria macht Gutscheine wieder gültig – warum Kunden sie vor Weihnachten bald einlösen sollten",
      "p": "Allgemeine Zeitung",
-     "h": 2.1
+     "h": 6.1
     },
     {
      "t": "Wieder insolvent: Wie geht es mit der Galeria-Filiale am Erfurter Anger weiter?",
      "p": "TAG24",
-     "h": 11.5
+     "h": 15.6
     },
     {
      "t": "Freiburg: 283 Weihnachtswünsche und viele Freiburger, die Freude schenken - Gemeinsam mit GALERIA brachten Malteser und zahlreiche engagiert",
      "p": "RegioTrends.de",
-     "h": 11.6
+     "h": 15.7
     },
     {
      "t": "Sprunghaft mehr Arbeitslose durch Galeria-Lager Auf einen freien Job kommen sechs Fiege-Leute",
      "p": "Hellweger Anzeiger",
-     "h": 12.3
-    },
-    {
-     "t": "Galeria muss zu Weihnachten zittern – diese Details lassen wenig Hoffnung",
-     "p": "DerWesten",
-     "h": 15.8
+     "h": 16.4
     }
    ],
    "bereich": "finanzen",
@@ -82,9 +81,9 @@
   },
   {
    "company": "SAP",
-   "score": 19.6,
+   "score": 18.6,
    "urgency": "HEUTE",
-   "sources": 44,
+   "sources": 42,
    "keywords": [
     "uebernahme"
    ],
@@ -93,27 +92,27 @@
     {
      "t": "SAP plant milliardenschwere Übernahme von KI-Spezialisten",
      "p": "ECOreporter.de",
-     "h": 4.2
+     "h": 8.3
     },
     {
      "t": "SAP verhandelt exklusiv über Kauf des KI-Start-ups Pigment",
      "p": "aktien.news",
-     "h": 4.3
+     "h": 8.3
     },
     {
      "t": "SAP übernimmt Pigment für 3 Milliarden Dollar im KI-Wettlauf",
      "p": "aktien.news",
-     "h": 4.4
+     "h": 8.5
     },
     {
      "t": "SAP-Aktie bei 187,48 Euro – 2,26 % gestiegen",
      "p": "IT Journal",
-     "h": 5.3
+     "h": 9.4
     },
     {
-     "t": "Borschawa für nichts: SAP-Beschlüsse führten zu 12-mal billigerem Landverkauf",
-     "p": "Spilno",
-     "h": 5.9
+     "t": "SAP Turbo L 127.71998 open end (SG) | Kurs, Chart, Analysen | DE000SQ9HDG6",
+     "p": "n-tv.de",
+     "h": 9.5
     }
    ],
    "bereich": "finanzen",
@@ -121,29 +120,152 @@
   },
   {
    "bereich": "news",
-   "thema": "EU und Großbritannien verschieben Zölle auf Elektrofahrzeuge um zwei Jahre",
-   "kategorie": "Geopolitik",
-   "score": 14.6,
+   "thema": "Renten-Auszahlung für Januar 2027: Wann geht das Geld auf dem Konto ein?",
+   "kategorie": "Geld & Alltag",
+   "score": 14.8,
    "urgency": "HEUTE",
    "sources": 6,
    "trend": [],
    "heikel": null,
    "tokens": [
+    "geld",
+    "wann",
+    "kindergel",
+    "januar",
+    "konto",
+    "renten-au",
+    "statt",
+    "dezemb"
+   ],
+   "stichworte": [
+    "Geld",
+    "Wann",
+    "Kindergeld",
+    "Januar",
+    "Konto",
+    "Renten-Auszahlung"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Renten-Auszahlung für Januar 2027: Wann geht das Geld auf dem Konto ein?",
+     "p": "Main-Post",
+     "h": 0.2
+    },
+    {
+     "t": "Kindergeld 2027: Im Januar gibt es nur 259 Euro statt 267 Euro, wann das Geld nachkommen soll",
+     "p": "Frankfurter Rundschau",
+     "h": 12.5
+    },
+    {
+     "t": "Rente im Dezember 2026: Wann ist das Geld in diesem Monat auf dem Konto?",
+     "p": "RND.de",
+     "h": 15.4
+    },
+    {
+     "t": "Mehr Geld bei Rente, Kindergeld und Mindestlohn im neuen Jahr – was 2027 teurer wird",
+     "p": "SOL.DE",
+     "h": 17.0
+    },
+    {
+     "t": "259 statt 267 Euro: Warum Eltern im Januar weniger Kindergeld als geplant bekommen",
+     "p": "CHIP",
+     "h": 17.2
+    }
+   ],
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Schauspieler und Regisseur Clint Eastwood mit 96 Jahren gestorben",
+   "kategorie": "Promi & Unterhaltung",
+   "score": 17.6,
+   "urgency": "HEUTE",
+   "sources": 6,
+   "trend": [
+    "Google-Suche: clint eastwood",
+    "X-Trend: Clint Eastwood"
+   ],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "tokens": [
+    "eastwood",
+    "clint",
+    "gestorb",
+    "hollywood",
+    "schauspie",
+    "regisseur",
+    "spiel",
+    "alter"
+   ],
+   "stichworte": [
+    "Eastwood",
+    "Clint",
+    "gestorben",
+    "Hollywood-Legende",
+    "Schauspieler",
+    "Regisseur"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Schauspieler und Regisseur Clint Eastwood mit 96 Jahren gestorben",
+     "p": "tagesschau.de",
+     "h": 0.2,
+     "u": "https://www.tagesschau.de/kultur/clint-eastwood-tot-102.html"
+    },
+    {
+     "t": "Clint Eastwood ist tot: Der glorreiche Halunke – Bilder einer Legende",
+     "p": "spiegel.de",
+     "h": 0.4,
+     "u": "https://www.spiegel.de/kultur/kino/clint-eastwood-ist-tot-der-glorreiche-halunke-bilder-einer-legende-a-b3688c1f-705f-4a71-bbb7-a6e0f5fa1469#ref=rss"
+    },
+    {
+     "t": "Ein Kino ohne Clint Eastwood ist möglich – aber hat es noch einen Sinn?",
+     "p": "spiegel.de",
+     "h": 0.5,
+     "u": "https://www.spiegel.de/kultur/ein-kino-ohne-clint-eastwood-ist-moeglich-aber-hat-es-noch-einen-sinn-a-74d44ea9-e9b1-4a03-a8ef-415ef5b60032#ref=rss"
+    },
+    {
+     "t": "Schauspieler und Regisseur Clint Eastwood mit 96 Jahren gestorben",
+     "p": "tagesschau.de",
+     "h": 1.9
+    },
+    {
+     "t": "Hollywood-Legende: Clint Eastwood gestorben",
+     "p": "sueddeutsche.de",
+     "h": 2.0,
+     "u": "https://www.sueddeutsche.de/panorama/hollywood-li.3600449"
+    }
+   ],
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "EU und Großbritannien verschieben Zölle auf Elektrofahrzeuge um zwei Jahre",
+   "kategorie": "Geopolitik",
+   "score": 13.6,
+   "urgency": "WOCHE",
+   "sources": 6,
+   "trend": [],
+   "heikel": null,
+   "tokens": [
     "eu",
-    "großbrita",
     "tanni",
+    "großbrita",
     "zölle",
-    "zwei",
     "verschieb",
-    "wend",
-    "e-auto"
+    "zwei",
+    "e-auto",
+    "wend"
    ],
    "stichworte": [
     "EU",
     "Großbritannien",
     "Zölle",
-    "zwei",
-    "verschieben"
+    "verschieben",
+    "zwei"
    ],
    "keywords": [
     "politik"
@@ -153,27 +275,89 @@
     {
      "t": "EU und Großbritannien verschieben Zölle auf Elektrofahrzeuge um zwei Jahre",
      "p": "aktien.news",
-     "h": 10.2
+     "h": 14.3
     },
     {
      "t": "Großbritannien und EU verschieben Zölle auf Elektroautos erneut bis 2028",
      "p": "IDNFinancials",
-     "h": 12.9
+     "h": 17.0
     },
     {
      "t": "EU und Großbritannien setzen E-Auto-Zölle für zwei Jahre aus",
      "p": "aktien.news",
-     "h": 14.7
+     "h": 18.8
     },
     {
      "t": "Abkommen zwischen der EU und dem Vereinigten Königreich zur Verschiebung der Zölle auf Elektroautos und Batterien um zwei Jahre",
      "p": "Informat.ro",
-     "h": 16.0
+     "h": 20.1
     },
     {
      "t": "E-Autos: EU und Großbritannien wenden Zölle vorerst ab",
      "p": "Logistik Heute",
-     "h": 17.4
+     "h": 21.5
+    }
+   ],
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "China kündigt Vergeltungsmaßnahmen an, nachdem der US-Kongress die Sanktionen gegen KI-Chips verschärft hat.",
+   "kategorie": "Geopolitik",
+   "score": 13.5,
+   "urgency": "WOCHE",
+   "sources": 5,
+   "trend": [],
+   "heikel": null,
+   "tokens": [
+    "china",
+    "us-kongre",
+    "sanktion",
+    "nachdem",
+    "verschärf",
+    "chip-expo",
+    "ßnahm",
+    "ki-chip"
+   ],
+   "stichworte": [
+    "China",
+    "US-Kongress",
+    "Sanktionen",
+    "nachdem",
+    "verschärft",
+    "Chip-Exporten"
+   ],
+   "keywords": [
+    "politik"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "China kündigt Vergeltungsmaßnahmen an, nachdem der US-Kongress die Sanktionen gegen KI-Chips verschärft hat.",
+     "p": "Vietnam.vn",
+     "h": 3.6
+    },
+    {
+     "t": "US-Kongress schiebt Chip-Exporten nach China Riegel vor",
+     "p": "dw.com",
+     "h": 16.6,
+     "u": "https://www.dw.com/de/us-kongress-schiebt-chip-exporten-nach-china-riegel-vor/a-80275928?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "t": "China lehnt illegale einseitige Sanktionen ohne völkerrechtliche Grundlage entschieden ab",
+     "p": "German China.org",
+     "h": 19.6
+    },
+    {
+     "t": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
+     "p": "tagesschau.de",
+     "h": 21.6,
+     "u": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html"
+    },
+    {
+     "t": "Tansun fällt, nachdem Chinas Aufsichtsbehörde wegen der Offenlegung des Nvidia-Chip-Deals Sanktionen gegen das Unternehmen anstrebt",
+     "p": "TradingView",
+     "h": 23.5
     }
    ],
    "passt_zur_reihe": true
@@ -182,8 +366,8 @@
    "bereich": "news",
    "thema": "Energieversorgung - Bundeswirtschaftsministerin Reiche (CDU) hofft auf Rückkehr zur Atomkraft",
    "kategorie": "Politik Deutschland",
-   "score": 14.4,
-   "urgency": "HEUTE",
+   "score": 13.4,
+   "urgency": "WOCHE",
    "sources": 4,
    "trend": [],
    "heikel": null,
@@ -192,16 +376,17 @@
     "atomkraft",
     "isteri",
     "hofft",
-    "sorgung",
     "bundeswir",
-    "energieve",
-    "cdu"
+    "rückkehr",
+    "cdu",
+    "sorgung"
    ],
    "stichworte": [
     "Reiche",
     "Atomkraft",
     "hofft",
-    "Bundeswirtschaftsministerin"
+    "Bundeswirtschaftsministerin",
+    "Rückkehr"
    ],
    "keywords": [
     "rueckkehr"
@@ -211,23 +396,23 @@
     {
      "t": "Energieversorgung - Bundeswirtschaftsministerin Reiche (CDU) hofft auf Rückkehr zur Atomkraft",
      "p": "Deutschlandfunk",
-     "h": 1.8
+     "h": 5.9
     },
     {
      "t": "Wirtschaftsministerin Reiche: Mit Energie anecken",
      "p": "tagesschau.de",
-     "h": 8.7,
+     "h": 12.8,
      "u": "https://www.tagesschau.de/inland/innenpolitik/reiche-wirtschaftsministerin-bilanz-100.html"
     },
     {
      "t": "Atomkraft-Comeback in Deutschland: Ministerin Reiche drängt auf „Umkehr“",
      "p": "Merkur.de",
-     "h": 10.5
+     "h": 14.6
     },
     {
      "t": "Kleine modulare Reaktoren: Reiche hofft auf baldige Atomkraft-Wende",
      "p": "faz.net",
-     "h": 13.5,
+     "h": 17.5,
      "u": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/warum-katherina-reiche-auf-eine-baldige-atomkraft-wende-hofft-accg-201798987.html"
     }
    ],
@@ -235,236 +420,53 @@
   },
   {
    "bereich": "news",
-   "thema": "Krieg in der Ukraine: Rutte sieht vor Waffenruhe Russland am Zug",
-   "kategorie": "Geopolitik",
-   "score": 18.5,
-   "urgency": "HEUTE",
-   "sources": 9,
-   "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "tokens": [
-    "waffenruh",
-    "ukrain",
-    "russisch",
-    "attack",
-    "kurz",
-    "rutte",
-    "sieht",
-    "russland"
-   ],
-   "stichworte": [
-    "Waffenruhe",
-    "Ukraine",
-    "russische",
-    "Attacken",
-    "Kurz",
-    "Rutte"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Rutte sieht vor Waffenruhe Russland am Zug",
-     "p": "SWI swissinfo.ch",
-     "h": 0.5
-    },
-    {
-     "t": "Krieg in der Ukraine: Rutte sieht vor Waffenruhe Russland am Zug",
-     "p": "News.de",
-     "h": 0.6
-    },
-    {
-     "t": "Krieg in der Ukraine: Rutte sieht vor Waffenruhe Russland am Zug",
-     "p": "News.de",
-     "h": 0.6
-    },
-    {
-     "t": "Kurz vor Waffenruhe massive russische Attacken auf Ukraine",
-     "p": "Tiroler Tageszeitung",
-     "h": 1.1
-    },
-    {
-     "t": "Kurz vor Waffenruhe massive russische Attacken auf Kiew",
-     "p": "Kurier",
-     "h": 2.0
-    }
-   ],
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Nach Explosion in Serbien: Polens TNT-Werk im Fokus der NATO",
-   "kategorie": "Geopolitik",
-   "score": 14.6,
-   "urgency": "HEUTE",
-   "sources": 6,
-   "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "tokens": [
-    "serbi",
-    "explosio",
-    "nato",
-    "polen",
-    "russland",
-    "katastrop",
-    "folg",
-    "hint"
-   ],
-   "stichworte": [
-    "Serbien",
-    "Explosion",
-    "NATO",
-    "Polens",
-    "Russland",
-    "Katastrophe"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Nach Explosion in Serbien: Polens TNT-Werk im Fokus der NATO",
-     "p": "Dosya Haber",
-     "h": 2.5
-    },
-    {
-     "t": "Nach Explosion in Serbien: Wie sicher ist Polens TNT-Produktion?",
-     "p": "dw.com",
-     "h": 5.5,
-     "u": "https://www.dw.com/de/nach-explosion-in-serbien-wie-sicher-ist-polens-tnt-produktion/a-80276857?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "t": "Folgen der Katastrophe in Serbien: Ist die Waffenproduktion der Nato in Gefahr?",
-     "p": "Schwarzwälder Bote",
-     "h": 9.4
-    },
-    {
-     "t": "Explosion in Serbien: Sicherheitsexperte Hans-Jakob Schindler über russischen Sabotageverdacht und mögliche Folgen für die Nato",
-     "p": "WELT",
-     "h": 14.0
-    },
-    {
-     "t": "Polens Wandel nach dem Kommunismus: Vom Umbruch zu NATO, EU und wirtschaftlichem Aufschwung",
-     "p": "112.ua",
-     "h": 18.1
-    }
-   ],
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "EU-Sanktionen: Streit um russische Sportler: Mehrere Fecht-Weltcups verlegt",
-   "kategorie": "Geopolitik",
-   "score": 12.5,
-   "urgency": "WOCHE",
-   "sources": 5,
-   "trend": [],
-   "heikel": null,
-   "tokens": [
-    "russisch",
-    "sportl",
-    "eu-sankti",
-    "mehrer",
-    "streit",
-    "fecht-wel",
-    "verlegt",
-    "paris"
-   ],
-   "stichworte": [
-    "russische",
-    "Sportler",
-    "EU-Sanktionen",
-    "Mehrere",
-    "Streit",
-    "Fecht-Weltcups"
-   ],
-   "keywords": [
-    "politik"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "EU-Sanktionen: Streit um russische Sportler: Mehrere Fecht-Weltcups verlegt",
-     "p": "Tagesspiegel",
-     "h": 6.5
-    },
-    {
-     "t": "Streit um russische Sportler: Fecht-Weltcup nicht in Paris",
-     "p": "Westdeutsche Zeitung",
-     "h": 12.9
-    },
-    {
-     "t": "«So etwas hat selbst Hitler sich nicht erlaubt»: Russlands Sportminister kritisiert EU-Sanktionen gegen russische Sportler",
-     "p": "Die Weltwoche",
-     "h": 20.2
-    },
-    {
-     "t": "DOSB warnt vor EU-Sanktionen gegen den russischen Sport",
-     "p": "KarloBag.eu",
-     "h": 20.8
-    },
-    {
-     "t": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
-     "p": "tagesschau.de",
-     "h": 34.5,
-     "u": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html"
-    }
-   ],
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "„Den Boden für eine militärische Aggression bereiten“ – Europa in der Eskalationsfalle",
-   "kategorie": "Geopolitik",
-   "score": 11.9,
+   "thema": "Kurz vor der Rente: Wenn ein Börsencrash zur falschen Zeit kommt",
+   "kategorie": "Geld & Alltag",
+   "score": 13.2,
    "urgency": "WOCHE",
    "sources": 4,
    "trend": [],
    "heikel": null,
    "tokens": [
-    "europa",
-    "eskalatio",
-    "russland",
-    "militäris",
-    "sabotagek",
-    "nsstuf",
-    "gekrieg",
-    "boden"
+    "falsch",
+    "wenn",
+    "verbrauch",
+    "rauch",
+    "encrash",
+    "kommt",
+    "börsencra",
+    "kurz"
    ],
    "stichworte": [
-    "Europa",
-    "Eskalationsstufe",
-    "Russlands",
-    "militärische",
-    "Sabotagekrieg"
+    "falschen",
+    "Wenn",
+    "Verbraucher",
+    "kommt"
    ],
-   "keywords": [],
+   "keywords": [
+    "kurssturz"
+   ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "„Den Boden für eine militärische Aggression bereiten“ – Europa in der Eskalationsfalle",
-     "p": "WELT",
-     "h": 0.0
+     "t": "Wenn Kundendaten in falsche Hände geraten: So schützen sich Unternehmen und Verbraucher",
+     "p": "Neue Westfälische",
+     "h": 0.4
     },
     {
-     "t": "Russlands Sabotagekrieg in Europa - eine neue Eskalationsstufe?",
-     "p": "dw.com",
-     "h": 4.6
+     "t": "Nährwertkennzeichnung: Verbraucher verstehen Nutri-Score oft falsch",
+     "p": "www.agrarzeitung.de",
+     "h": 17.4
     },
     {
-     "t": "Russland warnt vor einem Szenario, in dem Europa auf einen militärischen Konflikt vorbereitet ist.",
-     "p": "Vietnam.vn",
-     "h": 21.9
+     "t": "Kurz vor der Rente: Wenn ein Börsencrash zur falschen Zeit kommt",
+     "p": "Frankfurter Rundschau",
+     "h": 19.8
     },
     {
-     "t": "Russlands Sabotagekrieg in Europa - eine neue Eskalationsstufe?",
-     "p": "dw.com",
-     "h": 27.6,
-     "u": "https://www.dw.com/de/russlands-sabotagekrieg-in-europa-eine-neue-eskalationsstufe/a-80272780?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "t": "Tut Russland bald „etwas sehr Dummes” in Europa? Diplomaten warnen vor Eskalation durch paranoiden Putin",
-     "p": "Tagesspiegel",
-     "h": 35.0
+     "t": "Kurz vor der Rente: Wenn ein Börsencrash zur falschen Zeit kommt",
+     "p": "Fuldaer Zeitung",
+     "h": 19.8
     }
    ],
    "passt_zur_reihe": true
