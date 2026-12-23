@@ -18,7 +18,7 @@
   "satz": "Das Kindergeld bleibt im Januar vorerst bei 259 Euro, bei zwei Kindern sind das 16 Euro im Monat weniger als geplant.",
   "fakt": 2
  },
- "caption": "Das Kindergeld steigt im Januar doch nicht. Geplant waren 267 Euro pro Kind und Monat, vorerst bleibt es bei 259 Euro. Die Erhöhung steckt in der Steuerreform, und über die streiten Union und SPD laut ZDF noch. Möglich ist laut Stuttgarter Nachrichten, dass die Reform rückwirkend zum 1. Januar beschlossen wird. Sicher ist das nicht.\n\nSchick das Eltern, die schon mit dem Geld rechnen.\n\nQuellen: Bundesregierung, Bundestag, Einkommensteuergesetz, Stuttgarter Nachrichten, Mannheim24, ZDFheute\nMit KI erstellt.\n\n#kindergeld #familie #eltern #steuerreform #geld #news",
+ "caption": "Das Kindergeld steigt im Januar doch nicht. Geplant waren 267 Euro pro Kind und Monat, vorerst bleibt es bei 259 Euro. Die Erhöhung steckt in der Steuerreform, und über die streiten Union und SPD laut ZDF noch. Möglich ist laut Stuttgarter Nachrichten, dass die Reform rückwirkend zum 1. Januar beschlossen wird. Sicher ist das nicht.\n\nSchick das Eltern, die schon mit dem Geld rechnen.\n\nQuellen: Bundesregierung, Bundestag, Einkommensteuergesetz, Stuttgarter Nachrichten, Mannheim24, ZDFheute\nMit KI erstellt.\nTitelbild: Foto von QuinceMedia on Pixabay · CC0 · Wikimedia Commons\n\n#kindergeld #familie #eltern #steuerreform #geld #news",
  "erster_kommentar": "Hattest du die Erhöhung für Januar schon eingeplant?",
  "story": {
   "text": "Rechnest du im Januar mit mehr *Kindergeld*?",
@@ -245,5 +245,38 @@
    }
   ]
  },
- "nach_faktencheck_geaendert": "Überleitungsfrage in Szene 4 gestrichen (Länge), Titelbild: anderes Foto und Zeile 'JANUAR: KEIN PLUS' statt 'STEIGT NICHT'. Keine neuen Angaben."
+ "nach_faktencheck_geaendert": "Überleitungsfrage in Szene 4 gestrichen (Länge), Titelbild: anderes Foto und Zeile 'JANUAR: KEIN PLUS' statt 'STEIGT NICHT'. Keine neuen Angaben.",
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 6: photo -> photo"
+ ],
+ "cover_ms": 1960,
+ "titelbild_tag": "2026-12-23",
+ "titelbild_datei": "drafts/2026-12-23-kindergeld_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [],
+  "werte": {
+   "dauer": 29.0,
+   "groesse_mb": 16.3,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.9,
+   "spitze_dbfs": -4.2,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.65
+  }
+ },
+ "render": {
+  "run_id": "51248458527",
+  "artifact": "reels-32",
+  "ts": "2026-12-23T04:39:43+00:00"
+ }
 }
