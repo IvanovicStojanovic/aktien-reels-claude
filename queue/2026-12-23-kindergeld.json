@@ -18,7 +18,7 @@
   "satz": "Das Kindergeld bleibt im Januar vorerst bei 259 Euro, bei zwei Kindern sind das 16 Euro im Monat weniger als geplant.",
   "fakt": 2
  },
- "caption": "Das Kindergeld steigt im Januar doch nicht. Geplant waren 267 Euro pro Kind und Monat, vorerst bleibt es bei 259 Euro. Die Erhöhung steckt in der Steuerreform, und über die streiten Union und SPD laut ZDF noch. Möglich ist laut Stuttgarter Nachrichten, dass die Reform rückwirkend zum 1. Januar beschlossen wird. Sicher ist das nicht.\n\nSchick das Eltern, die schon mit dem Geld rechnen.\n\nQuellen: Bundesregierung, Bundestag, Einkommensteuergesetz, Stuttgarter Nachrichten, Mannheim24, ZDFheute\nMit KI erstellt.\nTitelbild: Foto von damianosullivan · CC BY-SA 3.0 · Wikimedia Commons\n\n#kindergeld #familie #eltern #steuerreform #geld #news",
+ "caption": "Das Kindergeld steigt im Januar doch nicht. Geplant waren 267 Euro pro Kind und Monat, vorerst bleibt es bei 259 Euro. Die Erhöhung steckt in der Steuerreform, und über die streiten Union und SPD laut ZDF noch. Möglich ist laut Stuttgarter Nachrichten, dass die Reform rückwirkend zum 1. Januar beschlossen wird. Sicher ist das nicht.\n\nSchick das Eltern, die schon mit dem Geld rechnen.\n\nQuellen: Bundesregierung, Bundestag, Einkommensteuergesetz, Stuttgarter Nachrichten, Mannheim24, ZDFheute\nMit KI erstellt.\n\n#kindergeld #familie #eltern #steuerreform #geld #news",
  "erster_kommentar": "Hattest du die Erhöhung für Januar schon eingeplant?",
  "story": {
   "text": "Rechnest du im Januar mit mehr *Kindergeld*?",
@@ -27,13 +27,13 @@
  "titelbild": {
   "zeilen": [
    "KINDERGELD",
-   "STEIGT *NICHT*"
+   "JANUAR: *KEIN PLUS*"
   ],
   "land": [
    "DE"
   ],
   "foto": {
-   "commons": "File:Piggybank.jpg",
+   "commons": "File:Piggy bank on pink background.jpg",
    "query": "piggy bank"
   }
  },
@@ -173,10 +173,6 @@
     "source": "Quellen: ZDFheute, Bundesregierung",
     "beats": [
      {
-      "say": "Und woran liegt das?",
-      "stage": 0
-     },
-     {
       "say": "Laut ZDF streiten Union und SPD über die Steuerreform.",
       "stage": 0
      },
@@ -249,37 +245,5 @@
    }
   ]
  },
- "medien": [
-  "Szene 2: photo -> photo",
-  "Szene 3: photo -> photo",
-  "Szene 4: photo -> photo",
-  "Szene 5: photo -> photo",
-  "Szene 1: photo -> photo",
-  "Szene 6: photo -> photo"
- ],
- "cover_ms": 2199,
- "titelbild_tag": "2026-12-23",
- "titelbild_datei": "drafts/2026-12-23-kindergeld_titelbild.jpg",
- "story_video": true,
- "technik": {
-  "ok": true,
-  "fehler": [],
-  "hinweise": [],
-  "werte": {
-   "dauer": 31.8,
-   "groesse_mb": 17.1,
-   "aufloesung": "1080x1920",
-   "fps": 30.0,
-   "lautheit_lufs": -15.8,
-   "spitze_dbfs": -4.3,
-   "lange_pausen": [],
-   "schwarze_stellen": [],
-   "woerter_pro_sekunde": 2.54
-  }
- },
- "render": {
-  "run_id": "51247660263",
-  "artifact": "reels-31",
-  "ts": "2026-12-23T04:34:07+00:00"
- }
+ "nach_faktencheck_geaendert": "Überleitungsfrage in Szene 4 gestrichen (Länge), Titelbild: anderes Foto und Zeile 'JANUAR: KEIN PLUS' statt 'STEIGT NICHT'. Keine neuen Angaben."
 }
