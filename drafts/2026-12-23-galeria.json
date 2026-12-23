@@ -22,7 +22,7 @@
   "satz": "Wer einen Galeria-Gutschein hat, sollte ihn laut Verbraucherzentrale möglichst bald einlösen.",
   "fakt": 4
  },
- "caption": "4 Insolvenzen in sechs Jahren: Gilt dein Galeria-Gutschein noch? Im Moment ja. Laut dpa wird das Insolvenzverfahren aber voraussichtlich zum Jahreswechsel eröffnet. Die Verbraucherzentrale Sachsen empfiehlt, vorhandene Gutscheine möglichst zeitnah einzulösen, solange das angeboten wird.\n\nSchick das jemandem, der noch einen zu Hause hat.\n\nQuellen: Verbraucherzentrale Sachsen, Galeria, dpa, Newstime, Monsterdealz\nStand: Mittwochnachmittag. Mit KI erstellt.\n\n#galeria #gutschein #weihnachten #insolvenz #verbraucher #news",
+ "caption": "4 Insolvenzen in sechs Jahren: Gilt dein Galeria-Gutschein noch? Im Moment ja. Laut dpa wird das Insolvenzverfahren aber voraussichtlich zum Jahreswechsel eröffnet. Die Verbraucherzentrale Sachsen empfiehlt, vorhandene Gutscheine möglichst zeitnah einzulösen, solange das angeboten wird.\n\nSchick das jemandem, der noch einen zu Hause hat.\n\nQuellen: Verbraucherzentrale Sachsen, Galeria, dpa, Newstime, Monsterdealz\nStand: Mittwochnachmittag. Mit KI erstellt.\nTitelbild: Foto von Raimond Spekking · CC BY-SA 4.0 · Wikimedia Commons\n\n#galeria #gutschein #weihnachten #insolvenz #verbraucher #news",
  "erster_kommentar": "Verschenkst du noch Gutscheine oder lieber etwas zum Auspacken?",
  "story": {
   "text": "Liegt bei dir noch ein *Gutschein* von Galeria?",
@@ -263,5 +263,38 @@
    }
   ]
  },
- "nach_faktencheck_geaendert": "Szene 2: Monsterdealz in der Quellenzeile ergänzt, wie vom Prüfer vorgeschlagen. Szene 3: 'in Düsseldorf' gestrichen, Szene 5: Überleitungsfrage gestrichen (Länge). Fotos in Szene 2, 3, 4 und 5 getauscht. Keine neuen Angaben."
+ "nach_faktencheck_geaendert": "Szene 2: Monsterdealz in der Quellenzeile ergänzt, wie vom Prüfer vorgeschlagen. Szene 3: 'in Düsseldorf' gestrichen, Szene 5: Überleitungsfrage gestrichen (Länge). Fotos in Szene 2, 3, 4 und 5 getauscht. Keine neuen Angaben.",
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 6: photo -> photo"
+ ],
+ "cover_ms": 3659,
+ "titelbild_tag": "2026-12-23",
+ "titelbild_datei": "drafts/2026-12-23-galeria_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [],
+  "werte": {
+   "dauer": 30.8,
+   "groesse_mb": 17.7,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.9,
+   "spitze_dbfs": -4.1,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.49
+  }
+ },
+ "render": {
+  "run_id": "51344785287",
+  "artifact": "reels-35",
+  "ts": "2026-12-23T13:37:13+00:00"
+ }
 }
