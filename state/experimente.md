@@ -4,26 +4,26 @@ Anteil Experimente gerade: 36 %. Eine Variante gilt erst ab 3 Posts als belegt. 
 
 ## Hook-Art
 
-- frage (Standard): 2 Posts, Median erreicht 106, Haltequote 22 %
+- frage (Standard): 3 Posts, Median erreicht 108, Haltequote 22 %
 - zahl: noch nicht getestet
 - schockfakt: noch nicht getestet
-- direkt: 1 Posts, Median erreicht 210, Haltequote 18 %, +99 % gegenüber Standard (noch zu wenig Posts)
+- direkt: 1 Posts, Median erreicht 210, Haltequote 18 %, +94 % gegenüber Standard (noch zu wenig Posts)
 - wandel: noch nicht getestet
 
 ## Länge
 
-- normal (Standard): 3 Posts, Median erreicht 160, Haltequote 21 %
+- normal (Standard): 4 Posts, Median erreicht 134, Haltequote 22 %
 - kurz: noch nicht getestet
 
 ## Bildmaterial
 
-- gemischt (Standard): 2 Posts, Median erreicht 130, Haltequote 20 %
+- gemischt (Standard): 3 Posts, Median erreicht 108, Haltequote 22 %
 - screenshots: noch nicht getestet
-- fotos: 1 Posts, Median erreicht 160, Haltequote 21 %, +23 % gegenüber Standard (noch zu wenig Posts)
+- fotos: 1 Posts, Median erreicht 160, Haltequote 21 %, +48 % gegenüber Standard (noch zu wenig Posts)
 
 ## Schluss
 
-- frage (Standard): 3 Posts, Median erreicht 160, Haltequote 21 %
+- frage (Standard): 4 Posts, Median erreicht 134, Haltequote 22 %
 - ausblick: noch nicht getestet
 - weiterleiten: noch nicht getestet
 

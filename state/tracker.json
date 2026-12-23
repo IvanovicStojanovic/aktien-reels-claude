@@ -159,7 +159,21 @@
    "szenen": 6,
    "dauer": 27.4,
    "experiment": null,
-   "reihe": "geld"
+   "reihe": "geld",
+   "h24": {
+    "views": 129,
+    "reach": 108,
+    "likes": 2,
+    "comments": 1,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 6771,
+    "ig_reels_video_view_total_time": 771967,
+    "haltequote": 0.247,
+    "teilen_speichern_pro_1000": 9.3,
+    "abgerufen": "2026-12-23T23:30+00:00"
+   }
   },
   "2026-12-23-kindergeld": {
    "id": "2026-12-23-kindergeld",
@@ -205,5 +219,5 @@
    "reihe": "marken"
   }
  },
- "stand": "2026-12-23T14:19+00:00"
+ "stand": "2026-12-23T23:30+00:00"
 }
