@@ -52,6 +52,20 @@ def passt(cfg, reihe, kandidat):
     return bool(r.get("firmen"))
 
 
+def gross(cfg, kandidat):
+    """Große Nachricht: viele Redaktionen berichten. Bei Firmen zusätzlich ein starker Anlass und ein bekannter Name."""
+    g = cfg.get("gross") or {}
+    if not g or kandidat.get("kleinteilig"):
+        return False
+    n = kandidat.get("sources", 0)
+    if kandidat.get("bereich") == "news":
+        if kandidat.get("kategorie") in ("Sport", "Promi & Unterhaltung"):
+            return False
+        return n >= g["news_quellen"] or (bool(kandidat.get("trend")) and n >= g["news_quellen_mit_trend"])
+    return (n >= g["firma_quellen"] and kandidat.get("company") in cfg.get("alltagsmarken", [])
+            and any(k in g["firma_anlass"] for k in kandidat.get("keywords", [])))
+
+
 def _ts(s):
     return datetime.fromisoformat(s.replace("Z", "+00:00").replace("+0000", "+00:00"))
 
