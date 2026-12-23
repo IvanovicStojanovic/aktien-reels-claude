@@ -126,7 +126,21 @@
    "szenen": 7,
    "dauer": 42.5,
    "experiment": null,
-   "reihe": null
+   "reihe": null,
+   "h24": {
+    "_fehlend": [
+     "views",
+     "reach",
+     "likes",
+     "comments",
+     "saved",
+     "shares",
+     "total_interactions",
+     "ig_reels_avg_watch_time",
+     "ig_reels_video_view_total_time"
+    ],
+    "abgerufen": "2026-12-23T14:19+00:00"
+   }
   },
   "2026-12-22-zuzahlung": {
    "id": "2026-12-22-zuzahlung",
@@ -165,7 +179,31 @@
    "dauer": 29.0,
    "experiment": null,
    "reihe": "erklaert"
+  },
+  "2026-12-23-galeria": {
+   "id": "2026-12-23-galeria",
+   "media_id": "18025291640970021",
+   "permalink": "https://www.instagram.com/reel/DhSw_MaCTfZ/",
+   "gepostet": "2026-12-23T13:45+00:00",
+   "datum": "2026-12-23",
+   "uhrzeit": "14:45",
+   "wochentag": "Mi",
+   "firma": "Galeria",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Marken im Wandel",
+   "hook": "4 Insolvenzen. Gilt dein Galeria-Gutschein noch?",
+   "hook_frage": true,
+   "szenen": 6,
+   "dauer": 30.8,
+   "experiment": {
+    "dimension": "hook",
+    "variante": "zahl",
+    "standard": "frage",
+    "anleitung": "Hook startet mit der stärksten Zahl groß im Bild (\"18 Monate.\")"
+   },
+   "reihe": "marken"
   }
  },
- "stand": "2026-12-23T06:32+00:00"
+ "stand": "2026-12-23T14:19+00:00"
 }
