@@ -22,7 +22,7 @@
   "satz": "Wer einen Galeria-Gutschein hat, sollte ihn laut Verbraucherzentrale möglichst bald einlösen.",
   "fakt": 4
  },
- "caption": "4 Insolvenzen in sechs Jahren: Gilt dein Galeria-Gutschein noch? Im Moment ja. Laut dpa wird das Insolvenzverfahren aber voraussichtlich zum Jahreswechsel eröffnet. Die Verbraucherzentrale Sachsen empfiehlt, vorhandene Gutscheine möglichst zeitnah einzulösen, solange das angeboten wird.\n\nSchick das jemandem, der noch einen zu Hause hat.\n\nQuellen: Verbraucherzentrale Sachsen, Galeria, dpa, Newstime, Monsterdealz\nStand: Mittwochnachmittag. Mit KI erstellt.\nTitelbild: Foto von Raimond Spekking · CC BY-SA 4.0 · Wikimedia Commons\n\n#galeria #gutschein #weihnachten #insolvenz #verbraucher #news",
+ "caption": "4 Insolvenzen in sechs Jahren: Gilt dein Galeria-Gutschein noch? Im Moment ja. Laut dpa wird das Insolvenzverfahren aber voraussichtlich zum Jahreswechsel eröffnet. Die Verbraucherzentrale Sachsen empfiehlt, vorhandene Gutscheine möglichst zeitnah einzulösen, solange das angeboten wird.\n\nSchick das jemandem, der noch einen zu Hause hat.\n\nQuellen: Verbraucherzentrale Sachsen, Galeria, dpa, Newstime, Monsterdealz\nStand: Mittwochnachmittag. Mit KI erstellt.\n\n#galeria #gutschein #weihnachten #insolvenz #verbraucher #news",
  "erster_kommentar": "Verschenkst du noch Gutscheine oder lieber etwas zum Auspacken?",
  "story": {
   "text": "Liegt bei dir noch ein *Gutschein* von Galeria?",
@@ -136,8 +136,13 @@
     "text": "Im Moment wieder einlösen",
     "media": {
      "kind": "photo",
-     "commons": "File:Berlin - Galeria Kaufhof am Alexanderplatz2.jpg",
-     "query": "Galeria Kaufhof Alexanderplatz"
+     "commons": "File:Galeria Kaufhof Köln (4022-24).jpg",
+     "query": "Galeria Kaufhof",
+     "focus": [
+      0.35,
+      0.45
+     ],
+     "zoom": 1.3
     },
     "source": "Quellen: Galeria, Newstime, Monsterdealz",
     "beats": [
@@ -258,45 +263,5 @@
    }
   ]
  },
- "nach_faktencheck_geaendert": "Szene 2: Monsterdealz in der Quellenzeile ergänzt, wie vom Prüfer vorgeschlagen. Szene 3: 'in Düsseldorf' gestrichen, Szene 5: Überleitungsfrage gestrichen (Länge). Fotos in Szene 3, 4 und 5 getauscht. Keine neuen Angaben.",
- "medien": [
-  "Szene 2: photo fehlgeschlagen, ohne Bild",
-  "Szene 3: photo -> photo",
-  "Szene 4: photo -> photo",
-  "Szene 5: photo -> photo",
-  "Szene 1: photo -> photo",
-  "Szene 6: photo -> photo",
-  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 3: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 3: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons: kein freies Foto für File:Berlin - Galeria Kaufhof am Alexanderplatz2.jpg (1 Treffer geprüft)"
- ],
- "cover_ms": 3839,
- "titelbild_tag": "2026-12-23",
- "titelbild_datei": "drafts/2026-12-23-galeria_titelbild.jpg",
- "story_video": true,
- "technik": {
-  "ok": true,
-  "fehler": [],
-  "hinweise": [],
-  "werte": {
-   "dauer": 30.7,
-   "groesse_mb": 11.2,
-   "aufloesung": "1080x1920",
-   "fps": 30.0,
-   "lautheit_lufs": -16.0,
-   "spitze_dbfs": -4.1,
-   "lange_pausen": [],
-   "schwarze_stellen": [],
-   "woerter_pro_sekunde": 2.5
-  }
- },
- "render": {
-  "run_id": "51344136488",
-  "artifact": "reels-34",
-  "ts": "2026-12-23T13:32:15+00:00"
- }
+ "nach_faktencheck_geaendert": "Szene 2: Monsterdealz in der Quellenzeile ergänzt, wie vom Prüfer vorgeschlagen. Szene 3: 'in Düsseldorf' gestrichen, Szene 5: Überleitungsfrage gestrichen (Länge). Fotos in Szene 2, 3, 4 und 5 getauscht. Keine neuen Angaben."
 }
