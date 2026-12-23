@@ -94,10 +94,10 @@
  {
   "company": "Kindergeld",
   "date": "2026-12-23",
-  "ts": "2026-12-23T04:39:43+00:00",
+  "ts": "2026-12-23T06:08:56+00:00",
   "id": "2026-12-23-kindergeld",
-  "status": "entwurf",
-  "media_id": null,
+  "status": "gepostet",
+  "media_id": "18289828039295632",
   "bereich": "news",
   "tokens": [
    "kindergel",
