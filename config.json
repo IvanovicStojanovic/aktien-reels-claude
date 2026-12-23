@@ -30,7 +30,7 @@
    },
    "geld": {
     "name": "Dein Geld",
-    "anleitung": "Preise, Fristen, Steuern, Rente, Verträge: was sich im Geldbeutel ändert und ab wann. Keine Anlagetipps.",
+    "anleitung": "Geldthemen, über die das ganze Land redet oder streitet (Rente, Preise, Steuern, Jobs). Kein Service-Kleinkram wie Zuzahlungen oder Freibeträge. Keine Anlagetipps.",
     "kategorien": ["Geld & Alltag"]
    },
    "kurios": {
@@ -47,9 +47,8 @@
  },
  "alltagsmarken": ["Adidas", "Puma", "BMW", "Mercedes-Benz", "Volkswagen", "Porsche", "Tesla", "BYD", "Toyota", "Renault", "Stellantis", "Ferrari", "Commerzbank", "Deutsche Bank", "Allianz", "DHL Group", "Deutsche Telekom", "Beiersdorf", "Henkel", "Lufthansa", "Zalando", "Vonovia", "Apple", "Microsoft", "Alphabet", "Amazon", "Meta", "Netflix", "OpenAI", "Xiaomi", "Nestlé", "Rewe", "Edeka", "Aldi", "Lidl", "Kaufland", "Rossmann", "Toom", "Obi", "Hornbach", "Ikea", "Jysk", "MediaMarkt", "Deichmann", "H&M", "Zara", "Shein", "Temu", "Tchibo", "Galeria", "Birkenstock", "Haribo", "Ferrero", "Milka", "Coca-Cola", "McDonald's", "Burger King", "Starbucks", "Deutsche Bahn", "Flixbus", "Ryanair", "TUI", "Sparkasse", "PayPal", "Klarna", "Spotify", "Disney", "Nintendo", "Samsung", "Miele", "Lego", "WhatsApp", "dm", "Netto"],
  "leitlinie": {
-  "_hinweis": "Was heute passiert ist und was es für dich bedeutet (Ivan, 22.12.2026). Diese Reihen brauchen keine Folge für den Zuschauer: 'ohne_folge'.",
-  "ab": "2026-12-23",
-  "ohne_folge": ["marken", "kurios", "woche"]
+  "_hinweis": "Was heute passiert ist und was es für dich bedeutet (Ivan, 22.12.2026). Seit 24.12. zählt zuerst, ob viele darüber reden (Feld gespraech). Die Folge ist freiwillig.",
+  "ab": "2026-12-23"
  },
  "laenge": {
   "_hinweis": "Kürzere Reels (Ivan, 22.12.2026). Ziel 25 bis 30 Sekunden. Der Prüfer lehnt längere Aufträge ab (gilt für Aufträge ab dem Datum in 'ab').",
@@ -103,11 +102,23 @@
   "takeover bid billion",
   "shares surge record"
  ],
+ "gross": {
+  "_hinweis": "Große Nachrichten schlagen die Reihe (Ivan, 24.12.2026: letzte Reels belanglos, VW-Warnstreik war das beste). Groß = viele Redaktionen berichten, bei Firmen zusätzlich ein starker Anlass und ein bekannter Name.",
+  "news_quellen": 6,
+  "news_quellen_mit_trend": 4,
+  "firma_quellen": 8,
+  "firma_anlass": ["fuehrungswechsel", "gewinnwarnung", "insolvenz", "uebernahme", "stellenabbau", "arbeitskampf", "marke_im_wandel"]
+ },
+ "kleinteilig": {
+  "_hinweis": "Service-Meldungen (Zuzahlung, Gutscheine, Freibeträge, Tipps) zählen nur zur Hälfte und gelten nie als groß.",
+  "faktor": 0.5,
+  "muster": "das ändert sich|ändert sich 20|was sich .{0,40}ändert|änderungen (?:ab|20|im)|neuerungen|verbraucherzentrale|verbraucher (?:jetzt )?wissen|zuzahlung|gutschein|freibetrag|minijob|krankengeld|beitragsbemessung|\\btipps?\\b|so viel|ratgeber|worauf .{0,30}achten|rückruf"
+ },
  "kursmeldung": {
   "_hinweis": "Reine Kursmeldungen zählen weniger (Leitlinie, Ivan, 22.12.2026). Hat der Kurs einen Anlass, den mindestens 2 Redaktionen melden, gibt es keinen Abzug.",
   "faktor": 0.4,
   "muster": "aktie|\\bkurs|\\bdax\\b|mdax|börse|anleger|charttechnik|short|analyst|\\bshares?\\b|\\bstocks?\\b",
-  "anlass": ["fuehrungswechsel", "rueckkehr", "gewinnwarnung", "insolvenz", "uebernahme", "stellenabbau", "rueckruf_streik_hack", "justiz", "marke_im_wandel"]
+  "anlass": ["fuehrungswechsel", "rueckkehr", "gewinnwarnung", "insolvenz", "uebernahme", "stellenabbau", "arbeitskampf", "rueckruf_streik_hack", "justiz", "marke_im_wandel"]
  },
  "keywords": [
   {
@@ -170,9 +181,14 @@
    "pattern": "zoll|zölle|exportkontroll|sanktion|tariff|export control|sanction"
   },
   {
+   "name": "arbeitskampf",
+   "weight": 5,
+   "pattern": "streik|tarifstreit|aussperrung|arbeitskampf"
+  },
+  {
    "name": "rueckruf_streik_hack",
    "weight": 2.5,
-   "pattern": "rückruf|streik|cyberangriff|hackerangriff|recall|strike|cyberattack"
+   "pattern": "rückruf|cyberangriff|hackerangriff|recall|strike|cyberattack"
   },
   {
    "name": "kapital",
@@ -490,9 +506,11 @@
   ],
   "gnews_top": true,
   "gnews_suche": [
-   "Verbraucherzentrale OR Verbraucher",
-   "Rente OR Kindergeld OR Mindestlohn OR Steuererklärung",
-   "Strompreis OR Gaspreis OR Deutschlandticket OR Krankenkasse",
+   "Warnstreik OR Streik OR Tarifstreit",
+   "Stellenabbau OR Werksschließung OR Massenentlassung",
+   "Bundesregierung OR Koalition OR Merz",
+   "Rücktritt OR Skandal OR Razzia",
+   "Rente OR Strompreis OR Deutschlandticket OR Mindestlohn",
    "kurios OR skurril",
    "Sanktionen OR Zölle OR Handelsstreit",
    "Gipfeltreffen OR Waffenruhe OR Friedensgespräche",
@@ -516,7 +534,7 @@
   "top_n": 12,
   "kategorien": {
    "Geld & Alltag": {
-    "gewicht": 4,
+    "gewicht": 1.5,
     "muster": "verbraucher|\\brente|rentner|riester|altersvorsorge|kindergeld|elterngeld|mindestlohn|minijob|steuererklärung|grundfreibetrag|krankenkasse|zusatzbeitrag|zuzahlung|deutschlandticket|strompreis|gaspreis|spritpreis|benzinpreis|lebensmittelpreis|wird teurer|werden teurer|preiserhöhung|\\bmiete|mieter|bürgergeld|girokonto|gebühren|rundfunkbeitrag|\\bporto\\b|rückruf"
    },
    "Geopolitik": {
@@ -540,7 +558,7 @@
     "muster": "\\bnasa|\\besa\\b|raumfahrt|rakete|\\bmond|\\bmars\\b|asteroid|weltall|weltraum|forscher|studie|wissenschaftler|entdeckt|fossil|spacex"
    },
    "Politik Deutschland": {
-    "gewicht": 1.5,
+    "gewicht": 3,
     "muster": "bundesregierung|bundestag|kanzler|\\bmerz\\b|minister|koalition|\\bspd\\b|\\bcdu\\b|\\bcsu\\b|grüne|\\bafd\\b|\\bfdp\\b|linke|\\bbsw\\b|haushalt|rente|bürgergeld|wahl"
    },
    "Klima & Wetter": {
@@ -560,7 +578,7 @@
     "muster": "promi|\\bstar\\b|sängerin|sänger|schauspieler|netflix|kinofilm|\\bserie\\b|dschungelcamp|gntm|royals|prinz|prinzessin|könig|influencer|tv-show"
    }
   },
-  "heikel": "\\btote\\b|todesopfer|getötet|tötet|ermordet|\\bmord|leiche|\\bstirbt|gestorben|\\btod\\b|\\btot\\b|verletzte|anschlag|terror|attentat|amok|schüsse|erschossen|messerangriff|explosion|\\babsturz|vermisst|geiselnahme|\\bkrieg\\b|\\bangriff|bombe|raketenangriff|festgenommen|prozess gegen|urteil gegen|\\bdead\\b|killed|shooting|\\battack",
+  "heikel": "\\btote\\b|todesopfer|getötet|tötet|ermordet|\\bmord|leiche|\\bstirbt|gestorben|\\btod\\b|\\btot\\b|verletzte|anschlag|terror|attentat|amok|schüsse|erschossen|messerangriff|explosion|\\babsturz|vermisst|geiselnahme|\\bkrieg\\b|(?<!cyber)(?<!hacker)angriff|greift.{0,40}\\ban\\b|luftschl|drohnen|in flammen|bombe|raketenangriff|festgenommen|prozess gegen|urteil gegen|\\bdead\\b|killed|shooting|\\battack",
   "sperre": "suizid|selbstmord|nimmt sich das leben|kindesmissbrauch|kinderporno|missbrauch von kindern|sexuell(?:er|en)? missbrauch|vergewaltig",
   "ausschluss_titel": "^(?:news|nachrichten|liveblog|live-ticker|liveticker|ticker|newsblog|podcast|der tag|die lage|morning briefing|briefing|presseschau|kommentar|meinung|quiz|horoskop|rätsel|wetter)\\b|wetter deutschland|newsletter"
  },

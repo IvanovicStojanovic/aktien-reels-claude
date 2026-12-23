@@ -194,12 +194,12 @@ def run(item):
 
     ll = cfg.get("leitlinie") or {}
     if ll and item["id"][:10] >= ll.get("ab", ""):
-        folge = item.get("folge")
-        if item.get("reihe") not in ll.get("ohne_folge", []):
-            if not isinstance(folge, dict) or not str(folge.get("satz", "")).strip():
-                errors.append('Leitlinie: Feld folge fehlt ({"satz": "Was es für Leute in Deutschland ändert", "fakt": Nummer})')
-            elif not (isinstance(folge.get("fakt"), int) and 1 <= folge["fakt"] <= len(item["facts"])):
-                errors.append("Leitlinie: folge.fakt muss die Nummer des Fakts sein, der die Folge belegt (ab 1)")
+        if item["id"][:10] >= "2026-12-24" and not str(item.get("gespraech") or "").strip():
+            errors.append("Leitlinie: Feld gespraech fehlt (ein Satz: Warum reden heute viele darüber, wer streitet, wer ist betroffen?)")
+        folge = item.get("folge")  # nur, wenn ein Fakt sie trägt; große Nachrichten kommen ohne aus
+        if folge is not None and not (isinstance(folge, dict) and str(folge.get("satz", "")).strip()
+                                      and isinstance(folge.get("fakt"), int) and 1 <= folge["fakt"] <= len(item["facts"])):
+            errors.append('Leitlinie: folge braucht {"satz": "...", "fakt": Nummer des Fakts, der sie belegt (ab 1)} oder null')
 
     pool = set()
     for i, fact in enumerate(item["facts"], 1):
