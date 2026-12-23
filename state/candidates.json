@@ -1,308 +1,128 @@
 {
- "stand": "2026-12-23 12:05 UTC",
+ "stand": "2026-12-23 19:15 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
-  "datum": "2026-12-23",
-  "tag": "Mi",
-  "platz": "nachmittag",
-  "reihe": "marken",
-  "name": "Marken im Wandel",
-  "anleitung": "Ein Name, den jeder kennt, und etwas Konkretes, das sich gerade ändert (Name, Besitzer, Filialen, Preis) oder ein Duell zweier Marken."
+  "datum": "2026-12-24",
+  "tag": "Do",
+  "platz": "morgen",
+  "reihe": "welt",
+  "name": "Was die Welt bewegt",
+  "anleitung": "Geopolitik (Ivan, 22.12.2026): In den ersten Sekunden sagen, was passiert ist, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit 'laut ...', jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Heikle Themen (Krieg, Opfer) nicht für diesen Platz nehmen, sondern nur in der Abschlussmeldung vorschlagen."
  },
- "heute_produziert": 1,
- "feeds_ok": 41,
- "feeds_fehler": 1,
- "meldungen": 2069,
+ "heute_produziert": 2,
+ "feeds_ok": 42,
+ "feeds_fehler": 0,
+ "meldungen": 2070,
  "trends": {
   "google": [
-   "kō itakura",
-   "lena oberdorf",
-   "auto bild",
-   "ibu-cup",
-   "edin terzić",
-   "photovoltaik",
-   "gespräch",
-   "commerzbank unicredit",
-   "bochum",
-   "forstbergschule"
+   "new york cosmos",
+   "macaulay culkin",
+   "harry potter serie hbo",
+   "fernsehen heute",
+   "max verstappen",
+   "1. fc nürnberg",
+   "heute im tv",
+   "pressearchiv gelöscht sachsen anhalt",
+   "1 fc saarbrücken",
+   "herford"
   ],
   "x": [
-   "Clint Eastwood",
    "Weihnachten",
-   "Kirche",
+   "Clint Eastwood",
    "Christmas",
-   "Säuberung",
-   "Opus 5.6",
+   "Feiertage",
+   "Kirche",
    "#ThaiSELECTxPondPhuwin",
    "Dirty Harry",
+   "Opus 5.6",
    "PPP FAMILY THAI SELECT",
-   "Feiertage"
+   "Säuberung"
   ]
  },
  "kandidaten": [
   {
-   "company": "Lidl",
-   "score": 22.1,
-   "urgency": "HEUTE",
-   "sources": 32,
-   "keywords": [
-    "marke_im_wandel",
-    "rueckruf_streik_hack"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Supermarkt-Öffnungszeiten an Weihnachten 2026: So lange haben Aldi, Lidl, Rewe, Edeka und Kaufland geöffnet",
-     "p": "HNA",
-     "h": 0.1
-    },
-    {
-     "t": "Ab 2027: Lidl gibt Steuersenkung weiter – so viel können Kunden sparen",
-     "p": "inside digital",
-     "h": 0.6
-    },
-    {
-     "t": "Kobe-Steaks bei Lidl – japanischer Sternekoch aus Düsseldorf hat nur eine Hoffnung",
-     "p": "DerWesten",
-     "h": 0.6
-    },
-    {
-     "t": "Spendensammelaktionen von LIDL Österreich bringen 45.000€",
-     "p": "Ö3",
-     "h": 0.7
-    },
-    {
-     "t": "Öffnungszeiten an Heiligabend 2026 Wie lange haben Aldi, Lidl, Rewe, Edeka & Co. geöffnet?",
-     "p": "Ruhr Nachrichten",
-     "h": 1.0
-    }
-   ],
-   "bereich": "finanzen",
-   "passt_zur_reihe": true
-  },
-  {
-   "company": "Galeria",
-   "score": 20.2,
-   "urgency": "HEUTE",
-   "sources": 6,
-   "keywords": [
-    "insolvenz"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Galeria-Miteigentümer Bernd Beetz bietet erneut für insolvente Warenhauskette",
-     "p": "Spiegel",
-     "h": 2.4
-    },
-    {
-     "t": "Galeria-Insolvenz: Was wird aus der Warenhauskette Galeria?",
-     "p": "WirtschaftsWoche",
-     "h": 2.7
-    },
-    {
-     "t": "Bremer Galeria-Weihnachtsbaum: Tradition seit den 50er-Jahren",
-     "p": "Weser Kurier",
-     "h": 8.1
-    },
-    {
-     "t": "Galeria macht Gutscheine wieder gültig – warum Kunden sie vor Weihnachten bald einlösen sollten",
-     "p": "Allgemeine Zeitung",
-     "h": 13.9
-    },
-    {
-     "t": "Wieder insolvent: Wie geht es mit der Galeria-Filiale am Erfurter Anger weiter?",
-     "p": "TAG24",
-     "h": 23.4
-    }
-   ],
-   "bereich": "finanzen",
-   "passt_zur_reihe": true
-  },
-  {
    "bereich": "news",
-   "thema": "Schwere russische Angriffe auf Ukraine kurz vor vereinbarter Waffenruhe",
+   "thema": "Russlands Novak: Aufgrund der Probleme in der Straße von Hormus herrscht globaler Ölmangel",
    "kategorie": "Geopolitik",
-   "score": 19.0,
+   "score": 15.1,
    "urgency": "HEUTE",
-   "sources": 11,
+   "sources": 7,
    "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "heikel": null,
    "tokens": [
-    "waffenruh",
-    "russisch",
-    "angriff",
-    "kurz",
-    "ukrain",
-    "schwer",
-    "vereinbar",
-    "nbart"
+    "straß",
+    "hormu",
+    "russland",
+    "novak",
+    "problem",
+    "herrscht",
+    "ölmangel",
+    "global"
    ],
    "stichworte": [
-    "Waffenruhe",
-    "russische",
-    "Angriffe",
-    "Kurz",
-    "Ukraine",
-    "Schwere"
+    "Straße",
+    "Hormus",
+    "Russlands",
+    "Novak",
+    "Probleme",
+    "herrscht"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Schwere russische Angriffe auf Ukraine kurz vor vereinbarter Waffenruhe",
-     "p": "tagesschau.de",
-     "h": 0.7,
-     "u": "https://www.tagesschau.de/video/video-1706064.html"
+     "t": "Ehemaliger US-Diplomat: Iran wird Straße von Hormus lange halten",
+     "p": "Yahoo Nachrichten",
+     "h": 1.2
     },
     {
-     "t": "Schwere russische Angriffe auf Ukraine kurz vor vereinbarter Waffenruhe",
-     "p": "tagesschau.de",
-     "h": 0.7
+     "t": "Irans Revolutionsgarden: Vier Öltanker nahe der Straße von Hormus in Brand geraten, berichten Staatsmedien",
+     "p": "MarketScreener Schweiz",
+     "h": 1.7
     },
     {
-     "t": "Kurz vor Weihnachts-Waffenruhe: Massive russische Angriffe auf Kiew",
-     "p": "DiePresse.com",
-     "h": 2.5
-    },
-    {
-     "t": "Ukraine-Krieg: Selenskyj berichtet von schweren Angriffen vor Waffenruhe",
-     "p": "TAG24",
-     "h": 2.7
-    },
-    {
-     "t": "Selenskyj berichtet von schweren Angriffen vor Waffenruhe",
-     "p": "Radio MK",
-     "h": 2.9
-    }
-   ],
-   "passt_zur_reihe": false
-  },
-  {
-   "company": "SAP",
-   "score": 21.2,
-   "urgency": "HEUTE",
-   "sources": 31,
-   "keywords": [
-    "uebernahme",
-    "zahlen"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "SAP SE Aktie News: SAP SE gewinnt am Mittag an Boden",
-     "p": "finanzen.ch",
-     "h": 0.6
-    },
-    {
-     "t": "SAP plant die Übernahme von Pigment für KI-gestützte Planung",
-     "p": "Computerworld.ch",
-     "h": 1.6
-    },
-    {
-     "t": "SAP: Pigment-Zukauf soll das KI-Geschäft stärken",
-     "p": "Finanzen.net",
-     "h": 2.0
-    },
-    {
-     "t": "Bernecker daily: DAX 26.235 | SAP | Nordex | Stellantis | Brembo | Altria | PVA TePla | Siemens Energy",
-     "p": "FinanzNachrichten.de",
-     "h": 2.0
-    },
-    {
-     "t": "SAP-Aktie: Pigment-Übernahme könnte neuen Wachstumsschub bringen",
-     "p": "sharedeals.de",
+     "t": "Brand auf einem dritten, gegen Vorschriften verstoßenden Öltanker östlich der Straße von Hormus",
+     "p": "وكالة سبأ",
      "h": 2.1
+    },
+    {
+     "t": "Russlands Novak: Aufgrund der Probleme in der Straße von Hormus herrscht globaler Ölmangel",
+     "p": "TradingView",
+     "h": 9.0
+    },
+    {
+     "t": "Russlands Novak: Aufgrund der Probleme in der Straße von Hormus herrscht globaler Ölmangel",
+     "p": "TradingView",
+     "h": 9.0
     }
    ],
-   "bereich": "finanzen",
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
   },
   {
    "bereich": "news",
-   "thema": "Bundespolitik: Gauck wirbt für anderen Umgang mit AfD und kritisiert Merz",
-   "kategorie": "Politik Deutschland",
-   "score": 17.4,
+   "thema": "Krieg in der Ukraine: Finnland schießt unbemanntes Flugobjekt ab",
+   "kategorie": "Geopolitik",
+   "score": 14.2,
    "urgency": "HEUTE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Gauck"
-   ],
+   "sources": 5,
+   "trend": [],
    "heikel": null,
    "tokens": [
-    "merz",
-    "kritisier",
-    "gauck",
-    "wirbt",
-    "umgang",
-    "ander",
-    "bundespol",
-    "politik"
+    "flugobjek",
+    "schießt",
+    "finnisch",
+    "luftwaff",
+    "finnland",
+    "mannt",
+    "unbemannt",
+    "krieg"
    ],
    "stichworte": [
-    "Merz",
-    "kritisiert",
-    "Gauck",
-    "wirbt",
-    "Umgang",
-    "anderen"
-   ],
-   "keywords": [
-    "marke_im_wandel"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Bundespolitik: Gauck wirbt für anderen Umgang mit AfD und kritisiert Merz",
-     "p": "sueddeutsche.de",
-     "h": 0.8,
-     "u": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-gauck-afd-verbot-friedrich-merz-li.3587609"
-    },
-    {
-     "t": "Friedrich Merz: Joachim Gauck Gauck stellt Führungsfähigkeit des Kanzlers infrage",
-     "p": "spiegel.de",
-     "h": 3.3,
-     "u": "https://www.spiegel.de/politik/deutschland/joachim-gauck-frueherer-bundespraesident-stellt-fuehrungsfaehigkeit-von-friedrich-merz-infrage-a-9d83da7e-5098-48bd-a0c4-791fb809096f#ref=rss"
-    },
-    {
-     "t": "Gauck spricht Merz Führungsvermögen ab – und kritisiert „Orientierungslosigkeit“ der Koalition",
-     "p": "WELT",
-     "h": 4.9
-    },
-    {
-     "t": "Tunnelbau-Unternehmer Herrenknecht fordert Aus für Rente mit 63 und kritisiert Merz",
-     "p": "upday News",
-     "h": 23.4
-    }
-   ],
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Ukraine-Krieg: Einschläge, Stromausfall, Dunkelheit – Russland beschießt Kiew mit Raketen kurz vor Waffenruhe",
-   "kategorie": "Geopolitik",
-   "score": 16.9,
-   "urgency": "HEUTE",
-   "sources": 7,
-   "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "tokens": [
-    "russland",
-    "waffenruh",
-    "raket",
-    "ukraine-k",
-    "ukrain",
-    "kiew",
-    "greift",
-    "stromausf"
-   ],
-   "stichworte": [
-    "Russland",
-    "Waffenruhe",
-    "Raketen",
-    "Ukraine-Krieg",
-    "Ukraine",
-    "Kiew"
+    "Flugobjekt",
+    "schießt",
+    "Finnische",
+    "Luftwaffe",
+    "Finnland"
    ],
    "keywords": [
     "kurssprung"
@@ -310,123 +130,369 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Russland greift Ukraine vor Feuerpause mit 30 Raketen und 140 Drohnen an",
-     "p": "AD HOC NEWS",
+     "t": "Krieg in der Ukraine: Finnland schießt unbemanntes Flugobjekt ab",
+     "p": "sueddeutsche.de",
+     "h": 2.9,
+     "u": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-finnland-drohne-rakete-abschuss-li.3597521"
+    },
+    {
+     "t": "Finnische Luftwaffe schießt Flugobjekt ab",
+     "p": "tagesschau.de",
+     "h": 3.0,
+     "u": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html"
+    },
+    {
+     "t": "Finnische Luftwaffe schießt Flugobjekt ab",
+     "p": "tagesschau.de",
+     "h": 3.0,
+     "u": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html"
+    },
+    {
+     "t": "Finnische Luftwaffe schießt Flugobjekt ab",
+     "p": "tagesschau.de",
+     "h": 3.0
+    },
+    {
+     "t": "Finnische Luftwaffe schießt Flugobjekt ab",
+     "p": "tagesschau.de",
+     "h": 3.0
+    }
+   ],
+   "passt_zur_reihe": true
+  },
+  {
+   "company": "SAP",
+   "score": 21.2,
+   "urgency": "HEUTE",
+   "sources": 27,
+   "keywords": [
+    "uebernahme",
+    "zahlen"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "SAP Aktienanalyse: Cloud wächst um 26 Prozent, Pigment-Deal in Verhandlung – wie viel KI-Wende steckt in der SAP Aktie?",
+     "p": "AktienCheck.de",
+     "h": 0.4
+    },
+    {
+     "t": "SAP Aktie: Pigment könnte 2027 an Bord sein",
+     "p": "Börse Express",
+     "h": 0.7
+    },
+    {
+     "t": "SAP-Aktie: Vierter Tag mit großen Gewinnen",
+     "p": "WELT",
+     "h": 3.1
+    },
+    {
+     "t": "Hysterie, KI-Energiehunger und Tech-Bubble! Anthropic, Oracle, SAP und HPQ Silicon im Fokus",
+     "p": "Kapitalerhöhungen.de",
+     "h": 3.3
+    },
+    {
+     "t": "SAP SE Aktie News: SAP SE präsentiert sich am Nachmittag fester",
+     "p": "finanzen.ch",
+     "h": 3.8
+    }
+   ],
+   "bereich": "finanzen",
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "\"Tappen wir nicht in Putins Falle\": NATO-Chef Rutte warnt den Westen",
+   "kategorie": "Geopolitik",
+   "score": 17.7,
+   "urgency": "HEUTE",
+   "sources": 9,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "tokens": [
+    "nato-chef",
+    "putin",
+    "warnt",
+    "rutte",
+    "falle",
+    "tapp",
+    "strategi",
+    "zwei"
+   ],
+   "stichworte": [
+    "Nato-Chef",
+    "Putins",
+    "warnt",
+    "Rutte",
+    "Falle",
+    "Tappen"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "\"Tappen wir nicht in Putins Falle\": NATO-Chef Rutte warnt den Westen",
+     "p": "Joyn",
      "h": 2.9
     },
     {
-     "t": "Russland greift die Ukraine vor Waffenruhe massiv an",
-     "p": "ORF",
-     "h": 5.8
+     "t": "Nato-Chef Rutte warnt vor dieser perfiden Strategie Putins",
+     "p": "blue News",
+     "h": 3.8
     },
     {
-     "t": "Russland greift die Ukraine vor Waffenruhe massiv an",
-     "p": "ORF ON",
-     "h": 5.9
+     "t": "Nato-Chef Rutte warnt vor Putins Falle",
+     "p": "Der Patriot",
+     "h": 7.2
     },
     {
-     "t": "Krieg in der Ukraine: Russland landet heftige Treffer vor Waffenruhe - Video",
-     "p": "WELT",
-     "h": 6.4
+     "t": "„Putin weiß das“: Nato-Chef schließt direkten Krieg mit Russland derzeit aus",
+     "p": "Nordkurier",
+     "h": 10.7
     },
     {
-     "t": "Ukraine-Krieg aktuell: Raketen auf Kiew und Gleitbomben auf Saporischschja – Stromausfälle vor Feuerpause",
+     "t": "Nato-Chef Rutte warnt Putin: Das Bündnis ist viel stärker – doch die Sabotagegefahr wächst",
      "p": "Frankfurter Rundschau",
-     "h": 6.8
+     "h": 10.8
     }
    ],
    "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "\"Tappen wir nicht in Putins Falle\": Nato-Chef warnt vor russischer Strategie",
-   "kategorie": "Geopolitik",
-   "score": 15.8,
+   "thema": "Schauspieler, Regisseur, Hollywood-Legende: Clint Eastwood ist tot",
+   "kategorie": "Promi & Unterhaltung",
+   "score": 17.5,
    "urgency": "HEUTE",
-   "sources": 7,
-   "trend": [],
-   "heikel": null,
+   "sources": 9,
+   "trend": [
+    "X-Trend: Clint Eastwood"
+   ],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "tokens": [
-    "putin",
-    "nato-chef",
-    "rutte",
-    "warnt",
-    "falle",
-    "tapp",
-    "strategi",
-    "länd"
+    "clint",
+    "eastwood",
+    "regisseur",
+    "spiel",
+    "schauspie",
+    "hollywood",
+    "kein",
+    "harry"
    ],
    "stichworte": [
-    "Putins",
-    "Nato-Chef",
-    "Rutte",
-    "warnt",
-    "Falle",
-    "tappen"
+    "Clint",
+    "Eastwood",
+    "Regisseur",
+    "Schauspieler",
+    "Hollywood"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Nato-Chef Rutte will nicht in Putins Falle tappen",
-     "p": "Blick",
-     "h": 0.3
+     "t": "Zum Tod von Clint Eastwood – von „Dirty Harry“ zur Nato",
+     "p": "Freie Presse",
+     "h": 0.1
     },
     {
-     "t": "Nato-Chef Rutte warnt vor dieser perfiden Strategie Putins",
-     "p": "blue News",
-     "h": 2.4
+     "t": "Clint Eastwood: »Ich liebe das Risiko, es ist der einzige Weg, sich selbst herauszufordern«",
+     "p": "spiegel.de",
+     "h": 0.8,
+     "u": "https://www.spiegel.de/kultur/clint-eastwood-ich-liebe-das-risiko-es-ist-der-einzige-weg-sich-selbst-herauszufordern-a-4150a637-d2b0-4773-96f7-8deb3e3b2122#ref=rss"
     },
     {
-     "t": "Nato-Chef Rutte warnt Putin: Das Bündnis ist viel stärker – doch die Sabotagegefahr wächst",
-     "p": "Frankfurter Rundschau",
-     "h": 3.6
+     "t": "Tod einer Legende: Clint Eastwood wäre ein besserer Präsident gewesen",
+     "p": "faz.net",
+     "h": 1.6,
+     "u": "https://www.faz.net/aktuell/politik/usa-unter-trump/clint-eastwood-schauspieler-regisseur-und-fast-praesident-201802707.html"
     },
     {
-     "t": "\"Tappen wir nicht in Putins Falle\": Nato-Chef warnt vor russischer Strategie",
-     "p": "GMX",
-     "h": 4.2
+     "t": "Nachruf auf Schauspieler und Regisseur Clint Eastwood",
+     "p": "tagesschau.de",
+     "h": 2.3,
+     "u": "https://www.tagesschau.de/video/video-1706184.html"
     },
     {
-     "t": "Ukraine-Krieg: Nato-Chef Rutte warnt vor „Putins Falle“ – und lobt zwei Länder",
-     "p": "WELT",
-     "h": 6.1
+     "t": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+     "p": "bbc.co.uk",
+     "h": 3.2,
+     "u": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
     }
    ],
    "passt_zur_reihe": false
   },
   {
-   "company": "Kaufland",
-   "score": 12.8,
-   "urgency": "WOCHE",
-   "sources": 4,
+   "bereich": "news",
+   "thema": "Das ändert sich 2027 beim Krankengeld für Versicherte",
+   "kategorie": "Geld & Alltag",
+   "score": 15.5,
+   "urgency": "HEUTE",
+   "sources": 5,
+   "trend": [],
+   "heikel": null,
+   "tokens": [
+    "ändert",
+    "beim",
+    "ichert",
+    "versicher",
+    "enkass",
+    "krankenka",
+    "krankenge",
+    "kengeld"
+   ],
+   "stichworte": [
+    "ändert",
+    "beim",
+    "Versicherte",
+    "Krankenkasse"
+   ],
    "keywords": [
-    "rueckruf_streik_hack"
+    "uebernahme"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Supermarkt-Öffnungszeiten an Weihnachten 2026: So lange haben Aldi, Lidl, Rewe, Edeka und Kaufland geöffnet",
-     "p": "HNA",
-     "h": 0.1
+     "t": "Das ändert sich 2027 beim Krankengeld für Versicherte",
+     "p": "WEB.DE",
+     "h": 6.3
     },
     {
-     "t": "Aktuelle Lebensmittelwarnungen: Rückrufe bei Edeka, Lidl, Netto, Kaufland und mehr",
-     "p": "SOL.DE",
-     "h": 1.9
+     "t": "Das ändert sich 2027 beim Krankengeld für Versicherte",
+     "p": "WEB.DE",
+     "h": 6.3
     },
     {
-     "t": "24. Dezember: Aldi Süd, Lidl, Kaufland und Rewe schließen meist bis 14 Uhr",
-     "p": "Netz Trends",
-     "h": 3.5
+     "t": "Techniker Krankenkasse setzt auf d-you: Was sich für Versicherte ändert",
+     "p": "CHIP",
+     "h": 6.8
     },
     {
-     "t": "Kein ganz normaler Supermarkt – aber was macht Kaufland anders als die Konkurrenz?",
-     "p": "DerWesten",
-     "h": 11.0
+     "t": "Achtung beim Skiurlaub: Diese Kosten übernimmt die Krankenkasse nicht",
+     "p": "5 Minuten",
+     "h": 9.5
+    },
+    {
+     "t": "Höhere Zuzahlungen und geringere Zuschüsse beim Zahnersatz: Das ändert sich für Kassenpatienten",
+     "p": "Joyn",
+     "h": 11.9
     }
    ],
-   "bereich": "finanzen",
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Schwere russische Angriffe auf Ukraine kurz vor vereinbarter Waffenruhe",
+   "kategorie": "Geopolitik",
+   "score": 15.1,
+   "urgency": "HEUTE",
+   "sources": 7,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "tokens": [
+    "ukrain",
+    "waffenruh",
+    "angriff",
+    "kurz",
+    "russisch",
+    "tote",
+    "schwer",
+    "sieb"
+   ],
+   "stichworte": [
+    "Ukraine",
+    "Waffenruhe",
+    "Angriffe",
+    "Kurz",
+    "russische",
+    "Tote"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Erneut schwere russische Angriffe auf die Ukraine",
+     "p": "tagesschau.de",
+     "h": 2.4,
+     "u": "https://www.tagesschau.de/video/video-1706190.html"
+    },
+    {
+     "t": "Schwere russische Angriffe auf Ukraine kurz vor vereinbarter Waffenruhe",
+     "p": "tagesschau.de",
+     "h": 7.8
+    },
+    {
+     "t": "Vor Weihnachts-Feuerpause: Selenskyj berichtet von schweren Angriffen vor Waffenruhe",
+     "p": "Tagesspiegel",
+     "h": 10.1
+    },
+    {
+     "t": "Russische Angriffe: Kurz vor Waffenruhe: Tote in der Ukraine",
+     "p": "ZDFheute",
+     "h": 11.6
+    },
+    {
+     "t": "Sieben Tote in der Ukraine kurz vor Inkrafttreten der vorübergehenden Waffenruhe",
+     "p": "KOHA.net",
+     "h": 11.8
+    }
+   ],
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Sanktionen gegen Russland: Russische Biathleten bleiben vom Weltcup ausgeschlossen",
+   "kategorie": "Geopolitik",
+   "score": 13.7,
+   "urgency": "WOCHE",
+   "sources": 3,
+   "trend": [],
+   "heikel": null,
+   "tokens": [
+    "bleib",
+    "ausgeschl",
+    "hloss",
+    "weltcup",
+    "biathlet",
+    "russisch",
+    "sanktion",
+    "russland"
+   ],
+   "stichworte": [
+    "bleiben",
+    "ausgeschlossen",
+    "Weltcup",
+    "Biathleten",
+    "Russische"
+   ],
+   "keywords": [
+    "justiz",
+    "politik"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Cas weist Antrag Ab: Russische Biathleten bleiben vom Weltcup ausgeschlossen",
+     "p": "faz.net",
+     "h": 1.5,
+     "u": "https://www.faz.net/aktuell/sport/wintersport/russische-biathleten-bleiben-vom-weltcup-ausgeschlossen-cas-weist-klage-ab-201803379.html"
+    },
+    {
+     "t": "Klage abgewiesen: Russen bleiben vom Biathlon-Weltcup ausgeschlossen",
+     "p": "n-tv.de",
+     "h": 1.5,
+     "u": "https://www.n-tv.de/sport/Wintersport/Russen-bleiben-vom-Biathlon-Weltcup-ausgeschlossen-id31676334.html"
+    },
+    {
+     "t": "Sanktionen gegen Russland: Russische Biathleten bleiben vom Weltcup ausgeschlossen",
+     "p": "DIE ZEIT",
+     "h": 2.2
+    },
+    {
+     "t": "Sanktionen gegen Russland: Russische Biathleten bleiben vom Weltcup ausgeschlossen",
+     "p": "DIE ZEIT",
+     "h": 2.2
+    }
+   ],
    "passt_zur_reihe": true
   }
  ]
