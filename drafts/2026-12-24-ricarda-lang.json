@@ -259,5 +259,38 @@
    "Fakt 3: X-Profil von Ricarda Lang (Tier A) nicht abrufbar (robots_disallowed), Originalpost daher nicht direkt gesehen. Der Wortlaut des Zitats und die persönliche Bitte um Entschuldigung sind über Tagesspiegel, Stuttgarter Zeitung (dpa) und t-online (dpa) bestätigt. Der Fakt enthält keine Zahlen."
   ],
   "agent": "unabhaengig"
+ },
+ "medien": [
+  "Szene 4: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 2: Karte 1 Foto -> ok",
+  "Szene 3: Karte 1 Foto -> ok"
+ ],
+ "cover_ms": 3409,
+ "titelbild_tag": "2026-12-24",
+ "titelbild_datei": "drafts/2026-12-24-ricarda-lang_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [],
+  "werte": {
+   "dauer": 30.1,
+   "groesse_mb": 17.8,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.9,
+   "spitze_dbfs": -4.3,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.45
+  }
+ },
+ "render": {
+  "run_id": "51597173971",
+  "artifact": "reels-39",
+  "ts": "2026-12-24T13:45:56+00:00"
  }
 }
