@@ -119,7 +119,11 @@
     "bg": {
      "kind": "photo",
      "wiki": "Ricarda Lang",
-     "query": "Ricarda Lang"
+     "query": "Ricarda Lang",
+     "focus": [
+      0.5,
+      0.1
+     ]
     },
     "beats": [
      {
@@ -255,38 +259,5 @@
    "Fakt 3: X-Profil von Ricarda Lang (Tier A) nicht abrufbar (robots_disallowed), Originalpost daher nicht direkt gesehen. Der Wortlaut des Zitats und die persönliche Bitte um Entschuldigung sind über Tagesspiegel, Stuttgarter Zeitung (dpa) und t-online (dpa) bestätigt. Der Fakt enthält keine Zahlen."
   ],
   "agent": "unabhaengig"
- },
- "medien": [
-  "Szene 4: photo -> photo",
-  "Szene 5: photo -> photo",
-  "Szene 1: photo -> photo",
-  "Szene 6: photo -> photo",
-  "Szene 2: Karte 1 Foto -> ok",
-  "Szene 3: Karte 1 Foto -> ok"
- ],
- "cover_ms": 3289,
- "titelbild_tag": "2026-12-24",
- "titelbild_datei": "drafts/2026-12-24-ricarda-lang_titelbild.jpg",
- "story_video": true,
- "technik": {
-  "ok": true,
-  "fehler": [],
-  "hinweise": [],
-  "werte": {
-   "dauer": 28.2,
-   "groesse_mb": 17.2,
-   "aufloesung": "1080x1920",
-   "fps": 30.0,
-   "lautheit_lufs": -16.0,
-   "spitze_dbfs": -4.2,
-   "lange_pausen": [],
-   "schwarze_stellen": [],
-   "woerter_pro_sekunde": 2.62
-  }
- },
- "render": {
-  "run_id": "51596593162",
-  "artifact": "reels-38",
-  "ts": "2026-12-24T13:42:03+00:00"
  }
 }
