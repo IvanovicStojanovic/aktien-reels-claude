@@ -1,236 +1,45 @@
 {
- "stand": "2026-12-24 04:20 UTC",
+ "stand": "2026-12-24 12:14 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2026-12-24",
   "tag": "Do",
-  "platz": "morgen",
-  "reihe": "welt",
-  "name": "Was die Welt bewegt",
-  "anleitung": "Geopolitik (Ivan, 22.12.2026): In den ersten Sekunden sagen, was passiert ist, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit 'laut ...', jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Heikle Themen (Krieg, Opfer) nicht für diesen Platz nehmen, sondern nur in der Abschlussmeldung vorschlagen."
+  "platz": "nachmittag",
+  "reihe": "geld",
+  "name": "Dein Geld",
+  "anleitung": "Geldthemen, über die das ganze Land redet oder streitet (Rente, Preise, Steuern, Jobs). Kein Service-Kleinkram wie Zuzahlungen oder Freibeträge. Keine Anlagetipps."
  },
- "heute_produziert": 0,
+ "heute_produziert": 1,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 2231,
+ "meldungen": 2158,
  "trends": {
   "google": [
-   "feuerwehr bad teinach weihnachtsfeier",
-   "lakers – nuggets",
-   "taxi",
-   "76ers – rockets",
-   "tiktok",
-   "magic – hornets",
-   "fortnite item shop",
-   "wwe",
-   "mathematiker",
-   "game of thrones"
+   "boris herrmann",
+   "sophia thomalla",
+   "tankrabatt",
+   "ankara keçiörengücü – kocaelispor",
+   "sendersuchlauf",
+   "igor matanovic",
+   "mopo hsv",
+   "spotify probleme",
+   "bremen",
+   "lotto mittwoch"
   ],
   "x": [
-   "Weihnachten",
-   "Christmas",
-   "Clint Eastwood",
-   "#jkvsp7",
-   "#ThaiSELECTxPondPhuwin",
-   "Kirche",
-   "PPP FAMILY THAI SELECT",
-   "Opus 5.6",
-   "Dirty Harry",
-   "Ruhe in Frieden"
+   "Frohe Weihnachten",
+   "Merry Christmas",
+   "Feiertage",
+   "Heiligabend",
+   "Liebsten",
+   "Festtage",
+   "Pflegeversicherung",
+   "Vielfalt",
+   "Dankbarkeit",
+   "Merry Xmas"
   ]
  },
  "kandidaten": [
-  {
-   "bereich": "news",
-   "thema": "Trump: Handelsstreit-Pause mit China sechs Monate verlängert",
-   "kategorie": "Geopolitik",
-   "score": 21.0,
-   "urgency": "HEUTE",
-   "sources": 14,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "verlänger",
-    "china",
-    "trump",
-    "monat",
-    "sechs",
-    "handelsst",
-    "ngerung",
-    "usa"
-   ],
-   "stichworte": [
-    "verlängert",
-    "China",
-    "Trump",
-    "Monate",
-    "sechs",
-    "Handelsstreit-Pause"
-   ],
-   "keywords": [
-    "politik"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Die USA und China einigen sich auf eine Verlängerung des Handelsabkommens, während Trump erklärt, er werde eine Eskalation der Zölle vermeid",
-     "p": "Vietnam.vn",
-     "h": 2.9
-    },
-    {
-     "t": "Trump kündigt verlängerte Handelsstreit-Pause mit China an",
-     "p": "Nau.ch",
-     "h": 3.8
-    },
-    {
-     "t": "Trump: Handelsstreit-Pause mit China sechs Monate verlängert",
-     "p": "Der Patriot",
-     "h": 5.8
-    },
-    {
-     "t": "WDH/Trump: Handelsstreit-Pause mit China sechs Monate verlängert Von dpa-AFX",
-     "p": "Investing.com Deutsch",
-     "h": 6.1
-    },
-    {
-     "t": "Trump: Handelsstreit-Pause mit China sechs Monate verlängert",
-     "p": "Finanzen.net",
-     "h": 6.2
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "China und USA verlängern Waffenstillstand im Handelsstreit bis Juli 2027",
-   "kategorie": "Geopolitik",
-   "score": 19.7,
-   "urgency": "HEUTE",
-   "sources": 9,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "china",
-    "usa",
-    "handelsst",
-    "sstreit",
-    "verläng",
-    "pause",
-    "juli",
-    "waffensti"
-   ],
-   "stichworte": [
-    "China",
-    "USA",
-    "Handelsstreit",
-    "verlängern",
-    "Pause"
-   ],
-   "keywords": [
-    "politik"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Handelsfrieden von Busan: USA und China verlängern Pause im Zollstreit",
-     "p": "zeit.de",
-     "h": 0.6,
-     "u": "https://www.zeit.de/politik/ausland/2026-12/handelsfrieden-busan-usa-china-zollstreit-donald-trump-xi-jinping-verlaengert"
-    },
-    {
-     "t": "China und USA verlängern Waffenstillstand im Handelsstreit bis Juli 2027",
-     "p": "MarketScreener Schweiz",
-     "h": 3.3
-    },
-    {
-     "t": "USA kündigen weitere Pause im Handelsstreit mit China an",
-     "p": "tagesschau.de",
-     "h": 3.4,
-     "u": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html"
-    },
-    {
-     "t": "USA kündigen weitere Pause im Handelsstreit mit China an",
-     "p": "tagesschau.de",
-     "h": 3.4,
-     "u": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html"
-    },
-    {
-     "t": "USA: Haben Pause im Handelsstreit mit China um halbes Jahr verlängert",
-     "p": "tagesschau.de",
-     "h": 4.1
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "UN ernennen Catherine Pollard zur Chefin für zwei Monate",
-   "kategorie": "Geopolitik",
-   "score": 16.6,
-   "urgency": "HEUTE",
-   "sources": 6,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "pollard",
-    "catherin",
-    "nation",
-    "vereint",
-    "bestätigt",
-    "un",
-    "monat",
-    "chefi"
-   ],
-   "stichworte": [
-    "Pollard",
-    "Catherine",
-    "Nationen",
-    "Vereinte",
-    "bestätigt",
-    "UN"
-   ],
-   "keywords": [
-    "politik"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "UN ernennen Catherine Pollard zur Chefin für zwei Monate",
-     "p": "BILD",
-     "h": 0.1
-    },
-    {
-     "t": "UN ernennen Catherine Pollard zur Chefin für zwei Monate",
-     "p": "BILD",
-     "h": 0.1
-    },
-    {
-     "t": "Vereinte Nationen: Catherine Pollard als Interims-UN-Generalsekretärin bestätigt",
-     "p": "tagesschau.de",
-     "h": 0.3,
-     "u": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html"
-    },
-    {
-     "t": "Vereinte Nationen: Catherine Pollard als Interims-UN-Generalsekretärin bestätigt",
-     "p": "tagesschau.de",
-     "h": 0.3,
-     "u": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html"
-    },
-    {
-     "t": "UN-Generalsekretärin: Catherine Pollard wird erste Frau an der Spitze der Vereinten Nationen",
-     "p": "zeit.de",
-     "h": 2.4,
-     "u": "https://www.zeit.de/politik/ausland/2026-12/catherine-pollard-un-generalsekretaerin-guyana-antonio-guterres"
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
   {
    "bereich": "news",
    "thema": "„Blöde Aktion“: Ricarda Lang entschuldigt sich bei Merz nach Therapie-Witz",
@@ -242,50 +51,49 @@
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "merz",
     "lang",
-    "entschuld",
+    "merz",
     "ricarda",
+    "entschuld",
     "therapie-",
     "huldigt",
-    "ldigung",
+    "aktio",
     "blöde"
    ],
    "stichworte": [
-    "Merz",
     "Lang",
-    "entschuldigt",
+    "Merz",
     "Ricarda",
+    "entschuldigt",
     "Therapie-Witz"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Was hat Ricarda Lang über Merz gesagt? Ihr Therapie-Witz im Grünen-Video und ihre Entschuldigung",
-     "p": "Nacionale",
-     "h": 1.9
-    },
-    {
-     "t": "Therapie-Witz über Merz: Lang zieht überraschend Konsequenzen",
-     "p": "MOPO",
-     "h": 8.9
-    },
-    {
-     "t": "Therapie-Witz gegen den Bundeskanzler: Prominente Grüne entschuldigt sich bei Merz",
-     "p": "inFranken.de",
-     "h": 8.9
-    },
-    {
-     "t": "„Blöde Aktion“: Ricarda Lang entschuldigt sich bei Merz nach Therapie-Witz",
-     "p": "Audimax.de",
-     "h": 10.1
+     "t": "Ricarda Lang empört mit Weihnachtswitz gegenüber Bundeskanzler Friedrich Merz – wegen Therapie",
+     "p": "RTL.de",
+     "h": 0.6
     },
     {
      "t": "Ricarda Lang bittet bei Friedrich Merz um Entschuldigung",
-     "p": "spiegel.de",
-     "h": 11.7,
-     "u": "https://www.spiegel.de/politik/deutschland/ricarda-lang-entschuldigt-sich-bei-friedrich-merz-a-dd7366eb-f847-41eb-a522-7530aa41e3aa#ref=rss"
+     "p": "Spiegel",
+     "h": 1.1
+    },
+    {
+     "t": "Ricarda Lang: Merz-Kritik, Bauchfrei-Look und Wiesn-Spaß - damit sorgte sie 2026 für Gesprächsstoff",
+     "p": "News.de",
+     "h": 3.2
+    },
+    {
+     "t": "„Ne, das muss nicht sein“ Ricarda Lang bittet für Therapie-Witz über Merz um Entschuldigung",
+     "p": "Der Tagesspiegel",
+     "h": 3.7
+    },
+    {
+     "t": "Was hat Ricarda Lang über Merz gesagt? Ihr Therapie-Witz im Grünen-Video und ihre Entschuldigung",
+     "p": "Nacionale",
+     "h": 9.8
     }
    ],
    "gross": true,
@@ -293,60 +101,62 @@
   },
   {
    "bereich": "news",
-   "thema": "Joachim Gauck spricht Kanzler Merz das Führungsvermögen ab",
-   "kategorie": "Politik Deutschland",
-   "score": 17.1,
+   "thema": "Chefin von Münchner Sicherheitskonferenz warnt vor Wladimir Putin: Kein Verhandlungswille",
+   "kategorie": "Geopolitik",
+   "score": 15.8,
    "urgency": "HEUTE",
    "sources": 7,
-   "trend": [
-    "X-Trend: Gauck"
-   ],
+   "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "gauck",
-    "merz",
-    "ermög",
-    "führungsv",
-    "spricht",
-    "kanzl",
-    "joachim",
-    "alt-bunde"
+    "putin",
+    "warnt",
+    "wladimir",
+    "falle",
+    "sicherhei",
+    "verhandlu",
+    "tapp",
+    "rutte"
    ],
    "stichworte": [
-    "Gauck",
-    "Merz",
-    "Führungsvermögen",
-    "spricht",
-    "Kanzler"
+    "Putin",
+    "warnt",
+    "Wladimir",
+    "Falle",
+    "Sicherheitskonferenz",
+    "Verhandlungswille"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "FAS-Interview - Alt-Bundespräsident Gauck vermisst bei Kanzler Merz Führungsvermögen",
-     "p": "Deutschlandfunk",
-     "h": 5.9
+     "t": "Chefin von Münchner Sicherheitskonferenz warnt vor Wladimir Putin: Kein Verhandlungswille",
+     "p": "spiegel.de",
+     "h": 0.3,
+     "u": "https://www.spiegel.de/ausland/chefin-von-muenchner-sicherheitskonferenz-warnt-vor-wladimir-putin-kein-verhandlungswille-a-ae56fb5a-9377-497a-9a9e-a24f403d1d1f#ref=rss"
     },
     {
-     "t": "Harte Kritik an Merz: Gauck nimmt sich den Kanzler zur Brust",
-     "p": "GMX",
-     "h": 11.7
+     "t": "Neue MSC-Chefin mahnt: Top-Diplomatin sieht bei Putin keinerlei Verhandlungswillen",
+     "p": "n-tv.de",
+     "h": 1.2,
+     "u": "https://www.n-tv.de/politik/Top-Diplomatin-sieht-bei-Putin-keinerlei-Verhandlungswillen-id31677644.html"
     },
     {
-     "t": "Joachim Gauck stellt Merz' Führungsvermögen infrage",
-     "p": "GMX",
-     "h": 12.0
+     "t": "„Dann reden wir auch über polnische Kinder, über deutsche Kinder“, warnt Wladimir Klitschko",
+     "p": "WELT",
+     "h": 1.3
     },
     {
-     "t": "Gauck spricht Merz Führungsvermögen ab – zugleich überdenkt er seine Haltung zum möglichen AfD-Verbot",
-     "p": "op-online.de",
-     "h": 16.3
-    },
-    {
-     "t": ":newstime - Gauck spricht Merz Führungsvermögen ab",
+     "t": "\"Tappen wir nicht in Putins Falle\": NATO-Chef Rutte warnt den Westen",
      "p": "Joyn",
-     "h": 17.1
+     "h": 19.9
+    },
+    {
+     "t": "Sicherheitspolitik: Das Zeitfenster für Wladimir Putin schließt sich",
+     "p": "sueddeutsche.de",
+     "h": 23.5,
+     "u": "https://www.sueddeutsche.de/meinung/kommentar-ukraine-nato-trump-putin-li.3600095"
     }
    ],
    "gross": true,
@@ -354,30 +164,192 @@
   },
   {
    "bereich": "news",
-   "thema": "Politik-Termine Januar 2027: Zölle, Fed, Mindestlohn – Welche Entscheidungen bewegen den DAX zum Jahresstart?",
-   "kategorie": "Geld & Alltag",
-   "score": 14.3,
+   "thema": "China erwägt einen Exportstopp für Seltene Erden, der auch deutsche Unternehmen und Anleger treffen könnte",
+   "kategorie": "Geopolitik",
+   "score": 14.6,
    "urgency": "HEUTE",
    "sources": 6,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "mindestlo",
-    "estloh",
-    "januar",
-    "steigt",
-    "entscheid",
-    "dax",
-    "esstart",
-    "beweg"
+    "selten",
+    "erden",
+    "china",
+    "material",
+    "mp",
+    "exportsto",
+    "rtstopp",
+    "erwägt"
    ],
    "stichworte": [
-    "Mindestlohn",
-    "Januar",
-    "steigt",
-    "Entscheidungen",
-    "DAX"
+    "Seltene",
+    "Erden",
+    "China",
+    "Materials",
+    "MP",
+    "Exportstopp"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "MP Materials gerät unter Druck: Waffenstillstand im US-China-Handelsstreit stoppt Rally bei Seltenen Erden",
+     "p": "Investing.com Deutsch",
+     "h": 0.4
+    },
+    {
+     "t": "Seltene Erden: Warum MP Materials im Handelsstreit profitiert",
+     "p": "aktien.news",
+     "h": 0.8
+    },
+    {
+     "t": "China verschärft Regeln für Seltene Erden, Bußgelder bis zum Zehnfachen",
+     "p": "IDNFinancials",
+     "h": 1.2
+    },
+    {
+     "t": "China erwägt einen Exportstopp für Seltene Erden, der auch deutsche Unternehmen und Anleger treffen könnte",
+     "p": "FOCUS online",
+     "h": 17.7
+    },
+    {
+     "t": "MP Materials Aktie: Profiteur im Handelsstreit um Seltene Erden",
+     "p": "WirtschaftsWoche",
+     "h": 21.2
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "\"Viel geredet, aber wenig getan\": Seehofer prangert \"leere Ankündigungen\" von Kanzler Merz an",
+   "kategorie": "Politik Deutschland",
+   "score": 13.8,
+   "urgency": "WOCHE",
+   "sources": 6,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "merz",
+    "seehof",
+    "geredet",
+    "ankündigu",
+    "igung",
+    "wenig",
+    "getan",
+    "kanzl"
+   ],
+   "stichworte": [
+    "Merz",
+    "Seehofer",
+    "geredet",
+    "Ankündigungen",
+    "wenig"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "\"Viel geredet, aber wenig getan\": Seehofer prangert \"leere Ankündigungen\" von Kanzler Merz an",
+     "p": "n-tv.de",
+     "h": 0.5
+    },
+    {
+     "t": "„Viel geredet, aber wenig getan“: Seehofer attackiert Merz wegen „leeren Ankündigungen“",
+     "p": "Frankfurter Rundschau",
+     "h": 1.7
+    },
+    {
+     "t": "CSU-Grande Seehofer kritisiert Kanzler Merz scharf – überraschendes Lob für Merkel",
+     "p": "Berliner Morgenpost",
+     "h": 5.1
+    },
+    {
+     "t": "\"Viel geredet, aber wenig getan\": Seehofer übt scharfe Kritik an Merz",
+     "p": "GMX",
+     "h": 5.7
+    },
+    {
+     "t": "\"Viel geredet, aber wenig getan\": Seehofer prangert \"leere Ankündigungen\" von Kanzler Merz an",
+     "p": "n-tv.de",
+     "h": 9.3,
+     "u": "https://www.n-tv.de/politik/Seehofer-prangert-leere-Ankuendigungen-von-Kanzler-Merz-an-id31677091.html"
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "company": "SAP",
+   "score": 21.2,
+   "urgency": "HEUTE",
+   "sources": 18,
+   "keywords": [
+    "uebernahme",
+    "zahlen"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "SAP-Aktie 2026: Achterbahnfahrt zwischen KI-Ängsten und kräftiger Prognoseanhebung",
+     "p": "aktien.news",
+     "h": 2.3
+    },
+    {
+     "t": "Aktien von SAP und Co.: JPMorgan nennt Top-Picks für 2027 und sieht Potenzial im Software-Sektor",
+     "p": "Finanzen.net",
+     "h": 2.3
+    },
+    {
+     "t": "DAX 40-Papier SAP SE-Aktie: So viel hätte eine Investition in SAP SE von vor 5 Jahren abgeworfen",
+     "p": "Finanzen.net",
+     "h": 2.9
+    },
+    {
+     "t": "SAP Aktie • 716460 • DE0007164600",
+     "p": "Onvista",
+     "h": 3.1
+    },
+    {
+     "t": "DAX 40-Wert SAP SE-Aktie: So viel Gewinn hätte eine SAP SE-Investition von vor 5 Jahren eingebracht",
+     "p": "finanzen.at",
+     "h": 3.2
+    }
+   ],
+   "bereich": "finanzen",
+   "gross": false,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Ölpreis: Wall Street erwartet Rückgang auf rund 75 US-Dollar",
+   "kategorie": "Geopolitik",
+   "score": 14.2,
+   "urgency": "HEUTE",
+   "sources": 5,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "street",
+    "wall",
+    "us-dollar",
+    "ölprei",
+    "rund",
+    "rückgang",
+    "erwartet",
+    "weihnacht"
+   ],
+   "stichworte": [
+    "Street",
+    "Wall",
+    "US-Dollar",
+    "Ölpreis",
+    "rund",
+    "Rückgang"
    ],
    "keywords": [
     "politik"
@@ -385,89 +357,93 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Gerüstbau: Der Mindestlohn steigt im Januar auf 14,90 Euro",
-     "p": "Netz Trends",
-     "h": 2.1
+     "t": "Ölpreis: Wall Street erwartet Rückgang auf rund 75 US-Dollar",
+     "p": "Ariva",
+     "h": 4.7
     },
     {
-     "t": "Sozialreformpaket: Mindestlohn steigt auf 500, Mindestrente auf 400 Manat",
-     "p": "Azərtac",
-     "h": 10.5
+     "t": "Ölpreis: Wall Street erwartet Rückgang auf rund 75 US-Dollar",
+     "p": "FinanzNachrichten.de",
+     "h": 5.1
     },
     {
-     "t": "Mindestlohn in Brandenburg steigt 2027 auf 14,60 Euro pro Stunde",
-     "p": "NIEDERLAUSITZ aktuell",
-     "h": 10.8
+     "t": "Sanktionen verlieren ihre Wirkung – das zeigt eine brisante Recherche des «Wall Street Journal». Auch die Schweiz sollte sich fragen, was ih",
+     "p": "Die Weltwoche",
+     "h": 7.9
     },
     {
-     "t": "Politik-Termine Januar 2027: Zölle, Fed, Mindestlohn – Welche Entscheidungen bewegen den DAX zum Jahresstart?",
-     "p": "AktienCheck.de",
-     "h": 14.1
+     "t": "Wall Street legt nach Verlängerung der US-chinesischen Waffenruhe im Handelsstreit zu",
+     "p": "MarketScreener Schweiz",
+     "h": 14.5
     },
     {
-     "t": "Politik-Termine Januar 2027: Zölle, Fed, Mindestlohn – Welche Entscheidungen bewegen den DAX zum Jahresstart?",
-     "p": "AktienCheck.de",
-     "h": 14.1
+     "t": "US-Teuerungsrate bleibt hoch: Ölpreisrutsch und Chip-Werte beflügeln die Wall Street vor Weihnachten",
+     "p": "n-tv.de",
+     "h": 14.5,
+     "u": "https://www.n-tv.de/wirtschaft/Oelpreisrutsch-und-Chip-Werte-befluegeln-die-Wall-Street-vor-Weihnachten-id31676851.html"
     }
    ],
-   "gross": true,
+   "gross": false,
    "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Kurz vor erster Feuerpause: Rotes Kreuz in Kiew steht nach russischen Angriffen in Flammen - „blinde Boshaftig",
+   "thema": "Kiew und Moskau melden massive Luftangriffe vor Waffenruhe",
    "kategorie": "Geopolitik",
-   "score": 19.8,
+   "score": 22.8,
    "urgency": "HEUTE",
-   "sources": 17,
-   "trend": [],
+   "sources": 10,
+   "trend": [
+    "X-Trend: Waffenruhe"
+   ],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
    "tokens": [
-    "waffenruh",
-    "kurz",
     "kiew",
-    "russisch",
-    "kreuz",
-    "rotes",
-    "angriff",
-    "massiv"
+    "moskau",
+    "waffenruh",
+    "ngriff",
+    "meld",
+    "luftangri",
+    "massiv",
+    "warn"
    ],
    "stichworte": [
-    "Waffenruhe",
-    "Kurz",
     "Kiew",
-    "russische",
-    "Kreuz",
-    "Rotes"
+    "Moskau",
+    "Waffenruhe",
+    "melden",
+    "Luftangriffe"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Waffenruhe beginnt – kurz zuvor bombardiert Russland Rotes Kreuz in Kiew",
-     "p": "Blick",
-     "h": 1.2
+     "t": "„Wunderbares Weihnachtsgeschenk“: Trump verlangt von Moskau und Kiew „vollständige“ Einhaltung der Waffenruhe",
+     "p": "Express",
+     "h": 2.7
     },
     {
-     "t": "Kurz vor erster Feuerpause: Rotes Kreuz in Kiew steht nach russischen Angriffen in Flammen - „blinde Boshaftigkeit“",
-     "p": "Frankfurter Rundschau",
-     "h": 6.9
+     "t": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
+     "p": "tagesschau.de",
+     "h": 13.5,
+     "u": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html"
     },
     {
-     "t": "Erste von drei Waffenruhen in Kraft – kurz vorher trifft russische Drohne Rotes Kreuz in Kiew",
-     "p": "RND.de",
-     "h": 7.1
+     "t": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
+     "p": "tagesschau.de",
+     "h": 13.5,
+     "u": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html"
     },
     {
-     "t": "Erste von drei Waffenruhen in Kraft – kurz vorher trifft russische Drohne Rotes Kreuz in Kiew",
-     "p": "RND.de",
-     "h": 7.2
+     "t": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
+     "p": "tagesschau.de",
+     "h": 13.5
     },
     {
-     "t": "Kurz vor geplanter Waffenruhe: Rotes Kreuz in Kiew brennt",
-     "p": "BILD",
-     "h": 7.2
+     "t": "Vor Waffenruhe: Kiew und Moskau warnen einander vor Verstößen - Tote bei russischen Angriffen",
+     "p": "Yahoo Nachrichten",
+     "h": 16.1
     }
    ],
    "gross": true,
@@ -475,59 +451,60 @@
   },
   {
    "bereich": "news",
-   "thema": "Russland setzt über Weihnachten eine 48-stündige Waffenruhe in der Ukraine um.",
+   "thema": "Krieg in der Ukraine - Zweitägige Waffenruhe über Weihnachten in Kraft getreten - Russland spricht bereits von",
    "kategorie": "Geopolitik",
-   "score": 19.0,
+   "score": 22.0,
    "urgency": "HEUTE",
-   "sources": 10,
-   "trend": [],
+   "sources": 13,
+   "trend": [
+    "X-Trend: Waffenruhe"
+   ],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
    "tokens": [
     "waffenruh",
-    "russland",
     "ukrain",
-    "greift",
-    "massiv",
+    "russland",
+    "kraft",
     "weihnacht",
-    "stündig",
-    "nacht"
+    "nacht",
+    "zweitägig",
+    "feuerpaus"
    ],
    "stichworte": [
     "Waffenruhe",
-    "Russland",
     "Ukraine",
-    "greift",
-    "massiv",
+    "Russland",
+    "Kraft",
     "Weihnachten"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Russland und die Ukraine halten während der Feiertage zum Jahresende eine Waffenruhe ein.",
-     "p": "Vietnam.vn",
+     "t": "Ukrainekrieg: Tote vor 48-stündiger Waffenruhe zwischen Russland und der Ukraine",
+     "p": "DIE ZEIT",
+     "h": 0.1
+    },
+    {
+     "t": "Krieg in der Ukraine - Zweitägige Waffenruhe über Weihnachten in Kraft getreten - Russland spricht bereits von Bruch",
+     "p": "Deutschlandfunk",
      "h": 0.9
     },
     {
-     "t": "Russland setzt über Weihnachten eine 48-stündige Waffenruhe in der Ukraine um.",
-     "p": "Vietnam.vn",
-     "h": 1.4
+     "t": "20 Tote vor der Waffenruhe in der Ukraine: Hier schlägt gleich Putins Rakete ein",
+     "p": "BILD",
+     "h": 1.0
     },
     {
-     "t": "Waffenruhe zwischen der Ukraine und Russland hat begonnen: Wie lange wird sie dauern?",
-     "p": "Visit Ukraine Today",
-     "h": 2.4
+     "t": "Erste von drei Feuerpausen in Kraft: Waffenruhe zwischen Ukraine und Russland",
+     "p": "tagesschau.de",
+     "h": 1.3
     },
     {
-     "t": "Russland kündigt eine 48-stündige Waffenruhe in der Ukraine über Weihnachten an.",
-     "p": "Vietnam.vn",
-     "h": 5.3
-    },
-    {
-     "t": "Russland greift Ukraine kurz vor Waffenruhe an",
-     "p": "SRF",
-     "h": 5.8
+     "t": "Russland wirft Ukraine hunderte Verstöße gegen Waffenruhe vor",
+     "p": "Yahoo Nachrichten",
+     "h": 1.3
     }
    ],
    "gross": true,
