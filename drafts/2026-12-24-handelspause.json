@@ -26,7 +26,7 @@
   "standard": "frage",
   "anleitung": "Hook als knappe, überraschende Feststellung ohne Frage"
  },
- "caption": "Die Zollpause zwischen den USA und China soll bis zum 10. Juli 2027 weiterlaufen. Das teilt US-Finanzminister Scott Bessent mit. Gleichzeitig prüft China laut Reuters strengere Exportregeln für Seltene Erden, möglich ist sogar ein Stopp. Ein Beschluss ist laut dem Bericht nicht bestätigt.\n\nIst Europa zu abhängig von China?\n\nQuellen: Scott Bessent (X), dpa, AP, Reuters, EU-Kommission, Europäisches Parlament\nStand: Donnerstagmorgen. Mit KI erstellt.\n\n#news #usa #china #zölle #seltenerden #europa #geopolitik",
+ "caption": "Die Zollpause zwischen den USA und China soll bis zum 10. Juli 2027 weiterlaufen. Das teilt US-Finanzminister Scott Bessent mit. Gleichzeitig prüft China laut Reuters strengere Exportregeln für Seltene Erden, möglich ist sogar ein Stopp. Ein Beschluss ist laut dem Bericht nicht bestätigt.\n\nIst Europa zu abhängig von China?\n\nQuellen: Scott Bessent (X), dpa, AP, Reuters, EU-Kommission, Europäisches Parlament\nStand: Donnerstagmorgen. Mit KI erstellt.\nTitelbild: Foto von Bernhard Fuchs · CC BY 2.0 · Wikimedia Commons\n\n#news #usa #china #zölle #seltenerden #europa #geopolitik",
  "erster_kommentar": "Was glaubst du: Hält die Pause zwischen den USA und China bis zum Sommer?",
  "story": {
   "text": "Die USA und China machen Pause. Doch es gibt einen *Haken*.",
@@ -285,5 +285,40 @@
     "agent": "unabhaengig"
    }
   ]
+ },
+ "medien": [
+  "Szene 3: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 2: Karte 1 Foto -> ok",
+  "Szene 4: Karte 1 Foto -> ok"
+ ],
+ "cover_ms": 4330,
+ "titelbild_tag": "2026-12-24",
+ "titelbild_datei": "drafts/2026-12-24-handelspause_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Länger als Ziel: 32 s bei 30 s"
+  ],
+  "werte": {
+   "dauer": 32.3,
+   "groesse_mb": 15.2,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.8,
+   "spitze_dbfs": -4.3,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.56
+  }
+ },
+ "render": {
+  "run_id": "51509964809",
+  "artifact": "reels-37",
+  "ts": "2026-12-24T04:37:37+00:00"
  }
 }
