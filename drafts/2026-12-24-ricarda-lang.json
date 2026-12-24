@@ -19,7 +19,7 @@
  "gespraech": "Rund 15 Redaktionen berichten: Ricarda Lang macht im Weihnachtsvideo der Grünen-Fraktion einen Therapie-Witz über Kanzler Merz, es gibt Kritik im Netz, und sie entschuldigt sich.",
  "folge": null,
  "experiment": null,
- "caption": "Ein Witz über Friedrich Merz im Weihnachtsvideo der Grünen-Bundestagsfraktion. Danach bittet Ricarda Lang um Entschuldigung: „Blöde Aktion, so sollten wir nicht miteinander umgehen“, schreibt sie auf X. Laut dpa hat sie Merz auch schriftlich kontaktiert.\n\nWie weit darf ein Witz über Politiker gehen?\n\nQuellen: Ricarda Lang (X), dpa, Tagesspiegel, Berliner Zeitung\nStand: Donnerstagnachmittag. Mit KI erstellt.\n\n#news #politik #merz #ricardalang #grüne #bundestag",
+ "caption": "Ein Witz über Friedrich Merz im Weihnachtsvideo der Grünen-Bundestagsfraktion. Danach bittet Ricarda Lang um Entschuldigung: „Blöde Aktion, so sollten wir nicht miteinander umgehen“, schreibt sie auf X. Laut dpa hat sie Merz auch schriftlich kontaktiert.\n\nWie weit darf ein Witz über Politiker gehen?\n\nQuellen: Ricarda Lang (X), dpa, Tagesspiegel, Berliner Zeitung\nStand: Donnerstagnachmittag. Mit KI erstellt.\nTitelbild: Foto von Harald Krichel · CC BY-SA 4.0 · Wikimedia Commons\n\n#news #politik #merz #ricardalang #grüne #bundestag",
  "erster_kommentar": "Reicht dir eine Entschuldigung, oder war der Witz für dich gar kein Problem?",
  "story": {
   "text": "Ein *Witz* über den Kanzler. Und dann?",
@@ -255,5 +255,38 @@
    "Fakt 3: X-Profil von Ricarda Lang (Tier A) nicht abrufbar (robots_disallowed), Originalpost daher nicht direkt gesehen. Der Wortlaut des Zitats und die persönliche Bitte um Entschuldigung sind über Tagesspiegel, Stuttgarter Zeitung (dpa) und t-online (dpa) bestätigt. Der Fakt enthält keine Zahlen."
   ],
   "agent": "unabhaengig"
+ },
+ "medien": [
+  "Szene 4: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 2: Karte 1 Foto -> ok",
+  "Szene 3: Karte 1 Foto -> ok"
+ ],
+ "cover_ms": 3289,
+ "titelbild_tag": "2026-12-24",
+ "titelbild_datei": "drafts/2026-12-24-ricarda-lang_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [],
+  "werte": {
+   "dauer": 28.2,
+   "groesse_mb": 17.2,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -16.0,
+   "spitze_dbfs": -4.2,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.62
+  }
+ },
+ "render": {
+  "run_id": "51596593162",
+  "artifact": "reels-38",
+  "ts": "2026-12-24T13:42:03+00:00"
  }
 }

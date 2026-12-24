@@ -150,5 +150,24 @@
    "tankrabatt",
    "spritprei"
   ]
+ },
+ {
+  "company": "Ricarda Lang",
+  "date": "2026-12-24",
+  "ts": "2026-12-24T13:42:03+00:00",
+  "id": "2026-12-24-ricarda-lang",
+  "status": "entwurf",
+  "media_id": null,
+  "bereich": "news",
+  "tokens": [
+   "lang",
+   "merz",
+   "ricarda",
+   "entschuld",
+   "therapie-",
+   "huldigt",
+   "aktio",
+   "blöde"
+  ]
  }
 ]
