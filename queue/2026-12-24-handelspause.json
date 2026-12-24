@@ -1,0 +1,280 @@
+{
+ "id": "2026-12-24-handelspause",
+ "company": "Handelspause USA China",
+ "bereich": "news",
+ "reihe": "welt",
+ "urgency": "HEUTE",
+ "heikel": null,
+ "themen_tokens": [
+  "verlänger",
+  "china",
+  "trump",
+  "handelsst",
+  "zollstrei",
+  "usa",
+  "juli"
+ ],
+ "intern": "Interessant: Großes Thema des Morgens, Entspannung und neue Drohung am selben Tag, Europa hängt bei Magneten an China.",
+ "gespraech": "Die USA verkünden eine längere Zollpause mit China, und am selben Tag wird bekannt, dass Peking im Streit um das US-Chip-Gesetz einen Exportstopp für Seltene Erden prüft.",
+ "folge": {
+  "satz": "98 Prozent der Magnete aus Seltenen Erden in der EU kommen aus China, sie stecken zum Beispiel in Elektroautos.",
+  "fakt": 4
+ },
+ "experiment": {
+  "dimension": "hook",
+  "variante": "schockfakt",
+  "standard": "frage",
+  "anleitung": "Hook als knappe, überraschende Feststellung ohne Frage"
+ },
+ "caption": "Die Zollpause zwischen den USA und China soll bis zum 10. Juli 2027 weiterlaufen. Das teilt US-Finanzminister Scott Bessent mit. Gleichzeitig prüft China laut Reuters strengere Exportregeln für Seltene Erden, möglich ist sogar ein Stopp. Ein Beschluss ist laut dem Bericht nicht bestätigt.\n\nIst Europa zu abhängig von China?\n\nQuellen: Scott Bessent (X), dpa, AP, Reuters, EU-Kommission, Europäisches Parlament\nStand: Donnerstagmorgen. Mit KI erstellt.\n\n#news #usa #china #zölle #seltenerden #europa #geopolitik",
+ "erster_kommentar": "Was glaubst du: Hält die Pause zwischen den USA und China bis zum Sommer?",
+ "story": {
+  "text": "Die USA und China machen Pause. Doch es gibt einen *Haken*.",
+  "land": "CN"
+ },
+ "titelbild": {
+  "zeilen": [
+   "CHINA PRÜFT",
+   "*EXPORTSTOPP*"
+  ],
+  "land": [
+   "CN",
+   "US"
+  ],
+  "foto": {
+   "kind": "photo",
+   "commons": "File:NYK Virgo (8154929586).jpg",
+   "query": "container ship"
+  }
+ },
+ "facts": [
+  {
+   "text": "US-Finanzminister Scott Bessent teilte am 23. Dezember 2026 auf X in einer gemeinsamen Erklärung mit dem US-Handelsbeauftragten Jamieson Greer mit, dass die USA und China ihre Handelspause (Zollpause) um sechs Monate bis zum 10. Juli 2027 verlängern. Bisher galt sie bis zum 10. Januar 2027.",
+   "sources": [
+    {
+     "url": "https://x.com/SecScottBessent",
+     "tier": "A",
+     "konto_offiziell": true
+    },
+    {
+     "url": "https://www.handelsblatt.com/politik/international/zollstreit-usa-verlaengern-pause-im-zollstreit-mit-china-um-sechs-monate/100280069.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Reuters (23. Dezember 2026, zwei mit der Sache vertraute Personen) prüft China umfassende neue Exportbeschränkungen für Seltene Erden, möglich ist sogar ein vollständiger Exportstopp. Reuters konnte nicht bestätigen, dass Peking etwas davon beschlossen hat.",
+   "sources": [
+    {
+     "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
+     "tier": "B"
+    },
+    {
+     "url": "https://forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Reuters wären die Maßnahmen eine Reaktion auf ein US-Gesetz mit strengeren Regeln für Chip-Exporte, das der Kongress verabschiedet hat. Donald Trump hat das Gesetz laut AP noch nicht unterschrieben (Stand 23. Dezember 2026).",
+   "sources": [
+    {
+     "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
+     "tier": "B"
+    },
+    {
+     "url": "https://pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Laut EU-Kommission deckt die EU 98 Prozent ihres Bedarfs an Magneten aus Seltenen Erden mit Importen aus China. Solche Magnete stecken zum Beispiel in den Motoren von Elektroautos.",
+   "sources": [
+    {
+     "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/rare-earth-elements-permanent-magnets-and-motors_en?prefLang=pl",
+     "tier": "A"
+    },
+    {
+     "url": "https://eprs.europarl.europa.eu/contents/publications/EPRS/2025/11/EPRS_ATA(2025)779220.html",
+     "tier": "A"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Weltlage · Handelsstreit",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Was die Welt bewegt",
+    "accent": "red",
+    "text": "Zollpause verlängert. Doch China prüft laut Reuters einen *Exportstopp*.",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:Yangshan-Port-Balanced.jpg",
+     "query": "Yangshan port"
+    },
+    "beats": [
+     {
+      "say": "Zollpause verlängert.",
+      "stage": 0
+     },
+     {
+      "say": "Doch China prüft laut Reuters einen Exportstopp.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Pause bis Juli 2027",
+    "ort": {
+     "land": "US",
+     "pfeil": "CN"
+    },
+    "cards": [
+     {
+      "big": "Scott Bessent",
+      "small": "US-Finanzminister, auf X",
+      "color": "teal",
+      "stage": 0,
+      "photo": {
+       "wiki": "Scott Bessent",
+       "query": "Scott Bessent"
+      }
+     }
+    ],
+    "source": "Quellen: Scott Bessent (X), dpa, AP",
+    "beats": [
+     {
+      "say": "Die USA und China verlängern ihre Pause bis Juli 2027.",
+      "stage": 0
+     },
+     {
+      "say": "Das schreibt US-Finanzminister Scott Bessent auf X.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Härtere Regeln für Seltene Erden",
+    "ort": {
+     "land": "CN"
+    },
+    "media": {
+     "kind": "photo",
+     "commons": "File:Rareearthoxides.jpg",
+     "query": "rare earth oxides"
+    },
+    "source": "Quelle: Reuters",
+    "beats": [
+     {
+      "say": "China prüft laut Reuters härtere Regeln für Seltene Erden.",
+      "stage": 0
+     },
+     {
+      "say": "Ein Beschluss ist nicht bestätigt.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Auslöser: ein Chip-Gesetz",
+    "ort": {
+     "land": "US"
+    },
+    "cards": [
+     {
+      "big": "Donald Trump",
+      "small": "Noch nicht unterschrieben",
+      "color": "amber",
+      "stage": 0,
+      "photo": {
+       "wiki": "Donald Trump",
+       "query": "Donald Trump official portrait"
+      }
+     }
+    ],
+    "source": "Quellen: Reuters, AP",
+    "beats": [
+     {
+      "say": "Auslöser ist laut Reuters ein Chip-Gesetz der USA.",
+      "stage": 0
+     },
+     {
+      "say": "Donald Trump hat laut AP noch nicht unterschrieben.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "bignumber",
+    "label": "Magnete aus Seltenen Erden in der EU",
+    "value": "98 Prozent",
+    "value_color": "amber",
+    "sub": "kommen aus China",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:VW ID.3 an Ladesäule Januar 2020.jpg",
+     "query": "electric car charging"
+    },
+    "source": "Quelle: EU-Kommission",
+    "beats": [
+     {
+      "say": "98 Prozent der Magnete aus Seltenen Erden in der EU kommen aus China.",
+      "stage": 0
+     },
+     {
+      "say": "Sie stecken etwa in Elektroautos.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Ist Europa zu abhängig von China?",
+    "bg": {
+     "kind": "photo",
+     "wiki": "Berlaymont-Gebäude",
+     "query": "Berlaymont building"
+    },
+    "lines": [
+     "Quellen: Scott Bessent (X), dpa, AP, Reuters, EU-Kommission, EU-Parlament",
+     "Stand: Donnerstagmorgen",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Ist Europa zu abhängig von China?",
+      "stage": 0
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "geprueft": 4,
+  "probleme": [],
+  "nicht_pruefbar": [
+   "Fakt 1: Tier-A-Quelle (X-Konto von Bessent) nicht abrufbar (robots_disallowed), der Post selbst wurde also nicht gesehen. Alle Angaben über Ersatzquellen bestätigt: AP/PBS (sechs Monate, bis 10. Juli 2027, bisher 10. Januar 2027, gemeinsame Erklärung mit Greer) und Handelsblatt/dpa (Bessent auf X, bis 10. Juli 2027). Der Fakt gilt damit als geprüft.",
+   "Hinweis, kein Problem: Das Titelbild 'CHINA PRÜFT EXPORTSTOPP' nennt Reuters nicht. Sprechtext und Caption schreiben die Aussage korrekt Reuters zu."
+  ],
+  "agent": "unabhaengig"
+ }
+}
