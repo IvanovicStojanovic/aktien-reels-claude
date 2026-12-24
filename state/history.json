@@ -139,5 +139,16 @@
    "usa",
    "juli"
   ]
+ },
+ {
+  "company": "Tankrabatt",
+  "ts": "2026-12-24T13:36:50Z",
+  "status": "verworfen",
+  "grund": "Zweiter Faktencheck nicht bestanden: dpa-Zuordnung in Fakt 4 nicht vermerkt (Thema selbst belegt)",
+  "bereich": "news",
+  "tokens": [
+   "tankrabatt",
+   "spritprei"
+  ]
  }
 ]
