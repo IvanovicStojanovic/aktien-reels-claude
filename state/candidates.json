@@ -1,510 +1,495 @@
 {
- "stand": "2026-12-24 12:14 UTC",
+ "stand": "2026-12-24 19:08 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
-  "datum": "2026-12-24",
-  "tag": "Do",
-  "platz": "nachmittag",
-  "reihe": "geld",
-  "name": "Dein Geld",
-  "anleitung": "Geldthemen, über die das ganze Land redet oder streitet (Rente, Preise, Steuern, Jobs). Kein Service-Kleinkram wie Zuzahlungen oder Freibeträge. Keine Anlagetipps."
+  "datum": "2026-12-25",
+  "tag": "Fr",
+  "platz": "morgen",
+  "reihe": "erklaert",
+  "name": "Kurz erklärt",
+  "anleitung": "Die wichtigste Nachricht des Tages, verständlich erklärt, immer mit der Folge für den Zuschauer."
  },
- "heute_produziert": 1,
+ "heute_produziert": 2,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 2158,
+ "meldungen": 2084,
  "trends": {
   "google": [
-   "boris herrmann",
-   "sophia thomalla",
-   "tankrabatt",
-   "ankara keçiörengücü – kocaelispor",
-   "sendersuchlauf",
-   "igor matanovic",
-   "mopo hsv",
-   "spotify probleme",
-   "bremen",
-   "lotto mittwoch"
+   "victor boniface",
+   "kevin allein zu hause",
+   "lok-report",
+   "traumschiff weihnachten 2026",
+   "blockbuster",
+   "cher",
+   "peynir",
+   "25. dezember",
+   "philippe clement",
+   "apple"
   ],
   "x": [
+   "Christmas",
    "Frohe Weihnachten",
-   "Merry Christmas",
-   "Feiertage",
    "Heiligabend",
-   "Liebsten",
-   "Festtage",
    "Pflegeversicherung",
-   "Vielfalt",
-   "Dankbarkeit",
-   "Merry Xmas"
+   "Liebsten",
+   "Merry Xmas",
+   "Happy Holidays",
+   "Ebenfalls",
+   "Bescherung",
+   "Santa"
   ]
  },
  "kandidaten": [
   {
-   "bereich": "news",
-   "thema": "„Blöde Aktion“: Ricarda Lang entschuldigt sich bei Merz nach Therapie-Witz",
-   "kategorie": "Politik Deutschland",
-   "score": 19.8,
+   "company": "Edeka",
+   "score": 22.1,
    "urgency": "HEUTE",
-   "sources": 15,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "lang",
-    "merz",
-    "ricarda",
-    "entschuld",
-    "therapie-",
-    "huldigt",
-    "aktio",
-    "blöde"
+   "sources": 10,
+   "keywords": [
+    "marke_im_wandel",
+    "rueckruf_streik_hack"
    ],
-   "stichworte": [
-    "Lang",
-    "Merz",
-    "Ricarda",
-    "entschuldigt",
-    "Therapie-Witz"
-   ],
-   "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Ricarda Lang empört mit Weihnachtswitz gegenüber Bundeskanzler Friedrich Merz – wegen Therapie",
-     "p": "RTL.de",
-     "h": 0.6
+     "t": "Schon wieder Feuer am Edeka auf Fehmarn: Flammen bedrohen Wohnungen",
+     "p": "shz",
+     "h": 2.4
     },
     {
-     "t": "Ricarda Lang bittet bei Friedrich Merz um Entschuldigung",
-     "p": "Spiegel",
-     "h": 1.1
+     "t": "Ein Edeka für die Zukunft: In Bayern entsteht ein Supermarkt zum Zerlegen",
+     "p": "Watson.de",
+     "h": 2.6
     },
     {
-     "t": "Ricarda Lang: Merz-Kritik, Bauchfrei-Look und Wiesn-Spaß - damit sorgte sie 2026 für Gesprächsstoff",
-     "p": "News.de",
-     "h": 3.2
-    },
-    {
-     "t": "„Ne, das muss nicht sein“ Ricarda Lang bittet für Therapie-Witz über Merz um Entschuldigung",
-     "p": "Der Tagesspiegel",
+     "t": "Rückrufe bei Lidl, Rewe, Netto, Edeka und weiteren Märkten: Salmonellen in Geflügelprodukten festgestellt",
+     "p": "SOL.DE",
      "h": 3.7
     },
     {
-     "t": "Was hat Ricarda Lang über Merz gesagt? Ihr Therapie-Witz im Grünen-Video und ihre Entschuldigung",
-     "p": "Nacionale",
-     "h": 9.8
+     "t": "Leere Regale bei Edeka: Streit um Preise trifft bekannte Markenprodukte",
+     "p": "Giga",
+     "h": 4.6
+    },
+    {
+     "t": "Blutspendeaktion im Edeka",
+     "p": "Sundblick",
+     "h": 7.1
     }
    ],
+   "bereich": "finanzen",
    "gross": true,
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
   },
   {
    "bereich": "news",
-   "thema": "Chefin von Münchner Sicherheitskonferenz warnt vor Wladimir Putin: Kein Verhandlungswille",
+   "thema": "Weihnachts-Feuerpause: Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
    "kategorie": "Geopolitik",
-   "score": 15.8,
+   "score": 25.0,
+   "urgency": "HEUTE",
+   "sources": 10,
+   "trend": [
+    "X-Trend: Waffenruhe"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "selenskyj",
+    "waffenruh",
+    "bremst",
+    "kreml",
+    "ngerung",
+    "verlänger",
+    "verläng",
+    "weihnacht"
+   ],
+   "stichworte": [
+    "Selenskyj",
+    "Waffenruhe",
+    "bremst",
+    "Kreml",
+    "Verlängerung"
+   ],
+   "keywords": [
+    "rueckkehr"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Weihnachts-Feuerpause: Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
+     "p": "Tagesspiegel",
+     "h": 3.7
+    },
+    {
+     "t": "Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
+     "p": "Yahoo Nachrichten",
+     "h": 3.7
+    },
+    {
+     "t": "Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
+     "p": "Hit Radio FFH",
+     "h": 4.2
+    },
+    {
+     "t": "Selenskyj will Waffenruhe verlängern – Kreml blockt ab",
+     "p": "Hasepost",
+     "h": 4.2
+    },
+    {
+     "t": "Selenskyj will Verlängerung der Waffenruhe - Kreml bremst - Panorama - SZ.de",
+     "p": "SZ.de",
+     "h": 4.3
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Krieg in der Ukraine: Russland und Ukraine melden gegenseitige Verstöße gegen die Waffenruhe",
+   "kategorie": "Geopolitik",
+   "score": 23.8,
+   "urgency": "HEUTE",
+   "sources": 16,
+   "trend": [
+    "X-Trend: Waffenruhe"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "russland",
+    "waffenruh",
+    "ukrain",
+    "verstöß",
+    "gegenseit",
+    "meld",
+    "weihnacht",
+    "krieg"
+   ],
+   "stichworte": [
+    "Russland",
+    "Waffenruhe",
+    "Ukraine",
+    "Verstöße",
+    "gegenseitige",
+    "melden"
+   ],
+   "keywords": [
+    "zahlen"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Europäische Staaten fordern Ausweitung der Waffenruhe – Russland und Ukraine sprechen bereits von Bruch",
+     "p": "Deutschlandfunk",
+     "h": 2.0
+    },
+    {
+     "t": "Ukraine und Russland werfen sich begrenzte Verstöße gegen Waffenruhe vor",
+     "p": "spiegel.de",
+     "h": 2.8,
+     "u": "https://www.spiegel.de/ausland/ukraine-und-russland-werfen-sich-begrenzte-verstoesse-gegen-waffenruhe-vor-a-2ed3e78f-f9cb-4d1f-b125-bfe60c119f5f#ref=rss"
+    },
+    {
+     "t": "Ukraine und Russland werfen sich begrenzte Verstöße gegen Waffenruhe vor",
+     "p": "Spiegel",
+     "h": 2.8
+    },
+    {
+     "t": "Krieg in der Ukraine: Russland und Ukraine melden gegenseitige Verstöße gegen die Waffenruhe",
+     "p": "DIE ZEIT",
+     "h": 3.5
+    },
+    {
+     "t": "Krieg in der Ukraine: Russland und Ukraine melden gegenseitige Verstöße gegen die Waffenruhe",
+     "p": "DIE ZEIT",
+     "h": 3.5
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "company": "Rewe",
+   "score": 21.1,
+   "urgency": "HEUTE",
+   "sources": 11,
+   "keywords": [
+    "marke_im_wandel",
+    "rueckruf_streik_hack"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Rückrufe bei Lidl, Rewe, Netto, Edeka und weiteren Märkten: Salmonellen in Geflügelprodukten festgestellt",
+     "p": "SOL.DE",
+     "h": 3.7
+    },
+    {
+     "t": "Im Europa-Center eröffnet REWE einen 1.500 m² großen Supermarkt mit rund 17.000 Produkten",
+     "p": "Secret Berlin",
+     "h": 6.1
+    },
+    {
+     "t": "Einkaufen an Heiligabend 2026: So lange haben Lidl, Aldi, Rewe, Edeka und Co. geöffnet",
+     "p": "SOL.DE",
+     "h": 7.4
+    },
+    {
+     "t": "Edeka und Rewe erwischte es hart: Bäcker-Kette machte 59 Filialen dicht",
+     "p": "DerWesten",
+     "h": 8.3
+    },
+    {
+     "t": "Tegut wird Rewe: Aushänge in Marktheidenfeld und Karlstadt verraten den Termin für die Neueröffnung",
+     "p": "Main-Post",
+     "h": 9.1
+    }
+   ],
+   "bereich": "finanzen",
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Iranische Armee: 4 weitere regelwidrige Öltanker in der Straße von Hormus in Brand geraten",
+   "kategorie": "Geopolitik",
+   "score": 15.1,
    "urgency": "HEUTE",
    "sources": 7,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "putin",
-    "warnt",
-    "wladimir",
-    "falle",
-    "sicherhei",
-    "verhandlu",
-    "tapp",
-    "rutte"
+    "straß",
+    "hormu",
+    "iran",
+    "weiter",
+    "zerstört",
+    "iranisch",
+    "armee",
+    "öltank"
    ],
    "stichworte": [
-    "Putin",
-    "warnt",
-    "Wladimir",
-    "Falle",
-    "Sicherheitskonferenz",
-    "Verhandlungswille"
+    "Straße",
+    "Hormus",
+    "Iran",
+    "weitere",
+    "zerstört",
+    "Iranische"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Chefin von Münchner Sicherheitskonferenz warnt vor Wladimir Putin: Kein Verhandlungswille",
-     "p": "spiegel.de",
-     "h": 0.3,
-     "u": "https://www.spiegel.de/ausland/chefin-von-muenchner-sicherheitskonferenz-warnt-vor-wladimir-putin-kein-verhandlungswille-a-ae56fb5a-9377-497a-9a9e-a24f403d1d1f#ref=rss"
+     "t": "IRGC: US-amerikanisches unbemanntes Oberflächenfahrzeug vom Typ „GARC“ in der Straße von Hormus zerstört",
+     "p": "وكالة سبأ",
+     "h": 2.9
     },
     {
-     "t": "Neue MSC-Chefin mahnt: Top-Diplomatin sieht bei Putin keinerlei Verhandlungswillen",
-     "p": "n-tv.de",
-     "h": 1.2,
-     "u": "https://www.n-tv.de/politik/Top-Diplomatin-sieht-bei-Putin-keinerlei-Verhandlungswillen-id31677644.html"
+     "t": "Iranische Armee: 4 weitere regelwidrige Öltanker in der Straße von Hormus in Brand geraten",
+     "p": "وكالة سبأ",
+     "h": 3.2
     },
     {
-     "t": "„Dann reden wir auch über polnische Kinder, über deutsche Kinder“, warnt Wladimir Klitschko",
-     "p": "WELT",
-     "h": 1.3
-    },
-    {
-     "t": "\"Tappen wir nicht in Putins Falle\": NATO-Chef Rutte warnt den Westen",
-     "p": "Joyn",
-     "h": 19.9
-    },
-    {
-     "t": "Sicherheitspolitik: Das Zeitfenster für Wladimir Putin schließt sich",
-     "p": "sueddeutsche.de",
-     "h": 23.5,
-     "u": "https://www.sueddeutsche.de/meinung/kommentar-ukraine-nato-trump-putin-li.3600095"
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "China erwägt einen Exportstopp für Seltene Erden, der auch deutsche Unternehmen und Anleger treffen könnte",
-   "kategorie": "Geopolitik",
-   "score": 14.6,
-   "urgency": "HEUTE",
-   "sources": 6,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "selten",
-    "erden",
-    "china",
-    "material",
-    "mp",
-    "exportsto",
-    "rtstopp",
-    "erwägt"
-   ],
-   "stichworte": [
-    "Seltene",
-    "Erden",
-    "China",
-    "Materials",
-    "MP",
-    "Exportstopp"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "MP Materials gerät unter Druck: Waffenstillstand im US-China-Handelsstreit stoppt Rally bei Seltenen Erden",
-     "p": "Investing.com Deutsch",
-     "h": 0.4
-    },
-    {
-     "t": "Seltene Erden: Warum MP Materials im Handelsstreit profitiert",
-     "p": "aktien.news",
-     "h": 0.8
-    },
-    {
-     "t": "China verschärft Regeln für Seltene Erden, Bußgelder bis zum Zehnfachen",
+     "t": "Iran will die Kontrolle über die Straße von Hormus langfristig behalten",
      "p": "IDNFinancials",
-     "h": 1.2
+     "h": 3.6
     },
     {
-     "t": "China erwägt einen Exportstopp für Seltene Erden, der auch deutsche Unternehmen und Anleger treffen könnte",
-     "p": "FOCUS online",
-     "h": 17.7
+     "t": "Iran: US-Seedrohne in Straße von Hormus zerstört",
+     "p": "derStandard.de",
+     "h": 6.6
     },
     {
-     "t": "MP Materials Aktie: Profiteur im Handelsstreit um Seltene Erden",
-     "p": "WirtschaftsWoche",
-     "h": 21.2
+     "t": "Marine der iranischen Armee: Verbrennung eines Gasschiffes infolge seiner Kollision mit einer Seemine östlich der Straße von Hormus",
+     "p": "وكالة سبأ",
+     "h": 7.3
     }
    ],
    "gross": true,
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
   },
   {
    "bereich": "news",
-   "thema": "\"Viel geredet, aber wenig getan\": Seehofer prangert \"leere Ankündigungen\" von Kanzler Merz an",
-   "kategorie": "Politik Deutschland",
-   "score": 13.8,
+   "thema": "Zweitägige Feuerpause in Kraft: Trump sieht Ukraine-Waffenruhe als \"wichtigen Schritt in Richtung Frieden\"",
+   "kategorie": "Geopolitik",
+   "score": 12.8,
    "urgency": "WOCHE",
    "sources": 6,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "merz",
-    "seehof",
-    "geredet",
-    "ankündigu",
-    "igung",
-    "wenig",
-    "getan",
-    "kanzl"
+    "ukraine-w",
+    "feuerpaus",
+    "kraft",
+    "zweitägig",
+    "januar",
+    "ford",
+    "trump",
+    "wichtig"
    ],
    "stichworte": [
-    "Merz",
-    "Seehofer",
-    "geredet",
-    "Ankündigungen",
-    "wenig"
+    "Ukraine-Waffenruhe",
+    "Feuerpause",
+    "Kraft",
+    "Zweitägige",
+    "Januar",
+    "fordern"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "\"Viel geredet, aber wenig getan\": Seehofer prangert \"leere Ankündigungen\" von Kanzler Merz an",
+     "t": "Ukraine-Waffenruhe: Europa fordert Feuerpause bis 8. Januar",
+     "p": "Around Prague",
+     "h": 3.9
+    },
+    {
+     "t": "Europas Spitzen fordern durchgehende Waffenruhe in der Ukraine bis 8. Januar",
+     "p": "upday News",
+     "h": 5.5
+    },
+    {
+     "t": "Europäer fordern Ausweitung von Ukraine-Waffenruhe",
+     "p": "Südtirol News",
+     "h": 9.7
+    },
+    {
+     "t": "Ukraine: EU und E5 fordern Waffenruhe bis zum 8. Januar",
+     "p": "AD HOC NEWS",
+     "h": 10.8
+    },
+    {
+     "t": "Zweitägige Feuerpause in Kraft: Trump sieht Ukraine-Waffenruhe als \"wichtigen Schritt in Richtung Frieden\"",
      "p": "n-tv.de",
-     "h": 0.5
-    },
-    {
-     "t": "„Viel geredet, aber wenig getan“: Seehofer attackiert Merz wegen „leeren Ankündigungen“",
-     "p": "Frankfurter Rundschau",
-     "h": 1.7
-    },
-    {
-     "t": "CSU-Grande Seehofer kritisiert Kanzler Merz scharf – überraschendes Lob für Merkel",
-     "p": "Berliner Morgenpost",
-     "h": 5.1
-    },
-    {
-     "t": "\"Viel geredet, aber wenig getan\": Seehofer übt scharfe Kritik an Merz",
-     "p": "GMX",
-     "h": 5.7
-    },
-    {
-     "t": "\"Viel geredet, aber wenig getan\": Seehofer prangert \"leere Ankündigungen\" von Kanzler Merz an",
-     "p": "n-tv.de",
-     "h": 9.3,
-     "u": "https://www.n-tv.de/politik/Seehofer-prangert-leere-Ankuendigungen-von-Kanzler-Merz-an-id31677091.html"
+     "h": 17.5
     }
    ],
    "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "company": "SAP",
-   "score": 21.2,
-   "urgency": "HEUTE",
-   "sources": 18,
-   "keywords": [
-    "uebernahme",
-    "zahlen"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "SAP-Aktie 2026: Achterbahnfahrt zwischen KI-Ängsten und kräftiger Prognoseanhebung",
-     "p": "aktien.news",
-     "h": 2.3
-    },
-    {
-     "t": "Aktien von SAP und Co.: JPMorgan nennt Top-Picks für 2027 und sieht Potenzial im Software-Sektor",
-     "p": "Finanzen.net",
-     "h": 2.3
-    },
-    {
-     "t": "DAX 40-Papier SAP SE-Aktie: So viel hätte eine Investition in SAP SE von vor 5 Jahren abgeworfen",
-     "p": "Finanzen.net",
-     "h": 2.9
-    },
-    {
-     "t": "SAP Aktie • 716460 • DE0007164600",
-     "p": "Onvista",
-     "h": 3.1
-    },
-    {
-     "t": "DAX 40-Wert SAP SE-Aktie: So viel Gewinn hätte eine SAP SE-Investition von vor 5 Jahren eingebracht",
-     "p": "finanzen.at",
-     "h": 3.2
-    }
-   ],
-   "bereich": "finanzen",
-   "gross": false,
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
   },
   {
    "bereich": "news",
-   "thema": "Ölpreis: Wall Street erwartet Rückgang auf rund 75 US-Dollar",
+   "thema": "Krieg in der Ukraine: Weihnachts-Waffenruhe in der Ukraine hält weitgehend",
    "kategorie": "Geopolitik",
-   "score": 14.2,
+   "score": 16.8,
    "urgency": "HEUTE",
-   "sources": 5,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "street",
-    "wall",
-    "us-dollar",
-    "ölprei",
-    "rund",
-    "rückgang",
-    "erwartet",
-    "weihnacht"
-   ],
-   "stichworte": [
-    "Street",
-    "Wall",
-    "US-Dollar",
-    "Ölpreis",
-    "rund",
-    "Rückgang"
-   ],
-   "keywords": [
-    "politik"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Ölpreis: Wall Street erwartet Rückgang auf rund 75 US-Dollar",
-     "p": "Ariva",
-     "h": 4.7
-    },
-    {
-     "t": "Ölpreis: Wall Street erwartet Rückgang auf rund 75 US-Dollar",
-     "p": "FinanzNachrichten.de",
-     "h": 5.1
-    },
-    {
-     "t": "Sanktionen verlieren ihre Wirkung – das zeigt eine brisante Recherche des «Wall Street Journal». Auch die Schweiz sollte sich fragen, was ih",
-     "p": "Die Weltwoche",
-     "h": 7.9
-    },
-    {
-     "t": "Wall Street legt nach Verlängerung der US-chinesischen Waffenruhe im Handelsstreit zu",
-     "p": "MarketScreener Schweiz",
-     "h": 14.5
-    },
-    {
-     "t": "US-Teuerungsrate bleibt hoch: Ölpreisrutsch und Chip-Werte beflügeln die Wall Street vor Weihnachten",
-     "p": "n-tv.de",
-     "h": 14.5,
-     "u": "https://www.n-tv.de/wirtschaft/Oelpreisrutsch-und-Chip-Werte-befluegeln-die-Wall-Street-vor-Weihnachten-id31676851.html"
-    }
-   ],
-   "gross": false,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Kiew und Moskau melden massive Luftangriffe vor Waffenruhe",
-   "kategorie": "Geopolitik",
-   "score": 22.8,
-   "urgency": "HEUTE",
-   "sources": 10,
+   "sources": 6,
    "trend": [
     "X-Trend: Waffenruhe"
    ],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
    "tokens": [
-    "kiew",
-    "moskau",
+    "hält",
+    "weitgehen",
+    "ukrain",
+    "weihnacht",
     "waffenruh",
-    "ngriff",
-    "meld",
-    "luftangri",
-    "massiv",
-    "warn"
+    "krieg",
+    "offenbar",
+    "fenruh"
    ],
    "stichworte": [
-    "Kiew",
-    "Moskau",
+    "hält",
+    "weitgehend",
+    "Ukraine",
+    "Weihnachts-Waffenruhe",
     "Waffenruhe",
-    "melden",
-    "Luftangriffe"
+    "Krieg"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "„Wunderbares Weihnachtsgeschenk“: Trump verlangt von Moskau und Kiew „vollständige“ Einhaltung der Waffenruhe",
-     "p": "Express",
-     "h": 2.7
+     "t": "Krieg in der Ukraine: Weihnachts-Waffenruhe in der Ukraine hält weitgehend",
+     "p": "sueddeutsche.de",
+     "h": 0.3,
+     "u": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-weihnachten-kiew-russland-li.3597521"
     },
     {
-     "t": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
-     "p": "tagesschau.de",
-     "h": 13.5,
-     "u": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html"
+     "t": "Waffenruhe hält offenbar weitgehend",
+     "p": "ZDFheute",
+     "h": 4.6
     },
     {
-     "t": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
-     "p": "tagesschau.de",
-     "h": 13.5,
-     "u": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html"
+     "t": "Weihnachtswaffenruhe in der Ukraine hält weitgehend",
+     "p": "Südtirol News",
+     "h": 4.8
     },
     {
-     "t": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
-     "p": "tagesschau.de",
-     "h": 13.5
+     "t": "Waffenruhe in Ukraine hält nur teilweise",
+     "p": "Hasepost",
+     "h": 6.3
+    },
+    {
+     "t": "Ukraine-Waffenruhe hält offenbar weitgehend – beide Seiten melden Verstöße",
+     "p": "Berliner Zeitung",
+     "h": 11.9
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Ukraine-Krieg: Tote bei russischen Verstößen gegen Waffenruhe",
+   "kategorie": "Geopolitik",
+   "score": 16.6,
+   "urgency": "HEUTE",
+   "sources": 6,
+   "trend": [
+    "X-Trend: Waffenruhe"
+   ],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "kleinteilig": false,
+   "tokens": [
+    "waffenruh",
+    "russisch",
+    "ukraine-k",
+    "verstöß",
+    "angriff",
+    "tote",
+    "meldet",
+    "russland"
+   ],
+   "stichworte": [
+    "Waffenruhe",
+    "russischen",
+    "Ukraine-Krieg",
+    "Verstößen",
+    "Angriffe",
+    "Tote"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Ukraine-Krieg: Tote bei russischen Verstößen gegen Waffenruhe",
+     "p": "Kurier",
+     "h": 3.1
+    },
+    {
+     "t": "Ukraine-Krieg: Russland meldet Verstöße gegen Waffenruhe",
+     "p": "TAG24",
+     "h": 8.4
+    },
+    {
+     "t": "Selenskyj meldet Treffer: Erste ballistische Ukraine-Rakete schlägt bei russischen Truppen ein",
+     "p": "Merkur.de",
+     "h": 21.9
+    },
+    {
+     "t": "MDR aktuell 19:30 Uhr - Massive russische Angriffe vor Waffenruhe im Ukraine-Krieg - hier anschauen",
+     "p": "ARD Mediathek",
+     "h": 22.1
     },
     {
      "t": "Vor Waffenruhe: Kiew und Moskau warnen einander vor Verstößen - Tote bei russischen Angriffen",
      "p": "Yahoo Nachrichten",
-     "h": 16.1
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Krieg in der Ukraine - Zweitägige Waffenruhe über Weihnachten in Kraft getreten - Russland spricht bereits von",
-   "kategorie": "Geopolitik",
-   "score": 22.0,
-   "urgency": "HEUTE",
-   "sources": 13,
-   "trend": [
-    "X-Trend: Waffenruhe"
-   ],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "kleinteilig": false,
-   "tokens": [
-    "waffenruh",
-    "ukrain",
-    "russland",
-    "kraft",
-    "weihnacht",
-    "nacht",
-    "zweitägig",
-    "feuerpaus"
-   ],
-   "stichworte": [
-    "Waffenruhe",
-    "Ukraine",
-    "Russland",
-    "Kraft",
-    "Weihnachten"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Ukrainekrieg: Tote vor 48-stündiger Waffenruhe zwischen Russland und der Ukraine",
-     "p": "DIE ZEIT",
-     "h": 0.1
-    },
-    {
-     "t": "Krieg in der Ukraine - Zweitägige Waffenruhe über Weihnachten in Kraft getreten - Russland spricht bereits von Bruch",
-     "p": "Deutschlandfunk",
-     "h": 0.9
-    },
-    {
-     "t": "20 Tote vor der Waffenruhe in der Ukraine: Hier schlägt gleich Putins Rakete ein",
-     "p": "BILD",
-     "h": 1.0
-    },
-    {
-     "t": "Erste von drei Feuerpausen in Kraft: Waffenruhe zwischen Ukraine und Russland",
-     "p": "tagesschau.de",
-     "h": 1.3
-    },
-    {
-     "t": "Russland wirft Ukraine hunderte Verstöße gegen Waffenruhe vor",
-     "p": "Yahoo Nachrichten",
-     "h": 1.3
+     "h": 23.0
     }
    ],
    "gross": true,
