@@ -1,0 +1,259 @@
+{
+ "id": "2026-12-24-ricarda-lang",
+ "company": "Ricarda Lang",
+ "bereich": "news",
+ "reihe": "erklaert",
+ "urgency": "HEUTE",
+ "heikel": null,
+ "themen_tokens": [
+  "lang",
+  "merz",
+  "ricarda",
+  "entschuld",
+  "therapie-",
+  "huldigt",
+  "aktio",
+  "blöde"
+ ],
+ "intern": "Interessant: Die meistgemeldete Nachricht des Tages in der Liste, Streit und Wende, ohne Vorwissen verständlich.",
+ "gespraech": "Rund 15 Redaktionen berichten: Ricarda Lang macht im Weihnachtsvideo der Grünen-Fraktion einen Therapie-Witz über Kanzler Merz, es gibt Kritik im Netz, und sie entschuldigt sich.",
+ "folge": null,
+ "experiment": null,
+ "caption": "Ein Witz über Friedrich Merz im Weihnachtsvideo der Grünen-Bundestagsfraktion. Danach bittet Ricarda Lang um Entschuldigung: „Blöde Aktion, so sollten wir nicht miteinander umgehen“, schreibt sie auf X. Laut dpa hat sie Merz auch schriftlich kontaktiert.\n\nWie weit darf ein Witz über Politiker gehen?\n\nQuellen: Ricarda Lang (X), dpa, Tagesspiegel, Berliner Zeitung\nStand: Donnerstagnachmittag. Mit KI erstellt.\n\n#news #politik #merz #ricardalang #grüne #bundestag",
+ "erster_kommentar": "Reicht dir eine Entschuldigung, oder war der Witz für dich gar kein Problem?",
+ "story": {
+  "text": "Ein *Witz* über den Kanzler. Und dann?",
+  "land": "DE"
+ },
+ "titelbild": {
+  "zeilen": [
+   "NACH MERZ-WITZ:",
+   "*ENTSCHULDIGUNG*"
+  ],
+  "land": [
+   "DE"
+  ],
+  "person": true,
+  "foto": {
+   "kind": "photo",
+   "wiki": "Ricarda Lang",
+   "query": "Ricarda Lang"
+  }
+ },
+ "facts": [
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa (23. Dezember 2026) geht es in einem Weihnachtsvideo der Grünen-Bundestagsfraktion um Geschenke für Politiker. Auf die Frage, was Charlotte Merz ihrem Mann, Kanzler Friedrich Merz (CDU), zu Weihnachten schenkt, antwortet die Grünen-Politikerin Ricarda Lang: „Eine Therapie?“ Die Artikel in der Stuttgarter Zeitung und bei t-online sind dpa-Meldungen.",
+   "sources": [
+    {
+     "url": "https://www.stuttgarter-zeitung.de/politik/video-der-gruenen-bundestagsfraktion-ricarda-lang-entschuldigt-sich-bei-merz-nach-therapie-witz-79892897.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101590930/ricarda-lang-entschuldigt-sich-bei-merz-nach-therapie-witz-im-gruenen-video.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Tagesspiegel und Berliner Zeitung gab es für den Witz Kritik von Nutzern in sozialen Medien.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/politik/ne-das-muss-nicht-sein-ricarda-lang-bittet-fur-therapie-witz-uber-merz-um-entschuldigung-16449616.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.berliner-zeitung.de/article/bloede-aktion-ricarda-lang-entschuldigt-sich-bei-friedrich-merz-10732061",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Ricarda Lang schrieb auf X: „Ne, das muss nicht sein. Blöde Aktion, so sollten wir nicht miteinander umgehen.“ Sie habe auch persönlich um Entschuldigung gebeten.",
+   "sources": [
+    {
+     "url": "https://x.com/Ricarda_Lang",
+     "tier": "A",
+     "konto_offiziell": true
+    },
+    {
+     "url": "https://www.tagesspiegel.de/politik/ne-das-muss-nicht-sein-ricarda-lang-bittet-fur-therapie-witz-uber-merz-um-entschuldigung-16449616.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.stuttgarter-zeitung.de/politik/video-der-gruenen-bundestagsfraktion-ricarda-lang-entschuldigt-sich-bei-merz-nach-therapie-witz-79892897.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101590930/ricarda-lang-entschuldigt-sich-bei-merz-nach-therapie-witz-im-gruenen-video.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa hat Ricarda Lang Friedrich Merz schriftlich kontaktiert. Das bestätigte sie der dpa.",
+   "sources": [
+    {
+     "url": "https://www.stuttgarter-zeitung.de/politik/video-der-gruenen-bundestagsfraktion-ricarda-lang-entschuldigt-sich-bei-merz-nach-therapie-witz-79892897.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101590930/ricarda-lang-entschuldigt-sich-bei-merz-nach-therapie-witz-im-gruenen-video.html",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Politik · Grüne und CDU",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Kurz erklärt",
+    "accent": "amber",
+    "text": "Ein Witz über *Merz*. Dann *entschuldigt* sich Ricarda Lang.",
+    "bg": {
+     "kind": "photo",
+     "wiki": "Ricarda Lang",
+     "query": "Ricarda Lang"
+    },
+    "beats": [
+     {
+      "say": "Ein Witz über Merz.",
+      "stage": 0
+     },
+     {
+      "say": "Dann entschuldigt sich Ricarda Lang.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Weihnachtsvideo der Grünen-Fraktion",
+    "ort": {
+     "land": "DE"
+    },
+    "cards": [
+     {
+      "big": "Friedrich Merz",
+      "small": "Was bekommt er zu Weihnachten?",
+      "color": "teal",
+      "stage": 0,
+      "photo": {
+       "wiki": "Friedrich Merz",
+       "query": "Friedrich Merz"
+      }
+     }
+    ],
+    "source": "Quelle: dpa",
+    "beats": [
+     {
+      "say": "In einem Video der Grünen-Fraktion geht es um Geschenke.",
+      "stage": 0
+     },
+     {
+      "say": "Was bekommt Friedrich Merz zu Weihnachten?",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Die Antwort",
+    "cards": [
+     {
+      "big": "Ricarda Lang",
+      "small": "„Eine Therapie?“",
+      "color": "amber",
+      "stage": 0,
+      "photo": {
+       "wiki": "Ricarda Lang",
+       "query": "Ricarda Lang Grüne"
+      }
+     }
+    ],
+    "source": "Quellen: dpa, Tagesspiegel",
+    "beats": [
+     {
+      "say": "Ricarda Lang antwortet laut dpa: Eine Therapie?",
+      "stage": 0
+     },
+     {
+      "say": "Laut Tagesspiegel gab es dafür Kritik im Netz.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "„Blöde Aktion“",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Berlin Reichstag BW 1.jpg",
+     "query": "Reichstag Berlin"
+    },
+    "source": "Quelle: Ricarda Lang (X)",
+    "beats": [
+     {
+      "say": "Und wie reagiert sie?",
+      "stage": 0
+     },
+     {
+      "say": "Lang schreibt auf X: Blöde Aktion, so sollten wir nicht miteinander umgehen.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Auch an Merz geschrieben",
+    "media": {
+     "kind": "photo",
+     "wiki": "Bundeskanzleramt (Berlin)",
+     "query": "Bundeskanzleramt Berlin"
+    },
+    "source": "Quelle: dpa",
+    "beats": [
+     {
+      "say": "Laut dpa hat sie auch Friedrich Merz geschrieben.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Wie weit darf ein Witz über Politiker gehen?",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:Bundestag Plenarsaal 24.06.2023 2.jpg",
+     "query": "Bundestag Plenarsaal"
+    },
+    "lines": [
+     "Quellen: Ricarda Lang (X), dpa, Tagesspiegel, Berliner Zeitung",
+     "Stand: Donnerstagnachmittag",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Wie weit darf ein Witz über Politiker gehen?",
+      "stage": 0
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "geprueft": 4,
+  "probleme": [],
+  "nicht_pruefbar": [
+   "Fakt 3: X-Profil von Ricarda Lang (Tier A) nicht abrufbar (robots_disallowed), Originalpost daher nicht direkt gesehen. Der Wortlaut des Zitats und die persönliche Bitte um Entschuldigung sind über Tagesspiegel, Stuttgarter Zeitung (dpa) und t-online (dpa) bestätigt. Der Fakt enthält keine Zahlen."
+  ],
+  "agent": "unabhaengig"
+ }
+}
