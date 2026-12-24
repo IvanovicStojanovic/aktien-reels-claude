@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-23 23:49 UTC",
+ "stand": "2026-12-24 04:20 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2026-12-24",
@@ -10,63 +10,124 @@
   "anleitung": "Geopolitik (Ivan, 22.12.2026): In den ersten Sekunden sagen, was passiert ist, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit 'laut ...', jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Heikle Themen (Krieg, Opfer) nicht für diesen Platz nehmen, sondern nur in der Abschlussmeldung vorschlagen."
  },
  "heute_produziert": 0,
- "feeds_ok": 43,
- "feeds_fehler": 1,
- "meldungen": 2172,
+ "feeds_ok": 44,
+ "feeds_fehler": 0,
+ "meldungen": 2231,
  "trends": {
   "google": [
-   "game of thrones",
-   "sprengstoff",
-   "united arab emirates",
-   "george clooney",
-   "dax",
-   "kissinger",
-   "in the line of fire",
-   "nicole kidman",
-   "michael douglas",
-   "lukas podolski"
+   "feuerwehr bad teinach weihnachtsfeier",
+   "lakers – nuggets",
+   "taxi",
+   "76ers – rockets",
+   "tiktok",
+   "magic – hornets",
+   "fortnite item shop",
+   "wwe",
+   "mathematiker",
+   "game of thrones"
   ],
   "x": [
    "Weihnachten",
    "Christmas",
    "Clint Eastwood",
    "#jkvsp7",
-   "Kirche",
    "#ThaiSELECTxPondPhuwin",
-   "Dirty Harry",
+   "Kirche",
    "PPP FAMILY THAI SELECT",
    "Opus 5.6",
-   "Gran Torino"
+   "Dirty Harry",
+   "Ruhe in Frieden"
   ]
  },
  "kandidaten": [
   {
    "bereich": "news",
-   "thema": "Zollstreit: Trump: Handelsstreit-Pause mit China sechs Monate verlängert",
+   "thema": "Trump: Handelsstreit-Pause mit China sechs Monate verlängert",
    "kategorie": "Geopolitik",
-   "score": 21.8,
+   "score": 21.0,
    "urgency": "HEUTE",
-   "sources": 17,
+   "sources": 14,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "verlänger",
+    "china",
+    "trump",
+    "monat",
+    "sechs",
+    "handelsst",
+    "ngerung",
+    "usa"
+   ],
+   "stichworte": [
+    "verlängert",
+    "China",
+    "Trump",
+    "Monate",
+    "sechs",
+    "Handelsstreit-Pause"
+   ],
+   "keywords": [
+    "politik"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Die USA und China einigen sich auf eine Verlängerung des Handelsabkommens, während Trump erklärt, er werde eine Eskalation der Zölle vermeid",
+     "p": "Vietnam.vn",
+     "h": 2.9
+    },
+    {
+     "t": "Trump kündigt verlängerte Handelsstreit-Pause mit China an",
+     "p": "Nau.ch",
+     "h": 3.8
+    },
+    {
+     "t": "Trump: Handelsstreit-Pause mit China sechs Monate verlängert",
+     "p": "Der Patriot",
+     "h": 5.8
+    },
+    {
+     "t": "WDH/Trump: Handelsstreit-Pause mit China sechs Monate verlängert Von dpa-AFX",
+     "p": "Investing.com Deutsch",
+     "h": 6.1
+    },
+    {
+     "t": "Trump: Handelsstreit-Pause mit China sechs Monate verlängert",
+     "p": "Finanzen.net",
+     "h": 6.2
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "China und USA verlängern Waffenstillstand im Handelsstreit bis Juli 2027",
+   "kategorie": "Geopolitik",
+   "score": 19.7,
+   "urgency": "HEUTE",
+   "sources": 9,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
     "china",
-    "monat",
-    "sechs",
+    "usa",
     "handelsst",
-    "verlänger",
-    "trump",
-    "zollstrei",
-    "usa"
+    "sstreit",
+    "verläng",
+    "pause",
+    "juli",
+    "waffensti"
    ],
    "stichworte": [
     "China",
-    "Monate",
-    "sechs",
-    "Handelsstreit-Pause",
-    "verlängert",
-    "Trump"
+    "USA",
+    "Handelsstreit",
+    "verlängern",
+    "Pause"
    ],
    "keywords": [
     "politik"
@@ -76,29 +137,30 @@
     {
      "t": "Handelsfrieden von Busan: USA und China verlängern Pause im Zollstreit",
      "p": "zeit.de",
-     "h": 0.1,
+     "h": 0.6,
      "u": "https://www.zeit.de/politik/ausland/2026-12/handelsfrieden-busan-usa-china-zollstreit-donald-trump-xi-jinping-verlaengert"
     },
     {
-     "t": "Zollstreit: USA pausieren Strafzölle gegen China für weitere sechs Monate",
-     "p": "spiegel.de",
-     "h": 1.0,
-     "u": "https://www.spiegel.de/ausland/zollstreit-usa-pausieren-strafzoelle-gegen-china-fuer-weitere-sechs-monate-a-f3179b32-17cb-4f8f-a18d-1e4be373c680#ref=rss"
+     "t": "China und USA verlängern Waffenstillstand im Handelsstreit bis Juli 2027",
+     "p": "MarketScreener Schweiz",
+     "h": 3.3
     },
     {
-     "t": "Zollstreit: USA pausieren Strafzölle gegen China für weitere sechs Monate",
-     "p": "Spiegel",
-     "h": 1.0
+     "t": "USA kündigen weitere Pause im Handelsstreit mit China an",
+     "p": "tagesschau.de",
+     "h": 3.4,
+     "u": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html"
     },
     {
-     "t": "Zollstreit: USA pausieren Strafzölle gegen China für weitere sechs Monate",
-     "p": "Spiegel",
-     "h": 1.0
+     "t": "USA kündigen weitere Pause im Handelsstreit mit China an",
+     "p": "tagesschau.de",
+     "h": 3.4,
+     "u": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html"
     },
     {
-     "t": "Um sechs Monate: Trump kündigt Verlängerung der Handelsstreit-Pause mit China an",
-     "p": "Der Tagesspiegel",
-     "h": 1.3
+     "t": "USA: Haben Pause im Handelsstreit mit China um halbes Jahr verlängert",
+     "p": "tagesschau.de",
+     "h": 4.1
     }
    ],
    "gross": true,
@@ -106,59 +168,64 @@
   },
   {
    "bereich": "news",
-   "thema": "Russlands Novak: Aufgrund der Probleme in der Straße von Hormus herrscht globaler Ölmangel",
+   "thema": "UN ernennen Catherine Pollard zur Chefin für zwei Monate",
    "kategorie": "Geopolitik",
-   "score": 15.4,
+   "score": 16.6,
    "urgency": "HEUTE",
-   "sources": 8,
+   "sources": 6,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "hormu",
-    "straß",
-    "problem",
-    "russland",
-    "herrscht",
-    "aufgrund",
-    "ölmangel",
-    "novak"
+    "pollard",
+    "catherin",
+    "nation",
+    "vereint",
+    "bestätigt",
+    "un",
+    "monat",
+    "chefi"
    ],
    "stichworte": [
-    "Hormus",
-    "Straße",
-    "Probleme",
-    "Russlands",
-    "herrscht",
-    "Aufgrund"
+    "Pollard",
+    "Catherine",
+    "Nationen",
+    "Vereinte",
+    "bestätigt",
+    "UN"
    ],
-   "keywords": [],
+   "keywords": [
+    "politik"
+   ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Ehemaliger US-Diplomat: Iran wird Straße von Hormus lange halten",
-     "p": "Euronews.com",
-     "h": 5.8
+     "t": "UN ernennen Catherine Pollard zur Chefin für zwei Monate",
+     "p": "BILD",
+     "h": 0.1
     },
     {
-     "t": "Irans Revolutionsgarden: Vier Öltanker nahe der Straße von Hormus in Brand geraten, berichten Staatsmedien",
-     "p": "MarketScreener Deutschland",
-     "h": 6.3
+     "t": "UN ernennen Catherine Pollard zur Chefin für zwei Monate",
+     "p": "BILD",
+     "h": 0.1
     },
     {
-     "t": "Brand auf einem dritten, gegen Vorschriften verstoßenden Öltanker östlich der Straße von Hormus",
-     "p": "وكالة سبأ",
-     "h": 6.7
+     "t": "Vereinte Nationen: Catherine Pollard als Interims-UN-Generalsekretärin bestätigt",
+     "p": "tagesschau.de",
+     "h": 0.3,
+     "u": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html"
     },
     {
-     "t": "Russlands Nowak: Wegen der Probleme in der Straße von Hormus herrscht weltweit Ölknappheit",
-     "p": "www.tmgm.com",
-     "h": 13.3
+     "t": "Vereinte Nationen: Catherine Pollard als Interims-UN-Generalsekretärin bestätigt",
+     "p": "tagesschau.de",
+     "h": 0.3,
+     "u": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html"
     },
     {
-     "t": "Russlands Novak: Aufgrund der Probleme in der Straße von Hormus herrscht globaler Ölmangel",
-     "p": "TradingView",
-     "h": 13.6
+     "t": "UN-Generalsekretärin: Catherine Pollard wird erste Frau an der Spitze der Vereinten Nationen",
+     "p": "zeit.de",
+     "h": 2.4,
+     "u": "https://www.zeit.de/politik/ausland/2026-12/catherine-pollard-un-generalsekretaerin-guyana-antonio-guterres"
     }
    ],
    "gross": true,
@@ -166,123 +233,59 @@
   },
   {
    "bereich": "news",
-   "thema": "Ricarda Lang bittet bei Friedrich Merz um Entschuldigung",
+   "thema": "„Blöde Aktion“: Ricarda Lang entschuldigt sich bei Merz nach Therapie-Witz",
    "kategorie": "Politik Deutschland",
-   "score": 17.8,
+   "score": 19.8,
    "urgency": "HEUTE",
-   "sources": 10,
+   "sources": 15,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
+    "merz",
     "lang",
-    "merz",
-    "ricarda",
     "entschuld",
-    "bittet",
-    "friedrich",
+    "ricarda",
+    "therapie-",
     "huldigt",
-    "ldigung"
+    "ldigung",
+    "blöde"
    ],
    "stichworte": [
+    "Merz",
     "Lang",
-    "Merz",
-    "Ricarda",
     "entschuldigt",
-    "bittet",
-    "Friedrich"
+    "Ricarda",
+    "Therapie-Witz"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Ricarda Lang bittet bei Friedrich Merz um Entschuldigung",
-     "p": "spiegel.de",
-     "h": 7.2,
-     "u": "https://www.spiegel.de/politik/deutschland/ricarda-lang-entschuldigt-sich-bei-friedrich-merz-a-dd7366eb-f847-41eb-a522-7530aa41e3aa#ref=rss"
+     "t": "Was hat Ricarda Lang über Merz gesagt? Ihr Therapie-Witz im Grünen-Video und ihre Entschuldigung",
+     "p": "Nacionale",
+     "h": 1.9
     },
     {
-     "t": "Ricarda Lang bittet bei Friedrich Merz um Entschuldigung",
-     "p": "Spiegel",
-     "h": 7.2
+     "t": "Therapie-Witz über Merz: Lang zieht überraschend Konsequenzen",
+     "p": "MOPO",
+     "h": 8.9
     },
     {
-     "t": "\"Blöde Aktion\": Ricarda Lang entschuldigt sich bei Merz für Therapie-Witz",
-     "p": "n-tv.de",
-     "h": 7.5,
-     "u": "https://www.n-tv.de/politik/Ricarda-Lang-entschuldigt-sich-bei-Merz-fuer-Therapie-Witz-id31676072.html"
+     "t": "Therapie-Witz gegen den Bundeskanzler: Prominente Grüne entschuldigt sich bei Merz",
+     "p": "inFranken.de",
+     "h": 8.9
     },
     {
-     "t": "\"Blöde Aktion\": Ricarda Lang entschuldigt sich bei Merz für Therapie-Witz",
-     "p": "n-tv.de",
-     "h": 7.5
-    },
-    {
-     "t": "„Blöde Aktion“: Ricarda Lang entschuldigt sich bei Friedrich Merz",
-     "p": "Berliner Zeitung",
-     "h": 8.3
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "\"Der Wille ist da\": Joachim Gauck vermisst Führungsstärke bei Friedrich Merz",
-   "kategorie": "Politik Deutschland",
-   "score": 17.4,
-   "urgency": "HEUTE",
-   "sources": 8,
-   "trend": [
-    "X-Trend: Gauck"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "merz",
-    "gauck",
-    "friedrich",
-    "führungss",
-    "joachim",
-    "wille",
-    "sstärk",
-    "kritisier"
-   ],
-   "stichworte": [
-    "Merz",
-    "Gauck",
-    "Friedrich",
-    "Führungsstärke",
-    "Joachim",
-    "Wille"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "„Der Wille ist da“: Gauck sieht Merz ohne Führungsstärke",
+     "t": "„Blöde Aktion“: Ricarda Lang entschuldigt sich bei Merz nach Therapie-Witz",
      "p": "Audimax.de",
-     "h": 8.5
-    },
-    {
-     "t": "\"Der Wille ist da\": Joachim Gauck vermisst Führungsstärke bei Friedrich Merz",
-     "p": "n-tv.de",
-     "h": 9.3
-    },
-    {
-     "t": "Joachim Gauck: Knallharte Abrechnung mit Friedrich Merz – Ex-Bundespräsident spricht von Führungsschwäche",
-     "p": "News.de",
      "h": 10.1
     },
     {
-     "t": "Insa-Chef Hermann Binkert sieht Friedrich Merz im Umfragetief und bezweifelt einen erneuten Wahlsieg der CDU/CSU",
-     "p": "WELT",
-     "h": 11.3
-    },
-    {
-     "t": "\"Der Wille ist erkennbar, das Vermögen bislang nicht\": Gauck bezweifelt Führungskraft von Merz",
-     "p": "Joyn",
-     "h": 12.2
+     "t": "Ricarda Lang bittet bei Friedrich Merz um Entschuldigung",
+     "p": "spiegel.de",
+     "h": 11.7,
+     "u": "https://www.spiegel.de/politik/deutschland/ricarda-lang-entschuldigt-sich-bei-friedrich-merz-a-dd7366eb-f847-41eb-a522-7530aa41e3aa#ref=rss"
     }
    ],
    "gross": true,
@@ -290,29 +293,29 @@
   },
   {
    "bereich": "news",
-   "thema": "FAS-Interview - Alt-Bundespräsident Gauck vermisst bei Kanzler Merz Führungsvermögen",
+   "thema": "Joachim Gauck spricht Kanzler Merz das Führungsvermögen ab",
    "kategorie": "Politik Deutschland",
-   "score": 16.8,
+   "score": 17.1,
    "urgency": "HEUTE",
-   "sources": 6,
+   "sources": 7,
    "trend": [
     "X-Trend: Gauck"
    ],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "merz",
     "gauck",
+    "merz",
     "ermög",
     "führungsv",
     "spricht",
     "kanzl",
-    "vermisst",
+    "joachim",
     "alt-bunde"
    ],
    "stichworte": [
-    "Merz",
     "Gauck",
+    "Merz",
     "Führungsvermögen",
     "spricht",
     "Kanzler"
@@ -323,27 +326,27 @@
     {
      "t": "FAS-Interview - Alt-Bundespräsident Gauck vermisst bei Kanzler Merz Führungsvermögen",
      "p": "Deutschlandfunk",
-     "h": 1.4
+     "h": 5.9
     },
     {
      "t": "Harte Kritik an Merz: Gauck nimmt sich den Kanzler zur Brust",
      "p": "GMX",
-     "h": 7.2
+     "h": 11.7
+    },
+    {
+     "t": "Joachim Gauck stellt Merz' Führungsvermögen infrage",
+     "p": "GMX",
+     "h": 12.0
     },
     {
      "t": "Gauck spricht Merz Führungsvermögen ab – zugleich überdenkt er seine Haltung zum möglichen AfD-Verbot",
      "p": "op-online.de",
-     "h": 11.8
-    },
-    {
-     "t": "Gauck spricht Merz Führungsvermögen ab",
-     "p": "GMX",
-     "h": 12.5
+     "h": 16.3
     },
     {
      "t": ":newstime - Gauck spricht Merz Führungsvermögen ab",
      "p": "Joyn",
-     "h": 12.6
+     "h": 17.1
     }
    ],
    "gross": true,
@@ -351,62 +354,60 @@
   },
   {
    "bereich": "news",
-   "thema": "Frieden unterm Weihnachtsbaum?: Bamf zieht «Spickzettel» für Migrationsdiskussionen zurück",
-   "kategorie": "Politik Deutschland",
-   "score": 14.9,
+   "thema": "Politik-Termine Januar 2027: Zölle, Fed, Mindestlohn – Welche Entscheidungen bewegen den DAX zum Jahresstart?",
+   "kategorie": "Geld & Alltag",
+   "score": 14.3,
    "urgency": "HEUTE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: BAMF"
-   ],
+   "sources": 6,
+   "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "bamf",
-    "kzettel",
-    "spickzett",
-    "migration",
-    "ssion",
-    "zieht",
-    "zurück",
-    "weihnacht"
+    "mindestlo",
+    "estloh",
+    "januar",
+    "steigt",
+    "entscheid",
+    "dax",
+    "esstart",
+    "beweg"
    ],
    "stichworte": [
-    "Bamf",
-    "Spickzettel",
-    "Migrationsdiskussionen",
-    "zieht"
+    "Mindestlohn",
+    "Januar",
+    "steigt",
+    "Entscheidungen",
+    "DAX"
    ],
-   "keywords": [],
+   "keywords": [
+    "politik"
+   ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Bamf zieht »Spickzettel« für Migrationsdiskussionen zurück",
-     "p": "spiegel.de",
-     "h": 0.3,
-     "u": "https://www.spiegel.de/politik/bamf-zieht-spickzettel-fuer-migrationsdiskussionen-zurueck-a-3fcda4d0-0ed8-472c-b20e-b7d7b4dc640e#ref=rss"
+     "t": "Gerüstbau: Der Mindestlohn steigt im Januar auf 14,90 Euro",
+     "p": "Netz Trends",
+     "h": 2.1
     },
     {
-     "t": "\"Ohne Billigung der Leitung\": Bamf nimmt umstrittene Sprachtipps für Migrationsdebatten offline",
-     "p": "n-tv.de",
-     "h": 0.5,
-     "u": "https://www.n-tv.de/politik/Bamf-nimmt-umstrittene-Sprachtipps-fuer-Migrationsdebatten-offline-id31676938.html"
+     "t": "Sozialreformpaket: Mindestlohn steigt auf 500, Mindestrente auf 400 Manat",
+     "p": "Azərtac",
+     "h": 10.5
     },
     {
-     "t": "Frieden unterm Weihnachtsbaum?: Bamf zieht «Spickzettel» für Migrationsdiskussionen zurück",
-     "p": "zeit.de",
-     "h": 0.7,
-     "u": "https://www.zeit.de/news/2026-12/23/bamf-veroeffentlicht-spickzettel-fuer-migrationsdiskussionen"
+     "t": "Mindestlohn in Brandenburg steigt 2027 auf 14,60 Euro pro Stunde",
+     "p": "NIEDERLAUSITZ aktuell",
+     "h": 10.8
     },
     {
-     "t": "Frieden unterm Weihnachtsbaum?: Bamf zieht «Spickzettel» für Migrationsdiskussionen zurück",
-     "p": "DIE ZEIT",
-     "h": 1.7
+     "t": "Politik-Termine Januar 2027: Zölle, Fed, Mindestlohn – Welche Entscheidungen bewegen den DAX zum Jahresstart?",
+     "p": "AktienCheck.de",
+     "h": 14.1
     },
     {
-     "t": "„Ein Schmarrn“ – CSU-Politiker kritisiert Bamf-„Spickzettel“ für Gespräche am Weihnachtstisch",
-     "p": "WELT",
-     "h": 11.8
+     "t": "Politik-Termine Januar 2027: Zölle, Fed, Mindestlohn – Welche Entscheidungen bewegen den DAX zum Jahresstart?",
+     "p": "AktienCheck.de",
+     "h": 14.1
     }
    ],
    "gross": true,
@@ -414,29 +415,29 @@
   },
   {
    "bereich": "news",
-   "thema": "Krieg gegen die Ukraine: Ukraine: Luftangriff trifft Rotes Kreuz in Kiew",
+   "thema": "Kurz vor erster Feuerpause: Rotes Kreuz in Kiew steht nach russischen Angriffen in Flammen - „blinde Boshaftig",
    "kategorie": "Geopolitik",
-   "score": 19.0,
+   "score": 19.8,
    "urgency": "HEUTE",
-   "sources": 21,
+   "sources": 17,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
    "tokens": [
-    "kiew",
     "waffenruh",
-    "luftangri",
-    "massiv",
+    "kurz",
+    "kiew",
+    "russisch",
     "kreuz",
     "rotes",
-    "ngriff",
-    "angriff"
+    "angriff",
+    "massiv"
    ],
    "stichworte": [
-    "Kiew",
     "Waffenruhe",
-    "Luftangriffe",
-    "massive",
+    "Kurz",
+    "Kiew",
+    "russische",
     "Kreuz",
     "Rotes"
    ],
@@ -444,31 +445,29 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Krieg gegen die Ukraine: Ukraine: Luftangriff trifft Rotes Kreuz in Kiew",
-     "p": "zeit.de",
-     "h": 0.5,
-     "u": "https://www.zeit.de/news/2026-12/23/ukraine-luftangriff-trifft-rotes-kreuz-in-kiew"
+     "t": "Waffenruhe beginnt – kurz zuvor bombardiert Russland Rotes Kreuz in Kiew",
+     "p": "Blick",
+     "h": 1.2
     },
     {
      "t": "Kurz vor erster Feuerpause: Rotes Kreuz in Kiew steht nach russischen Angriffen in Flammen - „blinde Boshaftigkeit“",
      "p": "Frankfurter Rundschau",
-     "h": 2.3
+     "h": 6.9
     },
     {
      "t": "Erste von drei Waffenruhen in Kraft – kurz vorher trifft russische Drohne Rotes Kreuz in Kiew",
      "p": "RND.de",
-     "h": 2.6
+     "h": 7.1
     },
     {
-     "t": "Russland-Ukraine-Krieg: Luftangriff auf Rotes Kreuz in Kyjiw vor Waffenruhe",
-     "p": "spiegel.de",
-     "h": 2.6,
-     "u": "https://www.spiegel.de/ausland/russland-ukraine-krieg-luftangriff-auf-rotes-kreuz-in-kyjiw-vor-waffenruhe-a-938f3c0a-9a2a-43a7-b3ea-06ae40da6c3e#ref=rss"
+     "t": "Erste von drei Waffenruhen in Kraft – kurz vorher trifft russische Drohne Rotes Kreuz in Kiew",
+     "p": "RND.de",
+     "h": 7.2
     },
     {
-     "t": "Russland-Ukraine-Krieg: Luftangriff auf Rotes Kreuz in Kyjiw vor Waffenruhe",
-     "p": "Spiegel",
-     "h": 2.6
+     "t": "Kurz vor geplanter Waffenruhe: Rotes Kreuz in Kiew brennt",
+     "p": "BILD",
+     "h": 7.2
     }
    ],
    "gross": true,
@@ -476,61 +475,59 @@
   },
   {
    "bereich": "news",
-   "thema": "Kurz vor Waffenruhe: Massive Angriffe Russlands, Tote in der Ukraine",
+   "thema": "Russland setzt über Weihnachten eine 48-stündige Waffenruhe in der Ukraine um.",
    "kategorie": "Geopolitik",
    "score": 19.0,
    "urgency": "HEUTE",
-   "sources": 11,
+   "sources": 10,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
    "tokens": [
-    "ukrain",
     "waffenruh",
-    "massiv",
     "russland",
+    "ukrain",
     "greift",
-    "kurz",
-    "angriff",
-    "attack"
+    "massiv",
+    "weihnacht",
+    "stündig",
+    "nacht"
    ],
    "stichworte": [
-    "Ukraine",
     "Waffenruhe",
-    "massiv",
     "Russland",
+    "Ukraine",
     "greift",
-    "Kurz"
+    "massiv",
+    "Weihnachten"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Krieg gegen die Ukraine: Russland greift Rote-Kreuz-Büros in Kyjiw an",
-     "p": "zeit.de",
-     "h": 0.5,
-     "u": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog"
+     "t": "Russland und die Ukraine halten während der Feiertage zum Jahresende eine Waffenruhe ein.",
+     "p": "Vietnam.vn",
+     "h": 0.9
     },
     {
-     "t": "Russland greift die Ukraine vor verabredeter Waffenruhe massiv an",
-     "p": "tagesschau.de",
-     "h": 1.3,
-     "u": "https://www.tagesschau.de/tagesthemen/video-1706408.html"
+     "t": "Russland setzt über Weihnachten eine 48-stündige Waffenruhe in der Ukraine um.",
+     "p": "Vietnam.vn",
+     "h": 1.4
     },
     {
-     "t": "Russland greift die Ukraine vor verabredeter Waffenruhe massiv an",
-     "p": "tagesschau.de",
-     "h": 1.3
+     "t": "Waffenruhe zwischen der Ukraine und Russland hat begonnen: Wie lange wird sie dauern?",
+     "p": "Visit Ukraine Today",
+     "h": 2.4
     },
     {
-     "t": "Massive Angriffe auf Ukraine vor Waffenruhe",
-     "p": "WDR",
-     "h": 4.7
+     "t": "Russland kündigt eine 48-stündige Waffenruhe in der Ukraine über Weihnachten an.",
+     "p": "Vietnam.vn",
+     "h": 5.3
     },
     {
-     "t": "Kurz vor Waffenruhe massive russische Attacken auf Ukraine",
-     "p": "NÖN.at - Niederösterreichische Nachrichten",
-     "h": 5.0
+     "t": "Russland greift Ukraine kurz vor Waffenruhe an",
+     "p": "SRF",
+     "h": 5.8
     }
    ],
    "gross": true,
