@@ -192,7 +192,21 @@
    "szenen": 6,
    "dauer": 29.0,
    "experiment": null,
-   "reihe": "erklaert"
+   "reihe": "erklaert",
+   "h24": {
+    "views": 130,
+    "reach": 113,
+    "likes": 2,
+    "comments": 1,
+    "saved": 2,
+    "shares": 1,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 6870,
+    "ig_reels_video_view_total_time": 817568,
+    "haltequote": 0.237,
+    "teilen_speichern_pro_1000": 26.5,
+    "abgerufen": "2026-12-24T06:42+00:00"
+   }
   },
   "2026-12-23-galeria": {
    "id": "2026-12-23-galeria",
@@ -217,7 +231,31 @@
     "anleitung": "Hook startet mit der stärksten Zahl groß im Bild (\"18 Monate.\")"
    },
    "reihe": "marken"
+  },
+  "2026-12-24-handelspause": {
+   "id": "2026-12-24-handelspause",
+   "media_id": "17939739849143085",
+   "permalink": "https://www.instagram.com/reel/DhUhd_RhV5i/",
+   "gepostet": "2026-12-24T06:08+00:00",
+   "datum": "2026-12-24",
+   "uhrzeit": "07:08",
+   "wochentag": "Do",
+   "firma": "Handelspause USA China",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Was die Welt bewegt",
+   "hook": "Zollpause verlängert. Doch China prüft laut Reuters einen Exportstopp.",
+   "hook_frage": false,
+   "szenen": 6,
+   "dauer": 32.3,
+   "experiment": {
+    "dimension": "hook",
+    "variante": "schockfakt",
+    "standard": "frage",
+    "anleitung": "Hook als knappe, überraschende Feststellung ohne Frage"
+   },
+   "reihe": "welt"
   }
  },
- "stand": "2026-12-23T23:30+00:00"
+ "stand": "2026-12-24T06:42+00:00"
 }
