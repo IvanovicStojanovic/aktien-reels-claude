@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-24 19:08 UTC",
+ "stand": "2026-12-24 23:42 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2026-12-25",
@@ -9,40 +9,81 @@
   "name": "Kurz erklärt",
   "anleitung": "Die wichtigste Nachricht des Tages, verständlich erklärt, immer mit der Folge für den Zuschauer."
  },
- "heute_produziert": 2,
+ "heute_produziert": 0,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 2084,
+ "meldungen": 1999,
  "trends": {
   "google": [
-   "victor boniface",
-   "kevin allein zu hause",
-   "lok-report",
-   "traumschiff weihnachten 2026",
-   "blockbuster",
-   "cher",
-   "peynir",
-   "25. dezember",
-   "philippe clement",
-   "apple"
+   "julia brendler",
+   "eisenhüttenstadt",
+   "harrison ford",
+   "victoria secret",
+   "erdbeben türkei",
+   "jumanji filme",
+   "dolly parton",
+   "karen gillan",
+   "ricky martin",
+   "macaulay culkin neuer kevin film"
   ],
   "x": [
-   "Christmas",
    "Frohe Weihnachten",
+   "Christmas",
    "Heiligabend",
-   "Pflegeversicherung",
-   "Liebsten",
-   "Merry Xmas",
    "Happy Holidays",
-   "Ebenfalls",
+   "Merry Xmas",
+   "Pflegeversicherung",
+   "Santa",
+   "Rutsch",
    "Bescherung",
-   "Santa"
+   "Kartoffelsalat"
   ]
  },
  "kandidaten": [
   {
+   "company": "Rewe",
+   "score": 21.1,
+   "urgency": "HEUTE",
+   "sources": 11,
+   "keywords": [
+    "marke_im_wandel",
+    "rueckruf_streik_hack"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Aktueller Rückruf bei Rewe, Kaufland, Globus: Schimmelspuren in Lebensmitteln entdeckt",
+     "p": "SOL.DE",
+     "h": 5.3
+    },
+    {
+     "t": "Spendenbetrug auf REWE-Parkplatz in Arzfeld",
+     "p": "Newsflash24",
+     "h": 9.5
+    },
+    {
+     "t": "Im Europa-Center eröffnet REWE einen 1.500 m² großen Supermarkt mit rund 17.000 Produkten",
+     "p": "Secret Berlin",
+     "h": 10.7
+    },
+    {
+     "t": "Einkaufen an Heiligabend 2026: So lange haben Lidl, Aldi, Rewe, Edeka und Co. geöffnet",
+     "p": "SOL.DE",
+     "h": 12.0
+    },
+    {
+     "t": "Edeka und Rewe erwischte es hart: Bäcker-Kette machte 59 Filialen dicht",
+     "p": "DerWesten",
+     "h": 12.8
+    }
+   ],
+   "bereich": "finanzen",
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
    "company": "Edeka",
-   "score": 22.1,
+   "score": 20.1,
    "urgency": "HEUTE",
    "sources": 10,
    "keywords": [
@@ -54,27 +95,27 @@
     {
      "t": "Schon wieder Feuer am Edeka auf Fehmarn: Flammen bedrohen Wohnungen",
      "p": "shz",
-     "h": 2.4
+     "h": 7.0
     },
     {
      "t": "Ein Edeka für die Zukunft: In Bayern entsteht ein Supermarkt zum Zerlegen",
      "p": "Watson.de",
-     "h": 2.6
-    },
-    {
-     "t": "Rückrufe bei Lidl, Rewe, Netto, Edeka und weiteren Märkten: Salmonellen in Geflügelprodukten festgestellt",
-     "p": "SOL.DE",
-     "h": 3.7
+     "h": 7.2
     },
     {
      "t": "Leere Regale bei Edeka: Streit um Preise trifft bekannte Markenprodukte",
      "p": "Giga",
-     "h": 4.6
+     "h": 9.2
     },
     {
      "t": "Blutspendeaktion im Edeka",
      "p": "Sundblick",
-     "h": 7.1
+     "h": 11.7
+    },
+    {
+     "t": "Einkaufen an Heiligabend 2026: So lange haben Lidl, Aldi, Rewe, Edeka und Co. geöffnet",
+     "p": "SOL.DE",
+     "h": 12.0
     }
    ],
    "bereich": "finanzen",
@@ -83,31 +124,94 @@
   },
   {
    "bereich": "news",
-   "thema": "Weihnachts-Feuerpause: Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
+   "thema": "Krieg gegen die Ukraine: Waffenruhe hält laut Selenskyj und Putin weitgehend",
    "kategorie": "Geopolitik",
-   "score": 25.0,
+   "score": 22.0,
    "urgency": "HEUTE",
-   "sources": 10,
+   "sources": 15,
    "trend": [
     "X-Trend: Waffenruhe"
    ],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "selenskyj",
     "waffenruh",
-    "bremst",
+    "hält",
+    "ukrain",
+    "weitgehen",
+    "weihnacht",
+    "putin",
+    "selenskyj",
+    "nacht"
+   ],
+   "stichworte": [
+    "Waffenruhe",
+    "hält",
+    "Ukraine",
+    "weitgehend",
+    "Weihnachten",
+    "Putin"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Krieg gegen die Ukraine: Waffenruhe hält laut Selenskyj und Putin weitgehend",
+     "p": "zeit.de",
+     "h": 0.3,
+     "u": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog"
+    },
+    {
+     "t": "Ukraine-Krieg: Waffenruhe hält weitgehend",
+     "p": "ORF",
+     "h": 1.4
+    },
+    {
+     "t": "Putin: Waffenruhe «wird weitgehend eingehalten»",
+     "p": "Watson",
+     "h": 1.9
+    },
+    {
+     "t": "Vereinbarte Feuerpause - Lage im Ukraine-Krieg nach Beginn der Waffenruhe an Weihnachten weitgehend ruhig",
+     "p": "Deutschlandfunk",
+     "h": 2.7
+    },
+    {
+     "t": "Waffenruhe in der Ukraine: Selenskyj will zwei Wochen ohne Unterbrechung",
+     "p": "Netz Trends",
+     "h": 3.4
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
+   "kategorie": "Geopolitik",
+   "score": 21.4,
+   "urgency": "HEUTE",
+   "sources": 8,
+   "trend": [
+    "X-Trend: Waffenruhe"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "waffenruh",
+    "selenskyj",
     "kreml",
+    "bremst",
     "ngerung",
     "verlänger",
     "verläng",
-    "weihnacht"
+    "blockt"
    ],
    "stichworte": [
-    "Selenskyj",
     "Waffenruhe",
-    "bremst",
+    "Selenskyj",
     "Kreml",
+    "bremst",
     "Verlängerung"
    ],
    "keywords": [
@@ -116,29 +220,209 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Weihnachts-Feuerpause: Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
-     "p": "Tagesspiegel",
-     "h": 3.7
-    },
-    {
      "t": "Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
      "p": "Yahoo Nachrichten",
-     "h": 3.7
+     "h": 8.2
     },
     {
      "t": "Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
      "p": "Hit Radio FFH",
-     "h": 4.2
+     "h": 8.7
     },
     {
      "t": "Selenskyj will Waffenruhe verlängern – Kreml blockt ab",
      "p": "Hasepost",
-     "h": 4.2
+     "h": 8.8
     },
     {
      "t": "Selenskyj will Verlängerung der Waffenruhe - Kreml bremst - Panorama - SZ.de",
      "p": "SZ.de",
-     "h": 4.3
+     "h": 8.8
+    },
+    {
+     "t": "Selenskyj will Waffenruhe verlängern – Russland bremst",
+     "p": "Watson",
+     "h": 11.4
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Wer ist Monika Schnitzer? Die Chefin der Wirtschaftsweisen hinter dem Vorstoß zu Mütterrente und Witwenrente",
+   "kategorie": "Geld & Alltag",
+   "score": 14.8,
+   "urgency": "HEUTE",
+   "sources": 5,
+   "trend": [
+    "X-Trend: Wirtschaftsweise"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "wirtschaf",
+    "schnitz",
+    "tsweis",
+    "mütterren",
+    "witwenren",
+    "enrent",
+    "errent",
+    "monika"
+   ],
+   "stichworte": [
+    "Wirtschaftsweisen",
+    "Schnitzer",
+    "Mütterrente",
+    "Witwenrente"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Wer ist Monika Schnitzer? Die Chefin der Wirtschaftsweisen hinter dem Vorstoß zu Mütterrente und Witwenrente",
+     "p": "Nacionale",
+     "h": 2.1
+    },
+    {
+     "t": "Ökonomin Schnitzer: Chefin der Wirtschaftsweisen für schärfere Pflegereform: „Haus-Verkauf ist zumutbar“",
+     "p": "faz.net",
+     "h": 8.5,
+     "u": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/chefin-der-wirtschaftsweisen-fuer-schaerfere-pflegereform-haus-verkauf-ist-zumutbar-accg-201804549.html"
+    },
+    {
+     "t": "Pflegekosten: Wirtschaftsweise Monika Schnitzer hält Hausverkauf für Pflege für »zumutbar«",
+     "p": "spiegel.de",
+     "h": 12.0,
+     "u": "https://www.spiegel.de/wirtschaft/soziales/pflegekosten-wirtschaftsweise-monika-schnitzer-haelt-hausverkauf-fuer-pflege-fuer-zumutbar-a-f215dd8b-16b0-4aee-b1c0-c49620361c40#ref=rss"
+    },
+    {
+     "t": "Mütterrente und Witwenrente abschaffen: Wirtschfatsweise nimmt zwei Renten ins Visier",
+     "p": "T-Online",
+     "h": 12.4
+    },
+    {
+     "t": "Mütterrente und Witwenrente abschaffen: Wirtschfatsweise nimmt zwei Renten ins Visier",
+     "p": "T-Online",
+     "h": 12.4
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "„Wunderbares Weihnachtsgeschenk“: Trump verlangt von Moskau und Kiew „vollständige“ Einhaltung der Waffenruhe",
+   "kategorie": "Geopolitik",
+   "score": 13.2,
+   "urgency": "WOCHE",
+   "sources": 4,
+   "trend": [
+    "X-Trend: Waffenruhe"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "moskau",
+    "kiew",
+    "weihnacht",
+    "waffenruh",
+    "trump",
+    "einhaltun",
+    "fenruh",
+    "eingehalt"
+   ],
+   "stichworte": [
+    "Moskau",
+    "Kiew",
+    "Weihnachtswaffenruhe",
+    "Waffenruhe",
+    "Trump",
+    "Einhaltung"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Kiew und Moskau: Weihnachtswaffenruhe wird weitgehend eingehalten",
+     "p": "Yahoo Nachrichten",
+     "h": 3.4
+    },
+    {
+     "t": "„Wunderbares Weihnachtsgeschenk“: Trump verlangt von Moskau und Kiew „vollständige“ Einhaltung der Waffenruhe",
+     "p": "Express",
+     "h": 14.2
+    },
+    {
+     "t": "Weihnachten ohne Angriffe: Trump fordert von Kiew und Moskau Einhaltung der Waffenruhe",
+     "p": "n-tv.de",
+     "h": 22.1
+    },
+    {
+     "t": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
+     "p": "tagesschau.de",
+     "h": 24.9,
+     "u": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html"
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Iranische Armee: 4 weitere regelwidrige Öltanker in der Straße von Hormus in Brand geraten",
+   "kategorie": "Geopolitik",
+   "score": 13.1,
+   "urgency": "WOCHE",
+   "sources": 7,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "hormu",
+    "straß",
+    "iran",
+    "weiter",
+    "zerstört",
+    "iranisch",
+    "öltank",
+    "armee"
+   ],
+   "stichworte": [
+    "Hormus",
+    "Straße",
+    "Iran",
+    "weitere",
+    "zerstört",
+    "Iranische"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "IRGC: US-amerikanisches unbemanntes Oberflächenfahrzeug vom Typ „GARC“ in der Straße von Hormus zerstört",
+     "p": "وكالة سبأ",
+     "h": 7.5
+    },
+    {
+     "t": "Iranische Armee: 4 weitere regelwidrige Öltanker in der Straße von Hormus in Brand geraten",
+     "p": "وكالة سبأ",
+     "h": 7.8
+    },
+    {
+     "t": "Iran will die Kontrolle über die Straße von Hormus langfristig behalten",
+     "p": "IDNFinancials",
+     "h": 8.2
+    },
+    {
+     "t": "Iran: US-Seedrohne in Straße von Hormus zerstört",
+     "p": "derStandard.de",
+     "h": 11.1
+    },
+    {
+     "t": "Marine der iranischen Armee: Verbrennung eines Gasschiffes infolge seiner Kollision mit einer Seemine östlich der Straße von Hormus",
+     "p": "وكالة سبأ",
+     "h": 11.9
     }
    ],
    "gross": true,
@@ -154,25 +438,25 @@
    "trend": [
     "X-Trend: Waffenruhe"
    ],
-   "heikel": null,
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
    "tokens": [
     "russland",
     "waffenruh",
     "ukrain",
     "verstöß",
-    "gegenseit",
-    "meld",
     "weihnacht",
-    "krieg"
+    "krieg",
+    "meldet",
+    "meld"
    ],
    "stichworte": [
     "Russland",
     "Waffenruhe",
     "Ukraine",
     "Verstöße",
-    "gegenseitige",
-    "melden"
+    "Weihnachten",
+    "Krieg"
    ],
    "keywords": [
     "zahlen"
@@ -180,316 +464,30 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Europäische Staaten fordern Ausweitung der Waffenruhe – Russland und Ukraine sprechen bereits von Bruch",
-     "p": "Deutschlandfunk",
-     "h": 2.0
+     "t": "Russland und Ukraine werfen sich Verstöße gegen Weihnachtswaffenruhe vor",
+     "p": "Nacionale",
+     "h": 1.4
     },
     {
      "t": "Ukraine und Russland werfen sich begrenzte Verstöße gegen Waffenruhe vor",
      "p": "spiegel.de",
-     "h": 2.8,
+     "h": 7.4,
      "u": "https://www.spiegel.de/ausland/ukraine-und-russland-werfen-sich-begrenzte-verstoesse-gegen-waffenruhe-vor-a-2ed3e78f-f9cb-4d1f-b125-bfe60c119f5f#ref=rss"
     },
     {
      "t": "Ukraine und Russland werfen sich begrenzte Verstöße gegen Waffenruhe vor",
      "p": "Spiegel",
-     "h": 2.8
-    },
-    {
-     "t": "Krieg in der Ukraine: Russland und Ukraine melden gegenseitige Verstöße gegen die Waffenruhe",
-     "p": "DIE ZEIT",
-     "h": 3.5
-    },
-    {
-     "t": "Krieg in der Ukraine: Russland und Ukraine melden gegenseitige Verstöße gegen die Waffenruhe",
-     "p": "DIE ZEIT",
-     "h": 3.5
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "company": "Rewe",
-   "score": 21.1,
-   "urgency": "HEUTE",
-   "sources": 11,
-   "keywords": [
-    "marke_im_wandel",
-    "rueckruf_streik_hack"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Rückrufe bei Lidl, Rewe, Netto, Edeka und weiteren Märkten: Salmonellen in Geflügelprodukten festgestellt",
-     "p": "SOL.DE",
-     "h": 3.7
-    },
-    {
-     "t": "Im Europa-Center eröffnet REWE einen 1.500 m² großen Supermarkt mit rund 17.000 Produkten",
-     "p": "Secret Berlin",
-     "h": 6.1
-    },
-    {
-     "t": "Einkaufen an Heiligabend 2026: So lange haben Lidl, Aldi, Rewe, Edeka und Co. geöffnet",
-     "p": "SOL.DE",
      "h": 7.4
     },
     {
-     "t": "Edeka und Rewe erwischte es hart: Bäcker-Kette machte 59 Filialen dicht",
-     "p": "DerWesten",
-     "h": 8.3
+     "t": "Krieg in der Ukraine: Russland und Ukraine melden gegenseitige Verstöße gegen die Waffenruhe",
+     "p": "DIE ZEIT",
+     "h": 8.0
     },
     {
-     "t": "Tegut wird Rewe: Aushänge in Marktheidenfeld und Karlstadt verraten den Termin für die Neueröffnung",
-     "p": "Main-Post",
-     "h": 9.1
-    }
-   ],
-   "bereich": "finanzen",
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Iranische Armee: 4 weitere regelwidrige Öltanker in der Straße von Hormus in Brand geraten",
-   "kategorie": "Geopolitik",
-   "score": 15.1,
-   "urgency": "HEUTE",
-   "sources": 7,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "straß",
-    "hormu",
-    "iran",
-    "weiter",
-    "zerstört",
-    "iranisch",
-    "armee",
-    "öltank"
-   ],
-   "stichworte": [
-    "Straße",
-    "Hormus",
-    "Iran",
-    "weitere",
-    "zerstört",
-    "Iranische"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "IRGC: US-amerikanisches unbemanntes Oberflächenfahrzeug vom Typ „GARC“ in der Straße von Hormus zerstört",
-     "p": "وكالة سبأ",
-     "h": 2.9
-    },
-    {
-     "t": "Iranische Armee: 4 weitere regelwidrige Öltanker in der Straße von Hormus in Brand geraten",
-     "p": "وكالة سبأ",
-     "h": 3.2
-    },
-    {
-     "t": "Iran will die Kontrolle über die Straße von Hormus langfristig behalten",
-     "p": "IDNFinancials",
-     "h": 3.6
-    },
-    {
-     "t": "Iran: US-Seedrohne in Straße von Hormus zerstört",
-     "p": "derStandard.de",
-     "h": 6.6
-    },
-    {
-     "t": "Marine der iranischen Armee: Verbrennung eines Gasschiffes infolge seiner Kollision mit einer Seemine östlich der Straße von Hormus",
-     "p": "وكالة سبأ",
-     "h": 7.3
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Zweitägige Feuerpause in Kraft: Trump sieht Ukraine-Waffenruhe als \"wichtigen Schritt in Richtung Frieden\"",
-   "kategorie": "Geopolitik",
-   "score": 12.8,
-   "urgency": "WOCHE",
-   "sources": 6,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "ukraine-w",
-    "feuerpaus",
-    "kraft",
-    "zweitägig",
-    "januar",
-    "ford",
-    "trump",
-    "wichtig"
-   ],
-   "stichworte": [
-    "Ukraine-Waffenruhe",
-    "Feuerpause",
-    "Kraft",
-    "Zweitägige",
-    "Januar",
-    "fordern"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Ukraine-Waffenruhe: Europa fordert Feuerpause bis 8. Januar",
-     "p": "Around Prague",
-     "h": 3.9
-    },
-    {
-     "t": "Europas Spitzen fordern durchgehende Waffenruhe in der Ukraine bis 8. Januar",
-     "p": "upday News",
-     "h": 5.5
-    },
-    {
-     "t": "Europäer fordern Ausweitung von Ukraine-Waffenruhe",
-     "p": "Südtirol News",
-     "h": 9.7
-    },
-    {
-     "t": "Ukraine: EU und E5 fordern Waffenruhe bis zum 8. Januar",
-     "p": "AD HOC NEWS",
-     "h": 10.8
-    },
-    {
-     "t": "Zweitägige Feuerpause in Kraft: Trump sieht Ukraine-Waffenruhe als \"wichtigen Schritt in Richtung Frieden\"",
-     "p": "n-tv.de",
-     "h": 17.5
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Krieg in der Ukraine: Weihnachts-Waffenruhe in der Ukraine hält weitgehend",
-   "kategorie": "Geopolitik",
-   "score": 16.8,
-   "urgency": "HEUTE",
-   "sources": 6,
-   "trend": [
-    "X-Trend: Waffenruhe"
-   ],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "kleinteilig": false,
-   "tokens": [
-    "hält",
-    "weitgehen",
-    "ukrain",
-    "weihnacht",
-    "waffenruh",
-    "krieg",
-    "offenbar",
-    "fenruh"
-   ],
-   "stichworte": [
-    "hält",
-    "weitgehend",
-    "Ukraine",
-    "Weihnachts-Waffenruhe",
-    "Waffenruhe",
-    "Krieg"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Krieg in der Ukraine: Weihnachts-Waffenruhe in der Ukraine hält weitgehend",
-     "p": "sueddeutsche.de",
-     "h": 0.3,
-     "u": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-weihnachten-kiew-russland-li.3597521"
-    },
-    {
-     "t": "Waffenruhe hält offenbar weitgehend",
-     "p": "ZDFheute",
-     "h": 4.6
-    },
-    {
-     "t": "Weihnachtswaffenruhe in der Ukraine hält weitgehend",
-     "p": "Südtirol News",
-     "h": 4.8
-    },
-    {
-     "t": "Waffenruhe in Ukraine hält nur teilweise",
-     "p": "Hasepost",
-     "h": 6.3
-    },
-    {
-     "t": "Ukraine-Waffenruhe hält offenbar weitgehend – beide Seiten melden Verstöße",
-     "p": "Berliner Zeitung",
-     "h": 11.9
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Ukraine-Krieg: Tote bei russischen Verstößen gegen Waffenruhe",
-   "kategorie": "Geopolitik",
-   "score": 16.6,
-   "urgency": "HEUTE",
-   "sources": 6,
-   "trend": [
-    "X-Trend: Waffenruhe"
-   ],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "kleinteilig": false,
-   "tokens": [
-    "waffenruh",
-    "russisch",
-    "ukraine-k",
-    "verstöß",
-    "angriff",
-    "tote",
-    "meldet",
-    "russland"
-   ],
-   "stichworte": [
-    "Waffenruhe",
-    "russischen",
-    "Ukraine-Krieg",
-    "Verstößen",
-    "Angriffe",
-    "Tote"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Ukraine-Krieg: Tote bei russischen Verstößen gegen Waffenruhe",
-     "p": "Kurier",
-     "h": 3.1
-    },
-    {
-     "t": "Ukraine-Krieg: Russland meldet Verstöße gegen Waffenruhe",
-     "p": "TAG24",
-     "h": 8.4
-    },
-    {
-     "t": "Selenskyj meldet Treffer: Erste ballistische Ukraine-Rakete schlägt bei russischen Truppen ein",
-     "p": "Merkur.de",
-     "h": 21.9
-    },
-    {
-     "t": "MDR aktuell 19:30 Uhr - Massive russische Angriffe vor Waffenruhe im Ukraine-Krieg - hier anschauen",
-     "p": "ARD Mediathek",
-     "h": 22.1
-    },
-    {
-     "t": "Vor Waffenruhe: Kiew und Moskau warnen einander vor Verstößen - Tote bei russischen Angriffen",
-     "p": "Yahoo Nachrichten",
-     "h": 23.0
+     "t": "Krieg in der Ukraine: Russland und Ukraine melden gegenseitige Verstöße gegen die Waffenruhe",
+     "p": "DIE ZEIT",
+     "h": 8.0
     }
    ],
    "gross": true,
