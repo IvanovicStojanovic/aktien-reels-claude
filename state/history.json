@@ -121,5 +121,23 @@
    "insolvenz",
    "warenhaus"
   ]
+ },
+ {
+  "company": "Handelspause USA China",
+  "date": "2026-12-24",
+  "ts": "2026-12-24T04:31:26+00:00",
+  "id": "2026-12-24-handelspause",
+  "status": "entwurf",
+  "media_id": null,
+  "bereich": "news",
+  "tokens": [
+   "verlänger",
+   "china",
+   "trump",
+   "handelsst",
+   "zollstrei",
+   "usa",
+   "juli"
+  ]
  }
 ]
