@@ -230,7 +230,21 @@
     "standard": "frage",
     "anleitung": "Hook startet mit der stärksten Zahl groß im Bild (\"18 Monate.\")"
    },
-   "reihe": "marken"
+   "reihe": "marken",
+   "h24": {
+    "views": 115,
+    "reach": 105,
+    "likes": 2,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 5551,
+    "ig_reels_video_view_total_time": 605079,
+    "haltequote": 0.18,
+    "teilen_speichern_pro_1000": 0.0,
+    "abgerufen": "2026-12-24T19:14+00:00"
+   }
   },
   "2026-12-24-handelspause": {
    "id": "2026-12-24-handelspause",
@@ -255,7 +269,26 @@
     "anleitung": "Hook als knappe, überraschende Feststellung ohne Frage"
    },
    "reihe": "welt"
+  },
+  "2026-12-24-ricarda-lang": {
+   "id": "2026-12-24-ricarda-lang",
+   "media_id": "17952806697068844",
+   "permalink": "https://www.instagram.com/reel/DhVXW1MTGrd/",
+   "gepostet": "2026-12-24T13:59+00:00",
+   "datum": "2026-12-24",
+   "uhrzeit": "14:59",
+   "wochentag": "Do",
+   "firma": "Ricarda Lang",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Kurz erklärt",
+   "hook": "Ein Witz über Merz. Dann entschuldigt sich Ricarda Lang.",
+   "hook_frage": false,
+   "szenen": 6,
+   "dauer": 30.7,
+   "experiment": null,
+   "reihe": "erklaert"
   }
  },
- "stand": "2026-12-24T06:42+00:00"
+ "stand": "2026-12-24T19:14+00:00"
 }
