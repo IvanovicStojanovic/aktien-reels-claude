@@ -2,7 +2,7 @@ name: Tonspur Testvideo (nur ansehen)
 on:
   push:
     branches: ["claude/project-thread-5ysm4m"]
-    paths: ["proben/ton-galeria.json"]
+    paths: ["proben/ton-galeria.json", "engine/tonspur_test.py"]
 permissions:
   contents: write
 jobs:

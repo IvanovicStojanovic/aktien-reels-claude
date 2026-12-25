@@ -13,6 +13,9 @@ shutil.copy(dur, out + "/durations.json")
 from faster_whisper import WhisperModel  # noqa: E402
 m = WhisperModel("medium", device="cpu", compute_type="int8")
 text = " ".join(b["say"] for s in item["spec"]["scenes"] for b in s["beats"])
-seg, _ = m.transcribe(wav, language="de", word_timestamps=True, initial_prompt=text)
+import subprocess
+import numpy as np
+roh = subprocess.run(["ffmpeg", "-v", "error", "-i", wav, "-ar", "16000", "-ac", "1", "-f", "f32le", "-"], capture_output=True, check=True).stdout
+seg, _ = m.transcribe(np.frombuffer(roh, np.float32), language="de", word_timestamps=True, initial_prompt=text)
 w = [{"w": x.word.strip(), "s": round(float(x.start), 3), "e": round(float(x.end), 3)} for s in seg for x in s.words]
 json.dump(w, open(out + "/words.json", "w"), ensure_ascii=False, indent=0)
