@@ -1,0 +1,5 @@
+TV-2022.10-Neutral: 8 Dateien, z. B. ['TV-2022.10-Neutral/train-00000-of-00008.parquet', 'TV-2022.10-Neutral/train-00001-of-00008.parquet', 'TV-2022.10-Neutral/train-00002-of-00008.parquet']
+Vorlage neutral fehlt: pyarrow requires NumPy 2.0 or newer, found 1.26.4
+TV-2021.06-Emotional: 2 Dateien, z. B. ['TV-2021.06-Emotional/train-00000-of-00002.parquet', 'TV-2021.06-Emotional/train-00001-of-00002.parquet']
+Vorlage emotional fehlt: pyarrow requires NumPy 2.0 or newer, found 1.26.4
+Modell geladen in 28 s
