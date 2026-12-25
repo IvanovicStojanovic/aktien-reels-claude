@@ -1,0 +1,320 @@
+{
+ "id": "2026-12-25-ricarda-lang-2",
+ "company": "Ricarda Lang",
+ "bereich": "news",
+ "reihe": "erklaert",
+ "urgency": "HEUTE",
+ "heikel": null,
+ "themen_tokens": [
+  "lang",
+  "merz",
+  "ricarda",
+  "entschuld",
+  "therapie-",
+  "prien",
+  "weihnachtsvideo"
+ ],
+ "intern": "Interessant: Neuauflage des bisher stärksten Reels mit neuem Hook und neuer Entwicklung (Video nicht mehr abrufbar, Kritik von Karin Prien).",
+ "gespraech": "Das Grünen-Video mit dem Therapie-Witz über Kanzler Merz ist laut mehreren Medien nicht mehr abrufbar, CDU-Ministerin Prien kritisiert den Witz, und Ricarda Lang hat um Entschuldigung gebeten.",
+ "folge": null,
+ "experiment": null,
+ "caption": "Ricarda Lang macht einen Witz über Friedrich Merz, und jetzt ist das Weihnachtsvideo der Grünen-Fraktion offenbar weg. Laut Tagesspiegel ist es inzwischen offenbar entfernt, laut inFranken nicht mehr verfügbar. Lang nennt den Witz selbst eine „blöde Aktion“ und hat Merz um Entschuldigung gebeten. Ob er sie annimmt, war laut inFranken am Donnerstag nicht bekannt.\n\nWürdest du sie annehmen?\n\nQuellen: dpa, Tagesspiegel, inFranken, exxpress\nStand: Freitagabend. Mit KI erstellt.\nTitelbild: Foto von Harald Krichel · CC BY-SA 4.0 · Wikimedia Commons\n\n#news #politik #merz #ricardalang #grüne #cdu",
+ "erster_kommentar": "War der Witz für dich harmlos oder ging er zu weit?",
+ "story": {
+  "text": "Ein Witz über Merz. Und wo ist das *Video*?",
+  "land": "DE"
+ },
+ "titelbild": {
+  "zeilen": [
+   "NACH MERZ-WITZ:",
+   "VIDEO *WEG*"
+  ],
+  "land": [
+   "DE"
+  ],
+  "person": true,
+  "foto": {
+   "kind": "photo",
+   "wiki": "Ricarda Lang",
+   "query": "Ricarda Lang",
+   "person": true
+  }
+ },
+ "facts": [
+  {
+   "kind": "einordnung",
+   "text": "Laut Tagesspiegel ist das Weihnachtsvideo der Grünen-Bundestagsfraktion mit Ricarda Langs Witz über Friedrich Merz „inzwischen offenbar“ entfernt. Laut inFranken (24. Dezember 2026) ist es mittlerweile nicht mehr verfügbar, laut exxpress (25. Dezember 2026) auf TikTok und Instagram nicht mehr abrufbar. Ein Grund für das Entfernen wird nicht genannt.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/politik/ne-das-muss-nicht-sein-ricarda-lang-bittet-fur-therapie-witz-uber-merz-um-entschuldigung-16449616.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.infranken.de/deutschland/therapie-witz-gegen-den-kanzler-prominente-gruene-entschuldigt-sich-bei-merz-art-6420748",
+     "tier": "B"
+    },
+    {
+     "url": "https://exxpress.at/politik/unterhose-oder-therapie-fuer-merz-ricarda-langs-witz-geht-nach-hinten-los/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa und Tagesspiegel schlagen Grünen-Politikerinnen in dem Video Geschenke für Politiker der Union vor, darunter Kanzler Friedrich Merz (CDU), Wirtschaftsministerin Katherina Reiche (CDU) und Innenminister Alexander Dobrindt (CSU).",
+   "sources": [
+    {
+     "url": "https://www.stuttgarter-zeitung.de/politik/video-der-gruenen-bundestagsfraktion-ricarda-lang-entschuldigt-sich-bei-merz-nach-therapie-witz-79892897.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.nordkurier.de/politik/bloede-aktion-ricarda-lang-entschuldigt-sich-bei-kanzler-merz-fuer-therapie-witz-5108420",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/politik/ne-das-muss-nicht-sein-ricarda-lang-bittet-fur-therapie-witz-uber-merz-um-entschuldigung-16449616.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa wird in dem Video gefragt, was Charlotte Merz ihrem Mann, dem Kanzler, zu Weihnachten schenkt. Franziska Brantner tippt auf eine Unterhose, Ricarda Lang antwortet: „Eine Therapie?“",
+   "sources": [
+    {
+     "url": "https://www.stuttgarter-zeitung.de/politik/video-der-gruenen-bundestagsfraktion-ricarda-lang-entschuldigt-sich-bei-merz-nach-therapie-witz-79892897.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.nordkurier.de/politik/bloede-aktion-ricarda-lang-entschuldigt-sich-bei-kanzler-merz-fuer-therapie-witz-5108420",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/politik/ne-das-muss-nicht-sein-ricarda-lang-bittet-fur-therapie-witz-uber-merz-um-entschuldigung-16449616.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Tagesspiegel schrieb Bundesbildungsministerin Karin Prien (CDU) auf X an Ricarda Lang gerichtet: „Damit müsst ihr aufhören. Das macht soviel kaputt“.",
+   "sources": [
+    {
+     "url": "https://x.com/PrienKarin",
+     "tier": "A",
+     "konto_offiziell": true
+    },
+    {
+     "url": "https://www.tagesspiegel.de/politik/ne-das-muss-nicht-sein-ricarda-lang-bittet-fur-therapie-witz-uber-merz-um-entschuldigung-16449616.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa und Tagesspiegel nannte Ricarda Lang den Witz auf X eine „blöde Aktion“ und bat Friedrich Merz persönlich um Entschuldigung. Sie bestätigte der dpa, ihn schriftlich kontaktiert zu haben.",
+   "sources": [
+    {
+     "url": "https://www.stuttgarter-zeitung.de/politik/video-der-gruenen-bundestagsfraktion-ricarda-lang-entschuldigt-sich-bei-merz-nach-therapie-witz-79892897.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.nordkurier.de/politik/bloede-aktion-ricarda-lang-entschuldigt-sich-bei-kanzler-merz-fuer-therapie-witz-5108420",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/politik/ne-das-muss-nicht-sein-ricarda-lang-bittet-fur-therapie-witz-uber-merz-um-entschuldigung-16449616.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut inFranken (24. Dezember 2026) ist bislang nicht bekannt, ob Friedrich Merz reagiert hat und ob er die Entschuldigung annimmt.",
+   "sources": [
+    {
+     "url": "https://www.infranken.de/deutschland/therapie-witz-gegen-den-kanzler-prominente-gruene-entschuldigt-sich-bei-merz-art-6420748",
+     "tier": "B"
+    },
+    {
+     "url": "https://exxpress.at/politik/unterhose-oder-therapie-fuer-merz-ricarda-langs-witz-geht-nach-hinten-los/",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Politik · Grüne und CDU",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Kurz erklärt",
+    "accent": "amber",
+    "text": "Lang witzelt über *Merz*. Jetzt ist das Video *weg*.",
+    "bg": {
+     "kind": "photo",
+     "wiki": "Ricarda Lang",
+     "query": "Ricarda Lang",
+     "person": true,
+     "focus": [
+      0.5,
+      0.14
+     ]
+    },
+    "source": "Quellen: Tagesspiegel, inFranken",
+    "beats": [
+     {
+      "say": "Ricarda Lang witzelt über Merz, jetzt ist das Video laut Tagesspiegel offenbar weg.",
+      "stage": 0
+     },
+     {
+      "say": "Was sagte sie?",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Es geht um Geschenke",
+    "media": {
+     "kind": "photo",
+     "wiki": "Friedrich Merz",
+     "query": "Friedrich Merz",
+     "person": true
+    },
+    "source": "Quelle: dpa",
+    "beats": [
+     {
+      "say": "Darin geht es laut dpa um Geschenke.",
+      "stage": 0
+     },
+     {
+      "say": "Was bekommt der Kanzler von seiner Frau?",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Lang: „Eine Therapie?“",
+    "media": {
+     "kind": "photo",
+     "wiki": "Ricarda Lang",
+     "query": "Ricarda Lang",
+     "person": true
+    },
+    "source": "Quelle: dpa",
+    "beats": [
+     {
+      "say": "Laut dpa tippt Franziska Brantner auf eine Unterhose, Ricarda Lang auf... eine Therapie.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "„Das macht so viel kaputt“",
+    "media": {
+     "kind": "photo",
+     "wiki": "Karin Prien",
+     "query": "Karin Prien",
+     "person": true
+    },
+    "source": "Quelle: Karin Prien (X), laut Tagesspiegel",
+    "beats": [
+     {
+      "say": "Das macht so viel kaputt, schreibt CDU-Ministerin Karin Prien laut Tagesspiegel.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "„Blöde Aktion“",
+    "media": {
+     "kind": "photo",
+     "wiki": "Ricarda Lang",
+     "query": "Ricarda Lang",
+     "person": true
+    },
+    "source": "Quellen: Ricarda Lang (X), dpa",
+    "beats": [
+     {
+      "say": "Und wie reagiert Lang?",
+      "stage": 0
+     },
+     {
+      "say": "Sie nennt es laut dpa eine blöde Aktion und bittet Merz um Entschuldigung.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Würdest du die Entschuldigung annehmen?",
+    "bg": {
+     "kind": "photo",
+     "wiki": "Friedrich Merz",
+     "query": "Friedrich Merz",
+     "person": true
+    },
+    "lines": [
+     "Quellen: dpa, Tagesspiegel, inFranken, exxpress",
+     "Stand: Freitagabend",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Würdest du die Entschuldigung annehmen?",
+      "stage": 0
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "geprueft": 6,
+  "probleme": [],
+  "nicht_pruefbar": [
+   "Die Einblendung „Grünen-Chefin“ unter Franziska Brantner (ca. Sekunde 11 bis 12,5) steht nicht in den facts. Sie widerspricht ihnen nicht, ist aber dort nicht belegt.",
+   "Das fertige Titelbild lag nicht als Bild vor. Geprüft ist nur der Text im Auftrag („NACH MERZ-WITZ: VIDEO WEG“), er ist durch inFranken und exxpress gedeckt.",
+   "Die Tonspur wurde nicht abgehört. Der Sprechtext ist nur über item.json, words.json und die Untertitel geprüft.",
+   "Fakt 4: X-Post von Karin Prien nicht direkt geöffnet, Zitat nur über den Tagesspiegel bestätigt (erster Prüfer)."
+  ],
+  "agent": "unabhaengig"
+ },
+ "cover_ms": 3300,
+ "titelbild_tag": "2026-12-25",
+ "titelbild_datei": "drafts/2026-12-25-ricarda-lang-2_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [],
+  "werte": {
+   "dauer": 26.6,
+   "groesse_mb": 22.5,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.8,
+   "spitze_dbfs": -1.4,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 3.01
+  }
+ },
+ "render": {
+  "run_id": "51851170973",
+  "artifact": "reels-neu-2",
+  "ts": "2026-12-25T21:34:42+00:00"
+ },
+ "sichtkontrolle": {
+  "ok": true,
+  "probleme": [],
+  "durch": "claude",
+  "ts": "2026-12-25T21:35:06+00:00"
+ }
+}
