@@ -1,37 +1,39 @@
 #!/usr/bin/env python3
-# Lauf 2 (nach Freischaltung)
-"""Nur Hoerproben: Gemini-TTS mit Regieanweisung zum Spannungsaufbau (kostet wenige Cent).
-Ganzes Skript am Stueck -> proben/ton/<id>_gemini_<name>.mp3, Fehler in proben/ton/gemini_ergebnis.txt"""
-import glob, json, os, subprocess, sys
+"""Hoerproben Chirp Charon mit Takt-Nachbearbeitung, gleicher Text wie proben/cb-text.json.
+A: wie jetzt (Tempo 1,15, Szene am Stueck). B: Tempo 1,0 gesprochen, Pausen auf 0,25 s gekuerzt, danach 1,18x beschleunigt."""
+import json, os, subprocess, sys, wave
+import numpy as np
 sys.path.insert(0, os.path.dirname(__file__))
 import tts  # noqa: E402
-import gemini_api  # noqa: E402
-P_BOGEN = ("Lies diesen Text wie ein packender Erzähler eines viralen Nachrichten-Reels. Starte sofort mit Spannung. "
-           "Baue die Spannung Satz für Satz auf: Stimme und Tempo steigen leicht an, bis zur Auflösung. "
-           "Mach vor der Pointe nach den drei Punkten eine kurze Pause. Betone die Schlüsselwörter deutlich, "
-           "Fragen klingen wirklich fragend. Zügiges Tempo, natürlicher Rhythmus, nie monoton, nie wie ein Nachrichtensprecher.")
-P_DOKU = ("Sprich wie der Erzähler einer spannenden Doku über Politik: eindringlich, etwas geheimnisvoll, mit steigender "
-          "Spannung bis zur letzten Frage. Kurze Pausen vor wichtigen Wendungen, Schlüsselwörter betonen, zügig und lebendig.")
-VARIANTEN = [("charon_bogen", "Charon", P_BOGEN), ("fenrir_bogen", "Fenrir", P_BOGEN),
-             ("puck_bogen", "Puck", P_BOGEN), ("orus_bogen", "Orus", P_BOGEN), ("charon_doku", "Charon", P_DOKU)]
 os.makedirs("proben/ton", exist_ok=True)
-log = []
-for f in sorted(glob.glob("proben/ton-*.json")):
-    item = json.load(open(f, encoding="utf-8"))
-    text = " ".join(b["say"] for sc in item["spec"]["scenes"] for b in sc["beats"])
-    modelle = None
-    for name, stimme, prompt in VARIANTEN:
-        try:
-            wav = f"/tmp/{name}.wav"
-            m, weg = gemini_api.sprich(tts.sprechtext(text), prompt, stimme, wav, modelle)
-            modelle = [m]
-            name = f"{name}"
-            log.append(f"Modell {m} ueber {weg}")
-            out = f"proben/ton/{item['id']}_gemini_{name}.mp3"
-            subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-b:a", "128k", out])
-            d = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out]))
-            log.append(f"ok {name} {d:.1f} s")
-        except Exception as e:  # noqa: BLE001
-            log.append(f"fehlt {name}: {str(e)[:300]}")
-        print(log[-1], flush=True)
-open("proben/ton/gemini_ergebnis.txt", "w").write("\n".join(log) + "\n")
+szenen = json.load(open("proben/cb-text.json"))["szenen"]
+SR = tts.SR
+
+def lesen(p):
+    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", p, "-ar", str(SR), "-ac", "1", "-sample_fmt", "s16", p + ".n.wav"])
+    with wave.open(p + ".n.wav") as r:
+        return np.frombuffer(r.readframes(r.getnframes()), dtype=np.int16)
+
+def pausen_kuerzen(x, max_s=0.25):
+    hop = int(SR * 0.01); n = len(x) // hop
+    rms = np.sqrt((x[:n * hop].astype(np.float32).reshape(n, hop) ** 2).mean(1))
+    still = rms < max(rms.max() * 0.03, 1.0)
+    keep = np.ones(n, bool); run = 0
+    for i, s in enumerate(still):
+        run = run + 1 if s else 0
+        if run > max_s * 100: keep[i] = False
+    return np.concatenate([x[i * hop:(i + 1) * hop] for i in range(n) if keep[i]])
+
+for name, rate, nach in [("chirp_A_wie_jetzt", "1.15", False), ("chirp_B_takt", "1.0", True)]:
+    eng = tts.Google("de-DE-Chirp3-HD-Charon", rate)
+    teile = []
+    for i, s in enumerate(szenen):
+        p = f"/tmp/{name}{i}.wav"; eng.say(s, p); x = lesen(p)
+        if nach: x = pausen_kuerzen(x)
+        teile += [x, np.zeros(int(SR * (0.2 if nach else 0.18)), np.int16)]
+    y = np.concatenate(teile); wav = f"/tmp/{name}.wav"
+    with wave.open(wav, "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(y.tobytes())
+    af = "atempo=1.18," if nach else ""
+    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-af", af + "loudnorm=I=-15:TP=-1.5", "-b:a", "128k", f"proben/ton/{name}.mp3"])
+    print("ok", name)
