@@ -1,55 +1,20 @@
-fehlt charon_bogen: gemini-3.8-flash-tts generateContent 403: {
+fehlt charon_bogen: gemini-3.8-flash-tts generateContent 402: {
   "error": {
-    "code": 403,
-    "message": "Permission denied on the service.",
-    "status": "PERMISSION_DENIED",
-    "details": [
-      {
-        "@type": | gemini-3.8-flash-tts interactions 403: [{
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage y | gemini-3.8-flash-tts interactions 402: {"error":{"message":"Your prepayment credits are deplete
+fehlt fenrir_bogen: gemini-3.8-flash-tts generateContent 402: {
   "error": {
-    "code": 403,
-    "message": "Permiss
-fehlt fenrir_bogen: gemini-3.8-flash-tts generateContent 403: {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage y | gemini-3.8-flash-tts interactions 402: {"error":{"message":"Your prepayment credits are deplete
+fehlt puck_bogen: gemini-3.8-flash-tts generateContent 402: {
   "error": {
-    "code": 403,
-    "message": "Permission denied on the service.",
-    "status": "PERMISSION_DENIED",
-    "details": [
-      {
-        "@type": | gemini-3.8-flash-tts interactions 403: [{
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage y | gemini-3.8-flash-tts interactions 402: {"error":{"message":"Your prepayment credits are deplete
+fehlt orus_bogen: gemini-3.8-flash-tts generateContent 402: {
   "error": {
-    "code": 403,
-    "message": "Permiss
-fehlt puck_bogen: gemini-3.8-flash-tts generateContent 403: {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage y | gemini-3.8-flash-tts interactions 402: {"error":{"message":"Your prepayment credits are deplete
+fehlt charon_doku: gemini-3.8-flash-tts generateContent 402: {
   "error": {
-    "code": 403,
-    "message": "Permission denied on the service.",
-    "status": "PERMISSION_DENIED",
-    "details": [
-      {
-        "@type": | gemini-3.8-flash-tts interactions 403: [{
-  "error": {
-    "code": 403,
-    "message": "Permiss
-fehlt orus_bogen: gemini-3.8-flash-tts generateContent 403: {
-  "error": {
-    "code": 403,
-    "message": "Permission denied on the service.",
-    "status": "PERMISSION_DENIED",
-    "details": [
-      {
-        "@type": | gemini-3.8-flash-tts interactions 403: [{
-  "error": {
-    "code": 403,
-    "message": "Permiss
-fehlt charon_doku: gemini-3.8-flash-tts generateContent 403: {
-  "error": {
-    "code": 403,
-    "message": "Permission denied on the service.",
-    "status": "PERMISSION_DENIED",
-    "details": [
-      {
-        "@type": | gemini-3.8-flash-tts interactions 403: [{
-  "error": {
-    "code": 403,
-    "message": "Permiss
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage y | gemini-3.8-flash-tts interactions 402: {"error":{"message":"Your prepayment credits are deplete
