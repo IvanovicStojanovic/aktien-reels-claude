@@ -301,7 +301,21 @@
    "szenen": 6,
    "dauer": 30.7,
    "experiment": null,
-   "reihe": "erklaert"
+   "reihe": "erklaert",
+   "h24": {
+    "views": 921,
+    "reach": 786,
+    "likes": 2,
+    "comments": 1,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 6,
+    "ig_reels_avg_watch_time": 10468,
+    "ig_reels_video_view_total_time": 8343660,
+    "haltequote": 0.341,
+    "teilen_speichern_pro_1000": 2.5,
+    "abgerufen": "2026-12-25T18:59+00:00"
+   }
   },
   "2026-12-25-pflege-haus": {
    "id": "2026-12-25-pflege-haus",
@@ -321,7 +335,26 @@
    "dauer": 33.4,
    "experiment": null,
    "reihe": "erklaert"
+  },
+  "2026-12-25-berlin-steuern": {
+   "id": "2026-12-25-berlin-steuern",
+   "media_id": "18136599836488603",
+   "permalink": "https://www.instagram.com/reel/DhX5aaaNx99/",
+   "gepostet": "2026-12-25T13:35+00:00",
+   "datum": "2026-12-25",
+   "uhrzeit": "14:35",
+   "wochentag": "Fr",
+   "firma": "Berlin Steuern",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Kurz erklärt",
+   "hook": "Steigen in Berlin bald die Steuern?",
+   "hook_frage": true,
+   "szenen": 6,
+   "dauer": 32.7,
+   "experiment": null,
+   "reihe": "erklaert"
   }
  },
- "stand": "2026-12-25T06:56+00:00"
+ "stand": "2026-12-25T18:59+00:00"
 }
