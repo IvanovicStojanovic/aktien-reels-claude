@@ -1,0 +1,261 @@
+{
+ "id": "2026-12-25-pflege-haus",
+ "company": "Pflege und Eigenheim",
+ "bereich": "news",
+ "reihe": "erklaert",
+ "urgency": "HEUTE",
+ "heikel": null,
+ "themen_tokens": [
+  "schnitz",
+  "wirtschaf",
+  "zumutbar",
+  "verkauf",
+  "hausverka",
+  "tsweis",
+  "pflege"
+ ],
+ "intern": "Interessant: Streitthema, das Familien mit Haus und pflegebedürftigen Eltern direkt betrifft.",
+ "gespraech": "Viele Redaktionen berichten: Die Chefin der Wirtschaftsweisen hält es für zumutbar, für die Pflege das Eigenheim zu verkaufen. Der Streit trifft Familien mit Haus, Sozialverbände lehnten einen ähnlichen Vorstoß im Mai ab.",
+ "folge": {
+  "satz": "Wer ins Pflegeheim kommt, zahlt im ersten Jahr im Schnitt 3.364 Euro im Monat selbst.",
+  "fakt": 3
+ },
+ "experiment": null,
+ "caption": "Das eigene Haus verkaufen, um die Pflege zu zahlen? Monika Schnitzer, Chefin der Wirtschaftsweisen, hält das laut Rheinischer Post für zumutbar. Es ist ein Vorschlag. Im Pflegeheim zahlen Bewohner laut vdek im ersten Jahr im Schnitt 3.364 Euro im Monat selbst (Stand 1. Juli 2026).\n\nWas meinst du: Soll das Eigenheim für die Pflege eingesetzt werden?\n\nQuellen: Rheinische Post, dpa, vdek, § 90 SGB XII, ZDFheute, Berliner Zeitung\nMit KI erstellt.\n\n#news #pflege #eigenheim #pflegeheim #familie #politik",
+ "erster_kommentar": "Habt ihr in der Familie schon einmal darüber gesprochen, wer die Pflege später bezahlt?",
+ "story": {
+  "text": "Muss das *Haus* für die Pflege weg?",
+  "land": "DE"
+ },
+ "titelbild": {
+  "zeilen": [
+   "HAUS VERKAUFEN",
+   "FÜR DIE *PFLEGE?*"
+  ],
+  "land": [
+   "DE"
+  ],
+  "foto": {
+   "kind": "photo",
+   "commons": "File:Modern house exterior with red roof and landscaped garden under clear blue sky.jpg",
+   "query": "Einfamilienhaus Garten"
+  }
+ },
+ "facts": [
+  {
+   "kind": "einordnung",
+   "text": "Laut Rheinischer Post (24. Dezember 2026, aufgegriffen von dpa und AFP) hält Monika Schnitzer, Chefin der Wirtschaftsweisen, einen Verkauf des Eigenheims zur Finanzierung der Pflege für zumutbar. Sie sagte: „Die Pflegeversicherung ist kein Programm zum Erbenschutz.“",
+   "sources": [
+    {
+     "url": "https://www.handelsblatt.com/politik/deutschland/pflege-im-alter-wirtschaftsweise-haelt-hausverkauf-im-pflegefall-fuer-zumutbar/100280139.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101591304/schnitzer-wirtschaftsweise-schlaegt-hausverkauf-als-pflegefinanzierung-vor.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.ariva.de/news/wirtschaftsweise-hausverkauf-im-pflegefall-zumutbar-12251288",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Handelsblatt (dpa) und buerger-geld.org ist das eine Forderung von Schnitzer. Beschlossen ist sie nicht, der Sachverständigenrat macht nur Vorschläge.",
+   "sources": [
+    {
+     "url": "https://www.handelsblatt.com/politik/deutschland/pflege-im-alter-wirtschaftsweise-haelt-hausverkauf-im-pflegefall-fuer-zumutbar/100280139.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.buerger-geld.org/news/pflege/haus-verkaufen-fuer-die-pflege-wirtschaftsweise-schnitzer-haelt-das-fuer-zumutbar/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Pflegeheimbewohner zahlen im ersten Aufenthaltsjahr im bundesweiten Durchschnitt 3.364 Euro im Monat selbst (vdek, Stand 1. Juli 2026).",
+   "sources": [
+    {
+     "url": "https://www.vdek.com/presse/pressemitteilungen/2026/stationaere-pflege-eigenanteile-juli-2026.html",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.buerger-geld.org/news/pflege/haus-verkaufen-fuer-die-pflege-wirtschaftsweise-schnitzer-haelt-das-fuer-zumutbar/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Bei der Sozialhilfe (Hilfe zur Pflege) gilt nach § 90 Absatz 2 Nummer 8 SGB XII: Ein angemessenes Hausgrundstück ist geschützt, wenn die pflegebedürftige Person oder ihr Ehepartner darin wohnt und nach ihrem Tod Angehörige darin wohnen sollen. In der Regel bleibt das Haus damit geschützt, solange der Ehepartner dort lebt.",
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/sgb_12/__90.html",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.buerger-geld.org/news/pflege/haus-verkaufen-fuer-die-pflege-wirtschaftsweise-schnitzer-haelt-das-fuer-zumutbar/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut ZDFheute und Berliner Zeitung (29. Mai 2026) lehnte Verena Bentele, Präsidentin des Sozialverbands VdK, einen ähnlichen Vorstoß des CDU-Politikers Albert Stegemann ab. Er hatte gefordert, auch das Eigenheim für die Pflege einzusetzen.",
+   "sources": [
+    {
+     "url": "https://www.zdfheute.de/politik/deutschland/pflege-finanzierung-vermoegen-eigenleistung-reform-100.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.berliner-zeitung.de/article/eigenheim-fuer-pflegekosten-spd-und-sozialverbaende-gehen-auf-distanz-zur-union-10043703",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Pflege · Eigenheim",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Kurz erklärt",
+    "accent": "amber",
+    "text": "Das *Haus* verkaufen, um die *Pflege* zu zahlen?",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:Modern house exterior with red roof and landscaped garden under clear blue sky.jpg",
+     "query": "Einfamilienhaus Garten"
+    },
+    "beats": [
+     {
+      "say": "Das eigene Haus verkaufen, um die Pflege zu zahlen?",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Die Forderung",
+    "ort": {
+     "land": "DE"
+    },
+    "cards": [
+     {
+      "big": "Monika Schnitzer",
+      "small": "Chefin der Wirtschaftsweisen",
+      "color": "amber",
+      "stage": 0,
+      "photo": {
+       "wiki": "Monika Schnitzer",
+       "query": "Monika Schnitzer"
+      }
+     }
+    ],
+    "source": "Quellen: Rheinische Post, dpa",
+    "beats": [
+     {
+      "say": "Monika Schnitzer, Chefin der Wirtschaftsweisen, hält das laut Rheinischer Post für zumutbar.",
+      "stage": 0
+     },
+     {
+      "say": "Die Pflegeversicherung sei kein Programm zum Erbenschutz.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "bignumber",
+    "label": "im Monat",
+    "value": "3.364 Euro",
+    "value_color": "amber",
+    "sub": "im ersten Jahr im Pflegeheim",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:Pflegeheim St. Benedikt.jpg",
+     "query": "Pflegeheim"
+    },
+    "source": "Quelle: vdek, Durchschnitt, Stand 1. Juli 2026",
+    "beats": [
+     {
+      "say": "Was zahlst du im Pflegeheim?",
+      "stage": 0
+     },
+     {
+      "say": "Im ersten Jahr sind es im Schnitt 3.364 Euro im Monat.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Das gilt heute",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Nordisches Einfamilienhaus.jpg",
+     "query": "Einfamilienhaus"
+    },
+    "source": "Quelle: § 90 SGB XII (Sozialhilfe)",
+    "beats": [
+     {
+      "say": "Heute gilt bei der Sozialhilfe: Wohnt dein Ehepartner im angemessenen Haus, ist es in der Regel geschützt.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Die Kritik",
+    "cards": [
+     {
+      "big": "Verena Bentele",
+      "small": "Sozialverband VdK",
+      "color": "teal",
+      "stage": 0,
+      "photo": {
+       "wiki": "Verena Bentele",
+       "query": "Verena Bentele"
+      }
+     }
+    ],
+    "source": "Quellen: ZDFheute, Berliner Zeitung",
+    "beats": [
+     {
+      "say": "Verena Bentele vom Sozialverband VdK lehnte laut ZDF im Mai einen ähnlichen CDU-Vorstoß ab.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Ist das für dich *zumutbar*?",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:Euro coins in hand.jpg",
+     "query": "Euro coins hand"
+    },
+    "lines": [
+     "Quellen: Rheinische Post, dpa, vdek, § 90 SGB XII, ZDFheute, Berliner Zeitung",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Ist das für dich zumutbar?",
+      "stage": 0
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "probleme": [],
+  "geprueft": 5,
+  "nicht_pruefbar": [],
+  "agent": "unabhaengig",
+  "nachpruefung": "Erster Prüfer: 1 Problem (Fakt 4, zweite Bedingung aus § 90 SGB XII). Behoben, zweiter Agent: ok."
+ }
+}
