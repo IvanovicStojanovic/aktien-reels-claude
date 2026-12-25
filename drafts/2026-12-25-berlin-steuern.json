@@ -22,7 +22,7 @@
   "fakt": 1
  },
  "experiment": null,
- "caption": "Steigen in Berlin bald Steuern oder Gebühren? Elif Eralp (Linke) sagt der dpa, man müsse darüber nachdenken. Auch bei den Ausgaben will sie ansetzen. Laut Finanzplanung des Senats fehlen 2029 und 2030 jeweils rund 5 Milliarden Euro. Linke, Grüne und SPD verhandeln noch.\n\nWas ist dir lieber: mehr zahlen oder mehr sparen?\n\nQuellen: dpa, Finanzplanung des Berliner Senats, Tagesspiegel, Volksstimme\nStand: Freitagnachmittag. Mit KI erstellt.\n\n#news #berlin #steuern #politik #haushalt #eralp",
+ "caption": "Steigen in Berlin bald Steuern oder Gebühren? Elif Eralp (Linke) sagt der dpa, man müsse darüber nachdenken. Auch bei den Ausgaben will sie ansetzen. Laut Finanzplanung des Senats fehlen 2029 und 2030 jeweils rund 5 Milliarden Euro. Linke, Grüne und SPD verhandeln noch.\n\nWas ist dir lieber: mehr zahlen oder mehr sparen?\n\nQuellen: dpa, Finanzplanung des Berliner Senats, Tagesspiegel, Volksstimme\nStand: Freitagnachmittag. Mit KI erstellt.\nTitelbild: Foto von Duden-Dödel · CC BY-SA 4.0 · Wikimedia Commons\n\n#news #berlin #steuern #politik #haushalt #eralp",
  "erster_kommentar": "Wo würdest du in Berlin zuerst sparen, und wo auf keinen Fall?",
  "story": {
   "text": "Wird *Berlin* bald teurer?",
@@ -260,5 +260,40 @@
   "nicht_pruefbar": [],
   "agent": "unabhaengig",
   "nachpruefung": "Erster Prüfer: 2 Probleme (fehlendes 'laut dpa' in Szene 2, 4 und 6). Behoben, zweiter Agent: ok. Danach nur die Überleitungsfrage 'Und warum das Ganze?' (Szene 3, ohne Sachaussage) gestrichen, wegen der Wortgrenze."
+ },
+ "medien": [
+  "Szene 4: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 2: Karte 1 Foto -> ok",
+  "Szene 5: Karte 1 Foto -> ok"
+ ],
+ "cover_ms": 1779,
+ "titelbild_tag": "2026-12-25",
+ "titelbild_datei": "drafts/2026-12-25-berlin-steuern_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Länger als Ziel: 33 s bei 30 s"
+  ],
+  "werte": {
+   "dauer": 32.7,
+   "groesse_mb": 16.7,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.9,
+   "spitze_dbfs": -4.3,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.5
+  }
+ },
+ "render": {
+  "run_id": "51791928431",
+  "artifact": "reels-43",
+  "ts": "2026-12-25T13:28:04+00:00"
  }
 }

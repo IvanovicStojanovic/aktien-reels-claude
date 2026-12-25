@@ -187,5 +187,24 @@
    "tsweis",
    "pflege"
   ]
+ },
+ {
+  "company": "Berlin Steuern",
+  "date": "2026-12-25",
+  "ts": "2026-12-25T13:28:04+00:00",
+  "id": "2026-12-25-berlin-steuern",
+  "status": "entwurf",
+  "media_id": null,
+  "bereich": "news",
+  "tokens": [
+   "eralp",
+   "elif",
+   "berli",
+   "öhung",
+   "dlung",
+   "koalition",
+   "steuererh",
+   "senk"
+  ]
  }
 ]
