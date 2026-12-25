@@ -100,6 +100,9 @@ def media_lint(item):
                 ph = b.get(feld)
                 if ph is not None and not (isinstance(ph, dict) and (ph.get("wiki") or ph.get("commons") or ph.get("query"))):
                     errs.append(f"Szene {i}: Satz {j} {feld} braucht wiki, commons oder query")
+            fi = b.get("film")
+            if fi is not None and not (isinstance(fi, dict) and (fi.get("commons") or fi.get("query"))):
+                errs.append(f"Szene {i}: Satz {j} film braucht commons (Dateiname) oder query")
             if b.get("schild") is not None and not (isinstance(b["schild"], dict) and b["schild"].get("text")):
                 errs.append(f"Szene {i}: Satz {j} schild braucht text")
         for key in ("media", "bg"):

@@ -8,6 +8,7 @@ Arten (Feld "kind" in scene["media"]):
   screenshot  echte Seite der Quelle mit Markierung   {"url": ..., "mark": "Textstelle auf der Seite"}
   card        Schlagzeilen-Karte der Quelle            {"url": ..., "mark": optional}
   photo       freies Foto von Wikimedia Commons        {"commons": "File:....jpg"} oder {"query": "..."}
+  film        freies Video von Commons, nur je Satz    beats[].film = {"commons": "File:....webm", "ab": 90}
   chart       Kursverlauf (Yahoo Finance, Stooq)       {"symbol": "PUM.DE", "range": "1y", "label": "Puma-Aktie"}
   map         Karte mit hervorgehobenen Ländern        {"countries": ["UKR"], "focus": "UKR", "label": "Ukraine"}
 
@@ -269,6 +270,51 @@ def photo(m, outdir, idx):
     return None
 
 
+# ----------------------------------------------------------------- Film (Wikimedia Commons)
+def film(m, outdir, idx):
+    """Kurzer stummer Ausschnitt aus einem freien Video: {"commons": "File:….webm", "ab": 90} oder {"query": "…"}."""
+    import subprocess
+    import time
+    q = {"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime"}
+    if m.get("commons"):
+        q["titles"] = m["commons"] if m["commons"].startswith("File:") else "File:" + m["commons"]
+    else:
+        q.update(generator="search", gsrnamespace="6", gsrsearch=m["query"] + " filetype:video", gsrlimit="10")
+    pages = []
+    for attempt in range(3):
+        try:
+            data = json.loads(fetch("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(q)))
+            if data.get("error"):
+                raise RuntimeError(str(data["error"])[:160])
+            pages = sorted((data.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
+            break
+        except Exception as e:
+            log(f"Commons Versuch {attempt + 1}: {e}")
+            time.sleep(3 * (attempt + 1))
+    for p in pages:
+        ii = (p.get("imageinfo") or [{}])[0]
+        meta = ii.get("extmetadata") or {}
+        lic = _strip((meta.get("LicenseShortName") or {}).get("value", ""))
+        if not any(lic.lower().startswith(f) for f in FREE) or min(ii.get("width", 0), ii.get("height", 0)) < 700:
+            continue
+        ab = float(m.get("ab") or 0)
+        if ab >= float(ii.get("duration") or 0) - 2:
+            ab = 0
+        path = os.path.join(outdir, f"m{idx}_film.mp4")
+        # ffmpeg springt direkt an die Stelle, das ganze Video wird nicht geladen
+        r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-user_agent", UA, "-ss", str(ab), "-i", ii["url"].split("?")[0], "-t", "9",
+                            "-an", "-vf", "scale=-2:1080:flags=lanczos,fps=30,format=yuv420p", "-c:v", "libx264", "-crf", "17",
+                            "-preset", "veryfast", "-g", "10", "-bf", "0", path], capture_output=True, text=True, timeout=80)
+        if r.returncode or not os.path.exists(path) or os.path.getsize(path) < 50000:
+            log(f"Film {p.get('title')}: {r.stderr.strip()[-160:]}")
+            continue
+        artist = _strip((meta.get("Artist") or {}).get("value", ""))[:60] or "Unbekannt"
+        return {"kind": "film", "file": path, "credit": f"Video: {artist} · {lic} · Wikimedia Commons",
+                "page": ii.get("descriptionurl", "")}
+    log(f"Commons: kein freies Video für {m.get('commons') or m.get('query')}")
+    return None
+
+
 # ----------------------------------------------------------------- Kurs
 def chart(m, outdir, idx):
     sym, rng = m["symbol"], m.get("range", "1y")
@@ -327,6 +373,8 @@ def resolve(spec, outdir):
              for j, c in enumerate(sc.get("cards") or []) if isinstance(c.get("photo"), dict)]
     jobs += [(i, dict(b[feld], kind="photo", _beat=j, _feld=feld)) for i, sc in enumerate(spec["scenes"])
              for j, b in enumerate(sc.get("beats") or []) for feld in ("foto", "objekt") if isinstance(b.get(feld), dict)]
+    jobs += [(i, dict(b["film"], kind="film", _beat=j, _feld="film")) for i, sc in enumerate(spec["scenes"])
+             for j, b in enumerate(sc.get("beats") or []) if isinstance(b.get("film"), dict)]
     browser = pw = None
     if any(m.get("kind") == "screenshot" for _, m in jobs):
         try:
@@ -354,6 +402,8 @@ def resolve(spec, outdir):
                 res = card(m, outdir, n)
             elif kind == "photo":
                 res = photo(m, outdir, n)
+            elif kind == "film":
+                res = film(m, outdir, n)
             elif kind == "chart":
                 res = chart(m, outdir, n)
             elif kind == "map":
@@ -375,10 +425,10 @@ def resolve(spec, outdir):
             b, feld = spec["scenes"][i]["beats"][m["_beat"]], m["_feld"]
             if res:
                 b[feld] = dict(b[feld], **res, resolved=True)
-                report.append(f"Szene {i + 1}: Satz {m['_beat'] + 1} Foto -> ok")
+                report.append(f"Szene {i + 1}: Satz {m['_beat'] + 1} {m['_feld'].capitalize()} -> ok")
             else:
                 b.pop(feld, None)
-                report.append(f"Szene {i + 1}: Satz {m['_beat'] + 1} Foto fehlgeschlagen, Bild der Szene bleibt")
+                report.append(f"Szene {i + 1}: Satz {m['_beat'] + 1} {m['_feld'].capitalize()} fehlgeschlagen, Bild der Szene bleibt")
             continue
         key = "media" if spec["scenes"][i].get("media") is m else "bg"
         if res:

@@ -245,7 +245,7 @@ def ableiten(sc):
     aus, wert = [], sc.get("value") if sc["type"] == "bignumber" else None
     for i, b in enumerate(sc["beats"]):
         q = dict(b)
-        for feld in ("foto", "objekt"):
+        for feld in ("foto", "objekt", "film"):
             if not (q.get(feld) or {}).get("file"):
                 q.pop(feld, None)
         if q.get("foto") and q["foto"].get("wiki") and "person" not in q["foto"]:
