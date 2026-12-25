@@ -13,10 +13,9 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 - Wenige Zahlen, eine Kernaussage pro Szene. "Millionen Euro" nur einmal pro Satz.
 - Natürliche Berichterstattung mit Fragen als Überleitung, nicht trocken.
 - Bildtext und Sprechtext passen Wort für Wort zusammen.
-- Stimme: Google Chirp 3 HD Charon (Ivans Wahl 22.12., Tempo 1,15, kein De-Esser: lispelt); Ersatz Piper Thorsten nur bei Ausfall. Sätze kurz und mit Satzzeichen schreiben, Chirp betont danach.
-- Fragen für die Stimme (Ivan 22.12.): nie Ein-Wort-Fragen wie "Warum?". Fragen mit 3 bis 5 Wörtern ("Und warum das Ganze?", "Was heißt das für dich?"); danach Antwort als neuer Satz (Code setzt eine kurze Pause). Kurze Schlüsselwörter wie "Frist" nicht allein ans Satzende ("darin steckt eine Frist für Verbündete" statt "... eine Frist."). Falsch klingende Wörter: assets/aussprache_ipa.json (IPA, nur Google) bzw. assets/aussprache.json.
+- Stimme: Google Chirp 3 HD Charon (Ivans Wahl 22.12., Tempo 1,15, kein De-Esser: lispelt), jede Szene am Stück gesprochen. Ersatz Piper Thorsten nur bei Ausfall.
+- **Vor jedem Skript state/sprechregeln.md lesen und befolgen** (Ivan 25.12.: Betonung falsch). Kurz: Wichtigstes ans Satzende, ganze Sätze mit Verb, kein Doppelpunkt, Zitate indirekt, Fragen mit 3 bis 6 Wörtern. check.py prüft das mit.
 - Preise (Ivan 22.12.): gesprochen "sieben fünfzig", nie "sieben Komma fünf null". Macht der Code automatisch (engine/tts.py), im Skript einfach "7,50 Euro" oder "7,50 statt 5 Euro" schreiben.
-- Keine Einstreuer ohne Verb im Sprechtext (Ivan 22.12.: "331 zu 0 Stimmen.", "Das Ziel: China." kann die KI-Stimme nicht). Immer ganze Sätze: "Das Repräsentantenhaus stimmte mit 331 zu 0 dafür." Kurze Zahl-Schlagworte nur auf dem Bildschirm.
 - Länge (Ivan 22.12.: kürzer, die Leute schalten schnell ab): 25 bis 30 Sekunden, `max_seconds` 30, 65 bis 80 gesprochene Wörter, 5 bis 6 Szenen. Geht vor allen anderen Längenangaben, auch im Skill. Ein Thema, ein Grund, eine Folge für den Zuschauer. Kürzen heißt streichen, nicht schneller sprechen.
 - Sprechtempo zügig; langsam klang komisch. Lieber kürzer texten.
 - "vorher" klingt schlecht ("davor", "vor einem Jahr" nehmen).

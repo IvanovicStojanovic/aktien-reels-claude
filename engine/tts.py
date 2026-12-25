@@ -349,6 +349,11 @@ def _synth_am_stueck(spec, out_dir, engine, modus):
         os.remove(raw)
         os.remove(norm)
         cuts = [0] + [int(t * SR) for t in _schnitte(texts, _pausen(x, SR), len(x) / SR)] + [len(x)]
+        anteil = [len(sprechtext(t)) / max(1, sum(len(sprechtext(u)) for u in texts)) for t in texts]
+        for (a, b), p in zip(zip(cuts, cuts[1:]), anteil):
+            ist = (b - a) / len(x)
+            if len(texts) > 1 and not (0.5 * p - 0.03 <= ist <= 1.6 * p + 0.05):
+                raise RuntimeError("Pausen passen nicht zum Text")
         for a, b in zip(cuts, cuts[1:]):
             teile.append(x[a:b])
             durs.append((b - a) / SR)
