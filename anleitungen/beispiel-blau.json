@@ -32,7 +32,8 @@
       },
       "foto": {
        "wiki": "Friedrich Merz",
-       "person": true
+       "person": true,
+       "query": "Friedrich Merz"
       }
      },
      {
