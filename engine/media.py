@@ -8,7 +8,7 @@ Arten (Feld "kind" in scene["media"]):
   screenshot  echte Seite der Quelle mit Markierung   {"url": ..., "mark": "Textstelle auf der Seite"}
   card        Schlagzeilen-Karte der Quelle            {"url": ..., "mark": optional}
   photo       freies Foto von Wikimedia Commons        {"commons": "File:....jpg"} oder {"query": "..."}
-  film        freies Video von Commons, nur je Satz    beats[].film = {"commons": "File:....webm", "ab": 90}
+  film        freies Video von Commons, nur je Satz    beats[].film = {"vorrat": "berlin-mitte"} oder {"commons": "File:....webm", "ab": 90}
   chart       Kursverlauf (Yahoo Finance, Stooq)       {"symbol": "PUM.DE", "range": "1y", "label": "Puma-Aktie"}
   map         Karte mit hervorgehobenen Ländern        {"countries": ["UKR"], "focus": "UKR", "label": "Ukraine"}
 
@@ -270,11 +270,23 @@ def photo(m, outdir, idx):
     return None
 
 
-# ----------------------------------------------------------------- Film (Wikimedia Commons)
+# ----------------------------------------------------------------- Film (Vorrat im Repo oder Wikimedia Commons)
+FILME = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "filme")
+
+
+def filmvorrat():
+    with open(os.path.join(FILME, "vorrat.json"), encoding="utf-8") as f:
+        return json.load(f)
+
+
 def film(m, outdir, idx):
-    """Kurzer stummer Ausschnitt aus einem freien Video: {"commons": "File:….webm", "ab": 90} oder {"query": "…"}."""
+    """Kurzer stummer Ausschnitt aus einem freien Video: {"vorrat": "berlin-mitte"} aus assets/filme,
+    {"commons": "File:….webm", "ab": 90} oder {"query": "…"}."""
     import subprocess
     import time
+    if m.get("vorrat"):
+        eintrag = filmvorrat()[m["vorrat"]]
+        return {"kind": "film", "file": os.path.join(FILME, m["vorrat"] + ".mp4"), "credit": eintrag["credit"], "page": eintrag["page"]}
     q = {"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime"}
     if m.get("commons"):
         q["titles"] = m["commons"] if m["commons"].startswith("File:") else "File:" + m["commons"]
@@ -302,9 +314,13 @@ def film(m, outdir, idx):
             ab = 0
         path = os.path.join(outdir, f"m{idx}_film.mp4")
         # ffmpeg springt direkt an die Stelle, das ganze Video wird nicht geladen
-        r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-user_agent", UA, "-ss", str(ab), "-i", ii["url"].split("?")[0], "-t", "9",
-                            "-an", "-vf", "scale=-2:1080:flags=lanczos,fps=30,format=yuv420p", "-c:v", "libx264", "-crf", "17",
-                            "-preset", "veryfast", "-g", "10", "-bf", "0", path], capture_output=True, text=True, timeout=80)
+        for pause in (6, 25, 45):  # Wikimedia bremst viele Abrufe hintereinander
+            time.sleep(pause)
+            r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-user_agent", UA, "-ss", str(ab), "-i", ii["url"].split("?")[0], "-t", "9",
+                                "-an", "-vf", "scale=-2:1080:flags=lanczos,fps=30,format=yuv420p", "-c:v", "libx264", "-crf", "17",
+                                "-preset", "veryfast", "-g", "10", "-bf", "0", path], capture_output=True, text=True, timeout=80)
+            if "429" not in r.stderr:
+                break
         if r.returncode or not os.path.exists(path) or os.path.getsize(path) < 50000:
             log(f"Film {p.get('title')}: {r.stderr.strip()[-160:]}")
             continue
@@ -388,11 +404,11 @@ def resolve(spec, outdir):
     import signal
 
     def _zu_lange(*_):
-        raise TimeoutError("länger als 90 Sekunden")
+        raise TimeoutError("dauert zu lange")
     signal.signal(signal.SIGALRM, _zu_lange)
     for n, (i, m) in enumerate(jobs):
         kind, res = m.get("kind"), None
-        signal.alarm(90)  # ein haengender Abruf darf die Produktion nicht blockieren
+        signal.alarm(180 if kind == "film" else 90)  # ein haengender Abruf darf die Produktion nicht blockieren
         try:
             if kind == "screenshot":
                 res = screenshot(m, outdir, n, browser) if browser else None

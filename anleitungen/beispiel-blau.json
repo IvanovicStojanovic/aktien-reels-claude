@@ -39,8 +39,7 @@
       "say": "Und jetzt muss sich Ricarda Lang entschuldigen.",
       "stage": 0,
       "film": {
-       "commons": "File:BERLIN VIA DRONE by STUDIO K.webm",
-       "ab": 21.5,
+       "vorrat": "berlin-fernsehturm",
        "nur": "grund"
       }
      }
@@ -70,8 +69,7 @@
       "say": "In einem Video der Grünen-Fraktion geht es um Geschenke.",
       "stage": 0,
       "film": {
-       "commons": "File:Christmas Market in Germany.webm",
-       "ab": 1,
+       "vorrat": "weihnachtsmarkt",
        "nur": "grund"
       },
       "foto": {
@@ -110,8 +108,7 @@
       "say": "Ricarda Langs Antwort darauf... eine Therapie. So berichtet es die dpa.",
       "stage": 0,
       "film": {
-       "commons": "File:BERLIN VIA DRONE by STUDIO K.webm",
-       "ab": 41,
+       "vorrat": "berlin-museum",
        "nur": "grund"
       }
      },
@@ -119,8 +116,7 @@
       "say": "Im Netz gab es dafür Kritik, schreibt der Tagesspiegel.",
       "stage": 0,
       "film": {
-       "commons": "File:The 910 ton printing presses at the Las Vegas Review-Journal were the largest in the world when installed in 2000.webm",
-       "ab": 6
+       "vorrat": "zeitungsdruck"
       }
      }
     ]
@@ -139,8 +135,7 @@
       "say": "Und wie reagiert sie darauf?",
       "stage": 0,
       "film": {
-       "commons": "File:BERLIN VIA DRONE by STUDIO K.webm",
-       "ab": 29.5,
+       "vorrat": "berlin-strassen",
        "nur": "grund"
       }
      },
@@ -148,8 +143,7 @@
       "say": "Auf X schreibt Lang, das sei eine blöde Aktion gewesen. So sollten wir nicht miteinander umgehen.",
       "stage": 0,
       "film": {
-       "commons": "File:BERLIN VIA DRONE by STUDIO K.webm",
-       "ab": 120,
+       "vorrat": "berlin-hochhaus",
        "nur": "grund"
       },
       "foto": {
@@ -173,8 +167,7 @@
       "say": "Außerdem hat sie Friedrich Merz geschrieben, berichtet die dpa.",
       "stage": 0,
       "film": {
-       "commons": "File:BERLIN VIA DRONE by STUDIO K.webm",
-       "ab": 14,
+       "vorrat": "berlin-mitte",
        "nur": "grund"
       }
      }
@@ -198,8 +191,7 @@
       "say": "Was meinst du... wie weit darf ein Witz über Politiker gehen?",
       "stage": 0,
       "film": {
-       "commons": "File:BERLIN VIA DRONE by STUDIO K.webm",
-       "ab": 139,
+       "vorrat": "berlin-strassen",
        "nur": "grund"
       }
      }
