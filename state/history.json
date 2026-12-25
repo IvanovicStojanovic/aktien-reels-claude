@@ -169,5 +169,23 @@
    "aktio",
    "blöde"
   ]
+ },
+ {
+  "company": "Pflege und Eigenheim",
+  "date": "2026-12-25",
+  "ts": "2026-12-25T04:38:04+00:00",
+  "id": "2026-12-25-pflege-haus",
+  "status": "entwurf",
+  "media_id": null,
+  "bereich": "news",
+  "tokens": [
+   "schnitz",
+   "wirtschaf",
+   "zumutbar",
+   "verkauf",
+   "hausverka",
+   "tsweis",
+   "pflege"
+  ]
  }
 ]
