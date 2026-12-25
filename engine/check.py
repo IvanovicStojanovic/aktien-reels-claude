@@ -92,6 +92,10 @@ def media_lint(item):
             ph = c.get("photo")
             if ph is not None and not (isinstance(ph, dict) and (ph.get("wiki") or ph.get("commons") or ph.get("query"))):
                 errs.append(f"Szene {i}: Karte {j} photo braucht wiki, commons oder query")
+        for j, b in enumerate(sc.get("beats") or [], 1):
+            ph = b.get("foto")
+            if ph is not None and not (isinstance(ph, dict) and (ph.get("wiki") or ph.get("commons") or ph.get("query"))):
+                errs.append(f"Szene {i}: Satz {j} foto braucht wiki, commons oder query")
         for key in ("media", "bg"):
             m = sc.get(key)
             if m is None:
