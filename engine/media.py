@@ -325,8 +325,8 @@ def resolve(spec, outdir):
     jobs += [(i, sc["bg"]) for i, sc in enumerate(spec["scenes"]) if isinstance(sc.get("bg"), dict)]
     jobs += [(i, dict(c["photo"], kind="photo", portrait=True, _card=j)) for i, sc in enumerate(spec["scenes"])
              for j, c in enumerate(sc.get("cards") or []) if isinstance(c.get("photo"), dict)]
-    jobs += [(i, dict(b["foto"], kind="photo", _beat=j)) for i, sc in enumerate(spec["scenes"])
-             for j, b in enumerate(sc.get("beats") or []) if isinstance(b.get("foto"), dict)]
+    jobs += [(i, dict(b[feld], kind="photo", _beat=j, _feld=feld)) for i, sc in enumerate(spec["scenes"])
+             for j, b in enumerate(sc.get("beats") or []) for feld in ("foto", "objekt") if isinstance(b.get(feld), dict)]
     browser = pw = None
     if any(m.get("kind") == "screenshot" for _, m in jobs):
         try:
@@ -372,12 +372,12 @@ def resolve(spec, outdir):
                 report.append(f"Szene {i + 1}: Karte {m['_card'] + 1} Foto fehlgeschlagen, ohne Bild")
             continue
         if "_beat" in m:  # eigenes Foto zu einem Satz
-            b = spec["scenes"][i]["beats"][m["_beat"]]
+            b, feld = spec["scenes"][i]["beats"][m["_beat"]], m["_feld"]
             if res:
-                b["foto"] = dict(b["foto"], **res, resolved=True)
+                b[feld] = dict(b[feld], **res, resolved=True)
                 report.append(f"Szene {i + 1}: Satz {m['_beat'] + 1} Foto -> ok")
             else:
-                b.pop("foto", None)
+                b.pop(feld, None)
                 report.append(f"Szene {i + 1}: Satz {m['_beat'] + 1} Foto fehlgeschlagen, Bild der Szene bleibt")
             continue
         key = "media" if spec["scenes"][i].get("media") is m else "bg"
