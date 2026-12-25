@@ -11,6 +11,7 @@ def note(s):
     log.append(s); print(s, flush=True)
     open("proben/ton/cb_ergebnis.txt", "w").write("\n".join(log) + "\n")
 
+# Lauf 2: pyarrow passend zu numpy
 # 1) Vorlage: echte Aufnahmen aus dem Thorsten-Voice-Datensatz (CC0), ca. 10 s
 REPO = "Thorsten-Voice/TV-44kHz-Full"
 def vorlage(ordner, name):
@@ -27,6 +28,7 @@ def vorlage(ordner, name):
         import pyarrow.parquet as pq
         pqf = [f for f in files if f.endswith(".parquet")][0]
         t = pq.read_table(hf_hub_download(REPO, pqf, repo_type="dataset"))
+        note(f"Spalten: {t.column_names}")
         col = [c for c in t.column_names if "audio" in c.lower()][0]
         for row in t.column(col).to_pylist()[:60]:
             b = row["bytes"] if isinstance(row, dict) else row
