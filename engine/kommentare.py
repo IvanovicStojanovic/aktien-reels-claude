@@ -3,6 +3,7 @@
 
   abruf                    offene Kommentare als Zeilen "KOMMENTAR {json}" ins Log schreiben
   antworten [--freigeben]  Antworten aus antworten/*.json posten
+  erster --id ID           erster eigener Kommentar unter dem gerade geposteten Reel (Workflow "Posten")
 
 Das Repo ist öffentlich: Nutzernamen und Kommentartexte werden deshalb nie gespeichert, im Log steht
 nur der Text ohne Namen und @-Erwähnungen. Kommentiert wird ausschließlich unter eigenen Beiträgen.
@@ -28,10 +29,12 @@ from historie import load_json, note, save_json  # noqa: E402
 
 RECHT = "instagram_manage_comments"
 PROTOKOLL = os.path.join(ROOT, "state", "kommentare.json")
-RULES = {"automatisch": False, "max_pro_lauf": 10, "tage": 14}
+RULES = {"automatisch": False, "max_pro_lauf": 10, "tage": 14, "erster_kommentar_warten_sekunden": 240}
 RULES.update({k: v for k, v in load_json(os.path.join(ROOT, "config.json"), {}).get("kommentare", {}).items()
               if not k.startswith("_")})
 MAX_ZEICHEN = 300
+# Meldet Instagram nach Angaben anderer Anbieter, wenn es einen Kommentar für Spam hält (Text der Meldung ist irreführend)
+SPAM_CODES = {1772107, 1772111}
 ERSATZFRAGEN = ["Was ist eure Meinung dazu? 👇", "Wie seht ihr das? Schreibt es gern in die Kommentare.",
                 "Was denkt ihr, wie geht das weiter?", "Findet ihr das richtig oder falsch? 👇"]
 VERBOTEN = [
@@ -75,6 +78,31 @@ def erster_kommentar(item, media_id):
     if RULES.get("erster_kommentar") is not True or not text:
         return None
     return graph.post(f"{media_id}/comments", message=text).get("id")
+
+
+def cmd_erster(rid):
+    """Einmaliger Versuch, einige Minuten nach dem Reel. Kein zweiter Versuch: Lehnt Instagram ab, sagt das Log
+    warum und nennt den Text, damit Ivan ihn von Hand schreiben kann. Das Reel ist davon nie betroffen."""
+    pfad = os.path.join(ROOT, "done", rid + ".json")
+    item = load_json(pfad, None)
+    info = (item or {}).get("gepostet") or {}
+    if not info.get("media_id") or info.get("erster_kommentar_id") or info.get("erster_kommentar_fehler"):
+        print("Kein erster Kommentar nötig.")
+        return 0
+    if RULES.get("erster_kommentar") is not True or not erster_text(item):
+        print("Erster Kommentar ist aus oder ohne Text.")
+        return 0
+    time.sleep(max(0, float(RULES["erster_kommentar_warten_sekunden"])))
+    try:
+        info["erster_kommentar_id"] = erster_kommentar(item, info["media_id"])
+        note("💬 Erster Kommentar steht unter dem Reel")
+    except (graph.GraphError, OSError) as e:
+        info["erster_kommentar_fehler"] = str(e)[:400]
+        grund = "Instagram hält ihn vermutlich für Spam. " if getattr(e, "subcode", None) in SPAM_CODES else ""
+        note(f"⚠️ {rid}: Erster Kommentar nicht gepostet (Reel ist online). {grund}{e} "
+             f"Von Hand möglich: „{erster_text(item)}“")
+    save_json(pfad, item)
+    return 0
 
 
 def seiten(path, **params):
@@ -206,5 +234,9 @@ if __name__ == "__main__":
     sub.add_parser("abruf")
     p = sub.add_parser("antworten")
     p.add_argument("--freigeben", action="store_true")
+    e = sub.add_parser("erster")
+    e.add_argument("--id", required=True)
     args = ap.parse_args()
+    if args.cmd == "erster":
+        sys.exit(cmd_erster(args.id))
     sys.exit(cmd_abruf() if args.cmd == "abruf" else cmd_antworten(args.freigeben))
