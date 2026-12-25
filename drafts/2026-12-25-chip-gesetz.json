@@ -18,7 +18,7 @@
  "gespraech": "Viele große Redaktionen berichten: Trump will das umstrittene Chip-Gesetz nun doch unterschreiben, China droht mit Gegenmaßnahmen.",
  "folge": null,
  "experiment": null,
- "caption": "Donald Trump will das Gesetz zu KI-Chips nun doch unterschreiben. Laut ZDF hatte er es am Dienstag noch kritisiert. China droht laut dpa mit entschlossenen Gegenmaßnahmen, nennt aber keine Einzelheiten. Treffen könnte das Gesetz laut ZDF auch ASML aus den Niederlanden.\n\nSoll Europa beim Druck auf China mitmachen?\n\nQuellen: ZDFheute, dpa-AFX, NBC News, Der Standard\nStand: Freitagabend. Mit KI erstellt.\n\n#news #usa #china #trump #chips #ki #geopolitik",
+ "caption": "Donald Trump will das Gesetz zu KI-Chips nun doch unterschreiben. Laut ZDF hatte er es am Dienstag noch kritisiert. China droht laut dpa mit entschlossenen Gegenmaßnahmen, nennt aber keine Einzelheiten. Treffen könnte das Gesetz laut ZDF auch ASML aus den Niederlanden.\n\nSoll Europa beim Druck auf China mitmachen?\n\nQuellen: ZDFheute, dpa-AFX, NBC News, Der Standard\nStand: Freitagabend. Mit KI erstellt.\nTitelbild: Foto von Daniel Torok · Public domain · Wikimedia Commons\n\n#news #usa #china #trump #chips #ki #geopolitik",
  "erster_kommentar": "Wer sitzt im Chip-Streit am längeren Hebel, die USA oder China?",
  "story": {
   "text": "Trump macht bei *KI-Chips* eine Kehrtwende",
@@ -345,5 +345,47 @@
   "probleme": [],
   "nicht_pruefbar": [],
   "agent": "unabhaengig"
+ },
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 1: Satz 1 Objekt -> ok",
+  "Szene 1: Satz 2 Objekt -> ok",
+  "Szene 2: Satz 1 Foto -> ok",
+  "Szene 3: Satz 1 Objekt -> ok",
+  "Szene 4: Satz 1 Objekt -> ok",
+  "Szene 4: Satz 2 Objekt -> ok",
+  "Szene 5: Satz 1 Foto -> ok",
+  "Szene 6: Satz 1 Objekt -> ok"
+ ],
+ "cover_ms": 4470,
+ "titelbild_tag": "2026-12-25",
+ "titelbild_datei": "drafts/2026-12-25-chip-gesetz_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Sehr schnell gesprochen: 'Doch welche das sind... ist noch offen.…' (3.8 Wörter/s)"
+  ],
+  "werte": {
+   "dauer": 27.9,
+   "groesse_mb": 35.4,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.6,
+   "spitze_dbfs": -4.3,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.98
+  }
+ },
+ "render": {
+  "run_id": "51839491321",
+  "artifact": "reels-46",
+  "ts": "2026-12-25T19:58:40+00:00"
  }
 }
