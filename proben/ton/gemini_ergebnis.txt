@@ -1,20 +1,20 @@
 fehlt charon_bogen: Google TTS 403: {
   "error": {
     "code": 403,
-    "message": "Agent Platform API has not been used in project 566166346047 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/aiplatform.googleapis.com/overview?project=566166346047 then retry. If you enabl
+    "message": "Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/566166346047/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troublesho
 fehlt fenrir_bogen: Google TTS 403: {
   "error": {
     "code": 403,
-    "message": "Agent Platform API has not been used in project 566166346047 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/aiplatform.googleapis.com/overview?project=566166346047 then retry. If you enabl
+    "message": "Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/566166346047/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troublesho
 fehlt puck_bogen: Google TTS 403: {
   "error": {
     "code": 403,
-    "message": "Agent Platform API has not been used in project 566166346047 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/aiplatform.googleapis.com/overview?project=566166346047 then retry. If you enabl
+    "message": "Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/566166346047/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troublesho
 fehlt charon_doku: Google TTS 403: {
   "error": {
     "code": 403,
-    "message": "Agent Platform API has not been used in project 566166346047 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/aiplatform.googleapis.com/overview?project=566166346047 then retry. If you enabl
+    "message": "Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/566166346047/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troublesho
 fehlt charon_bogen_pro: Google TTS 403: {
   "error": {
     "code": 403,
-    "message": "Agent Platform API has not been used in project 566166346047 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/aiplatform.googleapis.com/overview?project=566166346047 then retry. If you enabl
+    "message": "Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/566166346047/locations/global/publishers/google/models/gemini-2.5-pro-tts' (or it may not exist). Remediate access with this Troubleshoot
