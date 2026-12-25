@@ -1,21 +1,4 @@
 [media] Commons: kein freies Foto für Friedrich Merz (1 Treffer geprüft)
-[media] Film File:BERLIN VIA DRONE by STUDIO K.webm: [matroska,webm @ 0x55c2aa51bfc0] File ended prematurely at pos. 23746519 (0x16a57d7)
-[media] Commons: kein freies Video für File:BERLIN VIA DRONE by STUDIO K.webm
-[media] Film File:The 910 ton printing presses at the Las Vegas Review-Journal were the largest in the world when installed in 2000.webm: sses_at_the_Las_Vegas_Review-Journal_were_the_largest_in_the_world_when_installed_in_2000.webm.
-Error opening input files: Server returned 429 Too Many Requests
-[media] Commons: kein freies Video für File:The 910 ton printing presses at the Las Vegas Review-Journal were the largest in the world when installed in 2000.webm
-[media] Film File:BERLIN VIA DRONE by STUDIO K.webm: put file https://upload.wikimedia.org/wikipedia/commons/5/50/BERLIN_VIA_DRONE_by_STUDIO_K.webm.
-Error opening input files: Server returned 429 Too Many Requests
-[media] Commons: kein freies Video für File:BERLIN VIA DRONE by STUDIO K.webm
-[media] Film File:BERLIN VIA DRONE by STUDIO K.webm: put file https://upload.wikimedia.org/wikipedia/commons/5/50/BERLIN_VIA_DRONE_by_STUDIO_K.webm.
-Error opening input files: Server returned 429 Too Many Requests
-[media] Commons: kein freies Video für File:BERLIN VIA DRONE by STUDIO K.webm
-[media] Film File:BERLIN VIA DRONE by STUDIO K.webm: put file https://upload.wikimedia.org/wikipedia/commons/5/50/BERLIN_VIA_DRONE_by_STUDIO_K.webm.
-Error opening input files: Server returned 429 Too Many Requests
-[media] Commons: kein freies Video für File:BERLIN VIA DRONE by STUDIO K.webm
-[media] Film File:BERLIN VIA DRONE by STUDIO K.webm: put file https://upload.wikimedia.org/wikipedia/commons/5/50/BERLIN_VIA_DRONE_by_STUDIO_K.webm.
-Error opening input files: Server returned 429 Too Many Requests
-[media] Commons: kein freies Video für File:BERLIN VIA DRONE by STUDIO K.webm
 Szene 4: photo -> photo
 Szene 5: photo -> photo
 Szene 1: photo -> photo
@@ -29,33 +12,16 @@ Szene 1: Satz 1 Film -> ok
 Szene 1: Satz 2 Film -> ok
 Szene 2: Satz 1 Film -> ok
 Szene 2: Satz 2 Film -> ok
-Szene 3: Satz 1 Film fehlgeschlagen, Bild der Szene bleibt
-Szene 3: Satz 2 Film fehlgeschlagen, Bild der Szene bleibt
-Szene 4: Satz 1 Film fehlgeschlagen, Bild der Szene bleibt
-Szene 4: Satz 2 Film fehlgeschlagen, Bild der Szene bleibt
-Szene 5: Satz 1 Film fehlgeschlagen, Bild der Szene bleibt
-Szene 6: Satz 1 Film fehlgeschlagen, Bild der Szene bleibt
+Szene 3: Satz 1 Film -> ok
+Szene 3: Satz 2 Film -> ok
+Szene 4: Satz 1 Film -> ok
+Szene 4: Satz 2 Film -> ok
+Szene 5: Satz 1 Film -> ok
+Szene 6: Satz 1 Film -> ok
   Commons: kein freies Foto für Friedrich Merz (1 Treffer geprüft)
-  Film File:BERLIN VIA DRONE by STUDIO K.webm: [matroska,webm @ 0x55c2aa51bfc0] File ended prematurely at pos. 23746519 (0x16a57d7)
-  Commons: kein freies Video für File:BERLIN VIA DRONE by STUDIO K.webm
-  Film File:The 910 ton printing presses at the Las Vegas Review-Journal were the largest in the world when installed in 2000.webm: sses_at_the_Las_Vegas_Review-Journal_were_the_largest_in_the_world_when_installed_in_2000.webm.
-Error opening input files: Server returned 429 Too Many Requests
-  Commons: kein freies Video für File:The 910 ton printing presses at the Las Vegas Review-Journal were the largest in the world when installed in 2000.webm
-  Film File:BERLIN VIA DRONE by STUDIO K.webm: put file https://upload.wikimedia.org/wikipedia/commons/5/50/BERLIN_VIA_DRONE_by_STUDIO_K.webm.
-Error opening input files: Server returned 429 Too Many Requests
-  Commons: kein freies Video für File:BERLIN VIA DRONE by STUDIO K.webm
-  Film File:BERLIN VIA DRONE by STUDIO K.webm: put file https://upload.wikimedia.org/wikipedia/commons/5/50/BERLIN_VIA_DRONE_by_STUDIO_K.webm.
-Error opening input files: Server returned 429 Too Many Requests
-  Commons: kein freies Video für File:BERLIN VIA DRONE by STUDIO K.webm
-  Film File:BERLIN VIA DRONE by STUDIO K.webm: put file https://upload.wikimedia.org/wikipedia/commons/5/50/BERLIN_VIA_DRONE_by_STUDIO_K.webm.
-Error opening input files: Server returned 429 Too Many Requests
-  Commons: kein freies Video für File:BERLIN VIA DRONE by STUDIO K.webm
-  Film File:BERLIN VIA DRONE by STUDIO K.webm: put file https://upload.wikimedia.org/wikipedia/commons/5/50/BERLIN_VIA_DRONE_by_STUDIO_K.webm.
-Error opening input files: Server returned 429 Too Many Requests
-  Commons: kein freies Video für File:BERLIN VIA DRONE by STUDIO K.webm
-[0;93m2026-12-25 18:57:38.148294143 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-25 19:02:41.312426920 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 fertig: /tmp/m/o.mp4  (33.4 s, 10 Beats, 1002 Bilder)
 
-real	1m59.035s
-user	6m37.111s
-sys	0m16.692s
+real	1m53.459s
+user	6m17.132s
+sys	0m13.904s
