@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Lauf 3 (GEMINI_API_KEY)
 """Gemini-API-Sprachausgabe (AI-Studio-Schluessel GEMINI_API_KEY, generativelanguage.googleapis.com).
 Probiert generateContent und die neuere Interactions-Schnittstelle, mehrere Modellnamen."""
 import base64, json, os, urllib.error, urllib.request, wave
