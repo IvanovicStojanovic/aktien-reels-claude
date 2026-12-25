@@ -268,7 +268,21 @@
     "standard": "frage",
     "anleitung": "Hook als knappe, überraschende Feststellung ohne Frage"
    },
-   "reihe": "welt"
+   "reihe": "welt",
+   "h24": {
+    "views": 274,
+    "reach": 255,
+    "likes": 2,
+    "comments": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 5378,
+    "ig_reels_video_view_total_time": 1382283,
+    "haltequote": 0.167,
+    "teilen_speichern_pro_1000": 0.0,
+    "abgerufen": "2026-12-25T06:56+00:00"
+   }
   },
   "2026-12-24-ricarda-lang": {
    "id": "2026-12-24-ricarda-lang",
@@ -288,7 +302,26 @@
    "dauer": 30.7,
    "experiment": null,
    "reihe": "erklaert"
+  },
+  "2026-12-25-pflege-haus": {
+   "id": "2026-12-25-pflege-haus",
+   "media_id": "18394521862225584",
+   "permalink": "https://www.instagram.com/reel/DhXGJ9staM-/",
+   "gepostet": "2026-12-25T06:07+00:00",
+   "datum": "2026-12-25",
+   "uhrzeit": "07:07",
+   "wochentag": "Fr",
+   "firma": "Pflege und Eigenheim",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Kurz erklärt",
+   "hook": "Das Haus verkaufen, um die Pflege zu zahlen?",
+   "hook_frage": true,
+   "szenen": 6,
+   "dauer": 33.4,
+   "experiment": null,
+   "reihe": "erklaert"
   }
  },
- "stand": "2026-12-24T19:14+00:00"
+ "stand": "2026-12-25T06:56+00:00"
 }
