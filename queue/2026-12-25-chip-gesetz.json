@@ -1,0 +1,349 @@
+{
+ "id": "2026-12-25-chip-gesetz",
+ "company": "US-Chip-Gesetz",
+ "bereich": "news",
+ "reihe": "welt",
+ "urgency": "HEUTE",
+ "heikel": null,
+ "themen_tokens": [
+  "trump",
+  "gesetz",
+  "china",
+  "droht",
+  "gegenmaßn",
+  "ki-chip",
+  "unterschre"
+ ],
+ "intern": "Interessant: Trumps Kehrtwende und Chinas Drohung, viele Redaktionen berichten.",
+ "gespraech": "Viele große Redaktionen berichten: Trump will das umstrittene Chip-Gesetz nun doch unterschreiben, China droht mit Gegenmaßnahmen.",
+ "folge": null,
+ "experiment": null,
+ "caption": "Donald Trump will das Gesetz zu KI-Chips nun doch unterschreiben. Laut ZDF hatte er es am Dienstag noch kritisiert. China droht laut dpa mit entschlossenen Gegenmaßnahmen, nennt aber keine Einzelheiten. Treffen könnte das Gesetz laut ZDF auch ASML aus den Niederlanden.\n\nSoll Europa beim Druck auf China mitmachen?\n\nQuellen: ZDFheute, dpa-AFX, NBC News, Der Standard\nStand: Freitagabend. Mit KI erstellt.\n\n#news #usa #china #trump #chips #ki #geopolitik",
+ "erster_kommentar": "Wer sitzt im Chip-Streit am längeren Hebel, die USA oder China?",
+ "story": {
+  "text": "Trump macht bei *KI-Chips* eine Kehrtwende",
+  "land": "US"
+ },
+ "titelbild": {
+  "zeilen": [
+   "TRUMPS KEHRTWENDE",
+   "BEI *KI-CHIPS*"
+  ],
+  "land": [
+   "US",
+   "CN"
+  ],
+  "foto": {
+   "kind": "photo",
+   "query": "Donald Trump",
+   "wiki": "Donald Trump",
+   "person": true
+  }
+ },
+ "facts": [
+  {
+   "kind": "einordnung",
+   "text": "Laut ZDFheute und dpa-AFX sagte US-Präsident Donald Trump am Donnerstag (24. Dezember 2026) dem Sender NBC, das Gesetz zu Exporten von KI-Chips könne viele Probleme verursachen, er werde es aber unterzeichnen. Unterschrieben ist es nach diesem Stand noch nicht. Laut ZDFheute (Bericht des Wall Street Journal) hatte er es am Dienstag noch kritisiert.",
+   "sources": [
+    {
+     "url": "https://www.zdfheute.de/wirtschaft/usa-trump-ki-chip-export-gesetz-unterschrift-china-100.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.onvista.de/news/2026/12-25-china-droht-den-usa-im-chipstreit-erneut-mit-gegenmassnahmen-0-10-26596918",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.derstandard.de/story/3000000355885/china-droht-den-usa-trump-will-doch-exportkontrollen-fuer-ki-chips",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa-AFX soll das Gesetz verhindern, dass Nvidia und andere Hersteller leistungsstarke KI-Chips nach China und in einige andere Länder liefern. Der US-Kongress hat es beschlossen.",
+   "sources": [
+    {
+     "url": "https://www.onvista.de/news/2026/12-25-china-droht-den-usa-im-chipstreit-erneut-mit-gegenmassnahmen-0-10-26596918",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.zdfheute.de/wirtschaft/usa-trump-ki-chip-export-gesetz-unterschrift-china-100.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa-AFX drohte der Sprecher des chinesischen Außenministeriums am Freitag (25. Dezember 2026) mit „entschlossenen Gegenmaßnahmen“, falls die USA das Gesetz umsetzen. Konkrete Maßnahmen nannte er nicht.",
+   "sources": [
+    {
+     "url": "https://www.onvista.de/news/2026/12-25-china-droht-den-usa-im-chipstreit-erneut-mit-gegenmassnahmen-0-10-26596918",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.brusselstimes.com/news-contents/world-news/2464002/china-threatens-to-hit-back-after-trumps-announcement-on-chip-exports",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut ZDFheute betrifft das Gesetz auch Verbündete der USA, darunter die Niederlande, und könnte den niederländischen Chipmaschinen-Hersteller ASML treffen. Die USA wollen Verbündete laut dpa-AFX zu strengeren Exportkontrollen für Chipmaschinen bewegen.",
+   "sources": [
+    {
+     "url": "https://www.zdfheute.de/wirtschaft/usa-trump-ki-chip-export-gesetz-unterschrift-china-100.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.onvista.de/news/2026/12-25-china-droht-den-usa-im-chipstreit-erneut-mit-gegenmassnahmen-0-10-26596918",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Weltlage · Chip-Streit",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Was die Welt bewegt",
+    "accent": "red",
+    "text": "Trump will *unterschreiben*. China *droht*.",
+    "bg": {
+     "kind": "photo",
+     "query": "Donald Trump",
+     "wiki": "Donald Trump",
+     "person": true
+    },
+    "beats": [
+     {
+      "say": "Trump will das Chip-Gesetz jetzt doch unterschreiben.",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "wichtig": "unterschreiben",
+      "schild": {
+       "text": "USA",
+       "sub": "Washington",
+       "land": "US"
+      },
+      "objekt": {
+       "wiki": "Kapitol (Washington)",
+       "lon": -77,
+       "lat": 38.9,
+       "himmel": true,
+       "ausschnitt": [
+        0.0,
+        0.2,
+        1,
+        0.83
+       ]
+      }
+     },
+     {
+      "say": "Und China droht mit Gegenmaßnahmen.",
+      "stage": 0,
+      "ort": {
+       "land": "CN"
+      },
+      "wichtig": "gegenmaßnahmen",
+      "schild": {
+       "text": "China",
+       "sub": "Peking",
+       "land": "CN"
+      },
+      "objekt": {
+       "wiki": "Tor des Himmlischen Friedens",
+       "lon": 116.4,
+       "lat": 39.9
+      }
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Am Dienstag noch kritisiert",
+    "media": {
+     "kind": "photo",
+     "query": "United States Capitol",
+     "commons": "File:United States Capitol west front edit2.jpg"
+    },
+    "source": "Quellen: ZDFheute, NBC News",
+    "beats": [
+     {
+      "say": "Laut ZDF hatte er das Gesetz am Dienstag noch kritisiert.",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "foto": {
+       "wiki": "Donald Trump",
+       "person": true
+      },
+      "schild": {
+       "text": "Donald Trump",
+       "sub": "US-Präsident",
+       "land": "US"
+      },
+      "wichtig": "kritisiert"
+     },
+     {
+      "say": "Doch jetzt sagt er dem Sender NBC, dass er es unterschreibt.",
+      "stage": 0,
+      "ort": {
+       "land": "US",
+       "lon": -74,
+       "lat": 40.7
+      },
+      "wichtig": "unterschreibt"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Starke KI-Chips",
+    "media": {
+     "kind": "photo",
+     "query": "silicon wafer",
+     "commons": "File:Silicon Wafer 20190210.jpg"
+    },
+    "source": "Quelle: dpa-AFX",
+    "beats": [
+     {
+      "say": "Es soll laut dpa verhindern, dass starke KI-Chips nach China gehen.",
+      "stage": 0,
+      "ort": {
+       "land": "CN"
+      },
+      "objekt": {
+       "wiki": "Mikroprozessor",
+       "groesse": 640
+      },
+      "schild": {
+       "text": "KI-Chips",
+       "sub": "US-Gesetz zum Export"
+      },
+      "wichtig": "ki-chips"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Entschlossene Gegenmaßnahmen",
+    "media": {
+     "kind": "photo",
+     "query": "Tiananmen",
+     "commons": "File:Tiananmen and flag of the PRC 2010 April.jpg"
+    },
+    "source": "Quelle: dpa-AFX",
+    "beats": [
+     {
+      "say": "Das Außenministerium in Peking droht laut dpa mit entschlossenen Gegenmaßnahmen.",
+      "stage": 0,
+      "ort": {
+       "land": "CN",
+       "lon": 116.4,
+       "lat": 39.9
+      },
+      "objekt": {
+       "wiki": "Tor des Himmlischen Friedens",
+       "lon": 116.4,
+       "lat": 39.9
+      },
+      "wichtig": "gegenmaßnahmen"
+     },
+     {
+      "say": "Doch welche das sind... ist noch offen.",
+      "stage": 0,
+      "ort": {
+       "land": "CN",
+       "lon": 122,
+       "lat": 30.5
+      },
+      "objekt": {
+       "commons": "File:2021-11-19 Damaged container ship, MV ZIM KINGSTON - IMO 9389693.jpg",
+       "lon": 124,
+       "lat": 29.5
+      },
+      "wichtig": "offen"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "ASML aus den Niederlanden",
+    "media": {
+     "kind": "photo",
+     "commons": "File:ASML headquarters Veldhoven.jpg",
+     "query": "ASML Veldhoven"
+    },
+    "source": "Quelle: ZDFheute",
+    "beats": [
+     {
+      "say": "Treffen könnte das Gesetz laut ZDF auch ASML aus den Niederlanden.",
+      "stage": 0,
+      "ort": {
+       "land": "NL",
+       "lon": 5.4,
+       "lat": 51.4
+      },
+      "foto": {
+       "commons": "File:ASML headquarters Veldhoven.jpg",
+       "query": "ASML Veldhoven"
+      },
+      "schild": {
+       "text": "ASML",
+       "sub": "baut Maschinen für Chips",
+       "land": "NL"
+      },
+      "wichtig": "asml niederlanden"
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Soll Europa beim Druck auf China mitmachen?",
+    "lines": [
+     "Quellen: ZDFheute, dpa-AFX, NBC News, Der Standard",
+     "Stand: Freitagabend",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Soll Europa beim Druck auf China mitmachen?",
+      "stage": 0,
+      "ort": {
+       "land": "EU",
+       "lon": 4.38,
+       "lat": 50.84
+      },
+      "objekt": {
+       "commons": "File:Belgique - Bruxelles - Schuman - Berlaymont - 01.jpg",
+       "lon": 4.38,
+       "lat": 50.84,
+       "himmel": true,
+       "ausschnitt": [
+        0.04,
+        0.03,
+        0.96,
+        0.84
+       ]
+      },
+      "wichtig": "europa china"
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "geprueft": 4,
+  "probleme": [],
+  "nicht_pruefbar": [],
+  "agent": "unabhaengig"
+ }
+}
