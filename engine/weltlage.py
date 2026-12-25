@@ -256,7 +256,9 @@ def ableiten(sc):
             elif karten:
                 c = karten[min(i, len(karten) - 1)]
                 q["foto"] = dict(c["photo"], person=True)
-                q.setdefault("schild", {"text": c["big"], "sub": c.get("small", ""), "land": (sc.get("ort") or {}).get("land")})
+                fremd = q.get("film") and not q["film"].get("person") and q["film"].get("nur") != "grund"
+                if not fremd:  # im Rahmen läuft etwas anderes, dann passt der Name nicht
+                    q.setdefault("schild", {"text": c["big"], "sub": c.get("small", ""), "land": (sc.get("ort") or {}).get("land")})
             elif bild:
                 q["foto"] = bild
         q["wichtig"] = hell | set(str(b.get("wichtig") or "").lower().split()) | \

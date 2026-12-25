@@ -1,16 +1,18 @@
 """Stil "blau" für normale Nachrichten: Zeitungsseite bei Nacht.
 
 Gerissene Fotoabzüge und Papierstreifen wie in einer Collage, dazu große klare Schrift auf dunklem Blau. Jeder Satz ist eine
-eigene Seite, die Kamera fährt von Seite zu Seite. Hinter jeder Seite liegt das Foto groß in Blau, davor Raster, Satzspiegel
-und ein riesiges Stichwort, damit nie eine leere Fläche bleibt.
+eigene Seite, die Kamera fährt von Seite zu Seite. Hinter jeder Seite läuft ein Video (oder fährt das Foto) groß in Blau, davor
+Raster, laufende Textspalten und ein riesiges Stichwort, damit nie eine leere oder starre Fläche bleibt.
 
-Gleiche Felder je Satz wie im Kartenstil (engine/weltlage.py): foto, schild, zahl, wichtig. "ort" wird nicht gebraucht.
+Gleiche Felder je Satz wie im Kartenstil (engine/weltlage.py): foto, schild, zahl, wichtig. "ort" wird nicht gebraucht. Dazu
+"film": läuft im Fotorahmen und im Hintergrund, mit "nur": "grund" allein im Hintergrund hinter dem Foto.
 """
 import functools
 import math
 import os
 import random
 import re
+import subprocess
 import zlib
 
 import cv2
@@ -19,7 +21,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 import globus as g
 from globus import ASSETS, H, W, ease, einfuegen, feder, klemm, schatten, schrift, umbruch, weich
-from regie import Bild, nur_wort
+from regie import Bild, nachweis, nur_wort
 from weltlage import ableiten
 
 NACHT, TIEF = (7, 12, 32), (12, 24, 66)
@@ -35,6 +37,31 @@ def serif(s, fett=900):
     f = ImageFont.truetype(os.path.join(ASSETS, "fonts", "PlayfairDisplay.ttf"), s)
     f.set_variation_by_axes([fett])
     return f
+
+
+class Film:
+    """Stummer Ausschnitt, der im Fotorahmen und hinter der Seite läuft."""
+
+    def __init__(self, m, dauer):
+        self.datei, self.dauer, self.person = m["file"], dauer, bool(m.get("person"))
+        self.fok = m.get("focus") or (.5, .5)
+        self.nachweis = nachweis(m).replace("Video:", "Archivvideo:") if self.person else nachweis(m)
+
+    def bilder(self, b, h, grau=False):
+        """Alle Bilder, formatfüllend auf b x h beschnitten."""
+        fx, fy = self.fok
+        vf = (f"scale={b}:{h}:force_original_aspect_ratio=increase:flags=lanczos,"
+              f"crop={b}:{h}:'max(0,min(iw-ow,iw*{fx}-ow/2))':'max(0,min(ih-oh,ih*{fy}-oh/2))'")
+        roh = subprocess.run(["ffmpeg", "-v", "error", "-i", self.datei, "-t", f"{self.dauer:.2f}", "-vf", vf, "-f", "rawvideo",
+                              "-pix_fmt", "gray" if grau else "rgb24", "-"], capture_output=True, check=True).stdout
+        return np.frombuffer(roh, np.uint8).reshape((-1, h, b) if grau else (-1, h, b, 3))
+
+
+def filmbild(bilder, u):
+    """Bild zur Zeit u (Sekunden seit Satzbeginn); am Ende läuft der Film rückwärts weiter, statt stehenzubleiben."""
+    i, n = max(0, int((u + FAHRT) * 30 + 1e-6)), len(bilder)
+    i %= max(1, 2 * n - 2)
+    return bilder[i if i < n else 2 * n - 2 - i]
 
 
 # ----------------------------------------------------------------- Bausteine
@@ -59,19 +86,21 @@ def riss(im, rau=6):
 
 def abzug(bild, b, h, ziel=.42, unterzeile=True):
     """Fotoabzug mit Papierrand, der Bildnachweis steht wie in der Zeitung darunter."""
-    q = bild.im
-    s = max(b / q.shape[1], h / q.shape[0])
-    im = Image.fromarray(q).resize((int(q.shape[1] * s + 1), int(q.shape[0] * s + 1)), Image.LANCZOS)
-    x = int(min(max(bild.fok[0] * im.width - b / 2, 0), im.width - b))
-    y = int(min(max(bild.fok[1] * im.height - h * ziel, 0), im.height - h))
     o = Image.new("RGB", (b + 40, h + (66 if unterzeile else 42)), PAPIER)
-    o.paste(im.crop((x, y, x + b, y + h)), (20, 20))
+    filmbilder = bild.bilder(b, h) if isinstance(bild, Film) else None
+    if filmbilder is None:
+        q = bild.im
+        s = max(b / q.shape[1], h / q.shape[0])
+        im = Image.fromarray(q).resize((int(q.shape[1] * s + 1), int(q.shape[0] * s + 1)), Image.LANCZOS)
+        x = int(min(max(bild.fok[0] * im.width - b / 2, 0), im.width - b))
+        y = int(min(max(bild.fok[1] * im.height - h * ziel, 0), im.height - h))
+        o.paste(im.crop((x, y, x + b, y + h)), (20, 20))
     if bild.nachweis and unterzeile:
         t = 22
         while schrift(t, 550).getlength(bild.nachweis) > b and t > 15:
             t -= 1
         ImageDraw.Draw(o).text((22, h + 44), bild.nachweis, font=schrift(t, 550), fill=(92, 96, 110), anchor="lm")
-    return riss(o, 7)
+    return riss(o, 7), filmbilder
 
 
 def papierschrift(text, s):
@@ -115,46 +144,83 @@ def wortbild(text, s):
     return np.asarray(im)
 
 
-def grund(bild, text, stichwort, nr):
-    """Hintergrund einer Seite: Foto in Blau, Druckraster, Satzspiegel aus dem eigenen Text, riesiges Stichwort."""
-    b, h = int(W * 1.24), int(H * 1.14)
-    if bild is not None:
-        q = bild.im
-        s = max(b / q.shape[1], h / q.shape[0]) * 1.25
-        q = cv2.resize(q, None, fx=s / 4, fy=s / 4, interpolation=cv2.INTER_AREA)
-        x = int(min(max(bild.fok[0] * q.shape[1] - b / 8, 0), q.shape[1] - b // 4))
-        y = int(min(max(bild.fok[1] * q.shape[0] - h / 10, 0), q.shape[0] - h // 4))
-        grau = cv2.GaussianBlur(cv2.cvtColor(q[y:y + h // 4, x:x + b // 4], cv2.COLOR_RGB2GRAY), (0, 0), 5 if bild.person else 1.6)
-        grau = cv2.resize(cv2.createCLAHE(2.0, (4, 4)).apply(grau), (b, h), interpolation=cv2.INTER_CUBIC).astype(np.float32) / 255
-    else:
-        grau = np.full((h, b), .3, np.float32)
-    # Druckraster: Punkte werden mit der Helligkeit größer
-    yy, xx = np.mgrid[0:h, 0:b].astype(np.float32)
-    u, v = (xx + yy) * .7071, (xx - yy) * .7071
-    zelle = 11.0
+@functools.lru_cache(None)
+def raster():
+    """Abstand jedes Bildpunkts zur Mitte seines Druckpunkts und das Licht über die Höhe."""
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    u, v, zelle = (xx + yy) * .7071, (xx - yy) * .7071, 11.0
     d = np.hypot(u % zelle - zelle / 2, v % zelle - zelle / 2)
-    punkt = np.clip(grau * 7.2 - d + .5, 0, 1)
-    ton = (.42 * grau + .30 * punkt * grau)[:, :, None]
-    a = np.array(NACHT, np.float32) * (1 - ton) + np.array((56, 112, 255), np.float32) * ton
-    licht = np.interp(np.arange(h), [0, 260, 620, 1050, 1500, h], [.5, .8, 1, .62, .42, .3])[:, None, None]
-    im = Image.fromarray(np.clip(a * licht, 0, 255).astype(np.uint8)).convert("RGBA")
-    lay = Image.new("RGBA", im.size)
-    dr = ImageDraw.Draw(lay)
-    # Satzspiegel: drei Spalten mit dem eigenen Text, ganz leise
-    f, spalte = serif(30, 500), (b - 160) // 3
-    z = umbruch(" ".join([text] * 12), f, spalte - 40)
-    for k in range(3):
-        for j in range(17):
-            dr.text((80 + k * spalte, 1290 + j * 44), z[(j + k * 17) % len(z)], font=f, fill=(150, 185, 255, 26))
-        if k:
-            dr.line((58 + k * spalte, 1270, 58 + k * spalte, 2040), fill=(150, 185, 255, 46), width=2)
-    # Riesiges Stichwort, nur als Umriss
-    s = 520
-    while serif(s).getlength(stichwort) > b * 1.25 and s > 200:
-        s -= 10
-    dr.text((b / 2 + (60 if nr % 2 else -60), 520), stichwort, font=serif(s), fill=(120, 165, 255, 22), anchor="mm",
-            stroke_width=3, stroke_fill=(140, 180, 255, 74))
-    return np.asarray(Image.alpha_composite(im, lay).convert("RGB"))
+    licht = np.interp(np.arange(H), [0, 200, 560, 960, 1400, H], [.5, .8, 1, .66, .46, .34]).astype(np.float32)
+    ton = np.arange(256, dtype=np.float32)[:, None] / 255
+    tab = np.array(NACHT, np.float32) * (1 - ton) + np.array((56, 112, 255), np.float32) * ton
+    return d, np.repeat(licht[:, None], W, 1), tab.astype(np.uint8).reshape(1, 256, 3)
+
+
+class Grund:
+    """Hintergrund einer Seite: Film oder Foto in Blau, Druckraster, laufende Textspalten, riesiges Stichwort."""
+    B, HO = 450, 780    # Bilder in kleiner Größe, das Raster macht daraus wieder ein scharfes Bild
+
+    def __init__(self, bild, film, text, stichwort, nr):
+        b, h = self.B, self.HO
+        self.richtung = -1 if nr % 2 else 1
+        self.film = film is not None
+        if film is not None:
+            q = film.bilder(b, h, grau=True)
+            lo, hi = np.percentile(q[::10], (2, 98))
+            tab = np.clip((np.arange(256) - lo) * 235 / max(hi - lo, 40) + 12, 0, 255).astype(np.uint8)
+            self.grau = [cv2.GaussianBlur(cv2.LUT(x, tab), (0, 0), 4 if film.person else .7) for x in q]
+        elif bild is not None:
+            q = bild.im
+            s = max(b / q.shape[1], h / q.shape[0]) * 1.25
+            q = cv2.resize(q, None, fx=s, fy=s, interpolation=cv2.INTER_AREA)
+            x = int(min(max(bild.fok[0] * q.shape[1] - b / 2, 0), q.shape[1] - b))
+            y = int(min(max(bild.fok[1] * q.shape[0] - h * .4, 0), q.shape[0] - h))
+            g1 = cv2.createCLAHE(2.0, (4, 4)).apply(cv2.cvtColor(q[y:y + h, x:x + b], cv2.COLOR_RGB2GRAY))
+            self.grau = [cv2.GaussianBlur(g1, (0, 0), 7 if bild.person else 2.2)]
+        else:
+            self.grau = [np.full((h, b), 76, np.uint8)]
+        # Satzspiegel: drei Spalten mit dem eigenen Text, sie laufen langsam nach oben
+        lay = Image.new("RGB", (W, 1100))
+        dr = ImageDraw.Draw(lay)
+        f, spalte = serif(30, 500), W // 3
+        z = umbruch(" ".join([text] * 16), f, spalte - 50)
+        for k in range(3):
+            for j in range(25):
+                dr.text((24 + k * spalte, j * 44), z[(j + k * 17) % len(z)], font=f, fill=(15, 19, 26))
+            if k:
+                dr.line((k * spalte, 0, k * spalte, 1100), fill=(22, 28, 38), width=2)
+        self.spalten = np.asarray(lay)
+        # Riesiges Stichwort, nur als Umriss, zieht quer durchs Bild
+        s = 520
+        while serif(s).getlength(stichwort) > W * 1.5 and s > 200:
+            s -= 10
+        lay = Image.new("RGB", (int(serif(s).getlength(stichwort)) + 80, int(s * 1.3)))
+        ImageDraw.Draw(lay).text((lay.width / 2, lay.height / 2), stichwort, font=serif(s), fill=(8, 11, 18), anchor="mm",
+                                 stroke_width=3, stroke_fill=(36, 48, 70))
+        self.wort = np.asarray(lay)
+
+    def zeichnen(self, u, p, ox):
+        d, licht, tab = raster()
+        q = filmbild(self.grau, u)
+        z = W / 405 * ((1.0 + .06 * p) if self.film else (1.02 + .20 * p))
+        mx = (self.B * z - W) / 2 - ox * .35 + self.richtung * (20 if self.film else 80) * (p - .5)
+        my = (self.HO * z - H) * (.5 if self.film else .5 - .3 * (p - .5))
+        g1 = cv2.warpAffine(q, np.float32([[z, 0, -mx], [0, z, -my]]), (W, H), flags=cv2.INTER_LINEAR,
+                            borderMode=cv2.BORDER_REFLECT).astype(np.float32) / 255
+        punkt = np.clip(g1 * 7.2 - d + .5, 0, 1)
+        fest, dazu = (.62, .52) if self.film else (.42, .30)
+        ton = np.minimum(g1 * (fest + dazu * punkt), 1) * licht * 255
+        a = cv2.LUT(cv2.cvtColor(ton.astype(np.uint8), cv2.COLOR_GRAY2RGB), tab)
+        # Wort und Spalten liegen als Licht obenauf
+        ho, br = self.wort.shape[:2]
+        x = int((W - br) / 2 + self.richtung * 46 * (u - 1.5) + ox * .6)
+        x0, x1 = max(0, x), min(W, x + br)
+        if x1 > x0:
+            y = 330
+            a[y:y + ho, x0:x1] = cv2.add(a[y:y + ho, x0:x1], self.wort[:, x0 - x:x1 - x])
+        j = int((u + 1) * 26) % 396    # reicht für 15 Sekunden, so lang ist kein Satz
+        a[1230:] = cv2.add(a[1230:], self.spalten[j:j + H - 1230])
+        return a
 
 
 # ----------------------------------------------------------------- Seiten
@@ -182,14 +248,18 @@ class Ausgabe:
             if n:
                 dx, dy = RICHTUNG[(n - 1 + self.los) % 4]
                 px, py = px + dx * 1500, py + dy * 2300
+            fm = q.get("film")
+            film = Film(fm, (beats[n + 1]["start"] if n + 1 < len(beats) else total) - b["start"] + 2 * FAHRT) if fm else None
             s = {"von": b["start"], "bis": beats[n + 1]["start"] if n + 1 < len(beats) else total + 9, "x": px, "y": py, "w": w,
                  "o": [], "szene": szene}
-            self._seite(s, sc, q, bild, bild is letztes and n > 0, n)
-            letztes = bild
+            vorn = film if film and fm.get("nur") != "grund" else bild
+            self._seite(s, sc, q, bild, vorn, film, vorn is letztes and n > 0, n)
+            letztes = vorn if vorn is bild else letztes or bild
             self.s.append(s)
 
     # ---- Seite aufbauen
-    def _seite(self, s, sc, q, bild, gleich, n):
+    def _seite(self, s, sc, q, foto, bild, film, gleich, n):
+        """bild steht im Rahmen (Foto oder Film), film läuft im Hintergrund, ohne Film fährt dort das Foto."""
         an, w = (s["von"] - .28 if n else -9), s["w"]
         name = (q.get("schild") or {}).get("text", "")
         art = "frage" if sc["type"] == "question" else "zahl" if q.get("zahl") else "zitat" if zitat(sc, w) else "foto"
@@ -197,7 +267,7 @@ class Ausgabe:
         gross = [k for k, (_, x) in enumerate(w) if k and x[:1].isupper() and len(nur_wort(x)) > 3]
         k = max(gross or range(len(w)), key=lambda k: len(w[k][1]))
         haupt = w[k][1]
-        s["grund"] = grund(bild, " ".join(x for _, x in w), (name.split()[-1] if name else haupt.strip(".,:;!?„“\"")), n)
+        s["grund"] = Grund(foto, film, " ".join(x for _, x in w), (name.split()[-1] if name else haupt.strip(".,:;!?„“\"")), n)
         wichtig = {nur_wort(x) for x in q["wichtig"]}
         if not wichtig & {nur_wort(x) for _, x in w}:
             wichtig = {nur_wort(w[j][1]) for j in (k - 1, k, k + 1) if j == k or j in gross}  # Vor- und Nachname zusammen
@@ -206,10 +276,12 @@ class Ausgabe:
         o, kipp = s["o"], -1 if n % 2 else 1
         # Verdeckt etwas den Rand des Abzugs, steht der Bildnachweis unten bei der Quelle.
         frei = art == "frage" or (art == "foto" and not q.get("schild") and not gleich)
-        s["quelle"] = zeile_quelle(sc, "" if frei or bild is None else bild.nachweis)
+        s["quelle"] = zeile_quelle(sc, "" if frei or bild is None else bild.nachweis,
+                                    film.nachweis if film and film is not bild else "")
 
         def dazu(im, x, y, rot, von, wie, tiefe=1.0):
-            o.append({"im": im, "x": x, "y": y, "rot": rot, "von": von, "wie": wie, "t": tiefe})
+            im, laufend = im if isinstance(im, tuple) else (im, None)
+            o.append({"film": laufend, "im": im, "x": x, "y": y, "rot": rot, "von": von, "wie": wie, "t": tiefe})
         y0, unten, smax = 1150, 1590, 144
         if art == "zahl":
             z = str(q["zahl"])
@@ -236,28 +308,28 @@ class Ausgabe:
             dazu(anfuehrung(), 190, 600, -4, an + .15, "druck")
             davor = [x for x in w if x[0] < von - .05]
             danach = w[len(davor) + len(text.split()):]
-            s["block"] = bloecke(davor, wichtig, 1310, 1580, 96)
+            s["block"] = bloecke(davor, wichtig, 1310, 1535, 96)
             if len(danach) > 1:  # nach dem Zitat geht der Satz weiter
                 if s["block"]:
                     s["block"][-1]["bis"] = danach[0][0] - .06
-                s["block"] += bloecke(danach, wichtig, 1310, 1580, 96)
+                s["block"] += bloecke(danach, wichtig, 1310, 1535, 96)
             if name:
                 dazu(schild(name, unter), 330, 850, 0, an + .3, "wisch", 1.08)
             return
         elif art == "frage":
             if bild is not None:
                 dazu(abzug(bild, 880, 520), W / 2, 585, 2 * kipp, an, "druck")
-            y0, unten, smax = 945, 1420, 150
+            y0, unten, smax = 945, 1365, 150
         elif bild is not None:
-            hoch = bild.im.shape[0] > bild.im.shape[1] * 1.05
+            hoch = not isinstance(bild, Film) and (bild.person or bild.im.shape[0] > bild.im.shape[1] * 1.05)
             v = (n + self.los) % 3
             if gleich:  # gleiches Foto wie davor: anderer Ausschnitt, zwei Abzüge übereinander
                 dazu(abzug(bild, 470, 560, .5, unterzeile=frei), W / 2 - 215 * kipp, 640, -6 * kipp, an, "druck", .94)
                 dazu(abzug(bild, 600, 700, unterzeile=frei), W / 2 + 130 * kipp, 676, 4 * kipp, an + .12, "druck")
-            elif hoch or bild.person:
+            elif hoch:
                 x = W / 2 + (110 if v == 0 else -110 if v == 1 else 0)
-                dazu(blaublock(640, 760), x + 46 * kipp, 672 + 40, 5 * kipp, an, "druck", .95)
-                dazu(abzug(bild, 660, 720, unterzeile=frei), x, 672, -3 * kipp, an + .08, "druck")
+                dazu(blaublock(640, 760), x + 46 * kipp, 690 + 40, 5 * kipp, an, "druck", .95)
+                dazu(abzug(bild, 660, 720, unterzeile=frei), x, 690, -3 * kipp, an + .08, "druck")
             else:
                 dazu(blaublock(860, 600), W / 2 + 40 * kipp, 680, 4 * kipp, an, "druck", .95)
                 dazu(abzug(bild, 900, 640, unterzeile=frei), W / 2, 645, -2 * kipp, an + .08, "druck")
@@ -303,16 +375,16 @@ class Ausgabe:
     def _seite_zeichnen(self, s, t, ox, oy):
         u = t - s["von"]
         p = klemm(u / max(1.5, min(s["bis"], self.total) - s["von"]))
-        gr = s["grund"]
-        z = 1.0 + .07 * p
-        mx = (gr.shape[1] * z - W) / 2 - ox * .35 + 26 * (p - .5)
-        my = (gr.shape[0] * z - H) / 2
-        a = cv2.warpAffine(gr, np.float32([[z, 0, -mx], [0, z, -my]]), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+        a = s["grund"].zeichnen(u, p, ox)
         for k, o in enumerate(s["o"]):
             v = t - o["von"]
             if v <= 0:
                 continue
             im, kx, drehen, al = o["im"], 1.0, o["rot"], 1.0
+            if o["film"] is not None:  # Bild des Films in den Rahmen legen (60 Schattenrand, 20 Papierrand)
+                f = filmbild(o["film"], u)
+                im = im.copy()
+                im[80:80 + f.shape[0], 80:80 + f.shape[1], :3] = f
             x, y = o["x"] + ox * o["t"], o["y"] + oy * o["t"]
             if o["wie"] == "druck":
                 e = ease(v / .42)
@@ -349,7 +421,8 @@ class Ausgabe:
             if v > 0:
                 text = "Schreib es in die Kommentare"
                 im = eingabe(text[:int(len(text) * klemm((v - .15) / .7))] + ("|" if int(t * 3) % 2 else ""))
-                self._setzen(a, im, W / 2 + ox, 1500 + oy, 0, .7 + .3 * feder(v / .3), klemm(v / .1))
+                hoch = s["quelle"].shape[0] if s["quelle"] is not None else 0
+                self._setzen(a, im, W / 2 + ox, 1590 - hoch + oy, 0, .7 + .3 * feder(v / .3), klemm(v / .1))
         if s["quelle"] is not None:
             einfuegen(a, s["quelle"], RAND + ox, 1672 - s["quelle"].shape[0] + oy)
         return a
@@ -469,9 +542,9 @@ def kopfzeile(reihe, tag):
     return np.asarray(im)
 
 
-def zeile_quelle(sc, nachweis=""):
+def zeile_quelle(sc, *nachweise):
     z = list(sc.get("lines") or []) if sc["type"] == "question" else [sc["source"]] if sc.get("source") else []
-    z += [nachweis] if nachweis else []
+    z += [x for x in nachweise if x]
     if not z:
         return None
     f = schrift(26, 550)
