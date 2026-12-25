@@ -1,0 +1,51 @@
+name: Freie Videos suchen (nur ansehen)
+on:
+  push:
+    branches: ["claude/project-thread-ltrysa"]
+    paths: ["proben/videosuche.json"]
+permissions:
+  contents: write
+jobs:
+  suche:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q pillow
+          cat > /tmp/s.py <<'P'
+          import json, io, time, urllib.parse, urllib.request, os
+          from PIL import Image, ImageDraw
+          UA = {"User-Agent": "Mozilla/5.0 (reels-renderer; +https://github.com) Python-urllib"}
+          def hol(u):
+              for k in range(4):
+                  try:
+                      d = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30).read()
+                      if b'"error"' in d[:60]: raise RuntimeError(d[:200])
+                      return d
+                  except Exception as e:
+                      print(k, e); time.sleep(4 * (k + 1))
+          os.makedirs("proben/videosuche", exist_ok=True)
+          aus, n = [], 0
+          for s in json.load(open("proben/videosuche.json")):
+              q = dict(action="query", format="json", generator="search", gsrnamespace=6, gsrlimit=16, gsrsearch=s + " filetype:video",
+                       prop="imageinfo", iiprop="url|size|mime|extmetadata", iiurlwidth=320, iiextmetadatafilter="LicenseShortName|Artist")
+              d = json.loads(hol("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(q)) or b"{}")
+              ps = sorted((d.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
+              bogen = Image.new("RGB", (4 * 330, 4 * 220))
+              for i, p in enumerate(ps[:16]):
+                  ii = p["imageinfo"][0]; m = ii.get("extmetadata") or {}
+                  aus.append(dict(suche=s, i=i, titel=p["title"], w=ii["width"], h=ii["height"], dauer=ii.get("duration"), mb=round(ii["size"] / 1e6, 1),
+                                  lizenz=(m.get("LicenseShortName") or {}).get("value"), url=ii["url"]))
+                  t = hol(ii.get("thumburl") or "")
+                  if t:
+                      im = Image.open(io.BytesIO(t)).convert("RGB"); im.thumbnail((326, 190)); bogen.paste(im, (i % 4 * 330, i // 4 * 220 + 14))
+                  ImageDraw.Draw(bogen).text((i % 4 * 330, i // 4 * 220), f"{i} {ii['width']}x{ii['height']} {ii.get('duration') or 0:.0f}s {p['title'][5:40]}", fill="yellow")
+              bogen.save(f"proben/videosuche/{n:02d}.jpg", quality=80); n += 1
+          json.dump(aus, open("proben/videosuche/treffer.json", "w"), ensure_ascii=False, indent=0)
+          P
+          python /tmp/s.py
+      - run: |
+          git config user.name "aktien-reels-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add proben && git commit -q -m "Videotreffer" && git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME"
