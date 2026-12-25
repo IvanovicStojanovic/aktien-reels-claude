@@ -1,0 +1,264 @@
+{
+ "id": "2026-12-25-berlin-steuern",
+ "company": "Berlin Steuern",
+ "bereich": "news",
+ "reihe": "erklaert",
+ "urgency": "HEUTE",
+ "heikel": null,
+ "themen_tokens": [
+  "eralp",
+  "elif",
+  "berli",
+  "öhung",
+  "dlung",
+  "koalition",
+  "steuererh",
+  "senk"
+ ],
+ "intern": "Interessant: Streitthema mit vielen Redaktionen, Steuern gegen Sparen, ohne Vorwissen verständlich.",
+ "gespraech": "Viele große Redaktionen berichten: Elif Eralp (Linke) stellt in Berlin kurz vor dem Koalitionsvertrag höhere Steuern oder Gebühren in Aussicht. Der Streit: mehr einnehmen oder mehr sparen.",
+ "folge": {
+  "satz": "Wer in Berlin lebt, muss womöglich höhere Steuern oder Gebühren zahlen.",
+  "fakt": 1
+ },
+ "experiment": null,
+ "caption": "Steigen in Berlin bald Steuern oder Gebühren? Elif Eralp (Linke) sagt der dpa, man müsse darüber nachdenken. Auch bei den Ausgaben will sie ansetzen. Laut Finanzplanung des Senats fehlen 2029 und 2030 jeweils rund 5 Milliarden Euro. Linke, Grüne und SPD verhandeln noch.\n\nWas ist dir lieber: mehr zahlen oder mehr sparen?\n\nQuellen: dpa, Finanzplanung des Berliner Senats, Tagesspiegel, Volksstimme\nStand: Freitagnachmittag. Mit KI erstellt.\n\n#news #berlin #steuern #politik #haushalt #eralp",
+ "erster_kommentar": "Wo würdest du in Berlin zuerst sparen, und wo auf keinen Fall?",
+ "story": {
+  "text": "Wird *Berlin* bald teurer?",
+  "land": "DE"
+ },
+ "titelbild": {
+  "zeilen": [
+   "BERLIN: STEUERN",
+   "BALD *HÖHER?*"
+  ],
+  "land": [
+   "DE"
+  ],
+  "foto": {
+   "kind": "photo",
+   "wiki": "Rotes Rathaus",
+   "query": "Rotes Rathaus Berlin"
+  }
+ },
+ "facts": [
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa (Interview, veröffentlicht am 25. Dezember 2026) sagt Elif Eralp (Linke) zum Berliner Haushalt: „Aber wir müssen eben auch darüber nachdenken, welche Steuern oder Gebühren wir erhöhen müssen“. Außerdem: „Wir werden daher auch bei den Ausgaben ansetzen müssen.“ Alle drei Artikel beruhen auf der dpa.",
+   "sources": [
+    {
+     "url": "https://www.handelsblatt.com/politik/deutschland/regierungsbildung-in-berlin-linke-eralp-sieht-bei-koalitionsgespraechen-noch-grosse-huerde/100280215.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/id_101592146/linke-eralp-sieht-bei-koalitionsgespraechen-noch-grosse-huerde.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/berlin/dpa-elif-eralp-kundigt-steuererhohungen-in-berlin-an-16452046.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa verhandeln Linke, Grüne und SPD in Berlin noch über eine Koalition. Der Koalitionsvertrag soll am 4. Januar vorgestellt werden. Eralp will Regierende Bürgermeisterin (Regierungschefin) werden, die Wahl ist voraussichtlich am 21. Januar. Alle drei Artikel beruhen auf der dpa.",
+   "sources": [
+    {
+     "url": "https://www.handelsblatt.com/politik/deutschland/regierungsbildung-in-berlin-linke-eralp-sieht-bei-koalitionsgespraechen-noch-grosse-huerde/100280215.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/id_101592146/linke-eralp-sieht-bei-koalitionsgespraechen-noch-grosse-huerde.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/berlin/dpa-elif-eralp-kundigt-steuererhohungen-in-berlin-an-16452046.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Laut Finanzplanung des Berliner Senats 2026 bis 2030 (beschlossen am 13. Oktober 2026) fehlen 2029 und 2030 jeweils rund 5 Milliarden Euro (Finanzierungslücke ohne Gegenmaßnahmen, Tabelle 3).",
+   "sources": [
+    {
+     "url": "https://www.berlin.de/sen/finanzen/haushalt/downloads/finanzplanung/finanzpplanung_2026_2030-final-nach-sb.pdf?ts=1792488643",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/berlin/finanzsenator-fordert-kurzungen-bei-den-ausgaben-berlins-finanzlage-wird-fur-die-kommende-regierung-zum-problem-16156920.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.volksstimme.de/panorama/finanzsenator-evers-harter-sparkurs-notig-4338295",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Tagesspiegel und dpa (Volksstimme) vom 13. Oktober 2026 forderte Berlins Finanzsenator Stefan Evers (CDU) Kürzungen bei den Ausgaben und eine strikte Haushaltskonsolidierung.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/berlin/finanzsenator-fordert-kurzungen-bei-den-ausgaben-berlins-finanzlage-wird-fur-die-kommende-regierung-zum-problem-16156920.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.volksstimme.de/panorama/finanzsenator-evers-harter-sparkurs-notig-4338295",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Berlin · Steuern",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Kurz erklärt",
+    "accent": "amber",
+    "text": "Steigen in *Berlin* bald die *Steuern*?",
+    "bg": {
+     "kind": "photo",
+     "wiki": "Rotes Rathaus",
+     "query": "Rotes Rathaus Berlin"
+    },
+    "beats": [
+     {
+      "say": "Steigen in Berlin bald die Steuern?",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Steuern oder Gebühren",
+    "ort": {
+     "land": "DE",
+     "lon": 13.4,
+     "lat": 52.5
+    },
+    "cards": [
+     {
+      "big": "Elif Eralp",
+      "small": "Linke",
+      "color": "amber",
+      "stage": 0,
+      "photo": {
+       "wiki": "Elif Eralp",
+       "query": "Elif Eralp"
+      }
+     }
+    ],
+    "source": "Quelle: dpa",
+    "beats": [
+     {
+      "say": "Elif Eralp von der Linken will laut dpa Berlins Regierungschefin werden.",
+      "stage": 0
+     },
+     {
+      "say": "Laut dpa denkt sie über höhere Steuern oder Gebühren nach.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "bignumber",
+    "label": "2029 und 2030 jeweils",
+    "value": "5 Mrd. Euro",
+    "value_color": "amber",
+    "sub": "fehlen in Berlin",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:Euro coins and banknotes.jpg",
+     "query": "Euro banknotes"
+    },
+    "source": "Quelle: Finanzplanung des Senats, gerundet",
+    "beats": [
+     {
+      "say": "Laut Finanzplanung fehlen in Berlin 2029 und 2030 jeweils rund 5 Milliarden Euro.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Auch bei den Ausgaben",
+    "media": {
+     "kind": "photo",
+     "wiki": "Abgeordnetenhaus von Berlin",
+     "query": "Abgeordnetenhaus Berlin"
+    },
+    "source": "Quelle: dpa",
+    "beats": [
+     {
+      "say": "Laut dpa will Eralp auch bei den Ausgaben ansetzen.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Kürzungen",
+    "cards": [
+     {
+      "big": "Stefan Evers",
+      "small": "Finanzsenator, CDU",
+      "color": "teal",
+      "stage": 0,
+      "photo": {
+       "wiki": "Stefan Evers",
+       "query": "Stefan Evers CDU"
+      }
+     }
+    ],
+    "source": "Quellen: Tagesspiegel, dpa",
+    "beats": [
+     {
+      "say": "Und was sagt die CDU?",
+      "stage": 0
+     },
+     {
+      "say": "Finanzsenator Stefan Evers forderte laut Tagesspiegel im Oktober Kürzungen.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Mehr *zahlen* oder mehr *sparen*?",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:Euro coins in hand.jpg",
+     "query": "Euro coins hand"
+    },
+    "lines": [
+     "Quellen: dpa, Finanzplanung des Senats, Tagesspiegel, Volksstimme",
+     "Stand: Freitagnachmittag",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Laut dpa soll Anfang Januar der Koalitionsvertrag kommen.",
+      "stage": 0
+     },
+     {
+      "say": "Was ist dir lieber: Mehr zahlen oder mehr sparen?",
+      "stage": 0
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "probleme": [],
+  "geprueft": 4,
+  "nicht_pruefbar": [],
+  "agent": "unabhaengig",
+  "nachpruefung": "Erster Prüfer: 2 Probleme (fehlendes 'laut dpa' in Szene 2, 4 und 6). Behoben, zweiter Agent: ok. Danach nur die Überleitungsfrage 'Und warum das Ganze?' (Szene 3, ohne Sachaussage) gestrichen, wegen der Wortgrenze."
+ }
+}
