@@ -949,13 +949,12 @@ def _write_wav(path, out, sr):
 
 
 def make_music(total, path, sr=44100, bpm=100):
-    """Ruhiger Nachrichten-Beat (Kick, Hi-Hat, Bass, Flaechen), wird unter der Stimme geduckt."""
+    """Ruhiger Beat (Kick, Bass, Flächen) ohne Hi-Hat: kein Rauschen, wird unter der Stimme geduckt."""
     import numpy as np
     n = int((total + 0.5) * sr)
     out = np.zeros(n)
     t = np.arange(n) / sr
     beat = 60.0 / bpm
-    rng = np.random.default_rng(3)
     roots = [55.0, 43.65, 65.41, 49.0]           # A, F, C, G
     chords = [(220.0, 261.63, 329.63), (174.61, 220.0, 261.63), (196.0, 261.63, 329.63), (196.0, 246.94, 293.66)]
     bar = beat * 4
@@ -966,16 +965,11 @@ def make_music(total, path, sr=44100, bpm=100):
             out[i:j] += sig[:j - i]
     kick_t = np.arange(int(0.35 * sr)) / sr
     kick = np.sin(2 * np.pi * (48 + 70 * np.exp(-kick_t * 30)) * kick_t) * np.exp(-kick_t * 9) * 0.30
-    hat_n = rng.normal(size=int(0.05 * sr))
-    hat = np.diff(hat_n, prepend=0) * np.exp(-np.arange(len(hat_n)) / sr * 90) * 0.035
     nb = int(total / beat) + 2
     for b in range(nb):
         st = int(b * beat * sr)
         if b % 4 in (0, 2) or (b % 8 == 7):
             add(st, kick * (0.8 if b % 4 == 2 else 1.0))
-        add(st + int(beat / 2 * sr), hat)
-        if b % 2 == 1:
-            add(st, hat * 0.6)
         ci = (b // 4) % 4
         bt = np.arange(int(beat * 0.9 * sr)) / sr
         bass = (np.sin(2 * np.pi * roots[ci] * bt) + 0.3 * np.sin(2 * np.pi * roots[ci] * 2 * bt)) \
@@ -998,49 +992,20 @@ def make_music(total, path, sr=44100, bpm=100):
 
 
 def make_sfx(total, sfx_times, path, sr=44100):
+    """Wenige weiche, tiefe Töne. Bewusst kein Rauschen (Wischen, Klicken, Zischen): Ivan, 25.12.2026."""
     import numpy as np
     n = int((total + 0.5) * sr)
     out = np.zeros(n)
-    rng = np.random.default_rng(7)
-
-    def bandnoise(m, lo, hi):
-        nz = rng.normal(size=m)
-        spec = np.fft.rfft(nz)
-        fr = np.fft.rfftfreq(m, 1 / sr)
-        spec[(fr < lo) | (fr > hi)] = 0
-        x = np.fft.irfft(spec, m)
-        return x / (np.abs(x).max() + 1e-9)
     for st, kind in sfx_times:
+        tt = np.arange(int(0.6 * sr)) / sr
+        an = np.minimum(1, tt / 0.004)
+        if kind == "tief":      # dumpfer Schlag
+            s = 0.30 * an * np.sin(2 * np.pi * (46 * tt + 3.2 * (1 - np.exp(-tt * 14)))) * np.exp(-tt * 7)
+        elif kind == "plopp":   # weicher Tropfen
+            s = 0.07 * an * np.sin(2 * np.pi * (300 * tt + 5 * (1 - np.exp(-tt * 30)))) * np.exp(-tt * 22)
+        else:
+            raise ValueError(f"unbekannter Ton: {kind}")
         i = int(max(0, st) * sr)
-        if kind == "boom":
-            m = int(0.9 * sr)
-            tt = np.arange(m) / sr
-            s = 0.45 * np.sin(2 * np.pi * (42 + 60 * np.exp(-tt * 12)) * tt) * np.exp(-tt * 5)
-            s[:int(0.3 * sr)] += 0.15 * bandnoise(int(0.3 * sr), 100, 3000) * np.exp(-np.arange(int(0.3 * sr)) / sr * 16)
-        elif kind == "tick":
-            m = int(0.12 * sr)
-            tt = np.arange(m) / sr
-            s = 0.08 * np.sin(2 * np.pi * 1320 * tt) * np.exp(-tt * 45)
-        elif kind == "pop":
-            m = int(0.18 * sr)
-            tt = np.arange(m) / sr
-            s = 0.16 * np.sin(2 * np.pi * (380 + 500 * np.exp(-tt * 40)) * tt) * np.exp(-tt * 24)
-        elif kind == "shutter":
-            m = int(0.16 * sr)
-            s = 0.20 * bandnoise(m, 1500, 9000) * np.exp(-np.arange(m) / sr * 50)
-            s[int(0.07 * sr):] += 0.15 * bandnoise(m - int(0.07 * sr), 1200, 7000) * np.exp(-np.arange(m - int(0.07 * sr)) / sr * 60)
-        elif kind == "marker":
-            m = int(0.55 * sr)
-            tt = np.arange(m) / sr
-            s = 0.09 * bandnoise(m, 2500, 7500) * (0.6 + 0.4 * np.sin(2 * np.pi * 22 * tt) ** 2) \
-                * np.minimum(1, tt / 0.03) * np.minimum(1, (0.55 - tt) / 0.1)
-        else:  # whoosh: Rauschen mit wanderndem Filter
-            m = int(0.42 * sr)
-            tt = np.arange(m) / sr
-            lo = bandnoise(m, 200, 1200)
-            hi = bandnoise(m, 1200, 6000)
-            mix = np.sin(np.pi * tt / 0.42)
-            s = 0.16 * (lo * (1 - tt / 0.42) + hi * (tt / 0.42)) * mix ** 2
         j = min(n, i + len(s))
         if j > i:
             out[i:j] += s[:j - i]
@@ -1194,8 +1159,10 @@ def main():
     ap.add_argument("--keep", action="store_true")
     ap.add_argument("--lint", action="store_true")
     ap.add_argument("--no-music", action="store_true")
-    ap.add_argument("--stil", choices=["v2", "v3", "v4"],
-                    help="v3 = Wisch-Übergänge, Fotos bildfüllend; v4 = Globus als Bühne (engine/globus.py)")
+    ap.add_argument("--stil", choices=["v2", "v3", "v4", "v5"],
+                    help="v3 = Wisch-Übergänge, Fotos bildfüllend; v4 = Globus als Bühne "
+                         "(engine/globus.py); v5 = Regie mit schnellen Schnitten (engine/regie.py)")
+    ap.add_argument("--reihe", help="Reihe des Reels, bestimmt in v5 die Farbe")
     a = ap.parse_args()
 
     spec = json.load(open(a.spec, encoding="utf-8"))
@@ -1207,7 +1174,7 @@ def main():
     import numpy as np
     import cv2
     stil = a.stil or os.environ.get("REEL_STIL") or spec.get("stil") or "v2"
-    neu = stil in ("v3", "v4")
+    neu = stil in ("v3", "v4", "v5")
 
     # ---- Zeitplan
     beats = []
@@ -1234,14 +1201,20 @@ def main():
     nframes = int(math.ceil(total * FPS))
 
     buehne = None
-    if stil == "v4":  # Kann der Globus eine Szene nicht zeigen, wird das ganze Reel in v3 gerendert.
+    if stil in ("v4", "v5"):
+        import globus
+    for versuch in {"v5": ("v5", "v4"), "v4": ("v4",)}.get(stil, ()):  # klappt keiner, wird das ganze Reel in v3 gerendert
         try:
-            import globus
-            buehne = globus.Buehne(spec, beats, total, a.audio)
+            if versuch == "v5":
+                import regie
+                buehne = regie.Regie(spec, beats, total, a.audio, a.reihe)
+            else:
+                buehne = globus.Buehne(spec, beats, total, a.audio)
             for b in beats:
                 buehne.bild(b["start"] + 0.7 * b["dur"])
+            break
         except Exception as e:  # noqa: BLE001
-            print(f"::warning::Globus-Stil nicht möglich, nehme v3: {type(e).__name__}: {e}")
+            print(f"::warning::Stil {versuch} nicht möglich, nehme den nächsten: {type(e).__name__}: {e}")
             buehne = None
 
     scenes = []
@@ -1384,21 +1357,11 @@ def main():
     ImageDraw.Draw(dis_img).text((dis_w // 2, 23), dis_txt, font=dis_f, fill=(205, 211, 224), anchor="mm")
 
     # ---- Ton vorbereiten
-    sfx = []
+    sfx = [(s["start"], "tief") for s in scenes if s["type"] == "hook"]
     for s in scenes:
-        sfx.append((s["start"] - (0.12 if s["start"] > 0.3 else 0), "boom" if s["type"] == "hook" else "whoosh"))
         for el in s["els"]:
-            if el.tick and el.reveal > s["start"] + 0.2:
-                sfx.append((el.reveal, "tick"))
-            kind = getattr(el, "kind", None)
-            if kind == "screenshot":
-                sfx += [(el.reveal + 0.05, "shutter"), (el.reveal + 0.85, "marker")]
-            elif kind == "card":
-                sfx += [(el.reveal + 0.05, "shutter"), (el.reveal + 0.7, "marker")]
-            elif kind == "chart":
-                sfx += [(el.reveal + 1.75, "pop")]
-            elif kind == "map":
-                sfx += [(el.reveal + 0.5, "pop")]
+            if (el.tick and el.reveal > s["start"] + 0.2) or getattr(el, "kind", None) in ("chart", "map"):
+                sfx.append((el.reveal + 0.1, "plopp"))
     os.makedirs(a.workdir, exist_ok=True)
     fx_path = os.path.join(a.workdir, "fx.wav")
     mus_path = os.path.join(a.workdir, "musik.wav")
@@ -1434,7 +1397,10 @@ def main():
                 "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-t", f"{total:.3f}"]
     else:
         cmd += ["-an"]
-    cmd += ["-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
+    # bt709 ausdrücklich: sonst rechnet ffmpeg mit der SD-Farbmatrix und Handys zeigen verfälschte Farben.
+    cmd += ["-vf", "scale=out_color_matrix=bt709:out_range=tv:flags=accurate_rnd,format=yuv420p",
+            "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-maxrate", "20M", "-bufsize", "30M", "-profile:v", "high",
+            "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv",
             "-movflags", "+faststart", a.out]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
 

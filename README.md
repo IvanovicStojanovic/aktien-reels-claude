@@ -45,8 +45,10 @@ GitHub Actions: privat 2.000 Minuten im Monat gratis. Der Scout alle 30 Minuten 
 - **Renderer v2** (`engine/render.py`): echte Animation (einfahrende Karten, hochzählende Zahlen, Zoom,
   Fortschrittsbalken), Untertitel mit Wort-für-Wort-Hervorhebung, Text passt sich automatisch an,
   leise Musik und Soundeffekte (`--no-music` schaltet sie ab).
-- **Stil** (`config.json` → `stil`): `v4` = Globus als Bühne (`engine/globus.py`, Karten und Flaggen in `assets/globus/`),
-  `v3` = Fotos bildfüllend, `v2` = Tafeln. Kann v4 eine Szene nicht zeigen, wird automatisch v3 genommen.
+- **Stil** (`config.json` → `stil`): `v5` = Regie mit kurzen Einstellungen, großen Fotos und Farbe je Reihe (`engine/regie.py`,
+  optional `foto` je Satz), `v4` = Globus als Bühne (`engine/globus.py`, Karten und Flaggen in `assets/globus/`),
+  `v3` = Fotos bildfüllend, `v2` = Tafeln. Kann ein Stil eine Szene nicht zeigen, wird automatisch der nächstältere genommen.
+  Töne und Musik bewusst ohne Rauschen (kein Wischen, Klicken, Zischen).
 - **Titelbild** (`config.json` → `titelbild`, `engine/titelbild.py`): eigenes Bild statt Standbild aus dem Video, beschrieben im
   Auftrag unter `titelbild`. Instagram holt es beim Posten aus `drafts/`; lehnt es das Bild ab, gilt das Standbild. `aus` schaltet es ab.
 - **Layout-Prüfung** läuft im Prüfer (`check.py`) und einzeln mit `python3 engine/render.py spec.json --lint`.
