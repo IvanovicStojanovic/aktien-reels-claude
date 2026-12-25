@@ -2,7 +2,7 @@ name: Tonspur (nur ansehen)
 on:
   push:
     branches: ["claude/**"]
-    paths: ["proben/ton-*.json", "engine/tts.py", "engine/tonspur.py"]
+    paths: ["proben/ton-*.json", "engine/tts.py", "engine/tonspur.py", "engine/gemini_api.py"]
 permissions:
   contents: write
 jobs:
@@ -11,6 +11,7 @@ jobs:
     timeout-minutes: 10
     env:
       GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GOOGLE_VOICE: de-DE-Chirp3-HD-Charon
       GOOGLE_RATE: "1.15"
     steps:
