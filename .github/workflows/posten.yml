@@ -89,3 +89,10 @@ jobs:
       - name: Status speichern
         if: always()
         run: bash engine/commit_state.sh "Posten ${{ github.run_number }}"
+      - name: Erster Kommentar (einige Minuten nach dem Reel)
+        # nach dem Speichern: Das Warten darf den Eintrag "gepostet" nicht verzögern
+        if: steps.pick.outputs.id != '' && env.POST_DRY_RUN != 'true'
+        continue-on-error: true
+        run: |
+          python3 engine/kommentare.py erster --id "${{ steps.pick.outputs.id }}"
+          bash engine/commit_state.sh "Erster Kommentar ${{ github.run_number }}"

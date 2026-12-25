@@ -8,9 +8,10 @@ import urllib.request
 
 
 class GraphError(RuntimeError):
-    def __init__(self, msg, code=None):
+    def __init__(self, msg, code=None, subcode=None):
         super().__init__(msg)
         self.code = code
+        self.subcode = subcode
 
 
 def env(name, default=""):
@@ -67,7 +68,11 @@ def post(path, **params):
             err = json.loads(body).get("error", {})
         except json.JSONDecodeError:
             err = {}
-        raise GraphError(f"{e.code}: {err.get('message', body[:200])}", err.get("code")) from None
+        # Der eigentliche Grund steht oft nur im Untercode und in error_user_msg, "message" ist dann irreführend.
+        sub = err.get("error_subcode")
+        mehr = "".join([f" (Code {err.get('code')}/{sub})" if sub else "",
+                        f" {err['error_user_msg'][:200]}" if err.get("error_user_msg") else ""])
+        raise GraphError(f"{e.code}: {err.get('message', body[:200])}{mehr}", err.get("code"), sub) from None
 
 
 def rechte():
