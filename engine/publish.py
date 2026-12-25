@@ -15,6 +15,7 @@ import argparse
 import glob
 import json
 import os
+import subprocess
 import sys
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
@@ -24,6 +25,8 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 from historie import load_json, note, remember, save_json  # noqa: E402
 
+# Reels, deren Veröffentlichung begonnen hat. Steht vor dem Posten auf main, damit kein Lauf dasselbe Reel zweimal postet.
+SPERRE = os.path.join(ROOT, "state", "sperre.json")
 BERLIN = ZoneInfo("Europe/Berlin")
 CONFIG = load_json(os.path.join(ROOT, "config.json"), {})
 RULES = {"max_pro_tag": 1, "min_abstand_stunden": 4, "ruhe_von": 22, "ruhe_bis": 7,
@@ -48,6 +51,27 @@ def drafts():
         item["_file"] = f
         out.append(item)
     return out
+
+
+def gesperrt(rid):
+    return rid in load_json(SPERRE, {}) or os.path.exists(os.path.join(ROOT, "done", rid + ".json"))
+
+
+def speichern(text):
+    subprocess.run(["bash", os.path.join(HERE, "commit_state.sh"), text], cwd=ROOT, check=True)
+
+
+def sperren(rid):
+    """Trägt das Reel auf main als begonnen ein. Fehler = nicht posten: lieber ein Reel zu wenig als doppelt."""
+    subprocess.run(["git", "pull", "-q", "--rebase", "--autostash"], cwd=ROOT, check=True)
+    if gesperrt(rid):
+        raise RuntimeError("wurde schon gepostet oder das Posten hat schon begonnen")
+    save_json(SPERRE, {**load_json(SPERRE, {}), rid: datetime.now(timezone.utc).isoformat(timespec="seconds")})
+    speichern(f"Posten beginnt: {rid}")
+
+
+def entsperren(rid):
+    save_json(SPERRE, {k: v for k, v in load_json(SPERRE, {}).items() if k != rid})
 
 
 def faktencheck_ok(item):
@@ -104,6 +128,10 @@ def choose(freigeben=False, want_id=None, now=None):
         items = [i for i in items if i.get("id") == want_id]
         if not items:
             return None, [f"Kein Entwurf mit der ID {want_id}"]
+    schon = [i["id"] for i in items if gesperrt(i["id"])]
+    if schon:
+        note("🔒 Übersprungen, schon gepostet oder begonnen (state/sperre.json): " + ", ".join(schon))
+        items = [i for i in items if i["id"] not in schon]
     if freigeben:
         ok = [i for i in items if (i.get("technik") or {}).get("ok") and (i.get("render") or {}).get("run_id")]
         if not ok:
@@ -172,11 +200,18 @@ def cmd_posten(a):
         note(f"🧪 Trockenlauf: {a.id} würde jetzt gepostet ({os.path.getsize(a.video)} Bytes). Nichts verändert.")
         return 0
 
+    try:
+        sperren(a.id)
+    except (RuntimeError, OSError, subprocess.CalledProcessError) as e:
+        note(f"🔒 {a.id}: nicht gepostet, Schutz vor doppeltem Upload: {e}")
+        return 1
+
     import post_instagram
     try:
         mid = post_instagram.post_reel(a.video, item["caption"], thumb_ms=item.get("cover_ms"),
                                        cover_url=titelbild_url(item))
-    except Exception as e:  # noqa: BLE001
+    except post_instagram.NochNichtGepostet as e:
+        entsperren(a.id)  # sicher nicht online, ein neuer Versuch ist erlaubt
         item["post_fehler"] = item.get("post_fehler", []) + [f"{datetime.now(timezone.utc):%Y-%m-%d %H:%M} {e}"]
         if len(item["post_fehler"]) >= 3:
             save_json(os.path.join(ROOT, "failed", a.id + ".json"), item)
@@ -186,6 +221,14 @@ def cmd_posten(a):
         else:
             save_json(path, item)
             note(f"⚠️ {a.id}: Posten fehlgeschlagen, Entwurf bleibt: {e}")
+        return 1
+    except Exception as e:  # noqa: BLE001
+        # Fehler beim Veröffentlichen selbst: Das Reel kann trotzdem online sein, deshalb nie automatisch wiederholen
+        item["post_unklar"] = f"{datetime.now(timezone.utc):%Y-%m-%d %H:%M} {e}"
+        save_json(os.path.join(ROOT, "failed", a.id + ".json"), item)
+        os.remove(path)
+        remember(item, "gepostet")  # vorsichtshalber: zählt für Tageslimit und Themenpause
+        note(f"❌ {a.id}: Unklar, ob das Reel online ist. Bitte auf Instagram nachsehen, es wird nicht erneut gepostet: {e}")
         return 1
 
     info = {"media_id": mid, "ts": datetime.now(timezone.utc).isoformat(timespec="seconds")}
