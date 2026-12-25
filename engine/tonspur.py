@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Lauf 2 (nach Freischaltung)
 """Nur Hoerproben: Gemini-TTS mit Regieanweisung zum Spannungsaufbau (kostet wenige Cent).
 Ganzes Skript am Stueck -> proben/ton/<id>_gemini_<name>.mp3, Fehler in proben/ton/gemini_ergebnis.txt"""
 import glob, json, os, subprocess, sys
