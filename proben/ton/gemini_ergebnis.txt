@@ -1,20 +1,55 @@
-fehlt charon_bogen: Google TTS 403: {
+fehlt charon_bogen: gemini-3.8-flash-tts generateContent 403: {
   "error": {
     "code": 403,
-    "message": "Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/566166346047/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troublesho
-fehlt fenrir_bogen: Google TTS 403: {
+    "message": "Permission denied on the service.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": | gemini-3.8-flash-tts interactions 403: [{
   "error": {
     "code": 403,
-    "message": "Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/566166346047/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troublesho
-fehlt puck_bogen: Google TTS 403: {
+    "message": "Permiss
+fehlt fenrir_bogen: gemini-3.8-flash-tts generateContent 403: {
   "error": {
     "code": 403,
-    "message": "Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/566166346047/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troublesho
-fehlt charon_doku: Google TTS 403: {
+    "message": "Permission denied on the service.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": | gemini-3.8-flash-tts interactions 403: [{
   "error": {
     "code": 403,
-    "message": "Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/566166346047/locations/global/publishers/google/models/gemini-2.5-flash-tts' (or it may not exist). Remediate access with this Troublesho
-fehlt charon_bogen_pro: Google TTS 403: {
+    "message": "Permiss
+fehlt puck_bogen: gemini-3.8-flash-tts generateContent 403: {
   "error": {
     "code": 403,
-    "message": "Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/566166346047/locations/global/publishers/google/models/gemini-2.5-pro-tts' (or it may not exist). Remediate access with this Troubleshoot
+    "message": "Permission denied on the service.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": | gemini-3.8-flash-tts interactions 403: [{
+  "error": {
+    "code": 403,
+    "message": "Permiss
+fehlt orus_bogen: gemini-3.8-flash-tts generateContent 403: {
+  "error": {
+    "code": 403,
+    "message": "Permission denied on the service.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": | gemini-3.8-flash-tts interactions 403: [{
+  "error": {
+    "code": 403,
+    "message": "Permiss
+fehlt charon_doku: gemini-3.8-flash-tts generateContent 403: {
+  "error": {
+    "code": 403,
+    "message": "Permission denied on the service.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": | gemini-3.8-flash-tts interactions 403: [{
+  "error": {
+    "code": 403,
+    "message": "Permiss
