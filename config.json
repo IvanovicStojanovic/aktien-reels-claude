@@ -1,8 +1,8 @@
 {
  "titelbild": "A",
  "_titelbild": "Eigenes Titelbild (engine/titelbild.py, Ivan wählte A am 22.12.2026): A = Reihe groß, B = Zahl oder Name groß, C = Foto füllt alles, aus = Standbild aus dem Video.",
- "stil": "v4",
- "_stil": "v4 = Globus als Bühne (Ivan, 22.12.2026). Zurück: v3 = Fotos bildfüllend, v2 = Tafeln.",
+ "stil": "v5",
+ "_stil": "v5 = schnelle Schnitte, große Fotos, Farbe je Reihe (Ivan, 25.12.2026). Zurück: v4 = Globus als Bühne, v3 = Fotos bildfüllend, v2 = Tafeln.",
  "plan": {
   "aktiv": true,
   "_hinweis": "Sendeplan (Ivan, 22.12.2026). Vorliebe, kein Zwang: Ohne gutes Thema für die Reihe gewinnt das stärkste andere. Siehe engine/plan.py.",

@@ -167,6 +167,24 @@ def match_lint(spec):
     return errs
 
 
+def sprech_lint(spec):
+    """Mechanische Sprechregeln (state/sprechregeln.md): was die KI-Stimme falsch betont."""
+    errs = []
+    for i, sc in enumerate(spec.get("scenes", []), 1):
+        for j, b in enumerate(sc.get("beats", []), 1):
+            say, wo = b.get("say", ""), f"Stimme Szene {i} Beat {j}"
+            if re.search(r"(?:^|[.!?…]\s+)[\wÄÖÜäöüß-]+\?", say):
+                errs.append(f"{wo}: Ein-Wort-Frage ('Warum?') klingt nicht fragend. 3 bis 6 Wörter: 'Und warum ist das so?'")
+            if re.search(r":\s*[A-ZÄÖÜ„\"»]", say):
+                errs.append(f"{wo}: kein Doppelpunkt im Sprechtext. Zitat als indirekte Rede "
+                            "('Lang schreibt, das sei eine blöde Aktion gewesen.'), Aufzählung als ganzer Satz")
+            for s in re.split(r"(?<=[.!?])\s+", say.replace("...", "…").strip()):
+                w = [x for x in s.split() if re.search(r"\w", x)]
+                if w and len(w) <= 2 and not s.endswith("?"):
+                    errs.append(f"{wo}: Satzfetzen '{s}' ohne Verb klingt abgehackt. Ganzen Satz bilden")
+    return errs
+
+
 def run(item):
     errors, warns = [], []
     for f in ("id", "company", "caption", "facts", "spec"):
@@ -260,6 +278,11 @@ def run(item):
             errors.append(f"Szene {i}: unbekannter Typ {sc.get('type')}")
         if not sc.get("beats"):
             errors.append(f"Szene {i}: keine Sprechtexte (beats)")
+    # Sprechregeln: ab 26.12. Pflicht, davor nur Hinweis (laufende Aufträge nicht blockieren)
+    if item["id"][:10] >= "2026-12-26":
+        errors += sprech_lint(item["spec"])
+    else:
+        warns += sprech_lint(item["spec"])
     beats = [b for sc in scenes for b in sc.get("beats", [])]
     est = sum(len(b.get("say", "").split()) for b in beats) / WPS + 0.25 * len(beats)
     limit = item["spec"].get("max_seconds", 70)

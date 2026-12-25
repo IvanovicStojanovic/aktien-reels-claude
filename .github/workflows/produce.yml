@@ -24,7 +24,7 @@ jobs:
       GOOGLE_RATE: ${{ vars.GOOGLE_RATE || '1.15' }}
       GOOGLE_MODEL: ${{ vars.GOOGLE_MODEL || '' }}
       GOOGLE_PROMPT: ${{ vars.GOOGLE_PROMPT || '' }}
-      GOOGLE_AM_STUECK: ${{ vars.GOOGLE_AM_STUECK || '' }}
+      GOOGLE_AM_STUECK: ${{ vars.GOOGLE_AM_STUECK || 'szene' }}
       AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
       AZURE_SPEECH_REGION: ${{ vars.AZURE_SPEECH_REGION || 'westeurope' }}
       AZURE_VOICE: ${{ vars.AZURE_VOICE || 'de-DE-ConradNeural' }}
