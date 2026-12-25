@@ -27,6 +27,7 @@ FOLLOWER = os.path.join(ROOT, "state", "follower.json")
 METRICS = ["views", "reach", "likes", "comments", "saved", "shares", "total_interactions",
            "ig_reels_avg_watch_time", "ig_reels_video_view_total_time"]
 STAGES = (("h24", timedelta(hours=24)), ("d7", timedelta(days=7)))
+MAX_VERSUCHE = 4  # je Stufe, danach gilt das Reel als nicht abrufbar (zum Beispiel gelöscht)
 WOCHENTAGE = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
 
 
@@ -58,7 +59,15 @@ def meta(item):
     }
 
 
+def abbrechen(err):
+    """Token abgelaufen, Aufruflimit oder Sperre: nichts speichern und den ganzen Lauf beenden."""
+    return graph.token_expired(err) or graph.limit_erreicht(err)
+
+
 def fetch_metrics(media_id):
+    """Zahlen eines Reels. Lässt sich das Reel selbst nicht lesen (zum Beispiel gelöscht), kommt der Fehler
+    direkt zurück, ohne jede Kennzahl einzeln zu probieren."""
+    f = graph.get(media_id, fields="like_count,comments_count,permalink")
     vals, fehlend = {}, []
 
     def take(resp):
@@ -69,26 +78,25 @@ def fetch_metrics(media_id):
     try:
         take(graph.get(f"{media_id}/insights", metric=",".join(METRICS)))
     except graph.GraphError as e:
-        if graph.token_expired(e):
+        if abbrechen(e):
             raise
         for m in METRICS:  # einzeln, falls eine Kennzahl nicht (mehr) unterstuetzt wird
             try:
                 take(graph.get(f"{media_id}/insights", metric=m))
             except graph.GraphError as e2:
-                if graph.token_expired(e2):
+                if abbrechen(e2):
                     raise
                 fehlend.append(m)
-    try:
-        f = graph.get(media_id, fields="like_count,comments_count,permalink")
-        vals.setdefault("likes", f.get("like_count"))
-        vals.setdefault("comments", f.get("comments_count"))
-        vals["_permalink"] = f.get("permalink")
-    except graph.GraphError as e:
-        if graph.token_expired(e):
-            raise
+    vals.setdefault("likes", f.get("like_count"))
+    vals.setdefault("comments", f.get("comments_count"))
+    vals["_permalink"] = f.get("permalink")
     if fehlend:
         vals["_fehlend"] = fehlend
     return vals
+
+
+def brauchbar(m):
+    return bool(m) and (m.get("views") is not None or m.get("reach") is not None)
 
 
 def derived(m, dauer):
@@ -134,9 +142,25 @@ def main():
             tr["posts"][item["id"]] = p
             age = now - _ts(p["gepostet"])
             for stage, after in STAGES:
-                if p.get(stage) or age < after:
+                if p.get(stage) and not brauchbar(p[stage]):
+                    del p[stage]  # leeres Ergebnis aus einem früheren Lauf: erneut abfragen
+                versuche = p.get("versuche", {}).get(stage, 0)
+                if p.get(stage) or age < after or versuche >= MAX_VERSUCHE:
                     continue
-                m = fetch_metrics(p["media_id"])
+                m, grund = None, "keine Aufrufe und keine Reichweite geliefert"
+                try:
+                    m = fetch_metrics(p["media_id"])
+                except graph.GraphError as e:
+                    if abbrechen(e):
+                        raise
+                    grund = str(e)[:200]
+                if not brauchbar(m):
+                    p.setdefault("versuche", {})[stage] = versuche + 1
+                    p["nicht_abrufbar"] = grund
+                    note(f"⚠️ {p['id']}: keine Zahlen, Versuch {versuche + 1} von {MAX_VERSUCHE}: {grund}")
+                    continue
+                p.pop("versuche", None)
+                p.pop("nicht_abrufbar", None)
                 if m.get("_permalink") and not p.get("permalink"):
                     p["permalink"] = m["_permalink"]
                 m = {k: v for k, v in m.items() if k != "_permalink"}

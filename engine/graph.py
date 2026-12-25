@@ -82,5 +82,6 @@ def token_expired(err):
 
 
 def limit_erreicht(err):
-    """Aufruflimit der App. Gilt auch für Posten und Lernen, deshalb dann sofort aufhören."""
-    return isinstance(err, GraphError) and err.code in (4, 17, 32, 613)
+    """Aufruflimit oder Sperre der App ("API access blocked", 22.12.2026). Gilt auch für Posten und Lernen,
+    deshalb dann sofort aufhören."""
+    return isinstance(err, GraphError) and (err.code in (4, 17, 32, 613) or "access blocked" in str(err).lower())
