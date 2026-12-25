@@ -21,7 +21,7 @@
   "fakt": 3
  },
  "experiment": null,
- "caption": "Das eigene Haus verkaufen, um die Pflege zu zahlen? Monika Schnitzer, Chefin der Wirtschaftsweisen, hält das laut Rheinischer Post für zumutbar. Es ist ein Vorschlag. Im Pflegeheim zahlen Bewohner laut vdek im ersten Jahr im Schnitt 3.364 Euro im Monat selbst (Stand 1. Juli 2026).\n\nWas meinst du: Soll das Eigenheim für die Pflege eingesetzt werden?\n\nQuellen: Rheinische Post, dpa, vdek, § 90 SGB XII, ZDFheute, Berliner Zeitung\nMit KI erstellt.\n\n#news #pflege #eigenheim #pflegeheim #familie #politik",
+ "caption": "Das eigene Haus verkaufen, um die Pflege zu zahlen? Monika Schnitzer, Chefin der Wirtschaftsweisen, hält das laut Rheinischer Post für zumutbar. Es ist ein Vorschlag. Im Pflegeheim zahlen Bewohner laut vdek im ersten Jahr im Schnitt 3.364 Euro im Monat selbst (Stand 1. Juli 2026).\n\nWas meinst du: Soll das Eigenheim für die Pflege eingesetzt werden?\n\nQuellen: Rheinische Post, dpa, vdek, § 90 SGB XII, ZDFheute, Berliner Zeitung\nMit KI erstellt.\nTitelbild: Foto von Shixart1985 · CC BY 2.0 · Wikimedia Commons\n\n#news #pflege #eigenheim #pflegeheim #familie #politik",
  "erster_kommentar": "Habt ihr in der Familie schon einmal darüber gesprochen, wer die Pflege später bezahlt?",
  "story": {
   "text": "Muss das *Haus* für die Pflege weg?",
@@ -258,5 +258,40 @@
   "nicht_pruefbar": [],
   "agent": "unabhaengig",
   "nachpruefung": "Erster Prüfer: 1 Problem (Fakt 4, zweite Bedingung aus § 90 SGB XII). Behoben, zweiter Agent: ok."
+ },
+ "medien": [
+  "Szene 4: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 2: Karte 1 Foto -> ok",
+  "Szene 5: Karte 1 Foto -> ok"
+ ],
+ "cover_ms": 2260,
+ "titelbild_tag": "2026-12-25",
+ "titelbild_datei": "drafts/2026-12-25-pflege-haus_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Länger als Ziel: 33 s bei 30 s"
+  ],
+  "werte": {
+   "dauer": 33.4,
+   "groesse_mb": 17.4,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.9,
+   "spitze_dbfs": -4.2,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.51
+  }
+ },
+ "render": {
+  "run_id": "51725880825",
+  "artifact": "reels-42",
+  "ts": "2026-12-25T04:42:22+00:00"
  }
 }
