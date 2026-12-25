@@ -1,0 +1,37 @@
+{
+ "berlin-fernsehturm": {
+  "zeigt": "Flug auf den Fernsehturm zu",
+  "credit": "Video: studio kippenberger · CC BY-SA 3.0 · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:BERLIN_VIA_DRONE_by_STUDIO_K.webm"
+ },
+ "berlin-mitte": {
+  "zeigt": "Altes Museum und Berliner Dom von oben",
+  "credit": "Video: studio kippenberger · CC BY-SA 3.0 · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:BERLIN_VIA_DRONE_by_STUDIO_K.webm"
+ },
+ "berlin-strassen": {
+  "zeigt": "Straßen und Verkehr am Alexanderplatz von oben",
+  "credit": "Video: studio kippenberger · CC BY-SA 3.0 · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:BERLIN_VIA_DRONE_by_STUDIO_K.webm"
+ },
+ "berlin-hochhaus": {
+  "zeigt": "Flug an einer Hochhausfassade entlang",
+  "credit": "Video: studio kippenberger · CC BY-SA 3.0 · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:BERLIN_VIA_DRONE_by_STUDIO_K.webm"
+ },
+ "berlin-museum": {
+  "zeigt": "Flug durch moderne Architektur",
+  "credit": "Video: studio kippenberger · CC BY-SA 3.0 · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:BERLIN_VIA_DRONE_by_STUDIO_K.webm"
+ },
+ "zeitungsdruck": {
+  "zeigt": "Papierbahn in der Druckerei, passt zu Medienberichten",
+  "credit": "Video: Harrison Keely · CC BY 4.0 · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:The_910_ton_printing_presses_at_the_Las_Vegas_Review-Journal_were_the_largest_in_the_world_when_installed_in_2000.webm"
+ },
+ "weihnachtsmarkt": {
+  "zeigt": "Bude auf dem Weihnachtsmarkt",
+  "credit": "Video: Alumni.aserbaidschan · CC BY-SA 4.0 · Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Christmas_Market_in_Germany.webm"
+ }
+}

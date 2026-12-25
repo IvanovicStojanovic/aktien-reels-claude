@@ -100,9 +100,11 @@ class Bild:
 
 def nachweis(m):
     """Bildnachweis in einer Zeile, ohne Zeichen, die unsere Schrift nicht hat."""
-    text = re.sub(r"[^\u0000-\u024f·–’]", "", str(m.get("credit") or "").replace("Foto:", ""))
+    text = re.sub(r"[^\u0000-\u024f·–’]", "", str(m.get("credit") or ""))
+    art = "Video: " if text.startswith("Video:") else "Foto: "
+    text = text.removeprefix("Video:").replace("Foto:", "")
     teile = [x.strip() for x in text.split("·") if x.strip()]
-    return "Foto: " + " · ".join(teile)[:88] if teile else ""
+    return art + " · ".join(teile)[:88] if teile else ""
 
 
 def person_maske(im):

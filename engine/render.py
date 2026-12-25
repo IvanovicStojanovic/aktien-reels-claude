@@ -1159,7 +1159,7 @@ def main():
     ap.add_argument("--keep", action="store_true")
     ap.add_argument("--lint", action="store_true")
     ap.add_argument("--no-music", action="store_true")
-    ap.add_argument("--stil", choices=["v2", "v3", "v4", "v5", "geo"],
+    ap.add_argument("--stil", choices=["v2", "v3", "v4", "v5", "geo", "blau"],
                     help="v3 = Wisch-Übergänge, Fotos bildfüllend; v4 = Globus als Bühne "
                          "(engine/globus.py); v5 = Regie mit schnellen Schnitten (engine/regie.py)")
     ap.add_argument("--reihe", help="Reihe des Reels, bestimmt in v5 die Farbe")
@@ -1174,7 +1174,7 @@ def main():
     import numpy as np
     import cv2
     stil = a.stil or os.environ.get("REEL_STIL") or spec.get("stil") or "v2"
-    neu = stil in ("v3", "v4", "v5", "geo")
+    neu = stil in ("v3", "v4", "v5", "geo", "blau")
 
     # ---- Zeitplan
     beats = []
@@ -1201,13 +1201,16 @@ def main():
     nframes = int(math.ceil(total * FPS))
 
     buehne = None
-    if stil in ("v4", "v5", "geo"):
+    if stil in ("v4", "v5", "geo", "blau"):
         import globus
-    for versuch in {"geo": ("geo", "v5", "v4"), "v5": ("v5", "v4"), "v4": ("v4",)}.get(stil, ()):  # klappt keiner, wird das ganze Reel in v3 gerendert
+    for versuch in {"blau": ("blau", "v5", "v4"), "geo": ("geo", "v5", "v4"), "v5": ("v5", "v4"), "v4": ("v4",)}.get(stil, ()):  # klappt keiner, wird das ganze Reel in v3 gerendert
         try:
             if versuch == "geo":
                 import weltlage
                 buehne = weltlage.Weltlage(spec, beats, total, a.audio)
+            elif versuch == "blau":
+                import ausgabe
+                buehne = ausgabe.Ausgabe(spec, beats, total, a.audio)
             elif versuch == "v5":
                 import regie
                 buehne = regie.Regie(spec, beats, total, a.audio, a.reihe)

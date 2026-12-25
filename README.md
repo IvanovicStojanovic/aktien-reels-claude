@@ -46,7 +46,8 @@ GitHub Actions: privat 2.000 Minuten im Monat gratis. Der Scout alle 30 Minuten 
   Fortschrittsbalken), Untertitel mit Wort-für-Wort-Hervorhebung, Text passt sich automatisch an,
   leise Musik und Soundeffekte (`--no-music` schaltet sie ab).
 - **Stil je Reihe** (`config.json` → `stil_je_reihe`): Geopolitik (`welt`) läuft im Kartenstil `geo` (`engine/weltlage.py`).
-- **Stil** (`config.json` → `stil`): `v5` = Regie mit kurzen Einstellungen, großen Fotos und Farbe je Reihe (`engine/regie.py`,
+- **Stil** (`config.json` → `stil`): `blau` = Zeitungsseite in Blau, freie Videos laufen im Hintergrund und im Fotorahmen (`engine/ausgabe.py`,
+  Feld `film` je Satz); klappt er nicht, folgt `v5`. `v5` = Regie mit kurzen Einstellungen, großen Fotos und Farbe je Reihe (`engine/regie.py`,
   optional `foto` je Satz), `v4` = Globus als Bühne (`engine/globus.py`, Karten und Flaggen in `assets/globus/`),
   `v3` = Fotos bildfüllend, `v2` = Tafeln. Kann ein Stil eine Szene nicht zeigen, wird automatisch der nächstältere genommen.
   Töne und Musik bewusst ohne Rauschen (kein Wischen, Klicken, Zischen).
