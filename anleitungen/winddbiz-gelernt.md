@@ -23,7 +23,15 @@ Fehlt ein Beleg, `[FAKT?]` hinschreiben statt raten. Laut lesen und holprige Sä
 - Bildplan als Tabelle: Satz, was man sieht, Text im Bild, was sich ändert.
 - Fertige Einzelbilder selbst ansehen und Fehler vor der Ausgabe beheben.
 
+- Das Bild kommt genau auf das Wort, das es zeigt, nicht auf den Satzanfang.
+- Vor der Ausgabe prüfen: Steht das Bild irgendwo 2 Sekunden still? Liegt Schrift unter den Instagram-Knöpfen (sicher: 80 bis 1000 von links, 225 bis 1400 von oben)? Ist das erste Bild leer?
+
+## Fragen-Karte (aus dem Skill Story Loop)
+Zu jedem Satz notieren: Welche Frage öffnet er, welche schließt er, welche ist danach noch offen?
+Ist vor dem letzten Satz keine Frage mehr offen, gehen dort vermutlich Leute. Dann in dieser Reihenfolge ändern: Sätze tauschen, streichen, etwas Konkretes ankündigen, das wirklich kommt. Nie länger machen.
+
 ## Lernen aus Zahlen
+- Treffer neu auflegen: Ab dem Doppelten des eigenen Medians das Thema mit neuem Hook und neuer Entwicklung noch einmal bringen. Ab der Hälfte abwärts eine Lehre notieren, als "Vermutung", bis 3 Reels sie stützen.
 - Ausreißer zählen, nicht Aufrufe: Aufrufe geteilt durch den Median des Kontos. Ab etwa 3-fach interessant.
 - Skript neben die Absprungkurve legen: An welchem Satz gehen die Leute? Zuerst an 3 alten Reels üben.
 - Zwei erste Sätze zum selben Thema gegeneinander testen, sonst nichts ändern.
