@@ -1,0 +1,20 @@
+fehlt charon_bogen: Google TTS 403: {
+  "error": {
+    "code": 403,
+    "message": "Agent Platform API has not been used in project 566166346047 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/aiplatform.googleapis.com/overview?project=566166346047 then retry. If you enabl
+fehlt fenrir_bogen: Google TTS 403: {
+  "error": {
+    "code": 403,
+    "message": "Agent Platform API has not been used in project 566166346047 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/aiplatform.googleapis.com/overview?project=566166346047 then retry. If you enabl
+fehlt puck_bogen: Google TTS 403: {
+  "error": {
+    "code": 403,
+    "message": "Agent Platform API has not been used in project 566166346047 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/aiplatform.googleapis.com/overview?project=566166346047 then retry. If you enabl
+fehlt charon_doku: Google TTS 403: {
+  "error": {
+    "code": 403,
+    "message": "Agent Platform API has not been used in project 566166346047 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/aiplatform.googleapis.com/overview?project=566166346047 then retry. If you enabl
+fehlt charon_bogen_pro: Google TTS 403: {
+  "error": {
+    "code": 403,
+    "message": "Agent Platform API has not been used in project 566166346047 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/aiplatform.googleapis.com/overview?project=566166346047 then retry. If you enabl
