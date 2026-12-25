@@ -56,8 +56,7 @@ class Bild:
             self.vorn = cv2.resize((deck * 255).astype(np.uint8), gross.size, interpolation=cv2.INTER_CUBIC)
             klein = cv2.GaussianBlur(cv2.resize(self.im, None, fx=.25, fy=.25, interpolation=cv2.INTER_AREA), (0, 0), 2.2)
             self.hinten = cv2.resize(klein, gross.size, interpolation=cv2.INTER_LINEAR)
-        teile = [x.strip() for x in str(m.get("credit") or "").replace("Foto:", "").split("·")]
-        self.nachweis = "Foto: " + " · ".join(x for x in teile if x)[:88] if any(teile) else ""
+        self.nachweis = nachweis(m)
 
     def zeichne(self, z, ziel_y, dx=0.0, dy=0.0, tiefe=0.0):
         """z = 1: gerade bildfüllend. Der Fokus landet möglichst auf (Mitte, ziel_y)."""
@@ -97,6 +96,15 @@ class Bild:
             d.text((24, y - 8), z, font=k, fill=(86, 92, 108), anchor="ls")
             y += 38
         return np.asarray(schatten(o, 20, .5, 14))
+
+
+def nachweis(m):
+    """Bildnachweis in einer Zeile, ohne Zeichen, die unsere Schrift nicht hat."""
+    text = re.sub(r"[^\u0000-\u024f·–’]", "", str(m.get("credit") or ""))
+    art = "Video: " if text.startswith("Video:") else "Foto: "
+    text = text.removeprefix("Video:").replace("Foto:", "")
+    teile = [x.strip() for x in text.split("·") if x.strip()]
+    return art + " · ".join(teile)[:88] if teile else ""
 
 
 def person_maske(im):
@@ -254,7 +262,7 @@ class Regie:
                 raise ValueError(f"Szene '{sc['type']}/{art or '-'}' kann dieser Stil noch nicht")
             bs = [dict(b, w=z) for b, z in zip(beats, zeiten) if b["scene"] == i]
             for b, quelle in zip(bs, sc["beats"]):
-                b["foto"] = quelle.get("foto") if (quelle.get("foto") or {}).get("resolved") else None
+                b["foto"] = next((f for f in (quelle.get("foto"), quelle.get("objekt")) if (f or {}).get("resolved")), None)
             t0 = bs[0]["start"]
             t1 = total if i == n - 1 else bs[-1]["start"] + bs[-1]["dur"]
             s = dict(sc, _bs=bs, _t0=t0, _t1=t1, _ort=g.Buehne._ort(sc.get("ort")), _i=i, _w=[x for b in bs for x in b["w"]])

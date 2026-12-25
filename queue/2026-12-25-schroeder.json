@@ -1,0 +1,290 @@
+{
+ "id": "2026-12-25-schroeder",
+ "company": "Gerhard Schröder",
+ "bereich": "news",
+ "reihe": "erklaert",
+ "urgency": "HEUTE",
+ "heikel": "Ukraine-Krieg: nur Posten per Freigabe",
+ "themen_tokens": [
+  "schröder",
+  "weihnacht",
+  "video",
+  "strack-zi",
+  "stegner",
+  "putin",
+  "diplomati"
+ ],
+ "intern": "Interessant: Altkanzler, offener Streit zwischen SPD und FDP, ohne Vorwissen verständlich.",
+ "gespraech": "Viele Redaktionen berichten: Politiker von SPD und FDP streiten über Gerhard Schröders Weihnachtsvideo zum Ukraine-Krieg, in dem Russland und Putin nicht vorkommen.",
+ "folge": null,
+ "experiment": null,
+ "caption": "Gerhard Schröder ruft in einem Weihnachtsvideo zu Diplomatie im Ukraine-Krieg auf. Russland und Putin erwähnt er nicht. Marie-Agnes Strack-Zimmermann (FDP) wirft ihm laut Tagesspiegel vor, die Opfer zu verhöhnen. Ralf Stegner (SPD) verteidigt ihn: Schröder habe mit jedem Satz recht.\n\nHätte er Putin nennen müssen?\n\nQuellen: Tagesspiegel, t-online, WEB.DE News\nStand: Freitagabend. Mit KI erstellt.\n\n#news #politik #schröder #spd #fdp #deutschland",
+ "erster_kommentar": "Sollten sich Altkanzler überhaupt noch in die Politik einmischen?",
+ "story": {
+  "text": "Was fehlt in *Schröders* Weihnachtsvideo?",
+  "land": "DE"
+ },
+ "titelbild": {
+  "zeilen": [
+   "SCHRÖDERS VIDEO",
+   "SORGT FÜR *STREIT*"
+  ],
+  "land": [
+   "DE"
+  ],
+  "foto": {
+   "kind": "photo",
+   "wiki": "Gerhard Schröder",
+   "query": "Gerhard Schröder",
+   "person": true
+  }
+ },
+ "facts": [
+  {
+   "kind": "einordnung",
+   "text": "Laut Tagesspiegel, t-online und WEB.DE ruft Altkanzler Gerhard Schröder (SPD) in einem Weihnachtsvideo zu Diplomatie im Ukraine-Krieg auf. Russland und Putin erwähnt er darin nicht. Seine Ehefrau So-yeon Schröder-Kim veröffentlichte es an Heiligabend auf Instagram. Darüber streiten Politiker von SPD und FDP.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/politik/streit-um-altkanzler-video-zu-weihnachten-schroder-hat-mit-jedem-satz-recht-16451845.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101592078/politiker-streiten-wegen-gerhard-schroeders-weihnachtsvideo.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://web.de/magazine/politik/inland/schroeders-friedensappell-wort-russland-43086538",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Tagesspiegel wirft Marie-Agnes Strack-Zimmermann (FDP) Schröder vor, die Opfer zu verhöhnen („keine Diplomatie, sondern verhöhnt die Opfer“), weil er mit Putin Geburtstag feiere und an Heiligabend den Frieden beschwöre. Schröder war im Oktober nach Russland gereist und hatte mit Putin dessen Geburtstag gefeiert.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/politik/streit-um-altkanzler-video-zu-weihnachten-schroder-hat-mit-jedem-satz-recht-16451845.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101592078/politiker-streiten-wegen-gerhard-schroeders-weihnachtsvideo.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://web.de/magazine/politik/inland/schroeders-friedensappell-wort-russland-43086538",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Tagesspiegel verteidigt Ralf Stegner (SPD) Schröder: Er habe „mit jedem Satz in seinem Weihnachtsvideo recht“.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/politik/streit-um-altkanzler-video-zu-weihnachten-schroder-hat-mit-jedem-satz-recht-16451845.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101592078/politiker-streiten-wegen-gerhard-schroeders-weihnachtsvideo.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://web.de/magazine/politik/inland/schroeders-friedensappell-wort-russland-43086538",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Politik · SPD und FDP",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Kurz erklärt",
+    "accent": "amber",
+    "text": "*Schröders* Weihnachtsvideo sorgt für *Streit*",
+    "bg": {
+     "kind": "photo",
+     "wiki": "Gerhard Schröder",
+     "query": "Gerhard Schröder",
+     "person": true,
+     "focus": [
+      0.5,
+      0.3
+     ]
+    },
+    "beats": [
+     {
+      "say": "Gerhard Schröders Weihnachtsvideo sorgt für Streit.",
+      "stage": 0,
+      "film": {
+       "vorrat": "berlin-fernsehturm",
+       "nur": "grund"
+      },
+      "schild": {
+       "text": "Gerhard Schröder",
+       "sub": "Altkanzler, SPD"
+      },
+      "wichtig": "streit"
+     },
+     {
+      "say": "Denn zwei Namen fehlen darin.",
+      "stage": 0,
+      "film": {
+       "vorrat": "weihnachtsmarkt"
+      },
+      "wichtig": "fehlen"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Der Ukraine-Krieg",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Berlin Reichstag BW 1.jpg",
+     "query": "Reichstag Berlin"
+    },
+    "source": "Quellen: Tagesspiegel, t-online",
+    "beats": [
+     {
+      "say": "Der Altkanzler wirbt laut t-online für Diplomatie im Ukraine-Krieg.",
+      "stage": 0,
+      "film": {
+       "vorrat": "berlin-mitte",
+       "nur": "grund"
+      },
+      "wichtig": "diplomatie"
+     },
+     {
+      "say": "Doch zwei Namen nennt er laut Tagesspiegel nicht... Russland und Putin.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Moskauer Kreml",
+       "query": "Moscow Kremlin"
+      },
+      "wichtig": "russland putin"
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Kritik",
+    "cards": [
+     {
+      "big": "Strack-Zimmermann",
+      "small": "FDP",
+      "color": "amber",
+      "stage": 0,
+      "photo": {
+       "wiki": "Marie-Agnes Strack-Zimmermann",
+       "query": "Marie-Agnes Strack-Zimmermann",
+       "person": true
+      }
+     }
+    ],
+    "source": "Quelle: Tagesspiegel",
+    "beats": [
+     {
+      "say": "Marie-Agnes Strack-Zimmermann von der FDP wirft ihm laut Tagesspiegel vor, er verhöhne die Opfer.",
+      "stage": 0,
+      "film": {
+       "vorrat": "berlin-hochhaus",
+       "nur": "grund"
+      },
+      "schild": {
+       "text": "Marie-Agnes Strack-Zimmermann",
+       "sub": "FDP"
+      },
+      "wichtig": "opfer"
+     },
+     {
+      "say": "Im Oktober feierte Schröder laut Tagesspiegel Putins Geburtstag mit.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Wladimir Wladimirowitsch Putin",
+       "query": "Wladimir Wladimirowitsch Putin",
+       "person": true
+      },
+      "wichtig": "geburtstag"
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Rückhalt",
+    "cards": [
+     {
+      "big": "Ralf Stegner",
+      "small": "SPD",
+      "color": "teal",
+      "stage": 0,
+      "photo": {
+       "wiki": "Ralf Stegner",
+       "query": "Ralf Stegner",
+       "person": true
+      }
+     }
+    ],
+    "source": "Quelle: Tagesspiegel",
+    "beats": [
+     {
+      "say": "Und wer hält zu ihm?",
+      "stage": 0,
+      "film": {
+       "vorrat": "zeitungsdruck"
+      }
+     },
+     {
+      "say": "SPD-Politiker Ralf Stegner sagt laut Tagesspiegel, Schröder habe mit jedem Satz recht.",
+      "stage": 0,
+      "film": {
+       "vorrat": "berlin-strassen",
+       "nur": "grund"
+      },
+      "schild": {
+       "text": "Ralf Stegner",
+       "sub": "SPD"
+      },
+      "wichtig": "recht"
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Hätte er *Putin* nennen müssen?",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:Bundestag Plenarsaal 24.06.2023 2.jpg",
+     "query": "Bundestag Plenarsaal"
+    },
+    "lines": [
+     "Quellen: Tagesspiegel, t-online, WEB.DE News",
+     "Stand: Freitagabend",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Was meinst du... hätte er Putin nennen müssen?",
+      "stage": 0,
+      "film": {
+       "vorrat": "berlin-museum",
+       "nur": "grund"
+      },
+      "wichtig": "putin"
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "probleme": [],
+  "geprueft": 3,
+  "nicht_pruefbar": [],
+  "agent": "unabhaengig",
+  "nachpruefung": "Erster Prüfer: 2 Probleme (fehlendes 'laut ...' in Szene 2 und 3). Behoben, zweiter Agent: ok."
+ }
+}

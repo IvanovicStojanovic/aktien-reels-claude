@@ -41,6 +41,8 @@ jobs:
       POST_DRY_RUN: ${{ inputs.trockenlauf && 'true' || vars.POST_DRY_RUN || 'false' }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # neuester Stand: Ein wartender Lauf kennt sonst nur den Stand von seinem Start
       - name: Entwurf auswählen
         id: pick
         run: |

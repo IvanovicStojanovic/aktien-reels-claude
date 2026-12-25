@@ -328,6 +328,36 @@ def _schnitte(texts, pausen, total):
     return [t for t, g in zip(res, grenze) if g]
 
 
+def _takt():
+    """GOOGLE_TAKT (z. B. 1.18): Stimme spricht im natuerlichen Tempo, danach lange Pausen kuerzen
+    und gleichmaessig beschleunigen (Ivan 25.12.: Takt). Leer = aus."""
+    try:
+        return float(os.environ.get("GOOGLE_TAKT", "") or 0)
+    except ValueError:
+        return 0
+
+
+def _takt_filter():
+    return ["-af", f"atempo={_takt()}"] if _takt() else []
+
+
+def _pausen_kuerzen(x, max_s):
+    """Kuerzt stille Stellen laenger als max_s auf max_s."""
+    import numpy as np
+    hop = int(SR * 0.01)
+    n = len(x) // hop
+    if n == 0:
+        return x
+    rms = np.sqrt((x[:n * hop].astype(np.float32).reshape(n, hop) ** 2).mean(1))
+    still = rms < max(rms.max() * 0.03, 1.0)
+    keep, run = np.ones(n, bool), 0
+    for i, s in enumerate(still):
+        run = run + 1 if s else 0
+        if run > max_s * 100:
+            keep[i] = False
+    return np.concatenate([x[:n * hop].reshape(n, hop)[keep].ravel(), x[n * hop:]])
+
+
 def _synth_am_stueck(spec, out_dir, engine, modus):
     """Spricht den ganzen Text (modus "skript") oder jede Szene (modus "szene") in einem Aufruf,
     fuer natuerlichen Rhythmus, und schneidet danach an den Pausen in Beats."""
@@ -342,10 +372,12 @@ def _synth_am_stueck(spec, out_dir, engine, modus):
         raw = os.path.join(out_dir, f"g{gi:03d}_raw.wav")
         norm = os.path.join(out_dir, f"g{gi:03d}.wav")
         engine.say(" ".join(texts), raw)
-        subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", raw,
-                               "-ar", str(SR), "-ac", "1", "-sample_fmt", "s16", norm])
+        subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", raw] + _takt_filter() +
+                              ["-ar", str(SR), "-ac", "1", "-sample_fmt", "s16", norm])
         with wave.open(norm) as r:
             x = np.frombuffer(r.readframes(r.getnframes()), dtype=np.int16)
+        if _takt():
+            x = _pausen_kuerzen(x, 0.25 / _takt())
         os.remove(raw)
         os.remove(norm)
         cuts = [0] + [int(t * SR) for t in _schnitte(texts, _pausen(x, SR), len(x) / SR)] + [len(x)]
@@ -392,8 +424,9 @@ def _synth(spec, out_dir, engine):
             raw = os.path.join(out_dir, f"b{i:03d}_raw.wav")
             norm = os.path.join(out_dir, f"b{i:03d}.wav")
             engine.say(t, raw)
-            subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", raw,
-                                   "-ar", str(SR), "-ac", "1", "-sample_fmt", "s16", norm])
+            subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", raw] +
+                                  (_takt_filter() if isinstance(engine, Google) else []) +
+                                  ["-ar", str(SR), "-ac", "1", "-sample_fmt", "s16", norm])
             with wave.open(norm) as r:
                 n = r.getnframes()
                 out.writeframes(r.readframes(n) + gap)

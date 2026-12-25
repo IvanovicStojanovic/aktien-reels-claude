@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25 12:00 UTC",
+ "stand": "2026-12-25 18:39 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2026-12-25",
@@ -9,413 +9,67 @@
   "name": "Marken im Wandel",
   "anleitung": "Ein Name, den jeder kennt, und etwas Konkretes, das sich gerade ändert (Name, Besitzer, Filialen, Preis) oder ein Duell zweier Marken."
  },
- "heute_produziert": 1,
+ "heute_produziert": 2,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 1832,
+ "meldungen": 1840,
  "trends": {
   "google": [
-   "a72",
-   "niko kovač",
-   "paderborn",
-   "queen camilla",
-   "brendan fraser",
-   "airbus a350",
-   "siegen",
-   "gian van veen",
-   "ekrem imamoğlu",
-   "hbo abo"
+   "clara herrmann",
+   "steinmeier",
+   "lindt",
+   "wembanyama",
+   "uçak",
+   "magdeburg",
+   "ilse aigner",
+   "ilkay gündoğan",
+   "27 декабря",
+   "königin camilla"
   ],
   "x": [
    "Christmas",
    "Frohe Weihnachten",
    "Heiligabend",
-   "Liebsten",
-   "Happy Holidays",
-   "Pflegeversicherung",
-   "Merry Xmas",
+   "Finnland",
    "Jesus",
+   "Pflege",
+   "Merry Xmas",
+   "Happy Holidays",
    "Santa",
-   "#HarryPotterHBO"
+   "Luftraum"
   ]
  },
  "kandidaten": [
   {
-   "company": "Rewe",
-   "score": 21.1,
+   "bereich": "news",
+   "thema": "Zwischenfall am Mittwoch: Finnland schießt russische Rakete ab - Nato reagiert",
+   "kategorie": "Geopolitik",
+   "score": 20.4,
    "urgency": "HEUTE",
    "sources": 8,
-   "keywords": [
-    "marke_im_wandel",
-    "rueckruf_streik_hack"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Tegut wird Rewe: Aushänge in Marktheidenfeld und Karlstadt verraten Termin für die Neueröffnung",
-     "p": "Main-Post",
-     "h": 3.6
-    },
-    {
-     "t": "Ein Rewe-Kassierer nennt 3 Dinge, die Kunden ständig falsch machen",
-     "p": "Giga",
-     "h": 6.2
-    },
-    {
-     "t": "Seit viereinhalb Monaten zu: Was sich beim Rewe in Kammerstein tut",
-     "p": "NN.de",
-     "h": 8.0
-    },
-    {
-     "t": "Aktueller Rückruf bei Rewe, Kaufland, Globus: Schimmelspuren in Lebensmitteln entdeckt",
-     "p": "SOL.DE",
-     "h": 17.6
-    },
-    {
-     "t": "Spendenbetrug auf REWE-Parkplatz in Arzfeld",
-     "p": "Newsflash24",
-     "h": 21.8
-    }
-   ],
-   "bereich": "finanzen",
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Brüchige Waffenruhe - Kiew und Moskau melden zahlreiche Verstöße",
-   "kategorie": "Geopolitik",
-   "score": 22.8,
-   "urgency": "HEUTE",
-   "sources": 15,
    "trend": [
-    "X-Trend: Waffenruhe"
+    "X-Trend: Finnland",
+    "X-Trend: Rakete"
    ],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "waffenruh",
-    "russland",
-    "ukrain",
-    "verstöß",
-    "meld",
-    "kiew",
-    "weihnacht",
-    "moskau"
+    "finnland",
+    "russisch",
+    "raket",
+    "nato",
+    "reagiert",
+    "schießt",
+    "mittwoch",
+    "vorfall"
    ],
    "stichworte": [
-    "Waffenruhe",
-    "Russland",
-    "Ukraine",
-    "Verstöße",
-    "melden",
-    "Kiew"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Brüchige Waffenruhe - Kiew und Moskau melden zahlreiche Verstöße",
-     "p": "Kronen Zeitung",
-     "h": 0.1
-    },
-    {
-     "t": "Weihnachtliche Feuerpause: Moskau beklagt Verstöße der Ukraine gegen Feuerpause",
-     "p": "DIE ZEIT",
-     "h": 1.4
-    },
-    {
-     "t": "Vereinbarte Feuerpause - Ukraine und Russland melden Verstöße - Waffenruhe wird aber weitgehend eingehalten",
-     "p": "Deutschlandfunk",
-     "h": 2.0
-    },
-    {
-     "t": "Krim-Brücke wieder in Betrieb: Kiew meldet zahlreiche Verstöße gegen Waffenruhe",
-     "p": "n-tv.de",
-     "h": 2.5,
-     "u": "https://www.n-tv.de/politik/Kiew-meldet-zahlreiche-Verstoesse-gegen-Waffenruhe-id31678549.html"
-    },
-    {
-     "t": "Ukrainekrieg: Ukraine und Russland werfen sich Verstöße gegen Waffenruhe vor",
-     "p": "DIE ZEIT",
-     "h": 2.7
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Vereinbarte Feuerpause - Vereinzelt Luftalarm in der Ukraine, Waffenruhe wird weitgehend eingehalten",
-   "kategorie": "Geopolitik",
-   "score": 21.0,
-   "urgency": "HEUTE",
-   "sources": 18,
-   "trend": [
-    "X-Trend: Waffenruhe"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "ukrain",
-    "waffenruh",
-    "hält",
-    "luftalarm",
-    "vereinzel",
-    "weihnacht",
-    "weitgehen",
-    "trotz"
-   ],
-   "stichworte": [
-    "Ukraine",
-    "Waffenruhe",
-    "hält",
-    "Luftalarm",
-    "Vereinzelt",
-    "Weihnachts-Waffenruhe"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Vereinbarte Feuerpause - Vereinzelt Luftalarm in der Ukraine, Waffenruhe wird weitgehend eingehalten",
-     "p": "Deutschlandfunk",
-     "h": 4.4
-    },
-    {
-     "t": "Vereinzelt Luftalarm trotz Waffenruhe in der Ukraine: Alle Infos im Ukraine-Blog",
-     "p": "Ruhr Nachrichten",
-     "h": 4.5
-    },
-    {
-     "t": "Vereinzelt Luftalarm trotz Waffenruhe in der Ukraine",
-     "p": "Handelsblatt",
-     "h": 4.6
-    },
-    {
-     "t": "Vereinzelte Verstöße: Weihnachts-Waffenruhe in der Ukraine hält weitgehend - Video",
-     "p": "WELT",
-     "h": 4.6
-    },
-    {
-     "t": "Ukraine-Krieg: Vereinzelt Luftalarm trotz Weihnachts-Waffenruhe",
-     "p": "TAG24",
-     "h": 5.1
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Iran meldet erneute Explosionen an Tankern",
-   "kategorie": "Geopolitik",
-   "score": 16.4,
-   "urgency": "HEUTE",
-   "sources": 8,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "iran",
-    "straß",
-    "hormu",
-    "tank",
-    "osion",
-    "erneut",
-    "meldet",
-    "explosion"
-   ],
-   "stichworte": [
-    "Iran",
-    "Straße",
-    "Hormus",
-    "Tankern",
-    "erneute"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Iran meldet erneute Explosionen an Tankern",
-     "p": "Watson",
-     "h": 0.3
-    },
-    {
-     "t": "Brennende Tanker vor Oman: Iran öffnet die Straße von Hormus nur unter einer Bedingung wieder",
-     "p": "Frankfurter Rundschau",
-     "h": 0.9
-    },
-    {
-     "t": "Iran meldet erneute Explosionen an Tankern",
-     "p": "Nau.ch",
-     "h": 1.9
-    },
-    {
-     "t": "Nahost-Ausblick 2027: Iran, Straße von Hormus und Syriens Zukunft",
-     "p": "Dosya Haber",
-     "h": 15.0
-    },
-    {
-     "t": "Macron spricht mit Pezeshkian: Iran soll die feindseligen Aktionen gegen Frankreich einstellen und die Straße von Hormus wieder öffnen",
-     "p": "Gazeta Express",
-     "h": 18.9
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Koalitionsverhandlungen in Berlin: Elif Eralp will Ausgaben senken und erwägt Steuererhöhungen",
-   "kategorie": "Politik Deutschland",
-   "score": 14.6,
-   "urgency": "HEUTE",
-   "sources": 6,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "eralp",
-    "elif",
-    "berli",
-    "öhung",
-    "dlung",
-    "koalition",
-    "steuererh",
-    "senk"
-   ],
-   "stichworte": [
-    "Eralp",
-    "Elif",
-    "Berlin",
-    "Koalitionsverhandlungen"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Koalitionsverhandlungen in Berlin: Elif Eralp will Ausgaben senken und erwägt Steuererhöhungen",
-     "p": "zeit.de",
-     "h": 0.3,
-     "u": "https://www.zeit.de/politik/deutschland/2026-12/elif-eralp-koalitionsverhandlungen-berlin-rot-gruen-rot-haushalt-gxe"
-    },
-    {
-     "t": "Koalitionsgespräche in Berlin: Elif Eralp sieht bei Verhandlungen noch \"dicke Brocken\"",
-     "p": "n-tv.de",
-     "h": 0.9,
-     "u": "https://www.n-tv.de/politik/Elif-Eralp-sieht-bei-Verhandlungen-noch-dicke-Brocken-id31678766.html"
-    },
-    {
-     "t": "Berlin: Spitzenlinke Elif Eralp will »jeden Hebel umlegen, um die soziale Infrastruktur zu erhalten«",
-     "p": "spiegel.de",
-     "h": 1.2,
-     "u": "https://www.spiegel.de/politik/deutschland/berlin-spitzenlinke-elif-eralp-will-jeden-hebel-umlegen-um-die-soziale-infrastruktur-zu-erhalten-a-3c4b61b5-a1cf-4425-be94-74fdb4a812d0#ref=rss"
-    },
-    {
-     "t": "Berlin: Linke-Politikerin Eralp kündigt Steuererhöhungen an - Politik - SZ.de",
-     "p": "SZ.de",
-     "h": 2.9
-    },
-    {
-     "t": "Berliner Koalition: Eralp stellt Steuer- oder Gebührenerhöhungen in Aussicht",
-     "p": "upday News",
-     "h": 5.8
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Papst Leo: Papst Leo XIV. warnt in Weihnachtspredigt vor Gefahren der KI",
-   "kategorie": "Tech & KI",
-   "score": 14.6,
-   "urgency": "HEUTE",
-   "sources": 6,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "xiv",
-    "papst",
-    "weihnacht",
-    "ki",
-    "gefahr",
-    "predigt",
-    "warnt",
-    "christmet"
-   ],
-   "stichworte": [
-    "XIV",
-    "Papst",
-    "Weihnachtspredigt",
-    "KI",
-    "Gefahren"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Tilmann Kleinjung, ARD Rom, zum Weihnachtssegen \"Urbi et Orbi\" von Papst Leo XIV.",
-     "p": "tagesschau.de",
-     "h": 0.8,
-     "u": "https://www.tagesschau.de/video/video-1706738.html"
-    },
-    {
-     "t": "Papst Leo: Papst Leo XIV. warnt in Weihnachtspredigt vor Gefahren der KI",
-     "p": "DIE ZEIT",
-     "h": 1.6
-    },
-    {
-     "t": "Papst Leo: Papst Leo XIV. warnt in Weihnachtspredigt vor Gefahren der KI",
-     "p": "DIE ZEIT",
-     "h": 1.6
-    },
-    {
-     "t": "LEO XIV.: Ist der Papst im Amt angekommen?",
-     "p": "faz.net",
-     "h": 3.9,
-     "u": "https://www.faz.net/aktuell/politik/ausland/papst-leo-xiv-ist-er-nach-anderthalb-jahren-im-amt-angekommen-accg-201745476.html"
-    },
-    {
-     "t": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
-     "p": "tagesschau.de",
-     "h": 11.0,
-     "u": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html"
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "In Vorort von Hannover: Unbekannter erschießt Mann an Heiligabend auf offener Straße",
-   "kategorie": "Wissenschaft & Raumfahrt",
-   "score": 15.4,
-   "urgency": "HEUTE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Heiligabend"
-   ],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "kleinteilig": false,
-   "tokens": [
-    "mann",
-    "offen",
-    "straß",
-    "heiligabe",
-    "igabend",
-    "unbekannt",
-    "täter",
-    "hannov"
-   ],
-   "stichworte": [
-    "Mann",
-    "offener",
-    "Straße",
-    "Heiligabend",
-    "unbekannt"
+    "Finnland",
+    "russische",
+    "Rakete",
+    "Nato",
+    "reagiert",
+    "schießt"
    ],
    "keywords": [
     "kurssprung"
@@ -423,33 +77,29 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Notfälle: Leiche von vermisstem Mann an Heiligabend entdeckt",
-     "p": "zeit.de",
-     "h": 0.8,
-     "u": "https://www.zeit.de/news/2026-12/25/leiche-von-vermisstem-mann-an-heiligabend-entdeckt"
+     "t": "Russische Rakete über Finnland: Wie gefährlich ist der Vorfall?",
+     "p": "SRF",
+     "h": 2.7
     },
     {
-     "t": "In Vorort von Hannover: Unbekannter erschießt Mann an Heiligabend auf offener Straße",
-     "p": "n-tv.de",
-     "h": 1.1,
-     "u": "https://www.n-tv.de/panorama/Unbekannter-erschiesst-Mann-an-Heiligabend-auf-offener-Strasse-id31678723.html"
+     "t": "NATO und die EU verurteilen den Vorfall in Finnland, nachdem die Luftwaffe ein als mögliche russische Rakete identifiziertes Objekt abgefang",
+     "p": "Informat.ro",
+     "h": 4.1
     },
     {
-     "t": "Glück an Heiligabend: Vier \"weihnachtliche Schutzengel\" retten Mann aus Fluss",
-     "p": "n-tv.de",
-     "h": 2.5,
-     "u": "https://www.n-tv.de/panorama/Vier-weihnachtliche-Schutzengel-retten-Mann-aus-Fluss-id31678548.html"
+     "t": "Zwischenfall am Mittwoch: Finnland schießt russische Rakete ab - Nato reagiert",
+     "p": "Der Tagesspiegel",
+     "h": 4.5
     },
     {
-     "t": "Laatzen bei Hannover: Mann auf offener Straße erschossen – Täter flüchtig",
-     "p": "spiegel.de",
-     "h": 3.2,
-     "u": "https://www.spiegel.de/panorama/laatzen-bei-hannover-mann-auf-offener-strasse-erschossen-taeter-fluechtig-a-75c520c9-fa1c-4036-ab33-e97280fa4220#ref=rss"
+     "t": "Zwischenfall am Mittwoch: Finnland schießt russische Rakete ab - Nato reagiert",
+     "p": "Westdeutsche Zeitung",
+     "h": 4.6
     },
     {
-     "t": "Tödliche Schüsse auf offener Straße: Identität von Opfer und Täter noch unbekannt",
-     "p": "NDR.de",
-     "h": 3.8
+     "t": "Zwischenfall am Mittwoch: Finnland schießt russische Rakete ab - Nato reagiert",
+     "p": "Saarbrücker Zeitung",
+     "h": 4.6
     }
    ],
    "gross": true,
@@ -457,56 +107,437 @@
   },
   {
    "bereich": "news",
-   "thema": "Über 100 Angriffsversuche: Ukrainisches Militär meldet zahlreiche Gefechte trotz Waffenruhe",
+   "thema": "Trotz Waffenruhe mit Russland: Ukrainisches Militär meldet viele Gefechte über Weihnachten",
    "kategorie": "Geopolitik",
-   "score": 14.2,
+   "score": 19.7,
    "urgency": "HEUTE",
-   "sources": 4,
+   "sources": 9,
+   "trend": [
+    "X-Trend: Waffenruhe"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "waffenruh",
+    "trotz",
+    "gefecht",
+    "ukrainisc",
+    "militär",
+    "meldet",
+    "nisch",
+    "nacht"
+   ],
+   "stichworte": [
+    "Waffenruhe",
+    "trotz",
+    "Gefechte",
+    "Ukrainisches",
+    "Militär",
+    "meldet"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Trotz Waffenruhe mit Russland: Ukrainisches Militär meldet viele Gefechte über Weihnachten",
+     "p": "ZDFheute",
+     "h": 4.6
+    },
+    {
+     "t": "Offenbar viele Gefechte trotz Waffenruhe in der Ukraine",
+     "p": "NÖN.at - Niederösterreichische Nachrichten",
+     "h": 4.9
+    },
+    {
+     "t": "Ukrainisches Militär meldet viele Gefechte trotz Waffenruhe",
+     "p": "Yahoo Nachrichten",
+     "h": 8.7
+    },
+    {
+     "t": "Ukrainisches Militär meldet viele Gefechte trotz Waffenruhe - Panorama - SZ.de",
+     "p": "SZ.de",
+     "h": 8.7
+    },
+    {
+     "t": "Ukrainisches Militär meldet viele Gefechte trotz Waffenruhe",
+     "p": "Hit Radio FFH",
+     "h": 8.7
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "ARTE Journal - 25/12/2026 - Hunderte Verstöße gegen Waffenruhe in Ukraine - Komplette Sendung",
+   "kategorie": "Geopolitik",
+   "score": 15.5,
+   "urgency": "HEUTE",
+   "sources": 5,
+   "trend": [
+    "X-Trend: Waffenruhe"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "ukrain",
+    "waffenruh",
+    "russland",
+    "verstöß",
+    "hundert",
+    "werf",
+    "arte",
+    "komplett"
+   ],
+   "stichworte": [
+    "Ukraine",
+    "Waffenruhe",
+    "Russland",
+    "Verstöße",
+    "Hunderte",
+    "werfen"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "ARTE Journal - 25/12/2026 - Hunderte Verstöße gegen Waffenruhe in Ukraine - Komplette Sendung",
+     "p": "ARTE.tv",
+     "h": 0.9
+    },
+    {
+     "t": "Russland wirft der Ukraine 3.210 Verstöße gegen die Waffenruhe vor und ist bereit, Vergeltung zu üben.",
+     "p": "Vietnam.vn",
+     "h": 6.2
+    },
+    {
+     "t": "Ukrainekrieg: Ukraine und Russland werfen sich Verstöße gegen Waffenruhe vor",
+     "p": "DIE ZEIT",
+     "h": 9.3
+    },
+    {
+     "t": "Am ersten Tag der Waffenruhe zwischen Russland und der Ukraine haben sich alle Selenskyj, Putin und Trump öffentlich geäußert.",
+     "p": "Vietnam.vn",
+     "h": 14.1
+    },
+    {
+     "t": "Russland hat hunderte Verstöße der Ukraine gegen die Waffenruhe registriert.",
+     "p": "Vietnam.vn",
+     "h": 14.1
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Krieg in der Ukraine: Finnland identifiziert abgeschossenes Flugobjekt als höchstwahrscheinlich russischen Mar",
+   "kategorie": "Geopolitik",
+   "score": 15.5,
+   "urgency": "HEUTE",
+   "sources": 5,
+   "trend": [
+    "X-Trend: Finnland"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "abgeschos",
+    "finnland",
+    "ossen",
+    "flugobjek",
+    "russisch",
+    "gkörp",
+    "marschflu",
+    "identifiz"
+   ],
+   "stichworte": [
+    "Abgeschossenes",
+    "Finnland",
+    "Flugobjekt",
+    "russischer"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Finnland: Abgeschossenes Flugobjekt war Russen-Marschflugkörper",
+     "p": "BILD",
+     "h": 2.8
+    },
+    {
+     "t": "Krieg in der Ukraine: Finnland identifiziert abgeschossenes Flugobjekt als höchstwahrscheinlich russischen Marschflugkörper",
+     "p": "sueddeutsche.de",
+     "h": 3.8,
+     "u": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-verstoss-weihnachten-kiew-russland-finnland-marschflugkoerper-li.3597521"
+    },
+    {
+     "t": "Finnland: Abgeschossenes Flugobjekt wohl russischer Marschflugkörper, von Kampfjet gestartet",
+     "p": "DW.com",
+     "h": 4.1
+    },
+    {
+     "t": "Finnland identifiziert abgeschossenes Flugobjekt als höchstwahrscheinlich russische Drohne mit Sprengstoff",
+     "p": "SZ.de",
+     "h": 4.2
+    },
+    {
+     "t": "„Mit Sprengstoff bestückt“ Abgeschossenes Objekt über Finnland war offenbar russischer Marschflugkörper",
+     "p": "Tagesspiegel",
+     "h": 5.6
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
+   "kategorie": "Geopolitik",
+   "score": 14.8,
+   "urgency": "HEUTE",
+   "sources": 7,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "papst",
+    "xiv",
+    "weihnacht",
+    "fried",
+    "nacht",
+    "menschlic",
+    "ichkeit",
+    "mahnt"
+   ],
+   "stichworte": [
+    "Papst",
+    "XIV",
+    "Weihnachten",
+    "Frieden",
+    "Menschlichkeit"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
+     "p": "tagesschau.de",
+     "h": 3.7,
+     "u": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html"
+    },
+    {
+     "t": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
+     "p": "tagesschau.de",
+     "h": 3.7,
+     "u": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html"
+    },
+    {
+     "t": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
+     "p": "tagesschau.de",
+     "h": 3.7
+    },
+    {
+     "t": "Papst Leo XIV. ruft in seiner Weihnachtsbotschaft zu mehr Menschlichkeit auf",
+     "p": "tagesschau.de",
+     "h": 3.9,
+     "u": "https://www.tagesschau.de/video/video-1706794.html"
+    },
+    {
+     "t": "VATIKAN : Papst Leo XIV. spendet Weihnachtssegen",
+     "p": "faz.net",
+     "h": 5.6,
+     "u": "https://www.faz.net/video/papst-leo-xiv-spendet-weihnachtssegen-201805362.html"
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Donald Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
+   "kategorie": "Geopolitik",
+   "score": 14.6,
+   "urgency": "HEUTE",
+   "sources": 6,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "trump",
+    "gesetz",
+    "china",
+    "droht",
+    "gegenmaßn",
+    "ßnahm",
+    "ki-chip",
+    "eichn"
+   ],
+   "stichworte": [
+    "Trump",
+    "Gesetz",
+    "China",
+    "droht",
+    "Gegenmaßnahmen"
+   ],
+   "keywords": [
+    "politik"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
+     "p": "tagesschau.de",
+     "h": 11.0,
+     "u": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html"
+    },
+    {
+     "t": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
+     "p": "tagesschau.de",
+     "h": 11.0,
+     "u": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html"
+    },
+    {
+     "t": "Exportkontrollgesetz: Trump will Gesetz zu KI-Chips unterschreiben – China reagiert empört",
+     "p": "faz.net",
+     "h": 11.0,
+     "u": "https://www.faz.net/aktuell/wirtschaft/eskalation-im-handelsstreit-mit-china-trump-will-exportgesetz-unterschreiben-accg-201805062.html"
+    },
+    {
+     "t": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
+     "p": "tagesschau.de",
+     "h": 11.5
+    },
+    {
+     "t": "Donald Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
+     "p": "Spiegel",
+     "h": 12.2
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
+   "kategorie": "Geopolitik",
+   "score": 21.8,
+   "urgency": "HEUTE",
+   "sources": 11,
    "trend": [
     "X-Trend: Waffenruhe"
    ],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
    "tokens": [
-    "trotz",
-    "gefecht",
+    "ukrain",
     "waffenruh",
-    "militär",
+    "angriff",
+    "verletzt",
+    "trotz",
     "meldet",
-    "ukrainisc",
-    "nisch",
-    "angriffsv"
+    "tote",
+    "weihnacht"
    ],
    "stichworte": [
-    "trotz",
-    "Gefechte",
+    "Ukraine",
     "Waffenruhe",
-    "Militär",
-    "meldet",
-    "Ukrainisches"
+    "Angriffe",
+    "Verletzte",
+    "trotz",
+    "meldet"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Ukrainisches Militär meldet viele Gefechte trotz Waffenruhe",
-     "p": "Yahoo Nachrichten",
-     "h": 2.1
+     "t": "Mehrere Verletzte – Waffenruhe-Eklat! Russland und Ukraine melden Angriffe",
+     "p": "Heute",
+     "h": 4.0
     },
     {
-     "t": "Über 100 Angriffsversuche: Ukrainisches Militär meldet zahlreiche Gefechte trotz Waffenruhe",
-     "p": "WELT",
-     "h": 3.3
+     "t": "Ukraine: Waffenruhe gebrochen: Neue Angriffe mit Verletzten",
+     "p": "faz.net",
+     "h": 5.8,
+     "u": "https://www.faz.net/video/waffenruhe-gebrochen-neue-angriffe-mit-verletzten-201805360.html"
     },
     {
-     "t": "Ukraine-Krieg: Militär meldet viele Gefechte trotz Waffenruhe",
+     "t": "Ukraine: Waffenruhe gebrochen: Neue Angriffe mit Verletzten",
+     "p": "FAZ",
+     "h": 5.8
+    },
+    {
+     "t": "Krieg gegen die Ukraine: Vereinzelte Angriffe trotz Waffenruhe",
+     "p": "tagesschau.de",
+     "h": 6.0
+    },
+    {
+     "t": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
+     "p": "tagesschau.de",
+     "h": 6.4,
+     "u": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html"
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Ukraine-Krieg: Vereinzelt Luftalarm trotz Waffenruhe in der Ukraine",
+   "kategorie": "Geopolitik",
+   "score": 16.9,
+   "urgency": "HEUTE",
+   "sources": 7,
+   "trend": [
+    "X-Trend: Waffenruhe"
+   ],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "kleinteilig": false,
+   "tokens": [
+    "luftalarm",
+    "trotz",
+    "ukrain",
+    "ukraine-k",
+    "vereinzel",
+    "weihnacht",
+    "waffenruh",
+    "verletzt"
+   ],
+   "stichworte": [
+    "Luftalarm",
+    "trotz",
+    "Ukraine",
+    "Ukraine-Krieg",
+    "Vereinzelt",
+    "Weihnachts-Waffenruhe"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Ukraine-Krieg: Vereinzelt Luftalarm trotz Weihnachts-Waffenruhe",
      "p": "TAG24",
-     "h": 3.6
+     "h": 11.7
     },
     {
-     "t": "Trotz der „Waffenruhe“: 101 Gefechte entlang der Front gemeldet, die intensivsten - bei Pokrowsk und Kostjanty",
-     "p": "Ukrinform News",
-     "h": 3.6
+     "t": "Ukraine-Krieg aktuell: Nächtlicher Luftalarm über Weihnachten – Putin erteilt Feuerpause-Verlängerung Absage",
+     "p": "Frankfurter Rundschau",
+     "h": 13.3
+    },
+    {
+     "t": "Ukraine: Luftalarm heult trotz Weihnachts-Waffenruhe auf",
+     "p": "BILD",
+     "h": 14.4
+    },
+    {
+     "t": "Ukraine-Krieg: Vereinzelt Luftalarm trotz Waffenruhe in der Ukraine",
+     "p": "Tagesspiegel",
+     "h": 14.7
+    },
+    {
+     "t": "Vier Verletzte gemeldet: Vereinzelt Luftalarm trotz Waffenruhe in Ukraine",
+     "p": "derStandard.de",
+     "h": 15.4
     }
    ],
    "gross": true,

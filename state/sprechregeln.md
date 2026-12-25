@@ -15,6 +15,13 @@ Die Stimme liest wie ein Vorleser: Jedes Satzende fällt ab, und das letzte Inha
 9. **Eine Szene wird am Stück gesprochen.** Die Beats einer Szene bilden zusammen einen Gedanken, damit die Betonung fließt. Ein Beat hat 1 bis 2 Sätze.
 10. **Laut-Lese-Test:** Jeden Beat einmal laut lesen. Würde ein Mensch das in einem Video so sagen? Wenn nicht, umformulieren.
 
+11. **Spannungsbogen (Ivan 25.12.: "rising Spannungsaufbau").** Das Skript steigt an statt gleichmäßig zu berichten:
+    - Hook: Konflikt oder Folge in einem Satz, dann sofort eine offene Frage ("Und das hat Folgen.").
+    - Mitte: jede Szene bringt eine neue Stufe. Überleitungen, die steigern: "Doch dann...", "Und es wird noch heikler.", "Jetzt kommt der eigentliche Knall."
+    - Vor der Auflösung werden die Sätze kürzer (4 bis 7 Wörter), dann folgt die Pause mit "..." und die Pointe.
+    - Danach nur noch ein ruhiger Satz und die Frage an die Zuschauer. Nach der Pointe nichts Neues mehr nachschieben.
+12. **Keine Sätze gleicher Länge hintereinander.** Lang, kurz, mittel abwechseln. Drei gleich gebaute Sätze klingen wie eine Liste.
+
 Beispiel (Ricarda-Lang-Reel, vorher → nachher):
 - "Ein Witz über Merz." → "Ein Witz über Merz sorgt für Ärger."
 - "Dann entschuldigt sich Ricarda Lang." → "Und jetzt muss sich Ricarda Lang entschuldigen."
