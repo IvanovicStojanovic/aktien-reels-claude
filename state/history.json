@@ -206,5 +206,23 @@
    "steuererh",
    "senk"
   ]
+ },
+ {
+  "company": "Gerhard Schröder",
+  "date": "2026-12-25",
+  "ts": "2026-12-25T19:42:48+00:00",
+  "id": "2026-12-25-schroeder",
+  "status": "entwurf",
+  "media_id": null,
+  "bereich": "news",
+  "tokens": [
+   "schröder",
+   "weihnacht",
+   "video",
+   "strack-zi",
+   "stegner",
+   "putin",
+   "diplomati"
+  ]
  }
 ]

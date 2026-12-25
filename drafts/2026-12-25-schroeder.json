@@ -18,7 +18,7 @@
  "gespraech": "Viele Redaktionen berichten: Politiker von SPD und FDP streiten über Gerhard Schröders Weihnachtsvideo zum Ukraine-Krieg, in dem Russland und Putin nicht vorkommen.",
  "folge": null,
  "experiment": null,
- "caption": "Gerhard Schröder ruft in einem Weihnachtsvideo zu Diplomatie im Ukraine-Krieg auf. Russland und Putin erwähnt er nicht. Marie-Agnes Strack-Zimmermann (FDP) wirft ihm laut Tagesspiegel vor, die Opfer zu verhöhnen. Ralf Stegner (SPD) verteidigt ihn: Schröder habe mit jedem Satz recht.\n\nHätte er Putin nennen müssen?\n\nQuellen: Tagesspiegel, t-online, WEB.DE News\nStand: Freitagabend. Mit KI erstellt.\n\n#news #politik #schröder #spd #fdp #deutschland",
+ "caption": "Gerhard Schröder ruft in einem Weihnachtsvideo zu Diplomatie im Ukraine-Krieg auf. Russland und Putin erwähnt er nicht. Marie-Agnes Strack-Zimmermann (FDP) wirft ihm laut Tagesspiegel vor, die Opfer zu verhöhnen. Ralf Stegner (SPD) verteidigt ihn: Schröder habe mit jedem Satz recht.\n\nHätte er Putin nennen müssen?\n\nQuellen: Tagesspiegel, t-online, WEB.DE News\nStand: Freitagabend. Mit KI erstellt.\nTitelbild: Foto von Bernd Schwabe in Hannover · CC BY-SA 4.0 · Wikimedia Commons\n\n#news #politik #schröder #spd #fdp #deutschland",
  "erster_kommentar": "Sollten sich Altkanzler überhaupt noch in die Politik einmischen?",
  "story": {
   "text": "Was fehlt in *Schröders* Weihnachtsvideo?",
@@ -286,5 +286,48 @@
   "nicht_pruefbar": [],
   "agent": "unabhaengig",
   "nachpruefung": "Erster Prüfer: 2 Probleme (fehlendes 'laut ...' in Szene 2 und 3). Behoben, zweiter Agent: ok."
+ },
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 3: Karte 1 Foto -> ok",
+  "Szene 4: Karte 1 Foto -> ok",
+  "Szene 2: Satz 2 Foto -> ok",
+  "Szene 3: Satz 2 Foto -> ok",
+  "Szene 1: Satz 1 Film -> ok",
+  "Szene 1: Satz 2 Film -> ok",
+  "Szene 2: Satz 1 Film -> ok",
+  "Szene 3: Satz 1 Film -> ok",
+  "Szene 4: Satz 1 Film -> ok",
+  "Szene 4: Satz 2 Film -> ok",
+  "Szene 5: Satz 1 Film -> ok",
+  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A"
+ ],
+ "cover_ms": 4950,
+ "titelbild_tag": "2026-12-25",
+ "titelbild_datei": "drafts/2026-12-25-schroeder_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [],
+  "werte": {
+   "dauer": 31.9,
+   "groesse_mb": 41.6,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.6,
+   "spitze_dbfs": -4.2,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.69
+  }
+ },
+ "render": {
+  "run_id": "51836642882",
+  "artifact": "reels-44",
+  "ts": "2026-12-25T19:42:48+00:00"
  }
 }
