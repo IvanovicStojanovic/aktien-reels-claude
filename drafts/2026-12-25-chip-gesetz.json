@@ -18,7 +18,7 @@
  "gespraech": "Viele große Redaktionen berichten: Trump will das umstrittene Chip-Gesetz nun doch unterschreiben, China droht mit Gegenmaßnahmen.",
  "folge": null,
  "experiment": null,
- "caption": "Donald Trump will das Gesetz zu KI-Chips nun doch unterschreiben. Laut ZDF hatte er es am Dienstag noch kritisiert. China droht laut dpa mit entschlossenen Gegenmaßnahmen, nennt aber keine Einzelheiten. Treffen könnte das Gesetz laut ZDF auch ASML aus den Niederlanden.\n\nSoll Europa beim Druck auf China mitmachen?\n\nQuellen: ZDFheute, dpa-AFX, NBC News, Der Standard\nStand: Freitagabend. Mit KI erstellt.\n\n#news #usa #china #trump #chips #ki #geopolitik",
+ "caption": "Donald Trump will das Gesetz zu KI-Chips nun doch unterschreiben. Laut ZDF hatte er es am Dienstag noch kritisiert. China droht laut dpa mit entschlossenen Gegenmaßnahmen, nennt aber keine Einzelheiten. Treffen könnte das Gesetz laut ZDF auch ASML aus den Niederlanden.\n\nSoll Europa beim Druck auf China mitmachen?\n\nQuellen: ZDFheute, dpa-AFX, NBC News, Der Standard\nStand: Freitagabend. Mit KI erstellt.\nTitelbild: Foto von Daniel Torok · Public domain · Wikimedia Commons\n\n#news #usa #china #trump #chips #ki #geopolitik",
  "erster_kommentar": "Wer sitzt im Chip-Streit am längeren Hebel, die USA oder China?",
  "story": {
   "text": "Trump macht bei *KI-Chips* eine Kehrtwende",
@@ -346,5 +346,47 @@
   "nicht_pruefbar": [],
   "agent": "unabhaengig",
   "nachpruefung": "Danach nur Bildunterschrift 'US-Gesetz zum Export' gestrichen und Titelbild auf unverändertes Foto gestellt."
+ },
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 1: Satz 1 Objekt -> ok",
+  "Szene 1: Satz 2 Objekt -> ok",
+  "Szene 2: Satz 1 Foto -> ok",
+  "Szene 3: Satz 1 Objekt -> ok",
+  "Szene 4: Satz 1 Objekt -> ok",
+  "Szene 4: Satz 2 Objekt -> ok",
+  "Szene 5: Satz 1 Foto -> ok",
+  "Szene 6: Satz 1 Objekt -> ok"
+ ],
+ "cover_ms": 4470,
+ "titelbild_tag": "2026-12-25",
+ "titelbild_datei": "drafts/2026-12-25-chip-gesetz_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Sehr schnell gesprochen: 'Laut ZDF hatte er das Gesetz am Dienstag…' (3.9 Wörter/s); 'Doch jetzt sagt er dem Sender NBC, dass …' (3.7 Wörter/s)"
+  ],
+  "werte": {
+   "dauer": 27.0,
+   "groesse_mb": 34.5,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.5,
+   "spitze_dbfs": -3.9,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 3.08
+  }
+ },
+ "render": {
+  "run_id": "51840162357",
+  "artifact": "reels-47",
+  "ts": "2026-12-25T20:03:39+00:00"
  }
 }
