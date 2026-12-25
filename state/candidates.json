@@ -1,30 +1,30 @@
 {
- "stand": "2026-12-25 04:21 UTC",
+ "stand": "2026-12-25 12:00 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2026-12-25",
   "tag": "Fr",
-  "platz": "morgen",
-  "reihe": "erklaert",
-  "name": "Kurz erklärt",
-  "anleitung": "Die wichtigste Nachricht des Tages, verständlich erklärt, immer mit der Folge für den Zuschauer."
+  "platz": "nachmittag",
+  "reihe": "marken",
+  "name": "Marken im Wandel",
+  "anleitung": "Ein Name, den jeder kennt, und etwas Konkretes, das sich gerade ändert (Name, Besitzer, Filialen, Preis) oder ein Duell zweier Marken."
  },
- "heute_produziert": 0,
+ "heute_produziert": 1,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 1988,
+ "meldungen": 1832,
  "trends": {
   "google": [
-   "nike",
-   "eagles – texans",
-   "hbo max harry potter serie",
-   "fortnite shop",
-   "fortnite item shop",
-   "eisenhüttenstadt",
-   "julia brendler",
-   "harrison ford",
-   "victoria secret",
-   "erdbeben türkei"
+   "a72",
+   "niko kovač",
+   "paderborn",
+   "queen camilla",
+   "brendan fraser",
+   "airbus a350",
+   "siegen",
+   "gian van veen",
+   "ekrem imamoğlu",
+   "hbo abo"
   ],
   "x": [
    "Christmas",
@@ -32,19 +32,19 @@
    "Heiligabend",
    "Liebsten",
    "Happy Holidays",
-   "Merry Xmas",
    "Pflegeversicherung",
+   "Merry Xmas",
+   "Jesus",
    "Santa",
-   "Rutsch",
-   "Bescherung"
+   "#HarryPotterHBO"
   ]
  },
  "kandidaten": [
   {
    "company": "Rewe",
-   "score": 22.1,
+   "score": 21.1,
    "urgency": "HEUTE",
-   "sources": 12,
+   "sources": 8,
    "keywords": [
     "marke_im_wandel",
     "rueckruf_streik_hack"
@@ -52,29 +52,29 @@
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Tegut wird Rewe: Aushänge in Marktheidenfeld und Karlstadt verraten Termin für die Neueröffnung",
+     "p": "Main-Post",
+     "h": 3.6
+    },
+    {
+     "t": "Ein Rewe-Kassierer nennt 3 Dinge, die Kunden ständig falsch machen",
+     "p": "Giga",
+     "h": 6.2
+    },
+    {
      "t": "Seit viereinhalb Monaten zu: Was sich beim Rewe in Kammerstein tut",
      "p": "NN.de",
-     "h": 0.4
+     "h": 8.0
     },
     {
      "t": "Aktueller Rückruf bei Rewe, Kaufland, Globus: Schimmelspuren in Lebensmitteln entdeckt",
      "p": "SOL.DE",
-     "h": 10.0
+     "h": 17.6
     },
     {
      "t": "Spendenbetrug auf REWE-Parkplatz in Arzfeld",
      "p": "Newsflash24",
-     "h": 14.2
-    },
-    {
-     "t": "Im Europa-Center eröffnet REWE einen 1.500 m² großen Supermarkt mit rund 17.000 Produkten",
-     "p": "Secret Berlin",
-     "h": 15.4
-    },
-    {
-     "t": "Einkaufen an Heiligabend 2026: So lange haben Lidl, Aldi, Rewe, Edeka und Co. geöffnet",
-     "p": "SOL.DE",
-     "h": 16.6
+     "h": 21.8
     }
    ],
    "bereich": "finanzen",
@@ -83,355 +83,62 @@
   },
   {
    "bereich": "news",
-   "thema": "Ukraine und Russland werfen sich begrenzte Verstöße gegen Waffenruhe vor",
+   "thema": "Brüchige Waffenruhe - Kiew und Moskau melden zahlreiche Verstöße",
    "kategorie": "Geopolitik",
-   "score": 21.8,
+   "score": 22.8,
    "urgency": "HEUTE",
-   "sources": 13,
+   "sources": 15,
    "trend": [
-    "X-Trend: waffenruhe"
+    "X-Trend: Waffenruhe"
    ],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
+    "waffenruh",
     "russland",
+    "ukrain",
     "verstöß",
-    "waffenruh",
-    "ukrain",
-    "meldet",
+    "meld",
+    "kiew",
     "weihnacht",
-    "werf",
-    "begrenzt"
+    "moskau"
    ],
    "stichworte": [
+    "Waffenruhe",
     "Russland",
+    "Ukraine",
     "Verstöße",
-    "Waffenruhe",
-    "Ukraine",
-    "meldet",
-    "Weihnachtswaffenruhe"
+    "melden",
+    "Kiew"
    ],
-   "keywords": [
-    "zahlen"
-   ],
+   "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Russland und Ukraine werfen sich Verstöße gegen Weihnachtswaffenruhe vor",
-     "p": "Nacionale",
-     "h": 6.1
+     "t": "Brüchige Waffenruhe - Kiew und Moskau melden zahlreiche Verstöße",
+     "p": "Kronen Zeitung",
+     "h": 0.1
     },
     {
-     "t": "Ukraine und Russland werfen sich begrenzte Verstöße gegen Waffenruhe vor",
-     "p": "spiegel.de",
-     "h": 12.1,
-     "u": "https://www.spiegel.de/ausland/ukraine-und-russland-werfen-sich-begrenzte-verstoesse-gegen-waffenruhe-vor-a-2ed3e78f-f9cb-4d1f-b125-bfe60c119f5f#ref=rss"
-    },
-    {
-     "t": "Ukraine und Russland werfen sich begrenzte Verstöße gegen Waffenruhe vor",
-     "p": "Spiegel",
-     "h": 12.1
-    },
-    {
-     "t": "Ukraine und Russland werfen sich begrenzte Verstöße gegen Waffenruhe vor",
-     "p": "Spiegel",
-     "h": 12.1
-    },
-    {
-     "t": "Krieg in der Ukraine: Russland und Ukraine melden gegenseitige Verstöße gegen die Waffenruhe",
+     "t": "Weihnachtliche Feuerpause: Moskau beklagt Verstöße der Ukraine gegen Feuerpause",
      "p": "DIE ZEIT",
-     "h": 12.7
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "company": "Edeka",
-   "score": 18.6,
-   "urgency": "HEUTE",
-   "sources": 10,
-   "keywords": [
-    "marke_im_wandel"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Schon wieder Feuer am Edeka: Flammen auf Fehmarn erreichen Dachbereich mit Wohnungen",
-     "p": "shz",
-     "h": 11.6
+     "h": 1.4
     },
     {
-     "t": "Ein Edeka für die Zukunft: In Bayern entsteht ein Supermarkt zum Zerlegen",
-     "p": "Watson.de",
-     "h": 11.8
-    },
-    {
-     "t": "Leere Regale bei Edeka: Streit um Preise trifft bekannte Markenprodukte",
-     "p": "Giga",
-     "h": 13.9
-    },
-    {
-     "t": "Blutspendeaktion im Edeka",
-     "p": "Sundblick",
-     "h": 16.4
-    },
-    {
-     "t": "Einkaufen an Heiligabend 2026: So lange haben Lidl, Aldi, Rewe, Edeka und Co. geöffnet",
-     "p": "SOL.DE",
-     "h": 16.6
-    }
-   ],
-   "bereich": "finanzen",
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Ukraine-Krieg: Waffenruhe hält weitgehend",
-   "kategorie": "Geopolitik",
-   "score": 15.6,
-   "urgency": "HEUTE",
-   "sources": 6,
-   "trend": [
-    "X-Trend: waffenruhe"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "hält",
-    "waffenruh",
-    "weitgehen",
-    "ukrain",
-    "weihnacht",
-    "ukraine-k",
-    "fenruh",
-    "nacht"
-   ],
-   "stichworte": [
-    "hält",
-    "Waffenruhe",
-    "weitgehend",
-    "Ukraine",
-    "Weihnachtswaffenruhe",
-    "Ukraine-Krieg"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Ukraine-Krieg: Waffenruhe hält weitgehend",
-     "p": "ORF",
-     "h": 6.0
-    },
-    {
-     "t": "Weihnachtswaffenruhe in der Ukraine hält weitgehend",
-     "p": "News.at",
-     "h": 8.2
-    },
-    {
-     "t": "Weihnachten in der Ukraine: Hält die Waffenruhe?",
-     "p": "tagesschau.de",
-     "h": 9.2,
-     "u": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706632.html"
-    },
-    {
-     "t": "Weihnachten in der Ukraine: Hält die Waffenruhe?",
-     "p": "tagesschau.de",
-     "h": 9.2
-    },
-    {
-     "t": "Waffenruhe hält offenbar weitgehend",
-     "p": "ZDFheute",
-     "h": 13.9
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Pflegekosten: Wirtschaftsweise Monika Schnitzer hält Hausverkauf für Pflege für »zumutbar«",
-   "kategorie": "Geld & Alltag",
-   "score": 14.1,
-   "urgency": "HEUTE",
-   "sources": 6,
-   "trend": [
-    "X-Trend: Wirtschaftsweise"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "schnitz",
-    "wirtschaf",
-    "zumutbar",
-    "verkauf",
-    "hausverka",
-    "tsweis",
-    "hält",
-    "chefi"
-   ],
-   "stichworte": [
-    "Schnitzer",
-    "Wirtschaftsweise",
-    "zumutbar",
-    "Hausverkauf"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Wer ist Monika Schnitzer? Die Chefin der Wirtschaftsweisen hinter dem Vorstoß zu Mütterrente und Witwenrente",
-     "p": "Nacionale",
-     "h": 6.8
-    },
-    {
-     "t": "Ökonomin Schnitzer: Chefin der Wirtschaftsweisen für schärfere Pflegereform: „Haus-Verkauf ist zumutbar“",
-     "p": "faz.net",
-     "h": 13.1,
-     "u": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/chefin-der-wirtschaftsweisen-fuer-schaerfere-pflegereform-haus-verkauf-ist-zumutbar-accg-201804549.html"
-    },
-    {
-     "t": "Pflegekosten: Wirtschaftsweise Monika Schnitzer hält Hausverkauf für Pflege für »zumutbar«",
-     "p": "spiegel.de",
-     "h": 16.6,
-     "u": "https://www.spiegel.de/wirtschaft/soziales/pflegekosten-wirtschaftsweise-monika-schnitzer-haelt-hausverkauf-fuer-pflege-fuer-zumutbar-a-f215dd8b-16b0-4aee-b1c0-c49620361c40#ref=rss"
-    },
-    {
-     "t": "Pflegekosten: Wirtschaftsweise hält Hausverkauf für Pflege für »zumutbar«",
-     "p": "Spiegel",
-     "h": 16.6
-    },
-    {
-     "t": "Wirtschaftsweise Schnitzer erwartet kräftigen Anstieg bei Spritpreisen",
-     "p": "tagesschau.de",
-     "h": 18.1,
-     "u": "https://www.tagesschau.de/wirtschaft/wirtschaftsweise-schnitzer-spritpreise-100.html"
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Weihnachts-Feuerpause: Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
-   "kategorie": "Geopolitik",
-   "score": 23.0,
-   "urgency": "WOCHE",
-   "sources": 11,
-   "trend": [
-    "X-Trend: waffenruhe"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "selenskyj",
-    "waffenruh",
-    "bremst",
-    "kreml",
-    "ngerung",
-    "verlänger",
-    "verläng",
-    "weihnacht"
-   ],
-   "stichworte": [
-    "Selenskyj",
-    "Waffenruhe",
-    "bremst",
-    "Kreml",
-    "Verlängerung"
-   ],
-   "keywords": [
-    "rueckkehr"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Weihnachts-Feuerpause: Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
-     "p": "Tagesspiegel",
-     "h": 12.9
-    },
-    {
-     "t": "Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
-     "p": "Echo Online",
-     "h": 12.9
-    },
-    {
-     "t": "Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
-     "p": "Yahoo Nachrichten",
-     "h": 12.9
-    },
-    {
-     "t": "Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
-     "p": "Hit Radio FFH",
-     "h": 13.4
-    },
-    {
-     "t": "Selenskyj will Waffenruhe verlängern – Kreml blockt ab",
-     "p": "Hasepost",
-     "h": 13.5
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Ukraine und europäische Verbündete fordern längere Waffenruhe mit Russland über die Feiertage",
-   "kategorie": "Geopolitik",
-   "score": 21.0,
-   "urgency": "HEUTE",
-   "sources": 11,
-   "trend": [
-    "X-Trend: waffenruhe"
-   ],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "kleinteilig": false,
-   "tokens": [
-    "waffenruh",
-    "ukrain",
-    "russland",
-    "ford",
-    "europäisc",
-    "päisch",
-    "feiertag",
-    "hundert"
-   ],
-   "stichworte": [
-    "Waffenruhe",
-    "Ukraine",
-    "Russland",
-    "fordern",
-    "europäische"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Russland und die Ukraine tauschen am ersten Tag der Waffenruhe Hunderte von Soldatenleichen aus.",
-     "p": "Vietnam.vn",
-     "h": 3.3
-    },
-    {
-     "t": "Während Waffenruhe: Russland wünscht sich „ewigen Frieden“ mit Ukraine",
-     "p": "Kurier",
-     "h": 7.9
-    },
-    {
-     "t": "Europäische Staaten fordern Ausweitung der Waffenruhe – Russland und Ukraine sprechen bereits von Bruch",
+     "t": "Vereinbarte Feuerpause - Ukraine und Russland melden Verstöße - Waffenruhe wird aber weitgehend eingehalten",
      "p": "Deutschlandfunk",
-     "h": 11.2
+     "h": 2.0
     },
     {
-     "t": "Ukraine und europäische Verbündete fordern längere Waffenruhe mit Russland über die Feiertage",
-     "p": "Nacionale",
-     "h": 15.1
+     "t": "Krim-Brücke wieder in Betrieb: Kiew meldet zahlreiche Verstöße gegen Waffenruhe",
+     "p": "n-tv.de",
+     "h": 2.5,
+     "u": "https://www.n-tv.de/politik/Kiew-meldet-zahlreiche-Verstoesse-gegen-Waffenruhe-id31678549.html"
     },
     {
-     "t": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
-     "p": "tagesschau.de",
-     "h": 15.3,
-     "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html"
+     "t": "Ukrainekrieg: Ukraine und Russland werfen sich Verstöße gegen Waffenruhe vor",
+     "p": "DIE ZEIT",
+     "h": 2.7
     }
    ],
    "gross": true,
@@ -439,63 +146,367 @@
   },
   {
    "bereich": "news",
-   "thema": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
+   "thema": "Vereinbarte Feuerpause - Vereinzelt Luftalarm in der Ukraine, Waffenruhe wird weitgehend eingehalten",
    "kategorie": "Geopolitik",
-   "score": 14.2,
+   "score": 21.0,
    "urgency": "HEUTE",
-   "sources": 4,
+   "sources": 18,
    "trend": [
-    "X-Trend: waffenruhe"
+    "X-Trend: Waffenruhe"
    ],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "heikel": null,
    "kleinteilig": false,
    "tokens": [
     "ukrain",
     "waffenruh",
-    "krieg",
-    "enteil",
-    "größtente",
     "hält",
-    "intakt",
-    "weiterhi"
+    "luftalarm",
+    "vereinzel",
+    "weihnacht",
+    "weitgehen",
+    "trotz"
    ],
    "stichworte": [
     "Ukraine",
     "Waffenruhe",
-    "Krieg",
-    "größtenteils",
-    "hält"
+    "hält",
+    "Luftalarm",
+    "Vereinzelt",
+    "Weihnachts-Waffenruhe"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
-     "p": "tagesschau.de",
-     "h": 0.3,
-     "u": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html"
+     "t": "Vereinbarte Feuerpause - Vereinzelt Luftalarm in der Ukraine, Waffenruhe wird weitgehend eingehalten",
+     "p": "Deutschlandfunk",
+     "h": 4.4
     },
     {
-     "t": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
-     "p": "tagesschau.de",
-     "h": 0.3,
-     "u": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html"
+     "t": "Vereinzelt Luftalarm trotz Waffenruhe in der Ukraine: Alle Infos im Ukraine-Blog",
+     "p": "Ruhr Nachrichten",
+     "h": 4.5
     },
     {
-     "t": "Krieg gegen die Ukraine: Waffenruhe hält laut Selenskyj und Putin weitgehend",
+     "t": "Vereinzelt Luftalarm trotz Waffenruhe in der Ukraine",
+     "p": "Handelsblatt",
+     "h": 4.6
+    },
+    {
+     "t": "Vereinzelte Verstöße: Weihnachts-Waffenruhe in der Ukraine hält weitgehend - Video",
+     "p": "WELT",
+     "h": 4.6
+    },
+    {
+     "t": "Ukraine-Krieg: Vereinzelt Luftalarm trotz Weihnachts-Waffenruhe",
+     "p": "TAG24",
+     "h": 5.1
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Iran meldet erneute Explosionen an Tankern",
+   "kategorie": "Geopolitik",
+   "score": 16.4,
+   "urgency": "HEUTE",
+   "sources": 8,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "iran",
+    "straß",
+    "hormu",
+    "tank",
+    "osion",
+    "erneut",
+    "meldet",
+    "explosion"
+   ],
+   "stichworte": [
+    "Iran",
+    "Straße",
+    "Hormus",
+    "Tankern",
+    "erneute"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Iran meldet erneute Explosionen an Tankern",
+     "p": "Watson",
+     "h": 0.3
+    },
+    {
+     "t": "Brennende Tanker vor Oman: Iran öffnet die Straße von Hormus nur unter einer Bedingung wieder",
+     "p": "Frankfurter Rundschau",
+     "h": 0.9
+    },
+    {
+     "t": "Iran meldet erneute Explosionen an Tankern",
+     "p": "Nau.ch",
+     "h": 1.9
+    },
+    {
+     "t": "Nahost-Ausblick 2027: Iran, Straße von Hormus und Syriens Zukunft",
+     "p": "Dosya Haber",
+     "h": 15.0
+    },
+    {
+     "t": "Macron spricht mit Pezeshkian: Iran soll die feindseligen Aktionen gegen Frankreich einstellen und die Straße von Hormus wieder öffnen",
+     "p": "Gazeta Express",
+     "h": 18.9
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Koalitionsverhandlungen in Berlin: Elif Eralp will Ausgaben senken und erwägt Steuererhöhungen",
+   "kategorie": "Politik Deutschland",
+   "score": 14.6,
+   "urgency": "HEUTE",
+   "sources": 6,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "eralp",
+    "elif",
+    "berli",
+    "öhung",
+    "dlung",
+    "koalition",
+    "steuererh",
+    "senk"
+   ],
+   "stichworte": [
+    "Eralp",
+    "Elif",
+    "Berlin",
+    "Koalitionsverhandlungen"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Koalitionsverhandlungen in Berlin: Elif Eralp will Ausgaben senken und erwägt Steuererhöhungen",
      "p": "zeit.de",
-     "h": 4.9,
-     "u": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog"
+     "h": 0.3,
+     "u": "https://www.zeit.de/politik/deutschland/2026-12/elif-eralp-koalitionsverhandlungen-berlin-rot-gruen-rot-haushalt-gxe"
     },
     {
-     "t": "BR24 - Waffenruhe in Ukraine hält wohl größtenteils - hier anschauen",
-     "p": "ARD Mediathek",
-     "h": 9.6
+     "t": "Koalitionsgespräche in Berlin: Elif Eralp sieht bei Verhandlungen noch \"dicke Brocken\"",
+     "p": "n-tv.de",
+     "h": 0.9,
+     "u": "https://www.n-tv.de/politik/Elif-Eralp-sieht-bei-Verhandlungen-noch-dicke-Brocken-id31678766.html"
     },
     {
-     "t": "Waffenruhe in Ukraine hält nur teilweise",
-     "p": "Hasepost",
-     "h": 15.5
+     "t": "Berlin: Spitzenlinke Elif Eralp will »jeden Hebel umlegen, um die soziale Infrastruktur zu erhalten«",
+     "p": "spiegel.de",
+     "h": 1.2,
+     "u": "https://www.spiegel.de/politik/deutschland/berlin-spitzenlinke-elif-eralp-will-jeden-hebel-umlegen-um-die-soziale-infrastruktur-zu-erhalten-a-3c4b61b5-a1cf-4425-be94-74fdb4a812d0#ref=rss"
+    },
+    {
+     "t": "Berlin: Linke-Politikerin Eralp kündigt Steuererhöhungen an - Politik - SZ.de",
+     "p": "SZ.de",
+     "h": 2.9
+    },
+    {
+     "t": "Berliner Koalition: Eralp stellt Steuer- oder Gebührenerhöhungen in Aussicht",
+     "p": "upday News",
+     "h": 5.8
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Papst Leo: Papst Leo XIV. warnt in Weihnachtspredigt vor Gefahren der KI",
+   "kategorie": "Tech & KI",
+   "score": 14.6,
+   "urgency": "HEUTE",
+   "sources": 6,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "xiv",
+    "papst",
+    "weihnacht",
+    "ki",
+    "gefahr",
+    "predigt",
+    "warnt",
+    "christmet"
+   ],
+   "stichworte": [
+    "XIV",
+    "Papst",
+    "Weihnachtspredigt",
+    "KI",
+    "Gefahren"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Tilmann Kleinjung, ARD Rom, zum Weihnachtssegen \"Urbi et Orbi\" von Papst Leo XIV.",
+     "p": "tagesschau.de",
+     "h": 0.8,
+     "u": "https://www.tagesschau.de/video/video-1706738.html"
+    },
+    {
+     "t": "Papst Leo: Papst Leo XIV. warnt in Weihnachtspredigt vor Gefahren der KI",
+     "p": "DIE ZEIT",
+     "h": 1.6
+    },
+    {
+     "t": "Papst Leo: Papst Leo XIV. warnt in Weihnachtspredigt vor Gefahren der KI",
+     "p": "DIE ZEIT",
+     "h": 1.6
+    },
+    {
+     "t": "LEO XIV.: Ist der Papst im Amt angekommen?",
+     "p": "faz.net",
+     "h": 3.9,
+     "u": "https://www.faz.net/aktuell/politik/ausland/papst-leo-xiv-ist-er-nach-anderthalb-jahren-im-amt-angekommen-accg-201745476.html"
+    },
+    {
+     "t": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
+     "p": "tagesschau.de",
+     "h": 11.0,
+     "u": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html"
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "In Vorort von Hannover: Unbekannter erschießt Mann an Heiligabend auf offener Straße",
+   "kategorie": "Wissenschaft & Raumfahrt",
+   "score": 15.4,
+   "urgency": "HEUTE",
+   "sources": 4,
+   "trend": [
+    "X-Trend: Heiligabend"
+   ],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "kleinteilig": false,
+   "tokens": [
+    "mann",
+    "offen",
+    "straß",
+    "heiligabe",
+    "igabend",
+    "unbekannt",
+    "täter",
+    "hannov"
+   ],
+   "stichworte": [
+    "Mann",
+    "offener",
+    "Straße",
+    "Heiligabend",
+    "unbekannt"
+   ],
+   "keywords": [
+    "kurssprung"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Notfälle: Leiche von vermisstem Mann an Heiligabend entdeckt",
+     "p": "zeit.de",
+     "h": 0.8,
+     "u": "https://www.zeit.de/news/2026-12/25/leiche-von-vermisstem-mann-an-heiligabend-entdeckt"
+    },
+    {
+     "t": "In Vorort von Hannover: Unbekannter erschießt Mann an Heiligabend auf offener Straße",
+     "p": "n-tv.de",
+     "h": 1.1,
+     "u": "https://www.n-tv.de/panorama/Unbekannter-erschiesst-Mann-an-Heiligabend-auf-offener-Strasse-id31678723.html"
+    },
+    {
+     "t": "Glück an Heiligabend: Vier \"weihnachtliche Schutzengel\" retten Mann aus Fluss",
+     "p": "n-tv.de",
+     "h": 2.5,
+     "u": "https://www.n-tv.de/panorama/Vier-weihnachtliche-Schutzengel-retten-Mann-aus-Fluss-id31678548.html"
+    },
+    {
+     "t": "Laatzen bei Hannover: Mann auf offener Straße erschossen – Täter flüchtig",
+     "p": "spiegel.de",
+     "h": 3.2,
+     "u": "https://www.spiegel.de/panorama/laatzen-bei-hannover-mann-auf-offener-strasse-erschossen-taeter-fluechtig-a-75c520c9-fa1c-4036-ab33-e97280fa4220#ref=rss"
+    },
+    {
+     "t": "Tödliche Schüsse auf offener Straße: Identität von Opfer und Täter noch unbekannt",
+     "p": "NDR.de",
+     "h": 3.8
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Über 100 Angriffsversuche: Ukrainisches Militär meldet zahlreiche Gefechte trotz Waffenruhe",
+   "kategorie": "Geopolitik",
+   "score": 14.2,
+   "urgency": "HEUTE",
+   "sources": 4,
+   "trend": [
+    "X-Trend: Waffenruhe"
+   ],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "kleinteilig": false,
+   "tokens": [
+    "trotz",
+    "gefecht",
+    "waffenruh",
+    "militär",
+    "meldet",
+    "ukrainisc",
+    "nisch",
+    "angriffsv"
+   ],
+   "stichworte": [
+    "trotz",
+    "Gefechte",
+    "Waffenruhe",
+    "Militär",
+    "meldet",
+    "Ukrainisches"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Ukrainisches Militär meldet viele Gefechte trotz Waffenruhe",
+     "p": "Yahoo Nachrichten",
+     "h": 2.1
+    },
+    {
+     "t": "Über 100 Angriffsversuche: Ukrainisches Militär meldet zahlreiche Gefechte trotz Waffenruhe",
+     "p": "WELT",
+     "h": 3.3
+    },
+    {
+     "t": "Ukraine-Krieg: Militär meldet viele Gefechte trotz Waffenruhe",
+     "p": "TAG24",
+     "h": 3.6
+    },
+    {
+     "t": "Trotz der „Waffenruhe“: 101 Gefechte entlang der Front gemeldet, die intensivsten - bei Pokrowsk und Kostjanty",
+     "p": "Ukrinform News",
+     "h": 3.6
     }
    ],
    "gross": true,
