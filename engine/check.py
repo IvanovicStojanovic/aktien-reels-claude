@@ -77,6 +77,9 @@ def visible_texts(item):
         for lst in ("pills", "rows", "cards", "beats"):
             for el in sc.get(lst, []):
                 texts += [(where, el[k]) for k in KEYS if isinstance(el.get(k), str)]
+        for b in sc.get("beats") or []:
+            schild = b.get("schild") if isinstance(b.get("schild"), dict) else {}
+            texts += [(where, str(x)) for x in (schild.get("text"), schild.get("sub"), b.get("zahl")) if x]
         texts += [(where, ln) for ln in sc.get("lines", []) if not ln.lower().startswith("quellen")]
         if isinstance(sc.get("media"), dict) and isinstance(sc["media"].get("label"), str):
             texts.append((where, sc["media"]["label"]))
@@ -93,9 +96,12 @@ def media_lint(item):
             if ph is not None and not (isinstance(ph, dict) and (ph.get("wiki") or ph.get("commons") or ph.get("query"))):
                 errs.append(f"Szene {i}: Karte {j} photo braucht wiki, commons oder query")
         for j, b in enumerate(sc.get("beats") or [], 1):
-            ph = b.get("foto")
-            if ph is not None and not (isinstance(ph, dict) and (ph.get("wiki") or ph.get("commons") or ph.get("query"))):
-                errs.append(f"Szene {i}: Satz {j} foto braucht wiki, commons oder query")
+            for feld in ("foto", "objekt"):
+                ph = b.get(feld)
+                if ph is not None and not (isinstance(ph, dict) and (ph.get("wiki") or ph.get("commons") or ph.get("query"))):
+                    errs.append(f"Szene {i}: Satz {j} {feld} braucht wiki, commons oder query")
+            if b.get("schild") is not None and not (isinstance(b["schild"], dict) and b["schild"].get("text")):
+                errs.append(f"Szene {i}: Satz {j} schild braucht text")
         for key in ("media", "bg"):
             m = sc.get(key)
             if m is None:
@@ -142,6 +148,7 @@ def _screen_texts(sc):
     if isinstance(sc.get("media"), dict) and isinstance(sc["media"].get("label"), str):
         out.append(sc["media"]["label"])
     out += [p.get("text", "") for p in sc.get("pills", [])]
+    out += [str(b["zahl"]) for b in sc.get("beats") or [] if b.get("zahl")]
     for c in sc.get("cards", []):
         out += [c.get("big", ""), c.get("small", "")]
     for r in sc.get("rows", []):
@@ -211,7 +218,11 @@ def run(item):
             hook = next((s for s in item["spec"].get("scenes", []) if s.get("type") == "hook"), {})
             if hook.get("kicker") != reihen[reihe]["name"]:
                 errors.append(f"Hook: kicker muss der Name der Reihe sein ('{reihen[reihe]['name']}')")
-        elif not reihe:
+        if reihe == "welt":
+            for i, sc in enumerate(item["spec"].get("scenes", []), 1):
+                if not sc.get("ort") and not any(b.get("ort") for b in sc.get("beats") or []):
+                    warns.append(f"Szene {i}: ort fehlt, die Karte zeigt weiter das Land der Szene davor")
+        if not reihe:
             warns.append("Feld reihe fehlt (siehe python3 engine/plan.py)")
 
     ll = cfg.get("leitlinie") or {}

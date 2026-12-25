@@ -1,0 +1,203 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Zollpause",
+   "beats": [
+    {
+     "say": "Die Zollpause zwischen den USA und China geht in die Verlängerung.",
+     "ort": {
+      "land": "US"
+     },
+     "wichtig": "zollpause verlängerung",
+     "schild": {
+      "text": "USA",
+      "sub": "Washington",
+      "land": "US"
+     },
+     "objekt": {
+      "wiki": "Kapitol (Washington)",
+      "lon": -77,
+      "lat": 38.9,
+      "himmel": true,
+      "ausschnitt": [
+       0.0,
+       0.2,
+       1,
+       0.83
+      ]
+     }
+    },
+    {
+     "say": "Aber China denkt laut Reuters schon über einen Exportstopp nach.",
+     "ort": {
+      "land": "CN"
+     },
+     "wichtig": "exportstopp",
+     "schild": {
+      "text": "China",
+      "sub": "Peking",
+      "land": "CN"
+     },
+     "objekt": {
+      "wiki": "Tor des Himmlischen Friedens",
+      "lon": 116.4,
+      "lat": 39.9
+     }
+    }
+   ]
+  },
+  {
+   "type": "media",
+   "beats": [
+    {
+     "say": "Bis Juli 2027 wollen beide Seiten die Zölle ruhen lassen, schreibt der US-Finanzminister.",
+     "ort": {
+      "land": "US"
+     },
+     "foto": {
+      "wiki": "Scott Bessent",
+      "person": true
+     },
+     "schild": {
+      "text": "Scott Bessent",
+      "sub": "US-Finanzminister",
+      "land": "US"
+     },
+     "wichtig": "juli 2027"
+    }
+   ],
+   "source": "Quellen: Scott Bessent (X), dpa, AP"
+  },
+  {
+   "type": "media",
+   "beats": [
+    {
+     "say": "Trotzdem prüft China härtere Regeln für Seltene Erden.",
+     "ort": {
+      "land": "CN"
+     },
+     "foto": {
+      "commons": "File:Rareearthoxides.jpg"
+     },
+     "schild": {
+      "text": "Seltene Erden",
+      "sub": "Rohstoffe für Motoren und Chips"
+     },
+     "wichtig": "seltene erden"
+    },
+    {
+     "say": "Beschlossen ist davon noch nichts.",
+     "ort": {
+      "land": "CN",
+      "lon": 122,
+      "lat": 30.5
+     },
+     "objekt": {
+      "commons": "File:2021-11-19 Damaged container ship, MV ZIM KINGSTON - IMO 9389693.jpg",
+      "lon": 124,
+      "lat": 29.5
+     },
+     "wichtig": "nichts"
+    }
+   ],
+   "source": "Quelle: Reuters"
+  },
+  {
+   "type": "media",
+   "beats": [
+    {
+     "say": "Der Auslöser ist laut Reuters ein US-Gesetz, das den Verkauf von Chips strenger regelt.",
+     "ort": {
+      "land": "US"
+     },
+     "wichtig": "chips",
+     "schild": {
+      "text": "US-Gesetz zu Chips",
+      "sub": "vom Kongress verabschiedet",
+      "land": "US"
+     },
+     "objekt": {
+      "wiki": "Mikroprozessor",
+      "groesse": 640
+     }
+    },
+    {
+     "say": "Donald Trump hat es laut AP noch nicht unterschrieben.",
+     "ort": {
+      "land": "US"
+     },
+     "foto": {
+      "wiki": "Donald Trump",
+      "person": true
+     },
+     "schild": {
+      "text": "Donald Trump",
+      "sub": "US-Präsident",
+      "land": "US"
+     },
+     "wichtig": "unterschrieben"
+    }
+   ],
+   "source": "Quellen: Reuters, AP"
+  },
+  {
+   "type": "media",
+   "beats": [
+    {
+     "say": "Für Europa ist das wichtig, denn 98 Prozent seiner Magnete aus Seltenen Erden kommen aus China.",
+     "ort": {
+      "land": "CN",
+      "pfeil": "EU"
+     },
+     "zahl": "98 %",
+     "wichtig": "98 prozent"
+    },
+    {
+     "say": "Und die stecken zum Beispiel in Elektroautos.",
+     "ort": {
+      "land": "DE"
+     },
+     "objekt": {
+      "commons": "File:VW ID.3 an Ladesäule Januar 2020.jpg",
+      "lon": 10.3,
+      "lat": 51.3
+     },
+     "wichtig": "elektroautos"
+    }
+   ],
+   "source": "Quelle: EU-Kommission"
+  },
+  {
+   "type": "question",
+   "beats": [
+    {
+     "say": "Ist Europa zu abhängig von China?",
+     "ort": {
+      "land": "EU",
+      "lon": 4.38,
+      "lat": 50.84
+     },
+     "objekt": {
+      "commons": "File:Belgique - Bruxelles - Schuman - Berlaymont - 01.jpg",
+      "lon": 4.38,
+      "lat": 50.84,
+      "himmel": true,
+      "ausschnitt": [
+       0.04,
+       0.03,
+       0.96,
+       0.84
+      ]
+     },
+     "wichtig": "abhängig china"
+    }
+   ],
+   "lines": [
+    "Quellen: Scott Bessent (X), dpa, AP, Reuters, EU-Kommission",
+    "Stand: 24.12.2026 · Mit KI erstellt"
+   ]
+  }
+ ],
+ "tag": "Weltlage"
+}

@@ -2,6 +2,8 @@
  "titelbild": "A",
  "_titelbild": "Eigenes Titelbild (engine/titelbild.py, Ivan wählte A am 22.12.2026): A = Reihe groß, B = Zahl oder Name groß, C = Foto füllt alles, aus = Standbild aus dem Video.",
  "stil": "v5",
+ "stil_je_reihe": {"welt": "geo"},
+ "_stil_je_reihe": "geo = Kartenflug für Geopolitik (engine/weltlage.py; Ivan, 25.12.2026). Klappt er nicht, folgt automatisch v5.",
  "_stil": "v5 = schnelle Schnitte, große Fotos, Farbe je Reihe (Ivan, 25.12.2026). Zurück: v4 = Globus als Bühne, v3 = Fotos bildfüllend, v2 = Tafeln.",
  "plan": {
   "aktiv": true,
