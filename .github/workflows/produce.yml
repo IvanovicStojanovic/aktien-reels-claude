@@ -32,6 +32,8 @@ jobs:
       VOICE_REF: assets/meine_stimme.wav
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # neuester Stand: Ein wartender Lauf kennt sonst nur den Stand von seinem Start
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
