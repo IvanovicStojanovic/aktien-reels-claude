@@ -367,7 +367,21 @@
    "szenen": 6,
    "dauer": 32.7,
    "experiment": null,
-   "reihe": "erklaert"
+   "reihe": "erklaert",
+   "h24": {
+    "views": 129,
+    "reach": 110,
+    "likes": 2,
+    "comments": 4,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 10053,
+    "ig_reels_video_view_total_time": 1156113,
+    "haltequote": 0.307,
+    "teilen_speichern_pro_1000": 0.0,
+    "abgerufen": "2026-12-26T13:45+00:00"
+   }
   },
   "2026-12-25-chip-gesetz": {
    "id": "2026-12-25-chip-gesetz",
@@ -425,7 +439,26 @@
    "dauer": 29.3,
    "experiment": null,
    "reihe": "erklaert"
+  },
+  "2026-12-26-muenchen-flughafen": {
+   "id": "2026-12-26-muenchen-flughafen",
+   "media_id": "18359179654249664",
+   "permalink": "https://www.instagram.com/reel/DhafTySBXVE/",
+   "gepostet": "2026-12-26T13:45+00:00",
+   "datum": "2026-12-26",
+   "uhrzeit": "14:45",
+   "wochentag": "Sa",
+   "firma": "Mutter und Tochter am Flughafen München",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Kurz erklärt",
+   "hook": "UN-Ausschuss will Stopp. Doch sie wurden laut Pro Asyl nach Syrien gebracht.",
+   "hook_frage": false,
+   "szenen": 6,
+   "dauer": 29.7,
+   "experiment": null,
+   "reihe": "erklaert"
   }
  },
- "stand": "2026-12-26T06:38+00:00"
+ "stand": "2026-12-26T13:45+00:00"
 }
