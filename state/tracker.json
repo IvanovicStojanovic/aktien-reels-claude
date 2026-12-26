@@ -400,7 +400,21 @@
    "szenen": 6,
    "dauer": 27.0,
    "experiment": null,
-   "reihe": "welt"
+   "reihe": "welt",
+   "h24": {
+    "views": 1431,
+    "reach": 1178,
+    "likes": 8,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 9,
+    "ig_reels_avg_watch_time": 9543,
+    "ig_reels_video_view_total_time": 11375981,
+    "haltequote": 0.353,
+    "teilen_speichern_pro_1000": 0.0,
+    "abgerufen": "2026-12-26T22:24+00:00"
+   }
   },
   "2026-12-25-ricarda-lang-2": {
    "id": "2026-12-25-ricarda-lang-2",
@@ -419,7 +433,21 @@
    "szenen": 6,
    "dauer": 26.6,
    "experiment": null,
-   "reihe": "erklaert"
+   "reihe": "erklaert",
+   "h24": {
+    "views": 1594,
+    "reach": 1319,
+    "likes": 2,
+    "comments": 5,
+    "saved": 0,
+    "shares": 4,
+    "total_interactions": 11,
+    "ig_reels_avg_watch_time": 13963,
+    "ig_reels_video_view_total_time": 18515172,
+    "haltequote": 0.525,
+    "teilen_speichern_pro_1000": 3.0,
+    "abgerufen": "2026-12-26T22:24+00:00"
+   }
   },
   "2026-12-26-rente-63": {
    "id": "2026-12-26-rente-63",
@@ -460,5 +488,5 @@
    "reihe": "erklaert"
   }
  },
- "stand": "2026-12-26T13:45+00:00"
+ "stand": "2026-12-26T22:24+00:00"
 }
