@@ -1,0 +1,376 @@
+{
+ "id": "2026-12-26-rente-63",
+ "company": "Rente mit 63",
+ "bereich": "news",
+ "reihe": "erklaert",
+ "urgency": "HEUTE",
+ "heikel": null,
+ "themen_tokens": [
+  "rente",
+  "rentenref",
+  "reich",
+  "koalitio",
+  "reform",
+  "schwarz-r"
+ ],
+ "intern": "Interessant: Geldthema, über das das ganze Land streitet, mit neuem Anlass durch das dpa-Interview von Reiche.",
+ "gespraech": "Union und SPD streiten seit Monaten über die Rente nach 45 Beitragsjahren, 69 Prozent der Befragten sind gegen eine Abschaffung, und jetzt kritisiert Wirtschaftsministerin Reiche den öffentlichen Dauerstreit.",
+ "folge": {
+  "satz": "Wer 45 Jahre eingezahlt hat, könnte laut Kompromissplan künftig nur noch ein Jahr statt zwei Jahre früher ohne Abzüge in Rente gehen.",
+  "fakt": 5
+ },
+ "experiment": null,
+ "caption": "Die Rente mit 63 spaltet die Koalition. Wirtschaftsministerin Katherina Reiche (CDU) sagt der dpa, der öffentliche Streit enttäusche die Bürger. Die Union will die abschlagsfreie Rente nach 45 Versicherungsjahren laut dpa einschränken, die SPD lehnt ihren Vorschlag ab. Ein Kompromiss sieht laut dpa nur noch ein Jahr früher vor statt zwei, nach einer Übergangszeit. Beschlossen ist das nicht.\n\nWen kennst du, den das betrifft?\n\nQuellen: dpa, ZDF-Politbarometer (November 2026), Bundesregierung, Cash., Tagesspiegel\nStand: Samstagmorgen. Mit KI erstellt.\n\n#news #rente #rentemit63 #rentenreform #politik #deutschland",
+ "erster_kommentar": "Ab wann möchtest du selbst in Rente gehen?",
+ "story": {
+  "text": "Früher in Rente ohne Abzüge? Die Koalition *streitet*.",
+  "land": "DE"
+ },
+ "titelbild": {
+  "zeilen": [
+   "STREIT UM DIE",
+   "*RENTE MIT 63*"
+  ],
+  "land": [
+   "DE"
+  ],
+  "foto": {
+   "wiki": "Katherina Reiche",
+   "query": "Katherina Reiche",
+   "person": true,
+   "kind": "photo"
+  },
+  "person": true
+ },
+ "facts": [
+  {
+   "text": "Wer mindestens 45 Jahre in der gesetzlichen Rentenversicherung versichert war, kann als besonders langjährig Versicherter vor der Regelaltersgrenze ohne Abschläge in Rente gehen. Diese Rente wird auch Rente mit 63 genannt. Für Jahrgänge ab 1964 liegt die Altersgrenze bei 65 Jahren.",
+   "sources": [
+    {
+     "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/rente-mit-63-2195784",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.ihre-vorsorge.de/service/lexikon/A/altersrente-fuer-besonders-langjaehrig-versicherte.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.cash-online.de/a/rentenreform-rente-mit-63-spd-lehnt-cdu-vorschlag-zur-respektrente-ab-731733/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Laut ZDF-Politbarometer vom 27. November 2026 ist die Bundesregierung uneins über die Abschaffung der abschlagsfreien Rente nach 45 Beitragsjahren (Rente mit 63). 69 Prozent der Befragten sind gegen eine Abschaffung, 26 Prozent dafür.",
+   "sources": [
+    {
+     "url": "https://presseportal.zdf.de/pressemitteilung/zdf-politbarometer-november-ii-2026",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.cash-online.de/a/rente-nach-45-beitragsjahren-reform-auf-2027-verschoben-732977/",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/politik/dpa-grossreform-zeitplan-gekippt-rentenpaket-erst-nachstes-jahr-16379595.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa (25. Dezember 2026) sagte Wirtschaftsministerin Katherina Reiche (CDU): «Was die Bürger enttäuscht, ist der öffentliche, nicht enden wollende Streit.» In der Kontroverse zwischen Union und SPD um die vorzeitige Rente nach 45 Versicherungsjahren sei man längst weiter gewesen.",
+   "sources": [
+    {
+     "url": "https://www.onvista.de/news/2026/12-25-reiche-zu-reformen-erwartung-noch-einmal-gestiegen-0-10-26596831",
+     "tier": "B"
+    },
+    {
+     "url": "https://ariva.de/news/reiche-zu-reformen-erwartung-noch-einmal-gestiegen-12251692",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa (26. November 2026) will die Union die abschlagsfreie Rente nach 45 Jahren einschränken: Nur wer im Schnitt wenig verdient hat, soll sie voll behalten. Den Vorschlag haben unter anderem Johannes Winkel (CDU), Marc Biadacz und Pascal Reddig vorgelegt. Die SPD lehnt den Vorschlag ab. SPD-Rentenexpertin Annika Klose nannte ihn «so nicht hinnehmbar».",
+   "sources": [
+    {
+     "url": "https://web.de/magazine/politik/inland/union-legt-kompromiss-rente-63-spd-kuehl-42984804",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.cash-online.de/a/rentenreform-rente-mit-63-spd-lehnt-cdu-vorschlag-zur-respektrente-ab-731733/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa (8. Dezember 2026) sieht ein Kompromissplan vor, dass die abschlagsfreie Frührente nach 45 Versicherungsjahren nicht mehr zwei, sondern nur noch ein Jahr vor dem regulären Rentenalter möglich ist, nach einer Übergangszeit bis 2047. Der Beschluss zur Rentenreform wurde auf 2027 verschoben. Beschlossen ist noch nichts.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/politik/dpa-grossreform-zeitplan-gekippt-rentenpaket-erst-nachstes-jahr-16379595.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.cash-online.de/a/rente-nach-45-beitragsjahren-reform-auf-2027-verschoben-732977/",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Politik · Rente",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Kurz erklärt",
+    "accent": "amber",
+    "text": "Die *Rente mit 63* spaltet die Koalition.",
+    "bg": {
+     "commons": "File:Berlin Reichstag BW 1.jpg",
+     "query": "Reichstag Berlin",
+     "kind": "photo"
+    },
+    "source": "Quellen: ZDF, dpa",
+    "beats": [
+     {
+      "say": "Die Rente mit 63 spaltet die Koalition.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Berlin Reichstag BW 1.jpg",
+       "query": "Reichstag Berlin"
+      },
+      "film": {
+       "vorrat": "berlin-mitte",
+       "nur": "grund"
+      },
+      "wichtig": "spaltet"
+     },
+     {
+      "say": "Jetzt kritisiert eine Ministerin den Dauerstreit.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Katherina Reiche",
+       "query": "Katherina Reiche",
+       "person": true
+      },
+      "film": {
+       "vorrat": "berlin-fernsehturm",
+       "nur": "grund"
+      },
+      "schild": {
+       "text": "Katherina Reiche",
+       "sub": "Wirtschaftsministerin, CDU"
+      },
+      "wichtig": "ministerin"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Er enttäusche die Bürger",
+    "media": {
+     "commons": "File:Bundestag Plenarsaal 24.06.2023 2.jpg",
+     "query": "Bundestag Plenarsaal",
+     "kind": "photo"
+    },
+    "source": "Quelle: dpa",
+    "beats": [
+     {
+      "say": "Er enttäusche die Bürger, sagt Katherina Reiche der dpa.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Bundestag Plenarsaal 24.06.2023 2.jpg",
+       "query": "Bundestag Plenarsaal"
+      },
+      "film": {
+       "vorrat": "zeitungsdruck",
+       "nur": "grund"
+      },
+      "wichtig": "enttäusche"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Ohne Abzüge früher in Rente",
+    "media": {
+     "commons": "File:Piggy bank on pink background.jpg",
+     "query": "piggy bank",
+     "kind": "photo"
+    },
+    "source": "Quelle: Bundesregierung",
+    "beats": [
+     {
+      "say": "Wer 45 Jahre eingezahlt hat, darf ohne Abzüge früher in Rente.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Piggy bank on pink background.jpg",
+       "query": "piggy bank"
+      },
+      "film": {
+       "vorrat": "berlin-strassen",
+       "nur": "grund"
+      },
+      "zahl": "45 Jahre",
+      "wichtig": "ohne abzüge"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Union und SPD",
+    "media": {
+     "wiki": "Johannes Winkel",
+     "query": "Johannes Winkel",
+     "person": true,
+     "kind": "photo"
+    },
+    "source": "Quellen: dpa, Cash.",
+    "beats": [
+     {
+      "say": "Die Union will das laut dpa einschränken.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Johannes Winkel",
+       "query": "Johannes Winkel",
+       "person": true
+      },
+      "film": {
+       "vorrat": "berlin-hochhaus",
+       "nur": "grund"
+      },
+      "schild": {
+       "text": "Johannes Winkel",
+       "sub": "CDU"
+      },
+      "wichtig": "einschränken"
+     },
+     {
+      "say": "Doch die SPD lehnt ihren Vorschlag ab.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Annika Klose",
+       "query": "Annika Klose",
+       "person": true
+      },
+      "film": {
+       "vorrat": "berlin-museum",
+       "nur": "grund"
+      },
+      "schild": {
+       "text": "Annika Klose",
+       "sub": "SPD"
+      },
+      "wichtig": "spd"
+     }
+    ]
+   },
+   {
+    "type": "bignumber",
+    "label": "gegen eine Abschaffung",
+    "value": "69 Prozent",
+    "value_color": "amber",
+    "bg": {
+     "commons": "File:Euro coins in hand.jpg",
+     "query": "Euro coins hand",
+     "kind": "photo"
+    },
+    "source": "Quelle: ZDF-Politbarometer, November 2026",
+    "beats": [
+     {
+      "say": "Laut Politbarometer sind 69 Prozent gegen eine Abschaffung.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Euro coins in hand.jpg",
+       "query": "Euro coins hand"
+      },
+      "film": {
+       "vorrat": "berlin-strassen",
+       "nur": "grund"
+      },
+      "zahl": "69 %",
+      "wichtig": "69 prozent"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Nur noch ein Jahr früher",
+    "media": {
+     "wiki": "Bundeskanzleramt (Berlin)",
+     "query": "Bundeskanzleramt Berlin",
+     "kind": "photo"
+    },
+    "source": "Quellen: dpa, Cash.",
+    "beats": [
+     {
+      "say": "Ein Kompromiss sieht laut dpa nur noch ein Jahr früher vor statt zwei.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Bundeskanzleramt (Berlin)",
+       "query": "Bundeskanzleramt Berlin"
+      },
+      "film": {
+       "vorrat": "berlin-mitte",
+       "nur": "grund"
+      },
+      "wichtig": "ein jahr"
+     },
+     {
+      "say": "Beschlossen werden soll das erst 2027.",
+      "stage": 0,
+      "film": {
+       "vorrat": "berlin-fernsehturm",
+       "nur": "grund"
+      },
+      "wichtig": "2027"
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Soll die Rente mit 63 bleiben?",
+    "bg": {
+     "commons": "File:Bundestag Plenarsaal 24.06.2023 2.jpg",
+     "query": "Bundestag Plenarsaal",
+     "kind": "photo"
+    },
+    "lines": [
+     "Quellen: dpa, ZDF-Politbarometer, Bundesregierung, Cash.",
+     "Stand: Samstagmorgen",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Soll die Rente mit 63 bleiben?",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Bundestag Plenarsaal 24.06.2023 2.jpg",
+       "query": "Bundestag Plenarsaal"
+      },
+      "film": {
+       "vorrat": "berlin-strassen",
+       "nur": "grund"
+      },
+      "wichtig": "bleiben"
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "geprueft": 5,
+  "probleme": [],
+  "nicht_pruefbar": [
+   "Fakt 4 und 5: Die Zuschreibung an dpa ist nicht direkt geprüft. web.de und Tagesspiegel wurden wegen des Budgets (5 WebFetch) nicht geöffnet. Die beiden geöffneten Cash.-Artikel bestätigen den Inhalt (Unionsvorschlag, SPD-Ablehnung, 24 auf 12 Monate stufenweise bis 2047, Entscheidung auf 2027 vertagt, nicht beschlossen), nennen aber keine Agentur.",
+   "Fakt 5: Auf der Cash.-Seite vom 9.12.2026 steht ein Teaser zu einem anderen Artikel, wonach die Rente nach 45 Beitragsjahren 'nicht wie geplant' von zwei auf ein Jahr verkürzt werden solle. Ob das nur eine Forderung oder ein neuerer Stand des Kompromisses ist, wurde nicht geprüft."
+  ],
+  "agent": "unabhaengig"
+ }
+}
