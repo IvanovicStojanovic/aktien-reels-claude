@@ -1,223 +1,52 @@
 {
- "stand": "2026-12-26 17:33 UTC",
+ "stand": "2026-12-26 21:36 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
-  "datum": "2026-12-26",
-  "tag": "Sa",
-  "platz": "nachmittag",
-  "reihe": "kurios",
-  "name": "Kurios, aber wahr",
-  "anleitung": "Eine überraschende, harmlose Meldung, die man Freunden schickt. Nie auf Kosten von Opfern oder Privatpersonen."
+  "datum": "2026-12-27",
+  "tag": "So",
+  "platz": "morgen",
+  "reihe": "erklaert",
+  "name": "Kurz erklärt",
+  "anleitung": "Die wichtigste Nachricht des Tages, verständlich erklärt, immer mit der Folge für den Zuschauer."
  },
  "heute_produziert": 3,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 1848,
+ "meldungen": 1823,
  "trends": {
   "google": [
-   "luka vušković",
-   "irak",
-   "füchse berlin",
-   "kulmbach",
-   "stefan kraft",
-   "polizeihund",
-   "هال سيتي ضد ليفربول",
-   "zerfall der sowjetunion",
-   "dsds star gestorben judith lefeber",
-   "untermarchtal"
+   "circus krone unfall",
+   "elizabeth debicki",
+   "meloni",
+   "niederlande",
+   "james bond",
+   "colts – bengals",
+   "kreuzfahrt ins glück heute",
+   "george lazenby",
+   "im geheimdienst ihrer majestät",
+   "queen"
   ],
   "x": [
    "Christmas",
-   "Frohe Weihnachten",
-   "Weihnachtstag",
+   "#Traumschiff",
+   "Weihnachten",
+   "#Tatort",
    "Syrien",
-   "Malediven",
    "Einreise",
-   "Finnland",
-   "Luftraum",
-   "Weihnachtsfeiertag",
-   "Melnyk"
+   "Malediven",
+   "Weihnachtstag",
+   "Cuba",
+   "Donnarumma"
   ]
  },
  "kandidaten": [
   {
-   "company": "Edeka",
-   "score": 22.1,
-   "urgency": "HEUTE",
-   "sources": 9,
-   "keywords": [
-    "marke_im_wandel",
-    "rueckruf_streik_hack"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "In der Erkältungswelle: Preiskampf mit Tempo und Zewa reißt Lücken in Edeka-Regale",
-     "p": "DerWesten",
-     "h": 0.7
-    },
-    {
-     "t": "Edeka und Rewe erwischte es hart: Bäcker-Kette machte 59 Filialen dicht",
-     "p": "DerWesten",
-     "h": 4.4
-    },
-    {
-     "t": "Edeka, Rewe & Co.: Diese Supermärkte in Berlin haben am 2. Weihnachtsfeiertag geöffnet",
-     "p": "t-online – Berlin",
-     "h": 12.0
-    },
-    {
-     "t": "Edeka Vahrendorf bei Hamburg am 26. Dezember geöffnet: So funktioniert der Einkauf",
-     "p": "Hamburger Abendblatt",
-     "h": 12.4
-    },
-    {
-     "t": "Fahrerflüchtiger streifte blauen Opel Corsa auf Edeka-Parkplatz",
-     "p": "Tourismusbeitrag-so-nicht",
-     "h": 13.5
-    }
-   ],
-   "bereich": "finanzen",
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
    "bereich": "news",
-   "thema": "Premier League: Hürzelers Höhenflug mit Brighton & Hove Albion geht weiter",
-   "kategorie": "Wirtschaft",
-   "score": 19.9,
-   "urgency": "HEUTE",
-   "sources": 7,
-   "trend": [
-    "X-Trend: Boxing Day"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "leagu",
-    "premi",
-    "brighto",
-    "boxing",
-    "hove",
-    "höhenflug",
-    "albio",
-    "hürzeler"
-   ],
-   "stichworte": [
-    "League",
-    "Premier",
-    "Brighton",
-    "Boxing",
-    "Hove",
-    "Höhenflug"
-   ],
-   "keywords": [
-    "zahlen"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Premier League: Hürzelers Höhenflug mit Brighton & Hove Albion geht weiter",
-     "p": "faz.net",
-     "h": 0.2,
-     "u": "https://www.faz.net/aktuell/sport/fussball/huerzelers-hoehenflug-mit-brighton-hove-albion-geht-weiter-accg-201806341.html"
-    },
-    {
-     "t": "Boxing Day in Premier League: Seitfallzieher und Flipper-Tor: Brighton klettert fulminant, Spurs atmen auf",
-     "p": "n-tv.de",
-     "h": 0.4,
-     "u": "https://www.n-tv.de/sport/fussball/Seitfallzieher-und-Flipper-Tor-Brighton-klettert-fulminant-Spurs-atmen-auf-id31680382.html"
-    },
-    {
-     "t": "Boxing Day: Nächste Hürzeler-Party mit Brighton in der Premier League!",
-     "p": "BILD",
-     "h": 0.6
-    },
-    {
-     "t": "Premier League: Nach Babynachricht: Vuskovic gewinnt mit Brighton bei Fulham",
-     "p": "zeit.de",
-     "h": 0.6,
-     "u": "https://www.zeit.de/news/2026-12/26/nach-slapstick-eigentor-leeds-verliert-bei-aston-villa"
-    },
-    {
-     "t": "Premier League: Nicolas Jackson setzt beeindruckenden Lauf fort",
-     "p": "SPORT1",
-     "h": 3.1
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Unmittelbar nach Waffenruhe: Russische Raketen treffen Kiew",
+   "thema": "Vier Tanker nahe Straße von Hormus in Brand",
    "kategorie": "Geopolitik",
-   "score": 14.2,
+   "score": 17.1,
    "urgency": "HEUTE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Rakete"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "kiew",
-    "waffenruh",
-    "treff",
-    "raket",
-    "russisch",
-    "unmittelb",
-    "ttelbar",
-    "ende"
-   ],
-   "stichworte": [
-    "Kiew",
-    "Waffenruhe",
-    "treffen",
-    "Raketen",
-    "Russische",
-    "Unmittelbar"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Unmittelbar nach Waffenruhe: Russische Raketen treffen Kiew",
-     "p": "faz.net",
-     "h": 1.9,
-     "u": "https://www.faz.net/video/kurz-nach-waffenruhe-russische-raketen-treffen-kiew-201806372.html"
-    },
-    {
-     "t": "Kurz nach Waffenruhe: Russische Raketen treffen Kiew",
-     "p": "FAZ",
-     "h": 1.9
-    },
-    {
-     "t": "Krieg in der Ukraine: Unmittelbar nach Ende der Waffenruhe greift Russland Kiew an",
-     "p": "NZZ",
-     "h": 5.1
-    },
-    {
-     "t": "Waffenruhe beendet: Russische Raketen treffen Kiew",
-     "p": "WEB.DE",
-     "h": 12.0
-    },
-    {
-     "t": "Russische Raketen treffen Kiew nach dem Ende der Weihnachtswaffenruhe",
-     "p": "Blick",
-     "h": 17.0
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Straße von Hormus: Iran meldet Brand auf vier Tankern nach Minentreffern",
-   "kategorie": "Geopolitik",
-   "score": 13.6,
-   "urgency": "WOCHE",
-   "sources": 6,
+   "sources": 8,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
@@ -225,231 +54,384 @@
     "straß",
     "hormu",
     "brand",
-    "öltank",
     "vier",
+    "öltank",
     "tank",
-    "iran",
-    "iranisch"
+    "nahe",
+    "reff"
    ],
    "stichworte": [
     "Straße",
     "Hormus",
     "Brand",
-    "Öltanker",
     "Vier",
+    "Öltanker",
     "Tanker"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Seitenhieb der Revolutionsgarden auf US-Darstellung zum Verlust einer MQ-9-Drohne – Drei Öltanker geraten in der Straße von Hormus in Brand",
+     "p": "Parstoday English",
+     "h": 1.6
+    },
+    {
+     "t": "Vier regelwidrig fahrende Öltanker in der Straße von Hormus in Brand geraten",
+     "p": "Parstoday English",
+     "h": 1.6
+    },
+    {
+     "t": "Vier Tanker brennen nach Minentreffern nahe der Straße von Hormus",
+     "p": "aktien.news",
+     "h": 3.7
+    },
+    {
      "t": "Iranische Marine: Brand auf einem dritten, regelwidrigen Öltanker östlich der Straße von Hormus",
      "p": "وكالة سبأ",
-     "h": 3.3
+     "h": 7.3
     },
     {
      "t": "Iranische Marine: Explosion auf 2 weiteren Öltankern westlich der Straße von Hormus",
      "p": "وكالة سبأ",
-     "h": 4.0
-    },
-    {
-     "t": "Vier Tanker nahe Straße von Hormus in Brand",
-     "p": "Der Standard",
-     "h": 4.2
-    },
-    {
-     "t": "Vier Tanker nahe Straße von Hormus in Brand",
-     "p": "Der Standard",
-     "h": 4.2
-    },
-    {
-     "t": "Straße von Hormus: Iran meldet Brand auf vier Tankern nach Minentreffern",
-     "p": "Investing.com Deutsch",
-     "h": 7.1
+     "h": 8.0
     }
    ],
    "gross": true,
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
   },
   {
    "bereich": "news",
-   "thema": "Finnland meldet weitere mutmaßliche Verletzung des Luftraums durch Russland",
-   "kategorie": "Geopolitik",
-   "score": 13.2,
-   "urgency": "WOCHE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Finnland"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "finnland",
-    "russland",
-    "meldet",
-    "letzung",
-    "luftraumv",
-    "weiter",
-    "verletzun",
-    "aßlich"
-   ],
-   "stichworte": [
-    "Finnland",
-    "Russland",
-    "meldet",
-    "Luftraumverletzung",
-    "weitere"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Finnland meldet Luftraumverletzung durch Russland",
-     "p": "tagesschau.de",
-     "h": 5.9,
-     "u": "https://www.tagesschau.de/video/video-1706962.html"
-    },
-    {
-     "t": "Finnland meldet neue Luftraumverletzung durch Russland",
-     "p": "STERN.de",
-     "h": 9.6
-    },
-    {
-     "t": "Finnland meldet Luftraumverletzung durch Russland",
-     "p": "tagesschau.de",
-     "h": 14.7,
-     "u": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
-    },
-    {
-     "t": "Finnland meldet Luftraumverletzung durch Russland",
-     "p": "tagesschau.de",
-     "h": 14.7,
-     "u": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
-    },
-    {
-     "t": "Finnland meldet weitere mutmaßliche Verletzung des Luftraums durch Russland",
-     "p": "Spiegel",
-     "h": 18.9
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Weihnachts-Waffenruhe in der Ukraine offiziell beendet",
-   "kategorie": "Geopolitik",
-   "score": 12.1,
-   "urgency": "WOCHE",
+   "thema": "Premier League: Wirtz und Liverpool verpassen Sieg gegen Hull",
+   "kategorie": "Wirtschaft",
+   "score": 16.9,
+   "urgency": "HEUTE",
    "sources": 7,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "beendet",
-    "weihnacht",
-    "ukrain",
-    "offiziell",
-    "ukraine-k"
+    "leagu",
+    "premi",
+    "liverpool",
+    "sieg",
+    "wirtz",
+    "hull",
+    "brighto",
+    "city"
    ],
    "stichworte": [
-    "beendet",
-    "Weihnachts-Waffenruhe",
-    "Ukraine",
-    "offiziell",
-    "Ukraine-Krieg"
+    "League",
+    "Premier",
+    "Liverpool",
+    "Sieg",
+    "Wirtz",
+    "Hull"
+   ],
+   "keywords": [
+    "zahlen"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Premier League: Wirtz und Liverpool verpassen Sieg gegen Hull",
+     "p": "faz.net",
+     "h": 1.6,
+     "u": "https://www.faz.net/aktuell/sport/fussball/wirtz-und-liverpool-verpassen-sieg-gegen-hull-accg-201806341.html"
+    },
+    {
+     "t": "DFB-Star angeschlagen: Wirtz schmort 70 Minuten auf der Bank, Liverpool stolpert über Aufsteiger",
+     "p": "n-tv.de",
+     "h": 2.2,
+     "u": "https://www.n-tv.de/sport/fussball/Wirtz-schmort-70-Minuten-auf-der-Bank-Liverpool-stolpert-ueber-Aufsteiger-id31680505.html"
+    },
+    {
+     "t": "Premier League: Nach Babynachricht: Vuskovic gewinnt mit Brighton bei Fulham",
+     "p": "zeit.de",
+     "h": 2.2,
+     "u": "https://www.zeit.de/news/2026-12/26/nach-slapstick-eigentor-leeds-verliert-bei-aston-villa"
+    },
+    {
+     "t": "Premier League - Hull City vs. FC Liverpool heute live im Ticker: Reds kassiert Ausgleich in Hull - Liveticker",
+     "p": "Eurosport",
+     "h": 4.1
+    },
+    {
+     "t": "Boxing Day in Premier League: Seitfallzieher und Flipper-Tor: Brighton klettert fulminant, Spurs atmen auf",
+     "p": "n-tv.de",
+     "h": 4.4,
+     "u": "https://www.n-tv.de/sport/fussball/Seitfallzieher-und-Flipper-Tor-Brighton-klettert-fulminant-Spurs-atmen-auf-id31680382.html"
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Finnland meldet erneut Verletzung seines Luftraums durch Russland",
+   "kategorie": "Geopolitik",
+   "score": 14.2,
+   "urgency": "HEUTE",
+   "sources": 4,
+   "trend": [
+    "X-Trend: Finnland",
+    "X-Trend: Luftraum"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "russland",
+    "finnland",
+    "meldet",
+    "luftraum",
+    "luftraumv",
+    "letzung",
+    "verletzun",
+    "erneut"
+   ],
+   "stichworte": [
+    "Russland",
+    "Finnland",
+    "meldet",
+    "Luftraums",
+    "Luftraumverletzung"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Weihnachts-Waffenruhe in der Ukraine beendet",
-     "p": "GMX",
-     "h": 12.6
+     "t": "Finnland meldet erneut Verletzung seines Luftraums durch Russland",
+     "p": "tagesschau.de",
+     "h": 1.9,
+     "u": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707108.html"
     },
     {
-     "t": "Weihnachts-Waffenruhe in der Ukraine offiziell beendet",
-     "p": "www.dukagjini.com",
-     "h": 19.8
+     "t": "Vorfälle in Nato-Staat - Irrtum oder Angriff? Russland verletzt erneut finnischen Luftraum",
+     "p": "SRF",
+     "h": 6.1
     },
     {
-     "t": "Weihnachts-Waffenruhe in der Ukraine beendet",
-     "p": "Onetz",
-     "h": 20.0
+     "t": "Finnland meldet neue Luftraumverletzung durch Russland",
+     "p": "STERN.de",
+     "h": 13.7
     },
     {
-     "t": "Weihnachts-Waffenruhe in der Ukraine beendet",
-     "p": "Wetterauer Zeitung",
-     "h": 20.0
+     "t": "Finnland meldet Luftraumverletzung durch Russland",
+     "p": "tagesschau.de",
+     "h": 18.8,
+     "u": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
     },
     {
-     "t": "Weihnachts-Waffenruhe in der Ukraine beendet",
-     "p": "Soester Anzeiger",
-     "h": 20.0
+     "t": "Finnland meldet Luftraumverletzung durch Russland",
+     "p": "tagesschau.de",
+     "h": 18.8,
+     "u": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
     }
    ],
    "gross": true,
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Unmittelbar nach Waffenruhe: Russische Raketen treffen Kiew",
+   "kategorie": "Geopolitik",
+   "score": 13.2,
+   "urgency": "WOCHE",
+   "sources": 4,
+   "trend": [
+    "X-Trend: Rakete"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "treff",
+    "russisch",
+    "kiew",
+    "raket",
+    "waffenruh",
+    "beendet",
+    "unmittelb",
+    "ttelbar"
+   ],
+   "stichworte": [
+    "treffen",
+    "Russische",
+    "Kiew",
+    "Raketen",
+    "Waffenruhe",
+    "beendet"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Unmittelbar nach Waffenruhe: Russische Raketen treffen Kiew",
+     "p": "faz.net",
+     "h": 5.9,
+     "u": "https://www.faz.net/video/kurz-nach-waffenruhe-russische-raketen-treffen-kiew-201806372.html"
+    },
+    {
+     "t": "Kurz nach Waffenruhe: Russische Raketen treffen Kiew",
+     "p": "FAZ",
+     "h": 5.9
+    },
+    {
+     "t": "Waffenruhe beendet: Russische Raketen treffen Kiew",
+     "p": "WEB.DE",
+     "h": 16.1
+    },
+    {
+     "t": "Waffenruhe beendet: Russische Raketen treffen Kiew",
+     "p": "GMX",
+     "h": 16.1
+    },
+    {
+     "t": "Russische Raketen treffen Kiew nach dem Ende der Weihnachtswaffenruhe",
+     "p": "Blick",
+     "h": 21.0
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "company": "Rewe",
+   "score": 19.7,
+   "urgency": "HEUTE",
+   "sources": 6,
+   "keywords": [
+    "marke_im_wandel",
+    "rueckruf_streik_hack"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Rückrufe bei Lidl, Rewe, Netto, Edeka und weiteren Märkten: Salmonellen in Geflügelprodukten festgestellt",
+     "p": "SOL.DE",
+     "h": 2.7
+    },
+    {
+     "t": "Mit Süßwaren durch saure Zeiten – Rewe-Chef lässt sich in die Karten gucken",
+     "p": "DerWesten",
+     "h": 6.3
+    },
+    {
+     "t": "Rewe ruft Backfisch-Stäbchen zurück",
+     "p": "GMX",
+     "h": 6.6
+    },
+    {
+     "t": "Edeka und Rewe erwischte es hart: Bäcker-Kette machte 59 Filialen dicht",
+     "p": "DerWesten",
+     "h": 8.4
+    },
+    {
+     "t": "Edeka, Rewe & Co.: Diese Supermärkte in Berlin haben am 2. Weihnachtsfeiertag geöffnet",
+     "p": "t-online – Berlin",
+     "h": 16.0
+    }
+   ],
+   "bereich": "finanzen",
+   "gross": false,
+   "passt_zur_reihe": true
+  },
+  {
+   "company": "Edeka",
+   "score": 18.5,
+   "urgency": "HEUTE",
+   "sources": 5,
+   "keywords": [
+    "marke_im_wandel",
+    "rueckruf_streik_hack"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Rückrufe bei Lidl, Rewe, Netto, Edeka und weiteren Märkten: Salmonellen in Geflügelprodukten festgestellt",
+     "p": "SOL.DE",
+     "h": 2.7
+    },
+    {
+     "t": "In der Erkältungswelle: Preiskampf mit Tempo und Zewa reißt Lücken in Edeka-Regale",
+     "p": "DerWesten",
+     "h": 4.8
+    },
+    {
+     "t": "Edeka und Rewe erwischte es hart: Bäcker-Kette machte 59 Filialen dicht",
+     "p": "DerWesten",
+     "h": 8.4
+    },
+    {
+     "t": "Edeka, Rewe & Co.: Diese Supermärkte in Berlin haben am 2. Weihnachtsfeiertag geöffnet",
+     "p": "t-online – Berlin",
+     "h": 16.0
+    },
+    {
+     "t": "Edeka Vahrendorf bei Hamburg am 26. Dezember geöffnet: So funktioniert der Einkauf",
+     "p": "Hamburger Abendblatt",
+     "h": 16.4
+    }
+   ],
+   "bereich": "finanzen",
+   "gross": false,
+   "passt_zur_reihe": true
   },
   {
    "bereich": "news",
    "thema": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
    "kategorie": "Geopolitik",
-   "score": 22.8,
+   "score": 19.8,
    "urgency": "HEUTE",
-   "sources": 14,
-   "trend": [
-    "X-Trend: Rakete"
-   ],
+   "sources": 22,
+   "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
    "tokens": [
     "waffenruh",
-    "kiew",
     "russland",
+    "ukrain",
     "ende",
-    "raket",
     "angriff",
-    "erneut",
-    "greift"
+    "kiew",
+    "raket",
+    "erneut"
    ],
    "stichworte": [
     "Waffenruhe",
-    "Kiew",
     "Russland",
+    "Ukraine",
     "Ende",
-    "Raketen",
-    "Angriffe"
+    "Angriffe",
+    "Kiew"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Russland überzieht Ukraine mit Raketen – Waffenruhe ist gerade eine Stunde zu Ende",
+     "p": "Joyn",
+     "h": 1.1
+    },
+    {
+     "t": "Erneut gegenseitige Angriffe zwischen Russland und der Ukraine nach Waffenruhe",
+     "p": "tagesschau.de",
+     "h": 1.9,
+     "u": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707104.html"
+    },
+    {
+     "t": "Erneut gegenseitige Angriffe zwischen Russland und der Ukraine nach Waffenruhe",
+     "p": "tagesschau.de",
+     "h": 1.9
+    },
+    {
+     "t": "MDR aktuell 19:30 Uhr - Russland greift Ukraine nach Ende der Waffenruhe wieder massiv an - hier anschauen",
+     "p": "ARD Mediathek",
+     "h": 2.9
+    },
+    {
      "t": "Vor allem auf Kiew: Schwere Angriffe nach Ende der Waffenruhe",
      "p": "ORF",
-     "h": 0.4
-    },
-    {
-     "t": "Waffenruhe beendet: Tote und Verletzte nach Angriff auf Kiew",
-     "p": "ORF",
-     "h": 7.9
-    },
-    {
-     "t": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
-     "p": "tagesschau.de",
-     "h": 8.2,
-     "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html"
-    },
-    {
-     "t": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
-     "p": "tagesschau.de",
-     "h": 8.2,
-     "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html"
-    },
-    {
-     "t": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
-     "p": "tagesschau.de",
-     "h": 8.3
+     "h": 4.5
     }
    ],
    "gross": true,
@@ -457,58 +439,58 @@
   },
   {
    "bereich": "news",
-   "thema": "Ukraine – Russischer Angriff auf Kiew nach Ende der Waffenruhe",
+   "thema": "Ukraine-Krieg: Explosionen in Kiew kurz nach Ende der Waffenruhe",
    "kategorie": "Geopolitik",
-   "score": 19.0,
+   "score": 17.0,
    "urgency": "HEUTE",
-   "sources": 19,
+   "sources": 14,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
    "tokens": [
+    "explosion",
+    "osion",
+    "kurz",
     "waffenruh",
-    "ukrain",
-    "ende",
-    "angriff",
-    "russisch",
-    "ngriff",
     "kiew",
-    "stund"
+    "gemeldet",
+    "ende",
+    "ukraine-k"
    ],
    "stichworte": [
-    "Waffenruhe",
-    "Ukraine",
-    "Ende",
-    "Angriffe",
-    "russische"
+    "Explosionen",
+    "Kurz",
+    "Waffenruhe-Ende",
+    "Kiew",
+    "gemeldet"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Weihnachten in der Ukraine: Massive russische Angriffe und zwei Tote nur Stunden nach Waffenruhe",
-     "p": "Der Standard",
-     "h": 2.1
+     "t": "Ukraine-Krieg: Explosionen in Kyjiw – kurz nach Ende der Weihnachts-Waffenruhe",
+     "p": "Spiegel",
+     "h": 10.9
     },
     {
-     "t": "Eine Stunde nach Ende der Waffenruhe: Schwere russische Raketenangriffe treffen Ukraine",
-     "p": "salzburg24",
-     "h": 3.4
+     "t": "Ukraine-Krieg: Explosionen in Kiew kurz nach Ende der Waffenruhe",
+     "p": "TAG24",
+     "h": 15.2
     },
     {
-     "t": "Massive Angriffe auf die Ukraine nach Ende von Waffenruhe",
-     "p": "Salzburger Nachrichten",
-     "h": 3.5
+     "t": "Kurz nach Waffenruhe-Ende Explosionen in Kyjiw gemeldet - Livebericht - Ukraine",
+     "p": "derStandard.de",
+     "h": 15.4
     },
     {
-     "t": "Ukraine und Russland werfen sich gegenseitig Verstöße gegen Waffenruhe über Weihnachten vor",
-     "p": "IDNFinancials",
-     "h": 4.6
+     "t": "Kurz nach Waffenruhe-Ende: Explosionen in Kiew gemeldet",
+     "p": "Watson",
+     "h": 15.9
     },
     {
-     "t": "Generalstab: 7.383 russische Verstöße gegen Waffenruhe in 48 Stunden",
-     "p": "Ukrinform News",
-     "h": 4.7
+     "t": "Explosionen in Kiew kurz nach Ende der Waffenruhe",
+     "p": "VOL.AT",
+     "h": 16.4
     }
    ],
    "gross": true,
