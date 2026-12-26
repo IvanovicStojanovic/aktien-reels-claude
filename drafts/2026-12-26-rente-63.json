@@ -20,7 +20,7 @@
   "fakt": 5
  },
  "experiment": null,
- "caption": "Die Rente mit 63 spaltet die Koalition. Wirtschaftsministerin Katherina Reiche (CDU) sagt der dpa, der öffentliche Streit enttäusche die Bürger. Die Union will die abschlagsfreie Rente nach 45 Versicherungsjahren laut dpa einschränken, die SPD lehnt ihren Vorschlag ab. Ein Kompromiss sieht laut dpa nur noch ein Jahr früher vor statt zwei, nach einer Übergangszeit. Beschlossen ist das nicht.\n\nWen kennst du, den das betrifft?\n\nQuellen: dpa, ZDF-Politbarometer (November 2026), Bundesregierung, Cash., Tagesspiegel\nStand: Samstagmorgen. Mit KI erstellt.\n\n#news #rente #rentemit63 #rentenreform #politik #deutschland",
+ "caption": "Die Rente mit 63 spaltet die Koalition. Wirtschaftsministerin Katherina Reiche (CDU) sagt der dpa, der öffentliche Streit enttäusche die Bürger. Die Union will die abschlagsfreie Rente nach 45 Versicherungsjahren laut dpa einschränken, die SPD lehnt ihren Vorschlag ab. Ein Kompromiss sieht laut dpa nur noch ein Jahr früher vor statt zwei, nach einer Übergangszeit. Beschlossen ist das nicht.\n\nWen kennst du, den das betrifft?\n\nQuellen: dpa, ZDF-Politbarometer (November 2026), Bundesregierung, Cash., Tagesspiegel\nStand: Samstagmorgen. Mit KI erstellt.\nTitelbild: Foto von Grunpfnul · CC BY-SA 4.0 · Wikimedia Commons\n\n#news #rente #rentemit63 #rentenreform #politik #deutschland",
  "erster_kommentar": "Ab wann möchtest du selbst in Rente gehen?",
  "story": {
   "text": "Früher in Rente ohne Abzüge? Die Koalition *streitet*.",
@@ -372,5 +372,60 @@
    "Fakt 5: Auf der Cash.-Seite vom 9.12.2026 steht ein Teaser zu einem anderen Artikel, wonach die Rente nach 45 Beitragsjahren 'nicht wie geplant' von zwei auf ein Jahr verkürzt werden solle. Ob das nur eine Forderung oder ein neuerer Stand des Kompromisses ist, wurde nicht geprüft."
   ],
   "agent": "unabhaengig"
+ },
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 7: photo -> photo",
+  "Szene 1: Satz 1 Foto -> ok",
+  "Szene 1: Satz 2 Foto -> ok",
+  "Szene 2: Satz 1 Foto -> ok",
+  "Szene 3: Satz 1 Foto -> ok",
+  "Szene 4: Satz 1 Foto -> ok",
+  "Szene 4: Satz 2 Foto -> ok",
+  "Szene 5: Satz 1 Foto -> ok",
+  "Szene 6: Satz 1 Foto -> ok",
+  "Szene 7: Satz 1 Foto -> ok",
+  "Szene 1: Satz 1 Film -> ok",
+  "Szene 1: Satz 2 Film -> ok",
+  "Szene 2: Satz 1 Film -> ok",
+  "Szene 3: Satz 1 Film -> ok",
+  "Szene 4: Satz 1 Film -> ok",
+  "Szene 4: Satz 2 Film -> ok",
+  "Szene 5: Satz 1 Film -> ok",
+  "Szene 6: Satz 1 Film -> ok",
+  "Szene 6: Satz 2 Film -> ok",
+  "Szene 7: Satz 1 Film -> ok"
+ ],
+ "cover_ms": 4570,
+ "titelbild_tag": "2026-12-26",
+ "titelbild_datei": "drafts/2026-12-26-rente-63_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Sehr schnell gesprochen: 'Ein Kompromiss sieht laut dpa nur noch e…' (3.8 Wörter/s)"
+  ],
+  "werte": {
+   "dauer": 29.3,
+   "groesse_mb": 38.3,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.6,
+   "spitze_dbfs": -4.3,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.79
+  }
+ },
+ "render": {
+  "run_id": "51897974163",
+  "artifact": "reels-49",
+  "ts": "2026-12-26T04:43:40+00:00"
  }
 }

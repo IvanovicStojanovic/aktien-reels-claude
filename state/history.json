@@ -279,5 +279,22 @@
    "luftraum",
    "nato"
   ]
+ },
+ {
+  "company": "Rente mit 63",
+  "date": "2026-12-26",
+  "ts": "2026-12-26T04:43:40+00:00",
+  "id": "2026-12-26-rente-63",
+  "status": "entwurf",
+  "media_id": null,
+  "bereich": "news",
+  "tokens": [
+   "rente",
+   "rentenref",
+   "reich",
+   "koalitio",
+   "reform",
+   "schwarz-r"
+  ]
  }
 ]
