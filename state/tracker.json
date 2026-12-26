@@ -334,7 +334,21 @@
    "szenen": 6,
    "dauer": 33.4,
    "experiment": null,
-   "reihe": "erklaert"
+   "reihe": "erklaert",
+   "h24": {
+    "views": 140,
+    "reach": 119,
+    "likes": 2,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 8317,
+    "ig_reels_video_view_total_time": 1047965,
+    "haltequote": 0.249,
+    "teilen_speichern_pro_1000": 0.0,
+    "abgerufen": "2026-12-26T06:38+00:00"
+   }
   },
   "2026-12-25-berlin-steuern": {
    "id": "2026-12-25-berlin-steuern",
@@ -354,7 +368,64 @@
    "dauer": 32.7,
    "experiment": null,
    "reihe": "erklaert"
+  },
+  "2026-12-25-chip-gesetz": {
+   "id": "2026-12-25-chip-gesetz",
+   "media_id": "18131870728914136",
+   "permalink": "https://www.instagram.com/reel/DhYnt6XyNmE/",
+   "gepostet": "2026-12-25T20:19+00:00",
+   "datum": "2026-12-25",
+   "uhrzeit": "21:19",
+   "wochentag": "Fr",
+   "firma": "US-Chip-Gesetz",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Was die Welt bewegt",
+   "hook": "Trump will unterschreiben. China droht.",
+   "hook_frage": false,
+   "szenen": 6,
+   "dauer": 27.0,
+   "experiment": null,
+   "reihe": "welt"
+  },
+  "2026-12-25-ricarda-lang-2": {
+   "id": "2026-12-25-ricarda-lang-2",
+   "media_id": "18123336677007297",
+   "permalink": "https://www.instagram.com/reel/DhYxRDrhro3/",
+   "gepostet": "2026-12-25T21:43+00:00",
+   "datum": "2026-12-25",
+   "uhrzeit": "22:43",
+   "wochentag": "Fr",
+   "firma": "Ricarda Lang",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Kurz erklärt",
+   "hook": "Lang witzelt über Merz. Jetzt ist das Video weg.",
+   "hook_frage": false,
+   "szenen": 6,
+   "dauer": 26.6,
+   "experiment": null,
+   "reihe": "erklaert"
+  },
+  "2026-12-26-rente-63": {
+   "id": "2026-12-26-rente-63",
+   "media_id": "18024969203960386",
+   "permalink": "https://www.instagram.com/reel/DhZrDyMvQLd/",
+   "gepostet": "2026-12-26T06:08+00:00",
+   "datum": "2026-12-26",
+   "uhrzeit": "07:08",
+   "wochentag": "Sa",
+   "firma": "Rente mit 63",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Kurz erklärt",
+   "hook": "Die Rente mit 63 spaltet die Koalition.",
+   "hook_frage": false,
+   "szenen": 7,
+   "dauer": 29.3,
+   "experiment": null,
+   "reihe": "erklaert"
   }
  },
- "stand": "2026-12-25T18:59+00:00"
+ "stand": "2026-12-26T06:38+00:00"
 }
