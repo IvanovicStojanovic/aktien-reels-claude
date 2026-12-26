@@ -286,9 +286,11 @@
   "ts": "2026-12-26T12:18:45+00:00"
  },
  "sichtkontrolle": {
-  "ok": true,
-  "probleme": [],
+  "ok": false,
+  "probleme": [
+   "Freigabe nötig: Thema berührt den Ukraine-Krieg, nur mit Ivans Ok posten. Bild und Technik sind in Ordnung."
+  ],
   "durch": "claude",
-  "ts": "2026-12-26T12:19:27+00:00"
+  "ts": "2026-12-26T12:20:03+00:00"
  }
 }
