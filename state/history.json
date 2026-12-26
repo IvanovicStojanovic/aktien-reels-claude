@@ -121,5 +121,199 @@
    "insolvenz",
    "warenhaus"
   ]
+ },
+ {
+  "company": "Handelspause USA China",
+  "date": "2026-12-24",
+  "ts": "2026-12-24T06:08:31+00:00",
+  "id": "2026-12-24-handelspause",
+  "status": "gepostet",
+  "media_id": "17939739849143085",
+  "bereich": "news",
+  "tokens": [
+   "verlänger",
+   "china",
+   "trump",
+   "handelsst",
+   "zollstrei",
+   "usa",
+   "juli"
+  ]
+ },
+ {
+  "company": "Tankrabatt",
+  "ts": "2026-12-24T13:36:50Z",
+  "status": "verworfen",
+  "grund": "Zweiter Faktencheck nicht bestanden: dpa-Zuordnung in Fakt 4 nicht vermerkt (Thema selbst belegt)",
+  "bereich": "news",
+  "tokens": [
+   "tankrabatt",
+   "spritprei"
+  ]
+ },
+ {
+  "company": "Ricarda Lang",
+  "date": "2026-12-24",
+  "ts": "2026-12-24T13:59:24+00:00",
+  "id": "2026-12-24-ricarda-lang",
+  "status": "gepostet",
+  "media_id": "17952806697068844",
+  "bereich": "news",
+  "tokens": [
+   "lang",
+   "merz",
+   "ricarda",
+   "entschuld",
+   "therapie-",
+   "huldigt",
+   "aktio",
+   "blöde"
+  ]
+ },
+ {
+  "company": "Pflege und Eigenheim",
+  "date": "2026-12-25",
+  "ts": "2026-12-25T06:07:36+00:00",
+  "id": "2026-12-25-pflege-haus",
+  "status": "gepostet",
+  "media_id": "18394521862225584",
+  "bereich": "news",
+  "tokens": [
+   "schnitz",
+   "wirtschaf",
+   "zumutbar",
+   "verkauf",
+   "hausverka",
+   "tsweis",
+   "pflege"
+  ]
+ },
+ {
+  "company": "Berlin Steuern",
+  "date": "2026-12-25",
+  "ts": "2026-12-25T13:35:26+00:00",
+  "id": "2026-12-25-berlin-steuern",
+  "status": "gepostet",
+  "media_id": "18136599836488603",
+  "bereich": "news",
+  "tokens": [
+   "eralp",
+   "elif",
+   "berli",
+   "öhung",
+   "dlung",
+   "koalition",
+   "steuererh",
+   "senk"
+  ]
+ },
+ {
+  "company": "Gerhard Schröder",
+  "date": "2026-12-25",
+  "ts": "2026-12-25T19:47:17+00:00",
+  "id": "2026-12-25-schroeder",
+  "status": "entwurf",
+  "media_id": null,
+  "bereich": "news",
+  "tokens": [
+   "schröder",
+   "weihnacht",
+   "video",
+   "strack-zi",
+   "stegner",
+   "putin",
+   "diplomati"
+  ]
+ },
+ {
+  "company": "US-Chip-Gesetz",
+  "date": "2026-12-25",
+  "ts": "2026-12-25T20:20:04+00:00",
+  "id": "2026-12-25-chip-gesetz",
+  "status": "gepostet",
+  "media_id": "18131870728914136",
+  "bereich": "news",
+  "tokens": [
+   "trump",
+   "gesetz",
+   "china",
+   "droht",
+   "gegenmaßn",
+   "ki-chip",
+   "unterschre"
+  ]
+ },
+ {
+  "company": "Ricarda Lang",
+  "date": "2026-12-25",
+  "ts": "2026-12-25T21:43:42+00:00",
+  "id": "2026-12-25-ricarda-lang-2",
+  "status": "gepostet",
+  "media_id": "18123336677007297",
+  "bereich": "news",
+  "tokens": [
+   "lang",
+   "merz",
+   "ricarda",
+   "entschuld",
+   "therapie-",
+   "prien",
+   "weihnachtsvideo"
+  ]
+ },
+ {
+  "company": "Finnland Marschflugkörper",
+  "date": "2026-12-26",
+  "ts": "2026-12-26T04:34:49+00:00",
+  "id": "2026-12-26-finnland-rakete",
+  "status": "entwurf",
+  "media_id": null,
+  "bereich": "news",
+  "tokens": [
+   "finnland",
+   "abgeschos",
+   "gkörp",
+   "marschflu",
+   "russisch",
+   "raket",
+   "luftraum",
+   "nato"
+  ]
+ },
+ {
+  "company": "Rente mit 63",
+  "date": "2026-12-26",
+  "ts": "2026-12-26T06:08:27+00:00",
+  "id": "2026-12-26-rente-63",
+  "status": "gepostet",
+  "media_id": "18024969203960386",
+  "bereich": "news",
+  "tokens": [
+   "rente",
+   "rentenref",
+   "reich",
+   "koalitio",
+   "reform",
+   "schwarz-r"
+  ]
+ },
+ {
+  "company": "Mutter und Tochter am Flughafen München",
+  "date": "2026-12-26",
+  "ts": "2026-12-26T13:45:11+00:00",
+  "id": "2026-12-26-muenchen-flughafen",
+  "status": "gepostet",
+  "media_id": "18359179654249664",
+  "bereich": "news",
+  "tokens": [
+   "mutt",
+   "tocht",
+   "syri",
+   "offenbar",
+   "münch",
+   "flughaf",
+   "abgeschob",
+   "schob"
+  ]
  }
 ]

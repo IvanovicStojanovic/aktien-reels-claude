@@ -17,6 +17,8 @@ import re
 import sys
 from urllib.parse import urlparse
 
+from media import filmvorrat
+
 # Gilt immer: keine Anlageberatung, keine Versprechen
 BLOCK_ALL = [r"kaufempfehlung", r"verkaufsempfehlung", r"jetzt (?:kaufen|verkaufen|einsteigen|zuschlagen)",
              r"kaufen oder verkaufen", r"kursziel", r"geheimtipp", r"nicht verpassen", r"garantiert",
@@ -77,6 +79,9 @@ def visible_texts(item):
         for lst in ("pills", "rows", "cards", "beats"):
             for el in sc.get(lst, []):
                 texts += [(where, el[k]) for k in KEYS if isinstance(el.get(k), str)]
+        for b in sc.get("beats") or []:
+            schild = b.get("schild") if isinstance(b.get("schild"), dict) else {}
+            texts += [(where, str(x)) for x in (schild.get("text"), schild.get("sub"), b.get("zahl")) if x]
         texts += [(where, ln) for ln in sc.get("lines", []) if not ln.lower().startswith("quellen")]
         if isinstance(sc.get("media"), dict) and isinstance(sc["media"].get("label"), str):
             texts.append((where, sc["media"]["label"]))
@@ -92,6 +97,18 @@ def media_lint(item):
             ph = c.get("photo")
             if ph is not None and not (isinstance(ph, dict) and (ph.get("wiki") or ph.get("commons") or ph.get("query"))):
                 errs.append(f"Szene {i}: Karte {j} photo braucht wiki, commons oder query")
+        for j, b in enumerate(sc.get("beats") or [], 1):
+            for feld in ("foto", "objekt"):
+                ph = b.get(feld)
+                if ph is not None and not (isinstance(ph, dict) and (ph.get("wiki") or ph.get("commons") or ph.get("query"))):
+                    errs.append(f"Szene {i}: Satz {j} {feld} braucht wiki, commons oder query")
+            fi = b.get("film")
+            if fi is not None and not (isinstance(fi, dict) and (fi.get("vorrat") or fi.get("commons") or fi.get("query"))):
+                errs.append(f"Szene {i}: Satz {j} film braucht vorrat, commons (Dateiname) oder query")
+            elif fi and fi.get("vorrat") and fi["vorrat"] not in filmvorrat():
+                errs.append(f"Szene {i}: Satz {j} film: '{fi['vorrat']}' gibt es nicht im Vorrat ({', '.join(filmvorrat())})")
+            if b.get("schild") is not None and not (isinstance(b["schild"], dict) and b["schild"].get("text")):
+                errs.append(f"Szene {i}: Satz {j} schild braucht text")
         for key in ("media", "bg"):
             m = sc.get(key)
             if m is None:
@@ -138,6 +155,7 @@ def _screen_texts(sc):
     if isinstance(sc.get("media"), dict) and isinstance(sc["media"].get("label"), str):
         out.append(sc["media"]["label"])
     out += [p.get("text", "") for p in sc.get("pills", [])]
+    out += [str(b["zahl"]) for b in sc.get("beats") or [] if b.get("zahl")]
     for c in sc.get("cards", []):
         out += [c.get("big", ""), c.get("small", "")]
     for r in sc.get("rows", []):
@@ -160,6 +178,24 @@ def match_lint(spec):
                     ok = any(tok[:5] == w[:5] for w in spoken)
                 if not ok:
                     errs.append(f"Bild/Ton: Szene {i}: '{tok}' steht im Bild ('{txt}'), wird aber nicht gesprochen")
+    return errs
+
+
+def sprech_lint(spec):
+    """Mechanische Sprechregeln (state/sprechregeln.md): was die KI-Stimme falsch betont."""
+    errs = []
+    for i, sc in enumerate(spec.get("scenes", []), 1):
+        for j, b in enumerate(sc.get("beats", []), 1):
+            say, wo = b.get("say", ""), f"Stimme Szene {i} Beat {j}"
+            if re.search(r"(?:^|[.!?…]\s+)[\wÄÖÜäöüß-]+\?", say):
+                errs.append(f"{wo}: Ein-Wort-Frage ('Warum?') klingt nicht fragend. 3 bis 6 Wörter: 'Und warum ist das so?'")
+            if re.search(r":\s*[A-ZÄÖÜ„\"»]", say):
+                errs.append(f"{wo}: kein Doppelpunkt im Sprechtext. Zitat als indirekte Rede "
+                            "('Lang schreibt, das sei eine blöde Aktion gewesen.'), Aufzählung als ganzer Satz")
+            for s in re.split(r"(?<=[.!?])\s+", say.replace("...", "…").strip()):
+                w = [x for x in s.split() if re.search(r"\w", x)]
+                if w and len(w) <= 2 and not s.endswith("?"):
+                    errs.append(f"{wo}: Satzfetzen '{s}' ohne Verb klingt abgehackt. Ganzen Satz bilden")
     return errs
 
 
@@ -189,7 +225,11 @@ def run(item):
             hook = next((s for s in item["spec"].get("scenes", []) if s.get("type") == "hook"), {})
             if hook.get("kicker") != reihen[reihe]["name"]:
                 errors.append(f"Hook: kicker muss der Name der Reihe sein ('{reihen[reihe]['name']}')")
-        elif not reihe:
+        if reihe == "welt":
+            for i, sc in enumerate(item["spec"].get("scenes", []), 1):
+                if not sc.get("ort") and not any(b.get("ort") for b in sc.get("beats") or []):
+                    warns.append(f"Szene {i}: ort fehlt, die Karte zeigt weiter das Land der Szene davor")
+        if not reihe:
             warns.append("Feld reihe fehlt (siehe python3 engine/plan.py)")
 
     ll = cfg.get("leitlinie") or {}
@@ -256,6 +296,11 @@ def run(item):
             errors.append(f"Szene {i}: unbekannter Typ {sc.get('type')}")
         if not sc.get("beats"):
             errors.append(f"Szene {i}: keine Sprechtexte (beats)")
+    # Sprechregeln: ab 26.12. Pflicht, davor nur Hinweis (laufende Aufträge nicht blockieren)
+    if item["id"][:10] >= "2026-12-26":
+        errors += sprech_lint(item["spec"])
+    else:
+        warns += sprech_lint(item["spec"])
     beats = [b for sc in scenes for b in sc.get("beats", [])]
     est = sum(len(b.get("say", "").split()) for b in beats) / WPS + 0.25 * len(beats)
     limit = item["spec"].get("max_seconds", 70)

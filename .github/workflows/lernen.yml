@@ -26,6 +26,8 @@ jobs:
       GRAPH_VERSION: ${{ vars.GRAPH_VERSION || 'v25.0' }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # neuester Stand: Ein wartender Lauf kennt sonst nur den Stand von seinem Start
       - name: Zahlen holen
         run: python3 engine/insights.py
       - name: Experimente auswerten

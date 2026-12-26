@@ -53,14 +53,19 @@ def _modell():
     return MODELL
 
 
-def freistellen(im):
-    """Motiv automatisch vom Hintergrund lösen. None, wenn das Ergebnis nicht sauber aussieht."""
+def maske(im):
+    """Vordergrund als Maske 1024x1024, Werte 0 bis 1."""
     import onnxruntime as ort
     s = ort.InferenceSession(_modell(), providers=["CPUExecutionProvider"])
     x = np.asarray(im.resize((1024, 1024), Image.LANCZOS)).astype(np.float32)
     x = (x / max(1.0, float(x.max())) - 0.5).transpose(2, 0, 1)[None]
     m = s.run(None, {s.get_inputs()[0].name: x})[0][0, 0]
-    m = (m - m.min()) / (m.max() - m.min() + 1e-6)
+    return (m - m.min()) / (m.max() - m.min() + 1e-6)
+
+
+def freistellen(im):
+    """Motiv automatisch vom Hintergrund lösen. None, wenn das Ergebnis nicht sauber aussieht."""
+    m = maske(im)
     halb, voll = float(((m > .1) & (m < .9)).mean()), float((m >= .9).mean())
     # Viel Halbdurchsichtiges heißt: das Modell war unsicher, Teile des Motivs fehlen.
     if voll < .08 or voll > .85 or halb > .12 * voll + .02:

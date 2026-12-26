@@ -45,8 +45,12 @@ GitHub Actions: privat 2.000 Minuten im Monat gratis. Der Scout alle 30 Minuten 
 - **Renderer v2** (`engine/render.py`): echte Animation (einfahrende Karten, hochzählende Zahlen, Zoom,
   Fortschrittsbalken), Untertitel mit Wort-für-Wort-Hervorhebung, Text passt sich automatisch an,
   leise Musik und Soundeffekte (`--no-music` schaltet sie ab).
-- **Stil** (`config.json` → `stil`): `v4` = Globus als Bühne (`engine/globus.py`, Karten und Flaggen in `assets/globus/`),
-  `v3` = Fotos bildfüllend, `v2` = Tafeln. Kann v4 eine Szene nicht zeigen, wird automatisch v3 genommen.
+- **Stil je Reihe** (`config.json` → `stil_je_reihe`): Geopolitik (`welt`) läuft im Kartenstil `geo` (`engine/weltlage.py`).
+- **Stil** (`config.json` → `stil`): `blau` = Zeitungsseite in Blau, freie Videos laufen im Hintergrund und im Fotorahmen (`engine/ausgabe.py`,
+  Feld `film` je Satz); klappt er nicht, folgt `v5`. `v5` = Regie mit kurzen Einstellungen, großen Fotos und Farbe je Reihe (`engine/regie.py`,
+  optional `foto` je Satz), `v4` = Globus als Bühne (`engine/globus.py`, Karten und Flaggen in `assets/globus/`),
+  `v3` = Fotos bildfüllend, `v2` = Tafeln. Kann ein Stil eine Szene nicht zeigen, wird automatisch der nächstältere genommen.
+  Töne und Musik bewusst ohne Rauschen (kein Wischen, Klicken, Zischen).
 - **Titelbild** (`config.json` → `titelbild`, `engine/titelbild.py`): eigenes Bild statt Standbild aus dem Video, beschrieben im
   Auftrag unter `titelbild`. Instagram holt es beim Posten aus `drafts/`; lehnt es das Bild ab, gilt das Standbild. `aus` schaltet es ab.
 - **Layout-Prüfung** läuft im Prüfer (`check.py`) und einzeln mit `python3 engine/render.py spec.json --lint`.
@@ -65,6 +69,7 @@ GitHub Actions: privat 2.000 Minuten im Monat gratis. Der Scout alle 30 Minuten 
 - **Technische Kontrolle** (`engine/selfcheck.py`, automatisch): Format 1080x1920, Länge, Lautheit, lange Pausen im Ton, schwarze Bilder, Sprechtempo. Nicht bestanden → `failed/`.
 - **Sichtkontrolle** (`engine/sicht.py`, Claude): Claude schaut den Bildbogen an (abgeschnittener Text, leere Szenen, Zahlen gleich Skript, Hinweis sichtbar) und trägt `sichtkontrolle` ein.
 - **Posten** (Workflow *Posten*): postet genau das geprüfte Video aus dem Produktionslauf. Automatisch nur mit `AUTO_POST=true` und wenn Technik, Sichtkontrolle und Faktencheck ok sind, das Tageslimit, der Mindestabstand und die Ruhezeit passen (`config.json` → `posten`). Von Hand: Actions → Posten → Run workflow → *Freigeben*. Mit *Trockenlauf* wird nur getestet.
+- **Schutz vor doppelten Uploads:** Jeder Lauf arbeitet mit dem neuesten Stand von `main`. Vor dem Veröffentlichen trägt *Posten* das Reel in `state/sperre.json` ein und speichert das sofort; klappt das nicht, wird nicht gepostet. Ein eingetragenes Reel postet kein Lauf ein zweites Mal, auch nicht per Freigabe. Bleibt unklar, ob ein Reel online ist, kommt der Entwurf nach `failed/`. Nur wenn es sicher nicht online ist: Eintrag löschen und Entwurf zurück nach `drafts/` legen.
 - **Lernen** (Workflow *Lernen*, alle 6 Stunden): holt Aufrufe, Reichweite, Likes, Kommentare, Saves, Shares und Wiedergabezeit nach 24 Stunden und 7 Tagen (`state/tracker.json`, `state/tracker.csv`) und die Followerzahl (`state/follower.json`). Jeden Montag: `state/wochenbericht.md` und eine Zeile in `state/wachstum.md`. Optional Vergleich mit großen Seiten: Nutzernamen in `config.json` → `vergleich_konten`.
 - **Virale Videos** (Workflow *Virale Videos*, sonntags): liest über die offizielle Schnittstelle die Reels der Konten aus `config.json` → `vergleich_konten`, sucht Ausreißer gegenüber dem Üblichen des Kontos und vergleicht starke mit schwachen Reels. Ergebnis: `state/viral.md`. Fremde Bilder und Videos werden nicht gespeichert. Pro Woche nur 7 Konten reihum mit 20 Sekunden Pause (nach der Sperre vom 22.12.2026), nach vier Wochen waren alle dran. Ausgewertet werden immer die letzten vier Läufe zusammen (`state/viral.json`, Feld `gelesen`). Bei Aufruflimit oder Sperre bricht der Lauf sofort ab; das Aufruflimit teilt er sich mit *Posten* und *Lernen*. Einstellungen optional in `config.json` → `viral`. Regeln fürs Skript: `anleitungen/virale-muster.md`.
 - **Lern-Datei** (`state/lessons.md`): Claude pflegt sie einmal pro Woche aus dem Wochenbericht, der Gehirn-Lauf liest sie vor jedem Skript.
@@ -79,5 +84,5 @@ Vor jedem Reel läuft eine Teaser-Story im Globus-Stil (`engine/teaser.py`, 7 Se
 ## Kommentare
 
 - **Antworten auf eigene Kommentare** (Workflow *Kommentare*, `engine/kommentare.py`): `abruf` schreibt offene Kommentare unter den eigenen Reels ins Log (ohne Nutzernamen, das Repo ist öffentlich). Claude legt Antworten als `antworten/<datum>.json` ab, der Workflow postet sie. Ohne Einzelfreigabe nur mit `config.json` → `kommentare.automatisch: true`, heikle Kommentare immer nur per Freigabe (Run workflow → *antworten* + *freigeben*).
-- **Erster Kommentar:** Direkt nach dem Posten kommentiert der Kanal das eigene Reel mit der Frage aus dem Auftrag (`erster_kommentar`), sonst mit einer allgemeinen. Ein Fehler dabei stört das Posten nicht. Schalter: `config.json` → `kommentare.erster_kommentar`.
+- **Erster Kommentar:** Etwa 4 Minuten nach dem Posten (`kommentare.erster_kommentar_warten_sekunden`) kommentiert der Kanal das eigene Reel mit der Frage aus dem Auftrag (`erster_kommentar`), sonst mit einer allgemeinen. Ein Fehler dabei stört das Posten nicht; der Grund steht im Log und als `erster_kommentar_fehler` im Auftrag in `done/`. Schalter: `config.json` → `kommentare.erster_kommentar`; Pause bis zu einem Datum: `kommentare.erster_kommentar_pause_bis`.
 - Der Token braucht dafür zusätzlich `instagram_manage_comments`.

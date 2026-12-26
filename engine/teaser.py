@@ -108,12 +108,13 @@ def rendern(item, ziel, wann="gleich", foto=None):
     with tempfile.TemporaryDirectory() as tmp:
         musik, fx = os.path.join(tmp, "m.wav"), os.path.join(tmp, "f.wav")
         render.make_music(DAUER, musik)
-        render.make_sfx(DAUER, [(0, "boom"), (.4, "shutter"), (WECHSEL, "whoosh"), (WECHSEL + .35, "pop")], fx)
+        render.make_sfx(DAUER, [(0, "tief"), (WECHSEL + .35, "plopp")], fx)
         p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                               "-s", f"{g.W}x{g.H}", "-r", str(FPS), "-i", "-", "-i", musik, "-i", fx, "-filter_complex",
                               f"[1:a][2:a]amix=2:normalize=0,loudnorm=I=-17:TP=-2,afade=t=out:st={DAUER - .8}:d=0.8[a]",
-                              "-map", "0:v", "-map", "[a]", "-t", str(DAUER), "-c:v", "libx264", "-crf", "21",
-                              "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-ar", "48000",
+                              "-map", "0:v", "-map", "[a]", "-t", str(DAUER), "-c:v", "libx264", "-crf", "17",
+                              "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p", "-colorspace", "bt709",
+                              "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv", "-c:a", "aac", "-b:a", "128k", "-ar", "48000",
                               "-movflags", "+faststart", ziel], stdin=subprocess.PIPE)
         with get_context("fork").Pool(os.cpu_count()) as pool:
             for b in pool.imap(_nr, range(int(DAUER * FPS)), chunksize=4):

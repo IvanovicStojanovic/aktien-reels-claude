@@ -74,7 +74,7 @@ class NochNichtGepostet(RuntimeError):
 def _post_reel(video, caption, dry=False, thumb_ms=None, cover_url=None):
     try:
         cid, veroeffentlichen = _vorbereiten(video, caption, dry, thumb_ms, cover_url)
-    except RuntimeError as e:
+    except Exception as e:  # noqa: BLE001 - auch Zeitüberschreitungen: Hier ist noch nichts veröffentlicht
         raise NochNichtGepostet(str(e)) from None
     return veroeffentlichen(cid)
 

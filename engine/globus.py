@@ -252,8 +252,9 @@ class Kamera:
         cosi = -(D[0] * X[0] + D[1] * X[1] + D[2] * X[2])
         dunst = gross(np.where(hit, np.clip(1 - cosi * 2.6, 0, 1) ** 2, 1))[:, :, None]
         licht = gross(np.where(hit, np.clip(.62 + .5 * np.clip(cosi, 0, 1), 0, 1.08), .6))[:, :, None]
-        m = gross(hit)[:, :, None]
         nb = np.sqrt(np.maximum(float(P @ P) - b * b, 0))
+        kante = np.clip((1 - nb) * self.f / max(.2, float(np.linalg.norm(P))) / 2 + .5, 0, 1) * (b < 0)
+        m = gross(kante)[:, :, None]
         gl = np.where(hit, 0, np.exp(-(nb - 1) / (.012 + .03 * min(1, self.d)))) \
             * np.clip(-b / max(.05, .5 * math.sqrt(max(cc, 1e-4))), 0, 1)
         gl = gross(gl)[:, :, None]
@@ -581,14 +582,13 @@ class Buehne:
         el = sc["_el"] = []
         bg = next((m for m in (sc.get("media"), sc.get("bg")) if isinstance(m, dict) and m.get("resolved")
                    and m.get("kind", "photo") == "photo"), None)
-        self.sfx.append((max(0, t0 - .3), "boom" if typ == "hook" else "whoosh"))
+        if typ == "hook":
+            self.sfx.append((0.0, "tief"))
 
         def foto(m, w, h, cy, portraet=False):
             el.append(("foto", Foto(m, w, h, portraet), W / 2, cy, an, bis))
-            if i:
-                self.sfx.append((an + .05, "shutter"))
 
-        def dazu(im, cx, cy, von, ton="pop"):
+        def dazu(im, cx, cy, von, ton="plopp"):
             el.append(("bild", im, cx, cy, von, bis))
             if ton and von > .2:
                 self.sfx.append((von, ton))
@@ -618,7 +618,7 @@ class Buehne:
             m = re.match(r"^(\D*?)(\d+)(\D.*)?$", re.sub(r"(?<=\d)\.(?=\d{3})", "", str(sc.get("value", ""))))
             y = 1330 if bg or ort else 1000
             sc["_zahl"] = (m.groups(default="") if m else None, str(sc.get("value", "")), sc.get("label", ""), ziel, y, an + .15, bis)
-            self.sfx.append((an + .15, "tick"))
+            self.sfx.append((an + .15, "plopp"))
             if bg:
                 foto(bg, 860, 560, 830) if not ort else None
         elif typ == "cards":
