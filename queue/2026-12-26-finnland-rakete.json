@@ -1,0 +1,391 @@
+{
+ "id": "2026-12-26-finnland-rakete",
+ "company": "Finnland Marschflugkörper",
+ "bereich": "news",
+ "reihe": "welt",
+ "urgency": "HEUTE",
+ "heikel": null,
+ "themen_tokens": [
+  "finnland",
+  "abgeschos",
+  "gkörp",
+  "marschflu",
+  "russisch",
+  "raket",
+  "luftraum",
+  "nato"
+ ],
+ "intern": "Interessant: Aufmacher des Tages, Nato-Land schießt mutmaßlich russische Rakete ab, dazu am Freitagabend ein neuer Verdacht.",
+ "gespraech": "Ein Nato-Land hat mutmaßlich einen bewaffneten russischen Marschflugkörper abgeschossen, und am Freitagabend meldet Finnland schon die nächste mutmaßliche Luftraumverletzung; gestritten wird, ob es Absicht war.",
+ "folge": null,
+ "experiment": {
+  "dimension": "schluss",
+  "variante": "ausblick",
+  "standard": "frage",
+  "anleitung": "Endet mit einem konkreten Ausblick (was als Nächstes passiert, mit Datum)"
+ },
+ "caption": "Finnland hat am Mittwoch höchstwahrscheinlich einen russischen Marschflugkörper mit Sprengstoff abgeschossen. Laut Luftwaffe flog er auf ein Munitionslager zu. Hinweise auf einen gezielten Angriff sieht Präsident Stubb bisher nicht. Der Kreml will laut AFP erst eine Untersuchung abwarten. Am Freitagabend meldete Finnland schon den nächsten Verdacht.\n\nWie sollte die Nato auf solche Vorfälle reagieren?\n\nQuellen: Regierung Schweden (Erklärung der nordischen und baltischen Länder), Reuters, AP, AFP, dpa, Yle, ZDFheute, Daily Finland, TASS\nStand: Samstagmorgen. Mit KI erstellt.\n\n#news #finnland #nato #russland #geopolitik #europa",
+ "erster_kommentar": "Hat Finnland richtig reagiert, oder hättest du anders entschieden?",
+ "story": {
+  "text": "Ein Flugobjekt über Finnland. Und dann steigen die *Kampfjets* auf.",
+  "land": "FI"
+ },
+ "titelbild": {
+  "zeilen": [
+   "RAKETE ÜBER",
+   "*FINNLAND*"
+  ],
+  "land": [
+   "FI"
+  ],
+  "foto": {
+   "commons": "File:McDonnell-Douglas F A-18C Hornet HN-421 5D4 0859 (53075861159).jpg",
+   "query": "Finnish Air Force Hornet",
+   "kind": "photo"
+  }
+ },
+ "facts": [
+  {
+   "text": "Die finnische Luftwaffe hat am Mittwoch, 23. Dezember 2026, über Zentralfinnland ein Objekt abgeschossen, das den finnischen Luftraum verletzt hatte. Es war höchstwahrscheinlich ein russischer Marschflugkörper. Die Regierungschefs der nordischen und baltischen Länder erklärten am 25. Dezember ihre Solidarität. Finnland ist Mitglied der Nato.",
+   "sources": [
+    {
+     "url": "https://www.government.se/statements/2026/12/statement-from-baltic-leaders/",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Laut Präsident Alexander Stubb (25. Dezember 2026) war das Objekt höchstwahrscheinlich ein russischer Marschflugkörper und trug Sprengstoff. Es gibt laut Stubb bisher keinen Grund zu der Annahme, dass es eine absichtliche, gegen Finnland gerichtete Tat war. Die Untersuchung läuft.",
+   "kind": "einordnung",
+   "sources": [
+    {
+     "url": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.yahoo.com/news/articles/finlands-president-says-object-shot-105840901.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Laut dem Chef der finnischen Luftwaffe, Timo Herranen, flog der Marschflugkörper auf ein Munitionslager in Haapajärvi zu. Laut Stubb war die Nähe zum Lager ein Grund für den Abschuss, aber nur einer.",
+   "kind": "einordnung",
+   "sources": [
+    {
+     "url": "https://yle.fi/a/74-20263911/64-3-316532",
+     "tier": "B"
+    },
+    {
+     "url": "https://defencematters.eu/finland-russian-missile-ammunition-depot-interception/",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.yahoo.com/news/articles/finlands-president-says-object-shot-105840901.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Laut AFP sagte Kremlsprecher Dmitri Peskow am 24. Dezember 2026, Moskau werde sich nicht äußern, bis eine ordentliche Untersuchung stattgefunden hat.",
+   "kind": "einordnung",
+   "sources": [
+    {
+     "url": "https://www.yahoo.com/news/world/articles/finland-says-downed-object-highly-124747567.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.timesofisrael.com/finland-says-downed-object-highly-likely-russian-cruise-missile/",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Laut dem finnischen Verteidigungsministerium steht ein russisches Militärflugzeug im Verdacht, am Freitagabend (25. Dezember 2026) bei Porvoo im Finnischen Meerbusen den finnischen Luftraum verletzt zu haben. Verteidigungsminister Antti Häkkänen teilte mit, dass ermittelt wird.",
+   "kind": "einordnung",
+   "sources": [
+    {
+     "url": "https://www.volksstimme.de/deutschland-und-welt/politik/finnland-mutmassliche-luftraumverletzung-durch-russland-4379774",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.yahoo.com/news/articles/finlands-president-says-object-shot-105840901.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Laut dem finnischen Verteidigungsministerium (22. Dezember 2026) nimmt Finnland ab Anfang 2027 an der ständigen gemeinsamen Luftraumüberwachung der Nato teil. Das war schon vor dem Abschuss bekannt.",
+   "kind": "einordnung",
+   "sources": [
+    {
+     "url": "https://www.dailyfinland.fi/national/52924/Finland-to-join-NATOs-standing-air-missile-defense-operations",
+     "tier": "B"
+    },
+    {
+     "url": "https://tass.com/world/2239381",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Weltlage · Finnland",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Was die Welt bewegt",
+    "accent": "red",
+    "text": "Finnland hat wohl eine *russische Rakete* abgeschossen.",
+    "bg": {
+     "commons": "File:McDonnell-Douglas F A-18C Hornet HN-421 5D4 0859 (53075861159).jpg",
+     "query": "Finnish Air Force Hornet",
+     "kind": "photo"
+    },
+    "source": "Quellen: AP, Yle, Regierung Schweden",
+    "beats": [
+     {
+      "say": "Das Nato-Land Finnland hat wohl eine russische Rakete abgeschossen.",
+      "stage": 0,
+      "ort": {
+       "land": "FI"
+      },
+      "wichtig": "russische rakete",
+      "schild": {
+       "text": "Finnland",
+       "sub": "Mitglied der Nato",
+       "land": "FI"
+      },
+      "objekt": {
+       "commons": "File:McDonnell-Douglas F A-18C Hornet HN-421 5D4 0859 (53075861159).jpg",
+       "query": "Finnish Air Force Hornet",
+       "lon": 25.6,
+       "lat": 63.4
+      }
+     },
+     {
+      "say": "Sie flog laut Luftwaffe auf ein Munitionslager zu.",
+      "stage": 0,
+      "ort": {
+       "land": "FI",
+       "lon": 25.3,
+       "lat": 63.75
+      },
+      "wichtig": "munitionslager",
+      "schild": {
+       "text": "Haapajärvi",
+       "sub": "Munitionslager",
+       "land": "FI"
+      }
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Marschflugkörper mit Sprengstoff",
+    "media": {
+     "kind": "photo",
+     "wiki": "Alexander Stubb",
+     "query": "Alexander Stubb",
+     "person": true
+    },
+    "source": "Quellen: AP, Reuters, ZDFheute",
+    "beats": [
+     {
+      "say": "Laut Präsident Stubb war es höchstwahrscheinlich ein Marschflugkörper mit Sprengstoff.",
+      "stage": 0,
+      "ort": {
+       "land": "FI",
+       "lon": 24.95,
+       "lat": 60.17
+      },
+      "foto": {
+       "wiki": "Alexander Stubb",
+       "query": "Alexander Stubb",
+       "person": true
+      },
+      "schild": {
+       "text": "Alexander Stubb",
+       "sub": "Präsident von Finnland",
+       "land": "FI"
+      },
+      "wichtig": "sprengstoff"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Gezielter Angriff?",
+    "media": {
+     "commons": "File:McDonnell-Douglas F A-18C Hornet HN-421 5D4 0859 (53075861159).jpg",
+     "query": "Finnish Air Force Hornet",
+     "kind": "photo"
+    },
+    "source": "Quellen: AP, Reuters, ZDFheute",
+    "beats": [
+     {
+      "say": "War das ein gezielter Angriff? Dafür sieht Stubb bisher keinen Hinweis.",
+      "stage": 0,
+      "ort": {
+       "land": "FI",
+       "lon": 25.6,
+       "lat": 63.4
+      },
+      "wichtig": "keinen hinweis"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Und was sagt Moskau?",
+    "media": {
+     "kind": "photo",
+     "wiki": "Moskauer Kreml",
+     "query": "Moscow Kremlin"
+    },
+    "source": "Quelle: AFP",
+    "beats": [
+     {
+      "say": "Und was sagt Moskau? Der Kreml will laut AFP erst eine Untersuchung abwarten.",
+      "stage": 0,
+      "ort": {
+       "land": "RU",
+       "lon": 37.6,
+       "lat": 55.75
+      },
+      "foto": {
+       "wiki": "Moskauer Kreml",
+       "query": "Moscow Kremlin"
+      },
+      "schild": {
+       "text": "Kreml",
+       "sub": "Moskau",
+       "land": "RU"
+      },
+      "wichtig": "untersuchung"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Der nächste Verdacht",
+    "media": {
+     "kind": "photo",
+     "wiki": "Antti Häkkänen",
+     "query": "Antti Häkkänen",
+     "person": true
+    },
+    "source": "Quellen: dpa, Reuters",
+    "beats": [
+     {
+      "say": "Am Freitagabend folgt der nächste Verdacht.",
+      "stage": 0,
+      "ort": {
+       "land": "FI",
+       "lon": 25.66,
+       "lat": 60.2
+      },
+      "wichtig": "verdacht",
+      "foto": {
+       "wiki": "Antti Häkkänen",
+       "query": "Antti Häkkänen",
+       "person": true
+      },
+      "schild": {
+       "text": "Antti Häkkänen",
+       "sub": "Finnlands Verteidigungsminister",
+       "land": "FI"
+      }
+     },
+     {
+      "say": "Laut Finnland verletzte wohl ein russisches Militärflugzeug den Luftraum.",
+      "stage": 0,
+      "ort": {
+       "land": "FI",
+       "lon": 25.66,
+       "lat": 60.0
+      },
+      "wichtig": "russisches militärflugzeug",
+      "schild": {
+       "text": "Finnischer Meerbusen",
+       "sub": "bei Porvoo",
+       "land": "FI"
+      }
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Ab Anfang 2027 überwacht Finnland den Himmel gemeinsam mit der Nato.",
+    "bg": {
+     "kind": "photo",
+     "wiki": "NATO-Hauptquartier",
+     "query": "NATO headquarters Brussels"
+    },
+    "lines": [
+     "Quellen: AP, Reuters, AFP, dpa, Yle, ZDFheute, Daily Finland, TASS",
+     "Stand: Samstagmorgen",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Ab Anfang 2027 überwacht Finnland den Himmel laut Ministerium gemeinsam mit der Nato.",
+      "stage": 0,
+      "ort": {
+       "land": "EU",
+       "lon": 4.42,
+       "lat": 50.88
+      },
+      "foto": {
+       "wiki": "NATO-Hauptquartier",
+       "query": "NATO headquarters Brussels"
+      },
+      "wichtig": "gemeinsam nato"
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "probleme": [],
+  "agent": "unabhaengig",
+  "vorherige_runden": [
+   {
+    "ok": false,
+    "geprueft": 1,
+    "probleme": [
+     "Schlusskarte (Szene 6, text): 'Finnland überwacht den Himmel gemeinsam mit der Nato.' stellt als bereits laufend dar, was laut Fakt 6 und Daily Finland erst Anfang 2027 beginnt. Der Sprechtext nennt den Zeitpunkt, die Karte nicht. Vorschlag: 'Ab Anfang 2027: Finnland überwacht den Himmel gemeinsam mit der Nato.'",
+     "Caption, Quellenzeile: 'The Aviationist' ist als Quelle genannt, steht aber bei keinem Fakt in 'sources'. Streichen oder beim passenden Fakt als Quelle eintragen."
+    ],
+    "nicht_pruefbar": [
+     "Fakt 4 (Einordnung): Peskow-Aussage vom 24. Dezember inhaltlich nicht geprüft, keine der drei Quellen geöffnet (Budget von 5 WebFetch ausgeschöpft). Zuschreibung 'laut AFP' im Sprechtext ist vorhanden.",
+     "Fakt 5 (Einordnung): Ortsangabe 'bei Porvoo' (Schild in Szene 5) nicht bestätigt. Der geöffnete Reuters-Text nennt Porvoo nicht, die Volksstimme wurde nicht geöffnet (Budget). Verdacht, Freitagabend und Ermittlung sind durch Reuters bestätigt."
+    ],
+    "agent": "unabhaengig"
+   }
+  ]
+ }
+}
