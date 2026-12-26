@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26 13:21 UTC",
+ "stand": "2026-12-26 17:33 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2026-12-26",
@@ -9,34 +9,34 @@
   "name": "Kurios, aber wahr",
   "anleitung": "Eine überraschende, harmlose Meldung, die man Freunden schickt. Nie auf Kosten von Opfern oder Privatpersonen."
  },
- "heute_produziert": 2,
+ "heute_produziert": 3,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 1855,
+ "meldungen": 1848,
  "trends": {
   "google": [
-   "der aktionär",
-   "nicolas jackson",
-   "jessica chastain",
-   "fc brügge – charleroi",
-   "emeklilik sistemi",
-   "neapel",
-   "el niño",
-   "taskleiste",
-   "wintersport",
-   "jutta leerdam"
+   "luka vušković",
+   "irak",
+   "füchse berlin",
+   "kulmbach",
+   "stefan kraft",
+   "polizeihund",
+   "هال سيتي ضد ليفربول",
+   "zerfall der sowjetunion",
+   "dsds star gestorben judith lefeber",
+   "untermarchtal"
   ],
   "x": [
    "Christmas",
    "Frohe Weihnachten",
+   "Weihnachtstag",
+   "Syrien",
    "Malediven",
+   "Einreise",
    "Finnland",
    "Luftraum",
-   "#HeleneFischerShow",
-   "Snape",
-   "Einreise",
-   "Melnyk",
-   "Jesus"
+   "Weihnachtsfeiertag",
+   "Melnyk"
   ]
  },
  "kandidaten": [
@@ -44,7 +44,7 @@
    "company": "Edeka",
    "score": 22.1,
    "urgency": "HEUTE",
-   "sources": 8,
+   "sources": 9,
    "keywords": [
     "marke_im_wandel",
     "rueckruf_streik_hack"
@@ -52,29 +52,29 @@
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "In der Erkältungswelle: Preiskampf mit Tempo und Zewa reißt Lücken in Edeka-Regale",
+     "p": "DerWesten",
+     "h": 0.7
+    },
+    {
      "t": "Edeka und Rewe erwischte es hart: Bäcker-Kette machte 59 Filialen dicht",
      "p": "DerWesten",
-     "h": 0.2
+     "h": 4.4
     },
     {
      "t": "Edeka, Rewe & Co.: Diese Supermärkte in Berlin haben am 2. Weihnachtsfeiertag geöffnet",
      "p": "t-online – Berlin",
-     "h": 7.8
+     "h": 12.0
     },
     {
      "t": "Edeka Vahrendorf bei Hamburg am 26. Dezember geöffnet: So funktioniert der Einkauf",
      "p": "Hamburger Abendblatt",
-     "h": 8.2
+     "h": 12.4
     },
     {
      "t": "Fahrerflüchtiger streifte blauen Opel Corsa auf Edeka-Parkplatz",
      "p": "Tourismusbeitrag-so-nicht",
-     "h": 9.3
-    },
-    {
-     "t": "Rückrufe bei Edeka, Lidl und Co.: Diese Lebensmittel waren 2026 besonders häufig betroffen",
-     "p": "SOL.DE",
-     "h": 13.8
+     "h": 13.5
     }
    ],
    "bereich": "finanzen",
@@ -83,58 +83,129 @@
   },
   {
    "bereich": "news",
-   "thema": "Ukraine und Russland werfen sich gegenseitig Verstöße gegen Waffenruhe über Weihnachten vor",
-   "kategorie": "Geopolitik",
-   "score": 19.0,
+   "thema": "Premier League: Hürzelers Höhenflug mit Brighton & Hove Albion geht weiter",
+   "kategorie": "Wirtschaft",
+   "score": 19.9,
    "urgency": "HEUTE",
-   "sources": 10,
-   "trend": [],
+   "sources": 7,
+   "trend": [
+    "X-Trend: Boxing Day"
+   ],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "ukrain",
-    "waffenruh",
-    "russland",
-    "weihnacht",
-    "nseitig",
-    "verstöß",
-    "gegenseit",
-    "werf"
+    "leagu",
+    "premi",
+    "brighto",
+    "boxing",
+    "hove",
+    "höhenflug",
+    "albio",
+    "hürzeler"
    ],
    "stichworte": [
-    "Ukraine",
+    "League",
+    "Premier",
+    "Brighton",
+    "Boxing",
+    "Hove",
+    "Höhenflug"
+   ],
+   "keywords": [
+    "zahlen"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Premier League: Hürzelers Höhenflug mit Brighton & Hove Albion geht weiter",
+     "p": "faz.net",
+     "h": 0.2,
+     "u": "https://www.faz.net/aktuell/sport/fussball/huerzelers-hoehenflug-mit-brighton-hove-albion-geht-weiter-accg-201806341.html"
+    },
+    {
+     "t": "Boxing Day in Premier League: Seitfallzieher und Flipper-Tor: Brighton klettert fulminant, Spurs atmen auf",
+     "p": "n-tv.de",
+     "h": 0.4,
+     "u": "https://www.n-tv.de/sport/fussball/Seitfallzieher-und-Flipper-Tor-Brighton-klettert-fulminant-Spurs-atmen-auf-id31680382.html"
+    },
+    {
+     "t": "Boxing Day: Nächste Hürzeler-Party mit Brighton in der Premier League!",
+     "p": "BILD",
+     "h": 0.6
+    },
+    {
+     "t": "Premier League: Nach Babynachricht: Vuskovic gewinnt mit Brighton bei Fulham",
+     "p": "zeit.de",
+     "h": 0.6,
+     "u": "https://www.zeit.de/news/2026-12/26/nach-slapstick-eigentor-leeds-verliert-bei-aston-villa"
+    },
+    {
+     "t": "Premier League: Nicolas Jackson setzt beeindruckenden Lauf fort",
+     "p": "SPORT1",
+     "h": 3.1
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Unmittelbar nach Waffenruhe: Russische Raketen treffen Kiew",
+   "kategorie": "Geopolitik",
+   "score": 14.2,
+   "urgency": "HEUTE",
+   "sources": 4,
+   "trend": [
+    "X-Trend: Rakete"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "kiew",
+    "waffenruh",
+    "treff",
+    "raket",
+    "russisch",
+    "unmittelb",
+    "ttelbar",
+    "ende"
+   ],
+   "stichworte": [
+    "Kiew",
     "Waffenruhe",
-    "Russland",
-    "weihnachtliche",
-    "Verstöße"
+    "treffen",
+    "Raketen",
+    "Russische",
+    "Unmittelbar"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Ukraine und Russland werfen sich gegenseitig Verstöße gegen Waffenruhe über Weihnachten vor",
-     "p": "IDNFinancials",
-     "h": 0.4
+     "t": "Unmittelbar nach Waffenruhe: Russische Raketen treffen Kiew",
+     "p": "faz.net",
+     "h": 1.9,
+     "u": "https://www.faz.net/video/kurz-nach-waffenruhe-russische-raketen-treffen-kiew-201806372.html"
+    },
+    {
+     "t": "Kurz nach Waffenruhe: Russische Raketen treffen Kiew",
+     "p": "FAZ",
+     "h": 1.9
     },
     {
      "t": "Krieg in der Ukraine: Unmittelbar nach Ende der Waffenruhe greift Russland Kiew an",
      "p": "NZZ",
-     "h": 0.9
+     "h": 5.1
     },
     {
-     "t": "Russland und die Ukraine haben die Luftangriffe nur 48 Stunden nach der Waffenruhe wieder aufgenommen.",
-     "p": "Vietnam.vn",
-     "h": 4.0
+     "t": "Waffenruhe beendet: Russische Raketen treffen Kiew",
+     "p": "WEB.DE",
+     "h": 12.0
     },
     {
-     "t": "(Video) Russland und Ukraine melden Verstöße gegen Waffenruhe",
-     "p": "MDR.de",
-     "h": 7.5
-    },
-    {
-     "t": "Russland setzte seine Angriffe auf die Ukraine auch nach der Waffenruhe fort.",
-     "p": "vreme.com",
-     "h": 7.9
+     "t": "Russische Raketen treffen Kiew nach dem Ende der Weihnachtswaffenruhe",
+     "p": "Blick",
+     "h": 17.0
     }
    ],
    "gross": true,
@@ -142,59 +213,59 @@
   },
   {
    "bereich": "news",
-   "thema": "Spannungen am Golf: Iran meldet Brand auf drittem Öltanker nach Minentreffer östlich von Hormus",
+   "thema": "Straße von Hormus: Iran meldet Brand auf vier Tankern nach Minentreffern",
    "kategorie": "Geopolitik",
-   "score": 17.1,
-   "urgency": "HEUTE",
-   "sources": 8,
+   "score": 13.6,
+   "urgency": "WOCHE",
+   "sources": 6,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "hormu",
     "straß",
-    "öltank",
-    "iran",
-    "meldet",
-    "spannung",
+    "hormu",
     "brand",
-    "östlich"
+    "öltank",
+    "vier",
+    "tank",
+    "iran",
+    "iranisch"
    ],
    "stichworte": [
-    "Hormus",
     "Straße",
+    "Hormus",
+    "Brand",
     "Öltanker",
-    "Iran",
-    "meldet",
-    "Spannungen"
+    "Vier",
+    "Tanker"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Spannungen am Golf: Iran meldet Brand auf drittem Öltanker nach Minentreffer östlich von Hormus",
-     "p": "Investing.com Deutsch",
-     "h": 2.9
+     "t": "Iranische Marine: Brand auf einem dritten, regelwidrigen Öltanker östlich der Straße von Hormus",
+     "p": "وكالة سبأ",
+     "h": 3.3
     },
     {
-     "t": "Der Iran behauptet, vier Öltanker seien in der Straße von Hormuz auf Minen gelaufen.",
-     "p": "Vietnam.vn",
+     "t": "Iranische Marine: Explosion auf 2 weiteren Öltankern westlich der Straße von Hormus",
+     "p": "وكالة سبأ",
+     "h": 4.0
+    },
+    {
+     "t": "Vier Tanker nahe Straße von Hormus in Brand",
+     "p": "Der Standard",
      "h": 4.2
     },
     {
-     "t": "Spannungen in der Straße von Hormus: Sechs Öltanker angegriffen",
-     "p": "Periskopi",
-     "h": 14.8
+     "t": "Vier Tanker nahe Straße von Hormus in Brand",
+     "p": "Der Standard",
+     "h": 4.2
     },
     {
-     "t": "Iran-Krieg: Iran meldet erneute Explosionen an Tankern",
-     "p": "Stuttgarter Nachrichten",
-     "h": 18.8
-    },
-    {
-     "t": "IRGC: Explosion von 2 Öltankern in der Straße von Hormus",
-     "p": "وكالة سبأ",
-     "h": 20.0
+     "t": "Straße von Hormus: Iran meldet Brand auf vier Tankern nach Minentreffern",
+     "p": "Investing.com Deutsch",
+     "h": 7.1
     }
    ],
    "gross": true,
@@ -202,122 +273,63 @@
   },
   {
    "bereich": "news",
-   "thema": "Nach Wochen am Flughafen München Mutter mit kleiner Tochter offenbar nach Syrien abgeschoben",
+   "thema": "Finnland meldet weitere mutmaßliche Verletzung des Luftraums durch Russland",
    "kategorie": "Geopolitik",
-   "score": 14.9,
-   "urgency": "HEUTE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Syrien"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "mutt",
-    "tocht",
-    "syri",
-    "offenbar",
-    "münch",
-    "flughaf",
-    "abgeschob",
-    "schob"
-   ],
-   "stichworte": [
-    "Mutter",
-    "Tochter",
-    "Syrien",
-    "offenbar",
-    "München",
-    "Flughafen"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "München: Mutter und Tochter lebten wochenlang im Flughafen – nun wurden sie offenbar nach Syrien zurückgeschickt",
-     "p": "spiegel.de",
-     "h": 1.3,
-     "u": "https://www.spiegel.de/panorama/justiz/muenchen-mutter-und-tochter-lebten-wochenlang-im-flughafen-nun-wurden-sie-offenbar-nach-syrien-zurueckgeschickt-a-fe83d2cc-0234-4881-8a50-fdd542b7c39d#ref=rss"
-    },
-    {
-     "t": "Asyl: Mutter und Tochter offenbar nach Syrien abgeschoben",
-     "p": "DIE ZEIT",
-     "h": 1.3
-    },
-    {
-     "t": "Nach Wochen am Flughafen München Mutter mit kleiner Tochter offenbar nach Syrien abgeschoben",
-     "p": "Der Tagesspiegel",
-     "h": 1.8
-    },
-    {
-     "t": "Geplante Rückführung von Mutter und Tochter: Bundespolizei und Münchner Gericht übergehen Vereinte Nationen",
-     "p": "sueddeutsche.de",
-     "h": 23.3,
-     "u": "https://www.sueddeutsche.de/muenchen/muenchen-flughafen-mutter-tochter-syrien-rueckfuehrung-vereinte-nationen-li.3601203"
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Andrij Melnyk nennt AfD »fünfte Kolonne« Wladimir Putins in Deutschland",
-   "kategorie": "Geopolitik",
-   "score": 13.9,
+   "score": 13.2,
    "urgency": "WOCHE",
    "sources": 4,
    "trend": [
-    "X-Trend: Melnyk"
+    "X-Trend: Finnland"
    ],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "putin",
-    "melnyk",
-    "wladimir",
-    "nennt",
-    "kolonn",
-    "deutschla",
-    "schland",
-    "fünft"
+    "finnland",
+    "russland",
+    "meldet",
+    "letzung",
+    "luftraumv",
+    "weiter",
+    "verletzun",
+    "aßlich"
    ],
    "stichworte": [
-    "Putins",
-    "Melnyk",
-    "Wladimir",
-    "nennt",
-    "Kolonne",
-    "Deutschland"
+    "Finnland",
+    "Russland",
+    "meldet",
+    "Luftraumverletzung",
+    "weitere"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Wladimir Putin: Russischer Zwischenfall an Nato-Grenze – gezielter Angriff auf Finnland?",
-     "p": "News.de",
-     "h": 5.7
+     "t": "Finnland meldet Luftraumverletzung durch Russland",
+     "p": "tagesschau.de",
+     "h": 5.9,
+     "u": "https://www.tagesschau.de/video/video-1706962.html"
     },
     {
-     "t": "Andrij Melnyk nennt AfD »fünfte Kolonne« Wladimir Putins in Deutschland",
-     "p": "spiegel.de",
-     "h": 6.3,
-     "u": "https://www.spiegel.de/politik/deutschland/andrij-melnyk-nennt-afd-fuenfte-kolonne-wladimir-putins-in-deutschland-a-1b985ee3-70ae-4371-8bab-6fadd2eb5ee3#ref=rss"
+     "t": "Finnland meldet neue Luftraumverletzung durch Russland",
+     "p": "STERN.de",
+     "h": 9.6
     },
     {
-     "t": "Andrij Melnyk nennt AfD »fünfte Kolonne« Wladimir Putins in Deutschland",
+     "t": "Finnland meldet Luftraumverletzung durch Russland",
+     "p": "tagesschau.de",
+     "h": 14.7,
+     "u": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
+    },
+    {
+     "t": "Finnland meldet Luftraumverletzung durch Russland",
+     "p": "tagesschau.de",
+     "h": 14.7,
+     "u": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
+    },
+    {
+     "t": "Finnland meldet weitere mutmaßliche Verletzung des Luftraums durch Russland",
      "p": "Spiegel",
-     "h": 6.3
-    },
-    {
-     "t": "Andrij Melnyk nennt AfD »fünfte Kolonne« Wladimir Putins in Deutschland",
-     "p": "Spiegel",
-     "h": 6.3
-    },
-    {
-     "t": "Deutschland Liveblog: Melnyk nennt AfD „fünfte Kolonne“ Putins in Deutschland",
-     "p": "faz.net",
-     "h": 7.8,
-     "u": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-melnyk-nennt-afd-fuenfte-kolonne-putins-in-deutschland-faz-110093143.html"
+     "h": 18.9
     }
    ],
    "gross": true,
@@ -327,23 +339,23 @@
    "bereich": "news",
    "thema": "Weihnachts-Waffenruhe in der Ukraine offiziell beendet",
    "kategorie": "Geopolitik",
-   "score": 11.8,
+   "score": 12.1,
    "urgency": "WOCHE",
-   "sources": 6,
+   "sources": 7,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "ukrain",
     "beendet",
     "weihnacht",
+    "ukrain",
     "offiziell",
     "ukraine-k"
    ],
    "stichworte": [
-    "Ukraine",
     "beendet",
     "Weihnachts-Waffenruhe",
+    "Ukraine",
     "offiziell",
     "Ukraine-Krieg"
    ],
@@ -353,27 +365,27 @@
     {
      "t": "Weihnachts-Waffenruhe in der Ukraine beendet",
      "p": "GMX",
-     "h": 8.4
+     "h": 12.6
     },
     {
      "t": "Weihnachts-Waffenruhe in der Ukraine offiziell beendet",
      "p": "www.dukagjini.com",
-     "h": 15.5
+     "h": 19.8
+    },
+    {
+     "t": "Weihnachts-Waffenruhe in der Ukraine beendet",
+     "p": "Onetz",
+     "h": 20.0
     },
     {
      "t": "Weihnachts-Waffenruhe in der Ukraine beendet",
      "p": "Wetterauer Zeitung",
-     "h": 15.8
+     "h": 20.0
     },
     {
      "t": "Weihnachts-Waffenruhe in der Ukraine beendet",
      "p": "Soester Anzeiger",
-     "h": 15.8
-    },
-    {
-     "t": "Weihnachts-Waffenruhe in der Ukraine beendet",
-     "p": "Gmünder Tagespost",
-     "h": 15.8
+     "h": 20.0
     }
    ],
    "gross": true,
@@ -383,7 +395,7 @@
    "bereich": "news",
    "thema": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
    "kategorie": "Geopolitik",
-   "score": 23.0,
+   "score": 22.8,
    "urgency": "HEUTE",
    "sources": 14,
    "trend": [
@@ -392,54 +404,52 @@
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
    "tokens": [
-    "kiew",
     "waffenruh",
-    "raket",
+    "kiew",
     "russland",
-    "weihnacht",
     "ende",
-    "russisch",
+    "raket",
+    "angriff",
+    "erneut",
     "greift"
    ],
    "stichworte": [
-    "Kiew",
     "Waffenruhe",
-    "Raketen",
+    "Kiew",
     "Russland",
-    "Weihnachtswaffenruhe",
-    "Ende"
+    "Ende",
+    "Raketen",
+    "Angriffe"
    ],
-   "keywords": [
-    "kurssprung"
-   ],
+   "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Ukraine-Krieg: Nach Waffenruhe an Weihnachten: Russische Raketen schlagen in Kiew ein",
-     "p": "Schwarzwälder Bote",
-     "h": 0.8
+     "t": "Vor allem auf Kiew: Schwere Angriffe nach Ende der Waffenruhe",
+     "p": "ORF",
+     "h": 0.4
     },
     {
-     "t": "Russische Raketen treffen Kiew nach dem Ende der Weihnachtswaffenruhe",
-     "p": "Blick",
-     "h": 1.0
-    },
-    {
-     "t": "Kiew: Russischer Raketenangriff nach Weihnachtswaffenruhe",
-     "p": "ZDFheute",
-     "h": 3.3
+     "t": "Waffenruhe beendet: Tote und Verletzte nach Angriff auf Kiew",
+     "p": "ORF",
+     "h": 7.9
     },
     {
      "t": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
      "p": "tagesschau.de",
-     "h": 4.0,
+     "h": 8.2,
      "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html"
     },
     {
      "t": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
      "p": "tagesschau.de",
-     "h": 4.0,
+     "h": 8.2,
      "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html"
+    },
+    {
+     "t": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
+     "p": "tagesschau.de",
+     "h": 8.3
     }
    ],
    "gross": true,
@@ -449,7 +459,7 @@
    "bereich": "news",
    "thema": "Ukraine – Russischer Angriff auf Kiew nach Ende der Waffenruhe",
    "kategorie": "Geopolitik",
-   "score": 19.8,
+   "score": 19.0,
    "urgency": "HEUTE",
    "sources": 19,
    "trend": [],
@@ -457,49 +467,48 @@
    "kleinteilig": false,
    "tokens": [
     "waffenruh",
+    "ukrain",
     "ende",
     "angriff",
-    "kiew",
-    "ukrain",
     "russisch",
-    "kurz",
-    "osion"
+    "ngriff",
+    "kiew",
+    "stund"
    ],
    "stichworte": [
     "Waffenruhe",
+    "Ukraine",
     "Ende",
     "Angriffe",
-    "Kiew",
-    "Ukraine",
-    "Russische"
+    "russische"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "«Insgesamt wurde die Waffenruhe eingehalten»: Russisches Militär widerspricht Ukraine",
-     "p": "Watson",
-     "h": 0.8
+     "t": "Weihnachten in der Ukraine: Massive russische Angriffe und zwei Tote nur Stunden nach Waffenruhe",
+     "p": "Der Standard",
+     "h": 2.1
     },
     {
-     "t": "Ukraine: Russische Angriffe nach Ende der Waffenruhe",
-     "p": "ORF",
-     "h": 0.9
-    },
-    {
-     "t": "Ukraine: Russische Angriffe nach Ende der Waffenruhe",
-     "p": "ORF ON",
-     "h": 1.0
-    },
-    {
-     "t": "Neue Angriffe in der Ukraine kurz nach Ende der Waffenruhe",
-     "p": "freenet Mail",
-     "h": 2.8
+     "t": "Eine Stunde nach Ende der Waffenruhe: Schwere russische Raketenangriffe treffen Ukraine",
+     "p": "salzburg24",
+     "h": 3.4
     },
     {
      "t": "Massive Angriffe auf die Ukraine nach Ende von Waffenruhe",
-     "p": "NÖN.at - Niederösterreichische Nachrichten",
-     "h": 3.8
+     "p": "Salzburger Nachrichten",
+     "h": 3.5
+    },
+    {
+     "t": "Ukraine und Russland werfen sich gegenseitig Verstöße gegen Waffenruhe über Weihnachten vor",
+     "p": "IDNFinancials",
+     "h": 4.6
+    },
+    {
+     "t": "Generalstab: 7.383 russische Verstöße gegen Waffenruhe in 48 Stunden",
+     "p": "Ukrinform News",
+     "h": 4.7
     }
    ],
    "gross": true,
