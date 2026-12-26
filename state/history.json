@@ -296,5 +296,24 @@
    "reform",
    "schwarz-r"
   ]
+ },
+ {
+  "company": "Mutter und Tochter am Flughafen München",
+  "date": "2026-12-26",
+  "ts": "2026-12-26T13:34:56+00:00",
+  "id": "2026-12-26-muenchen-flughafen",
+  "status": "entwurf",
+  "media_id": null,
+  "bereich": "news",
+  "tokens": [
+   "mutt",
+   "tocht",
+   "syri",
+   "offenbar",
+   "münch",
+   "flughaf",
+   "abgeschob",
+   "schob"
+  ]
  }
 ]
