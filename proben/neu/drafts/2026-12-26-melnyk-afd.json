@@ -35,6 +35,7 @@
   "person": true,
   "foto": {
    "kind": "photo",
+   "commons": "File:2022-09-05 hart aber fair by Sandro Halank–001.jpg",
    "wiki": "Andrij Melnyk (Diplomat)",
    "query": "Andrij Melnyk",
    "person": true
@@ -133,7 +134,7 @@
      "person": true,
      "focus": [
       0.5,
-      0.2
+      0.45
      ]
     },
     "source": "Quellen: RND, Tagesspiegel, AFP",
@@ -280,8 +281,8 @@
   }
  },
  "render": {
-  "run_id": "51946045699",
-  "artifact": "reels-neu-3",
-  "ts": "2026-12-26T12:15:16+00:00"
+  "run_id": "51946444986",
+  "artifact": "reels-neu-4",
+  "ts": "2026-12-26T12:18:45+00:00"
  }
 }
