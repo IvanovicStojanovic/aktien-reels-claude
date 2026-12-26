@@ -1,0 +1,287 @@
+{
+ "id": "2026-12-26-melnyk-afd",
+ "company": "Melnyk und AfD",
+ "bereich": "news",
+ "reihe": "erklaert",
+ "urgency": "HEUTE",
+ "heikel": null,
+ "themen_tokens": [
+  "melnyk",
+  "afd",
+  "putin",
+  "fünft",
+  "kolonn",
+  "andrij",
+  "belege"
+ ],
+ "intern": "Interessant: Bekannter Name, scharfer Vorwurf, Wendung (keine Belege) nach dem Muster des Ricarda-Lang-Reels.",
+ "gespraech": "Der frühere ukrainische Botschafter Melnyk nennt die AfD Putins „fünfte Kolonne“, viele Redaktionen berichten, und Melnyk ist Trend auf X.",
+ "folge": null,
+ "experiment": null,
+ "caption": "Andrij Melnyk nennt die AfD Putins „fünfte Kolonne“. Im Interview mit dem RND vermutet der UN-Botschafter der Ukraine auch Geld aus Moskau für die Partei, hat dafür nach eigenen Angaben aber keine Belege. Die AfD weist Vorwürfe einer besonderen Nähe zu Russland laut dpa zurück. Eine direkte Antwort der Partei auf Melnyk haben wir bis Samstagmittag nicht gefunden.\n\nGeht das zu weit, oder hat er recht?\n\nQuellen: RND-Interview laut Tagesspiegel, AFP, dpa\nStand: Samstagmittag. Mit KI erstellt.\nTitelbild: Foto von Sandro Halank, Wikimedia Commons · CC BY-SA 4.0 · Wikimedia Commons\n\n#news #politik #melnyk #afd #putin #ukraine",
+ "erster_kommentar": "Was sollte jemand vorlegen, der so einen Vorwurf erhebt?",
+ "story": {
+  "text": "Schwerer Vorwurf gegen die AfD. Und die *Belege*?",
+  "land": "DE"
+ },
+ "titelbild": {
+  "zeilen": [
+   "MELNYK ATTACKIERT",
+   "DIE *AFD*"
+  ],
+  "land": [
+   "DE"
+  ],
+  "person": true,
+  "foto": {
+   "kind": "photo",
+   "wiki": "Andrij Melnyk (Diplomat)",
+   "query": "Andrij Melnyk",
+   "person": true
+  }
+ },
+ "facts": [
+  {
+   "kind": "einordnung",
+   "text": "Laut Tagesspiegel und AFP (t-online) nannte Andrij Melnyk die AfD in einem Interview mit dem Redaktionsnetzwerk Deutschland (RND), veröffentlicht am 26. Dezember 2026, Putins „fünfte Kolonne in der Bundesrepublik“. Die Partei spiele Putin in die Hände.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/politik/ex-botschafter-der-ukraine-melnyk-nennt-afd-funfte-kolonne-putins-in-deutschland-16453223.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101592586/melnyk-nennt-afd-russlands-fuenfte-kolonne-in-der-bundesrepublik-.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Andrij Melnyk ist UN-Botschafter der Ukraine und war früher Botschafter der Ukraine in Deutschland.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/politik/ex-botschafter-der-ukraine-melnyk-nennt-afd-funfte-kolonne-putins-in-deutschland-16453223.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://web.de/magazine/politik/russland-krieg-ukraine/melnyk-attackiert-afd-putins-fuenfte-kolonne-43087854",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Tagesspiegel sagte Melnyk: Stünden russische Truppen vor Berlin, würde die AfD ihnen den Schlüssel zur Hauptstadt „auf einem silbernen oder braunen Tablett“ servieren und die Soldaten „mit Blumen in Empfang nehmen“. Das ist ein gedachtes Szenario Melnyks.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/politik/ex-botschafter-der-ukraine-melnyk-nennt-afd-funfte-kolonne-putins-in-deutschland-16453223.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://web.de/magazine/politik/russland-krieg-ukraine/melnyk-attackiert-afd-putins-fuenfte-kolonne-43087854",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Tagesspiegel und AFP vermutet Melnyk, dass die AfD finanziell aus Moskau unterstützt wird. Belege dafür hat er nach eigenen Angaben nicht.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/politik/ex-botschafter-der-ukraine-melnyk-nennt-afd-funfte-kolonne-putins-in-deutschland-16453223.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101592586/melnyk-nennt-afd-russlands-fuenfte-kolonne-in-der-bundesrepublik-.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://web.de/magazine/politik/russland-krieg-ukraine/melnyk-attackiert-afd-putins-fuenfte-kolonne-43087854",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa (news.de) weist die AfD Vorwürfe einer besonderen Nähe zu Russland zurück. Laut AFP (t-online) weist sie solche Vorwürfe immer wieder zurück. Eine direkte Reaktion der AfD auf Melnyks Interview nennen beide Berichte nicht.",
+   "sources": [
+    {
+     "url": "https://www.news.de/politik/860297254/melnyk-bezeichnet-afd-als-fuenfte-kolonne-putins-wladimir-putin-news-der-dpa-aktuell-zu-krieg-konflikte-partei-und-afd/1/",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101592586/melnyk-nennt-afd-russlands-fuenfte-kolonne-in-der-bundesrepublik-.html",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Politik · Ukraine und AfD",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Kurz erklärt",
+    "accent": "amber",
+    "text": "Melnyk nennt die *AfD* Putins *fünfte Kolonne*.",
+    "bg": {
+     "kind": "photo",
+     "wiki": "Andrij Melnyk (Diplomat)",
+     "query": "Andrij Melnyk",
+     "person": true,
+     "focus": [
+      0.5,
+      0.2
+     ]
+    },
+    "source": "Quellen: RND, Tagesspiegel, AFP",
+    "beats": [
+     {
+      "say": "Andrij Melnyk nennt die AfD Putins fünfte Kolonne.",
+      "stage": 0
+     },
+     {
+      "say": "Was kann er belegen?",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Sie spiele Putin in die Hände",
+    "media": {
+     "kind": "photo",
+     "wiki": "Wladimir Putin",
+     "query": "Wladimir Putin",
+     "person": true
+    },
+    "source": "Quellen: RND, AFP",
+    "beats": [
+     {
+      "say": "Der frühere Botschafter der Ukraine sagt dem RND, sie spiele Putin in die Hände.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Mit Blumen empfangen",
+    "media": {
+     "kind": "photo",
+     "wiki": "Brandenburger Tor",
+     "query": "Brandenburger Tor"
+    },
+    "source": "Quellen: RND, Tagesspiegel",
+    "beats": [
+     {
+      "say": "Stünden russische Truppen vor Berlin, würde die AfD sie laut Melnyk sogar mit Blumen empfangen.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Belege hat er nicht",
+    "media": {
+     "kind": "photo",
+     "wiki": "Andrij Melnyk (Diplomat)",
+     "query": "Andrij Melnyk",
+     "person": true
+    },
+    "source": "Quellen: RND, Tagesspiegel, AFP",
+    "beats": [
+     {
+      "say": "Und er vermutet Geld aus Moskau.",
+      "stage": 0
+     },
+     {
+      "say": "Doch Belege dafür... hat er nach eigenen Angaben nicht.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Und was sagt die AfD?",
+    "media": {
+     "kind": "photo",
+     "wiki": "Tino Chrupalla",
+     "query": "Tino Chrupalla",
+     "person": true
+    },
+    "source": "Quelle: dpa",
+    "beats": [
+     {
+      "say": "Und was sagt die AfD?",
+      "stage": 0
+     },
+     {
+      "say": "Eine besondere Nähe zu Russland weist sie laut dpa zurück.",
+      "stage": 0
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Geht das zu weit oder hat er recht?",
+    "bg": {
+     "kind": "photo",
+     "wiki": "Andrij Melnyk (Diplomat)",
+     "query": "Andrij Melnyk",
+     "person": true
+    },
+    "lines": [
+     "Quellen: RND, Tagesspiegel, AFP, dpa",
+     "Stand: Samstagmittag",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Geht das zu weit oder hat er recht?",
+      "stage": 0
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "geprueft": 5,
+  "probleme": [],
+  "nicht_pruefbar": [
+   "RND-Interview selbst nicht geöffnet (Bezahlinhalt), Zitate über berichtende Medien geprüft.",
+   "Caption: 'keine direkte Antwort gefunden' ist eine eigene Rechercheaussage; in den vier geöffneten Artikeln fand sich keine direkte Reaktion."
+  ],
+  "agent": "unabhaengig",
+  "nachpruefung": "Erster Prüfer meldete zwei falsche dpa-Zuordnungen (Fakt 4 und Quellenzeile Szene 4). Behoben, zweiter Prüfer: ok, keine Probleme."
+ },
+ "cover_ms": 3300,
+ "titelbild_tag": "2026-12-26",
+ "titelbild_datei": "drafts/2026-12-26-melnyk-afd_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Sehr schnell gesprochen: 'Geht das zu weit oder hat er recht?…' (3.9 Wörter/s)"
+  ],
+  "werte": {
+   "dauer": 26.5,
+   "groesse_mb": 22.2,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.8,
+   "spitze_dbfs": -1.4,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 3.1
+  }
+ },
+ "render": {
+  "run_id": "51946045699",
+  "artifact": "reels-neu-3",
+  "ts": "2026-12-26T12:15:16+00:00"
+ }
+}
