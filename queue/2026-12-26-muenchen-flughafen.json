@@ -1,0 +1,376 @@
+{
+ "id": "2026-12-26-muenchen-flughafen",
+ "company": "Mutter und Tochter am Flughafen München",
+ "bereich": "news",
+ "reihe": "erklaert",
+ "urgency": "HEUTE",
+ "heikel": null,
+ "themen_tokens": [
+  "mutt",
+  "tocht",
+  "syri",
+  "offenbar",
+  "münch",
+  "flughaf",
+  "abgeschob",
+  "schob"
+ ],
+ "intern": "Interessant: Streit zwischen Gerichtsentscheidung und UN-Forderung, viele Redaktionen, laufende Entwicklung.",
+ "gespraech": "Trotz einer Eilentscheidung des UN-Kinderrechtsausschusses sind eine Mutter und ihre vierjährige Tochter offenbar nach Syrien zurückgeführt worden; Pro Asyl, SPD und Linke kritisieren das, das Gericht hatte den Behörden recht gegeben.",
+ "folge": null,
+ "experiment": null,
+ "erster_kommentar": "Sollte Deutschland auf eine Eilentscheidung aus Genf warten müssen? Was denkst du?",
+ "story": {
+  "text": "Sechs Wochen am Flughafen München. Dann schaltet sich *Genf* ein.",
+  "land": "DE"
+ },
+ "titelbild": {
+  "zeilen": [
+   "UN WILL *STOPP*",
+   "FLUG NACH SYRIEN"
+  ],
+  "land": [
+   "DE"
+  ],
+  "foto": {
+   "commons": "File:MunichAirport2010.jpg",
+   "query": "Munich Airport",
+   "kind": "photo"
+  }
+ },
+ "caption": "Ein UN-Ausschuss fordert den Stopp, doch eine Mutter und ihre vierjährige Tochter wurden laut Pro Asyl nach Syrien gebracht. Rund sechs Wochen saßen sie am Flughafen München fest. Das Verwaltungsgericht München wies ihre Klage laut dpa als offensichtlich unbegründet ab. Der Familiennachzug ist für Menschen mit subsidiärem Schutz wie den Vater bis Juli 2027 ausgesetzt. Pro Asyl spricht von einem Bruch des Völkerrechts. Der SPD-Abgeordnete Hakan Demir sagt laut dpa, rechtlich handle Deutschland möglicherweise richtig, moralisch aber nicht. Offiziell bestätigt war die Rückführung bis Samstagmittag nicht.\n\nWas sollte hier zählen, das Gericht oder der UN-Ausschuss?\n\nQuellen: dpa (Tagesspiegel, t-online), Pro Asyl, taz\nStand: Samstagnachmittag. Mit KI erstellt.\n\n#news #politik #münchen #asyl #syrien #migration",
+ "facts": [
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa forderte der UN-Ausschuss für die Rechte des Kindes in Genf an Heiligabend (24. Dezember 2026) in einer vorläufigen Eilentscheidung, die Rückführung einer Syrerin und ihrer vierjährigen Tochter nach Syrien auszusetzen, die Unterbringung am Flughafen München zu beenden und ein Wiedersehen mit dem Vater zu ermöglichen.",
+   "sources": [
+    {
+     "url": "https://tagesspiegel.de/politik/dpa-flughafen-munchen-mutter-und-tochter-haben-vermutlich-deutschland-verlassen-16453258.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/id_101592852/mutter-und-tochter-sollten-nach-syrien-zurueckgebracht-werden.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://muenchen.t-online.de/region/muenchen/id_101592434/un-will-syrerin-und-tochter-4-aus-haft-am-flughafen-muenchen-holen.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa landeten Mutter und Tochter am 14. November 2026 ohne gültige Papiere in München und durften nicht einreisen. Sie saßen rund sechs Wochen am Flughafen fest. Sie wollten zum Ehemann und Vater, der in Deutschland lebt.",
+   "sources": [
+    {
+     "url": "https://tagesspiegel.de/politik/dpa-flughafen-munchen-mutter-und-tochter-haben-vermutlich-deutschland-verlassen-16453258.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/id_101592852/mutter-und-tochter-sollten-nach-syrien-zurueckgebracht-werden.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa wies das Verwaltungsgericht München die Klage gegen die Einreiseverweigerung und die Ablehnung der Asylgesuche als offensichtlich unbegründet ab, ebenso einen Eilantrag. Es hielt die Unterbringung für angemessen und rechtmäßig.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/politik/dpa-nach-wochen-am-flughafen-munchen-mutter-mit-kleine-tochter-offenbar-nach-syrien-abgeschoben-16452718.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://muenchen.t-online.de/region/muenchen/id_101592434/un-will-syrerin-und-tochter-4-aus-haft-am-flughafen-muenchen-holen.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa ist der Familiennachzug für Menschen mit subsidiärem Schutz per Gesetz bis Juli 2027 ausgesetzt. Der Vater hat subsidiären Schutz.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/politik/dpa-nach-wochen-am-flughafen-munchen-mutter-mit-kleine-tochter-offenbar-nach-syrien-abgeschoben-16452718.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.mannheim24.de/politik-wirtschaft/flughafen-muenchen-syrische-familie-nach-syrien-zurueckgewiesen-zr-94654634.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://muenchen.t-online.de/region/muenchen/id_101592434/un-will-syrerin-und-tochter-4-aus-haft-am-flughafen-muenchen-holen.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa startete am Samstagvormittag (26. Dezember 2026) eine Linienmaschine von Syrian Airlines vom Flughafen München nach Damaskus. Laut Pro Asyl waren Mutter und Tochter an Bord. Eine offizielle Bestätigung gab es bis Samstagmittag nicht, Bundespolizei und Bundesinnenministerium äußerten sich nicht inhaltlich.",
+   "sources": [
+    {
+     "url": "https://tagesspiegel.de/politik/dpa-flughafen-munchen-mutter-und-tochter-haben-vermutlich-deutschland-verlassen-16453258.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/id_101592852/mutter-und-tochter-sollten-nach-syrien-zurueckgebracht-werden.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://taz.de/Deutsche-Migrationspolitik/!6240966/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Pro Asyl nennt die Rückführung einen „Akt der Unmenschlichkeit“ und einen Bruch des Völkerrechts.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/politik/dpa-nach-wochen-am-flughafen-munchen-mutter-mit-kleine-tochter-offenbar-nach-syrien-abgeschoben-16452718.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.mannheim24.de/politik-wirtschaft/flughafen-muenchen-syrische-familie-nach-syrien-zurueckgewiesen-zr-94654634.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://taz.de/Deutsche-Migrationspolitik/!6240966/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Der SPD-Abgeordnete Hakan Demir sagte laut dpa, rechtlich handle Deutschland möglicherweise richtig, moralisch aber nicht.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/politik/dpa-nach-wochen-am-flughafen-munchen-mutter-mit-kleine-tochter-offenbar-nach-syrien-abgeschoben-16452718.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.mannheim24.de/politik-wirtschaft/flughafen-muenchen-syrische-familie-nach-syrien-zurueckgewiesen-zr-94654634.html",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Politik · Asyl",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Kurz erklärt",
+    "accent": "red",
+    "text": "UN-Ausschuss will *Stopp*. Doch sie wurden laut Pro Asyl nach *Syrien* gebracht.",
+    "bg": {
+     "commons": "File:MunichAirport2010.jpg",
+     "query": "Munich Airport",
+     "kind": "photo"
+    },
+    "source": "Quellen: dpa, Pro Asyl",
+    "beats": [
+     {
+      "say": "Ein UN-Ausschuss will laut dpa den Stopp.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:United Nations Office at Geneva Flags.jpg",
+       "query": "United Nations Geneva"
+      },
+      "film": {
+       "vorrat": "zeitungsdruck",
+       "nur": "grund"
+      },
+      "wichtig": "stopp"
+     },
+     {
+      "say": "Doch Mutter und Tochter wurden laut Pro Asyl nach Syrien gebracht.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:MunichAirport2010.jpg",
+       "query": "Munich Airport"
+      },
+      "film": {
+       "vorrat": "berlin-hochhaus",
+       "nur": "grund"
+      },
+      "wichtig": "syrien"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Sechs Wochen am Flughafen",
+    "media": {
+     "commons": "File:Aerial view of Terminal 2 Satellite of Munich Airport (2).jpg",
+     "query": "Munich Airport Terminal",
+     "kind": "photo"
+    },
+    "source": "Quelle: dpa",
+    "beats": [
+     {
+      "say": "Laut dpa saßen sie sechs Wochen am Flughafen München fest.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Aerial view of Terminal 2 Satellite of Munich Airport (2).jpg",
+       "query": "Munich Airport Terminal"
+      },
+      "film": {
+       "vorrat": "berlin-museum",
+       "nur": "grund"
+      },
+      "wichtig": "sechs wochen"
+     },
+     {
+      "say": "Sie wollten demnach ohne gültige Papiere zum Vater.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Flughafen MUC Terminal 1 - Panorama.jpg",
+       "query": "Flughafen München Terminal"
+      },
+      "film": {
+       "vorrat": "berlin-strassen",
+       "nur": "grund"
+      },
+      "wichtig": "vater"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Klage abgewiesen",
+    "media": {
+     "wiki": "Justitia",
+     "query": "Justitia Statue",
+     "kind": "photo"
+    },
+    "source": "Quelle: dpa",
+    "beats": [
+     {
+      "say": "Das Gericht hat ihre Klage laut dpa abgewiesen.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Justitia",
+       "query": "Justitia Statue"
+      },
+      "film": {
+       "vorrat": "berlin-hochhaus",
+       "nur": "grund"
+      },
+      "wichtig": "abgewiesen"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Der UN-Ausschuss fordert",
+    "media": {
+     "commons": "File:Palace of Nations Geneva 20102014 02.jpg",
+     "query": "Palais des Nations Genf",
+     "kind": "photo"
+    },
+    "source": "Quelle: dpa",
+    "beats": [
+     {
+      "say": "An Heiligabend fordert der UN-Ausschuss laut dpa, die Rückführung auszusetzen.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Palace of Nations Geneva 20102014 02.jpg",
+       "query": "Palais des Nations Genf"
+      },
+      "film": {
+       "vorrat": "weihnachtsmarkt",
+       "nur": "grund"
+      },
+      "wichtig": "auszusetzen"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Nach Damaskus",
+    "media": {
+     "commons": "File:Umayyad Square, Damascus.jpg",
+     "query": "Damascus",
+     "kind": "photo"
+    },
+    "source": "Quellen: Pro Asyl, dpa",
+    "beats": [
+     {
+      "say": "Dann startet laut dpa ein Flugzeug nach Damaskus.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Turbine (Syrianair).jpg",
+       "query": "Syrian Air Airbus"
+      },
+      "film": {
+       "vorrat": "berlin-strassen",
+       "nur": "grund"
+      },
+      "wichtig": "damaskus"
+     },
+     {
+      "say": "Laut Pro Asyl waren beide an Bord. Die Behörden bestätigen das... nicht.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Umayyad Square, Damascus.jpg",
+       "query": "Damascus"
+      },
+      "film": {
+       "vorrat": "zeitungsdruck",
+       "nur": "grund"
+      },
+      "wichtig": "nicht"
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Gericht oder UN-Ausschuss: Was sollte zählen?",
+    "bg": {
+     "commons": "File:MunichAirport2010.jpg",
+     "query": "Munich Airport",
+     "kind": "photo"
+    },
+    "lines": [
+     "Quellen: dpa, Pro Asyl, taz",
+     "Stand: Samstagnachmittag",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Gericht oder UN-Ausschuss, was sollte zählen?",
+      "stage": 0,
+      "foto": {
+       "commons": "File:MunichAirport2010.jpg",
+       "query": "Munich Airport"
+      },
+      "film": {
+       "vorrat": "berlin-mitte",
+       "nur": "grund"
+      },
+      "wichtig": "zählen"
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "probleme": [],
+  "agent": "unabhaengig",
+  "vorherige_runden": [
+   {
+    "ok": false,
+    "geprueft": 7,
+    "probleme": [
+     "Fakten 1, 2, 3 und 5 (formale Regel 2, kein inhaltlicher Fehler): Als \"einordnung\" eingetragen, aber im Sprechtext nicht mit \"laut ...\" zugeschrieben. Betroffen: \"Ein UN-Ausschuss will den Stopp.\", \"Doch Mutter und Tochter wurden offenbar nach Syrien gebracht.\", \"Sechs Wochen lang saßen sie am Flughafen München fest.\", \"Sie wollten ohne gültige Papiere zum Vater in Deutschland.\", \"Doch das Gericht hat ihre Klage abgewiesen.\", \"An Heiligabend greift der UN-Ausschuss ein. Deutschland soll die Rückführung aussetzen.\", \"Am Samstag startet dann ein Flugzeug nach Damaskus.\" Die dpa steht dort nur in der Quellenzeile. Gesprochen zugeschrieben ist nur \"Laut Pro Asyl waren beide an Bord\". Inhaltlich decken die geöffneten Quellen alle diese Sätze."
+    ],
+    "nicht_pruefbar": [],
+    "agent": "unabhaengig"
+   }
+  ]
+ }
+}
