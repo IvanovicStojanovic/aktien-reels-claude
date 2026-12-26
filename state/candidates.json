@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25 23:23 UTC",
+ "stand": "2026-12-26 04:21 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2026-12-26",
@@ -12,123 +12,60 @@
  "heute_produziert": 0,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 1815,
+ "meldungen": 1834,
  "trends": {
   "google": [
-   "bauer sucht frau 2023 hans und elke",
-   "liz hurley",
-   "für eine handvoll dollar",
-   "alexandra daddario",
-   "quentin grimes",
-   "marcel anen",
-   "tour de france",
-   "bmw rückrufaktion",
-   "kim kardashian",
-   "jennifer aniston"
+   "doomsday",
+   "claude ai",
+   "iphone 18e",
+   "bmw rückruf brandgefahr",
+   "timberwolves – thunder",
+   "markt",
+   "nfl spielplan",
+   "seahawks – rams",
+   "tim allen",
+   "braunschweig schüsse"
   ],
   "x": [
    "Christmas",
    "Frohe Weihnachten",
+   "#BUFvsDEN",
    "#HeleneFischerShow",
-   "Heiligabend",
+   "Rams",
+   "#SmackDown",
    "Luftraum",
-   "Happy Holidays",
-   "Santa",
-   "Pflege",
-   "Merry Xmas",
-   "Finnland"
+   "Finnland",
+   "Jesus",
+   "Santa"
   ]
  },
  "kandidaten": [
   {
    "bereich": "news",
-   "thema": "Trotz Waffenruhe mit Russland: Ukrainisches Militär meldet viele Gefechte über Weihnachten",
+   "thema": "Video: Russland und Ukraine melden Verstöße gegen Waffenruhe",
    "kategorie": "Geopolitik",
-   "score": 22.0,
-   "urgency": "HEUTE",
-   "sources": 21,
-   "trend": [
-    "X-Trend: Waffenruhe"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "waffenruh",
-    "trotz",
-    "ukrain",
-    "gefecht",
-    "weihnacht",
-    "militär",
-    "meldet",
-    "htlich"
-   ],
-   "stichworte": [
-    "Waffenruhe",
-    "trotz",
-    "Ukraine",
-    "Gefechte",
-    "weihnachtliche",
-    "Militär"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Trotz Waffenruhe mit Russland: Ukrainisches Militär meldet viele Gefechte über Weihnachten",
-     "p": "ZDFheute",
-     "h": 0.7
-    },
-    {
-     "t": "Ukraine-Krieg: Gefechte trotz Weihnachts-Waffenruhe",
-     "p": "SRF",
-     "h": 2.8
-    },
-    {
-     "t": "Ukraine-Krieg: Gefechte trotz Waffenruhe",
-     "p": "ORF ON",
-     "h": 4.8
-    },
-    {
-     "t": "Ukraine-Krieg: Gefechte trotz Weihnachts-Waffenruhe",
-     "p": "SRF",
-     "h": 4.9
-    },
-    {
-     "t": "Trotz Waffenruhe zu Weihnachten: Russland greift Ukraine an",
-     "p": "Blick",
-     "h": 6.5
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Russland und die Ukraine werfen sich gegenseitig Verstöße gegen vereinbarte Waffenruhe vor",
-   "kategorie": "Geopolitik",
-   "score": 19.7,
+   "score": 15.7,
    "urgency": "HEUTE",
    "sources": 9,
-   "trend": [
-    "X-Trend: Waffenruhe"
-   ],
+   "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
     "waffenruh",
-    "verstöß",
     "ukrain",
+    "verstöß",
     "russland",
+    "meld",
     "kiew",
-    "inbart",
-    "vereinbar",
-    "werf"
+    "gegenseit",
+    "inbart"
    ],
    "stichworte": [
     "Waffenruhe",
-    "Verstöße",
     "Ukraine",
+    "Verstöße",
     "Russland",
+    "melden",
     "Kiew"
    ],
    "keywords": [],
@@ -137,29 +74,29 @@
     {
      "t": "Video: Russland und Ukraine melden Verstöße gegen Waffenruhe",
      "p": "MDR.de",
-     "h": 3.5
+     "h": 7.4
     },
     {
      "t": "Russland und die Ukraine werfen sich gegenseitig Verstöße gegen vereinbarte Waffenruhe vor",
      "p": "tagesschau.de",
-     "h": 4.1,
+     "h": 9.1,
      "u": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706876.html"
-    },
-    {
-     "t": "Russische Angriffe töten zwei Menschen in der Ukraine, Moskau und Kiew werfen sich Verstöße gegen Waffenruhe vor",
-     "p": "Nacionale",
-     "h": 4.4
-    },
-    {
-     "t": "ARTE Journal - 25/12/2026 - Hunderte Verstöße gegen Waffenruhe in Ukraine - Komplette Sendung",
-     "p": "ARTE.tv",
-     "h": 5.6
     },
     {
      "t": "Mariia Fedorova, ARD Kiew, zu den Verstößen gegen die vereinbarte Waffenruhe",
      "p": "tagesschau.de",
-     "h": 8.3,
+     "h": 13.2,
      "u": "https://www.tagesschau.de/video/video-1706792.html"
+    },
+    {
+     "t": "Mehrere Verletzte – Waffenruhe-Eklat! Russland und Ukraine melden Angriffe",
+     "p": "Heute",
+     "h": 13.7
+    },
+    {
+     "t": "Ukraine-Waffenruhe: Moskau und Kiew werfen sich gegenseitig zahlreiche Verstöße vor",
+     "p": "Berliner Zeitung",
+     "h": 14.7
     }
    ],
    "gross": true,
@@ -167,62 +104,58 @@
   },
   {
    "bereich": "news",
-   "thema": "Marschflugkörper aus Russland: Finnland hat wohl russischen Marschflugkörper abgeschossen",
+   "thema": "Die weihnachtliche Waffenruhe zwischen Russland und der Ukraine ist beendet, was Hoffnungen auf Friedensgesprä",
    "kategorie": "Geopolitik",
-   "score": 17.9,
+   "score": 15.1,
    "urgency": "HEUTE",
    "sources": 7,
-   "trend": [
-    "X-Trend: Finnland"
-   ],
+   "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "finnland",
-    "abgeschos",
-    "gkörp",
-    "marschflu",
-    "russisch",
-    "wohl",
-    "choss",
-    "russland"
+    "ukrain",
+    "weihnacht",
+    "beendet",
+    "waffenruh",
+    "htlich",
+    "gebracht",
+    "ukraine-k",
+    "weckt"
    ],
    "stichworte": [
-    "Finnland",
-    "abgeschossen",
-    "Marschflugkörper",
-    "russischen",
-    "wohl"
+    "Ukraine",
+    "weihnachtliche",
+    "beendet",
+    "Waffenruhe",
+    "gebracht"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Marschflugkörper aus Russland: Finnland hat wohl russischen Marschflugkörper abgeschossen",
-     "p": "zeit.de",
-     "h": 3.8,
-     "u": "https://www.zeit.de/politik/ausland/2026-12/marschflugkoerper-russland-finnland-abgeschoss-typ-ch-101-gxe"
+     "t": "Die weihnachtliche Waffenruhe zwischen Russland und der Ukraine ist beendet, was Hoffnungen auf Friedensgespräche im Jahr 2027 weckt.",
+     "p": "Vietnam.vn",
+     "h": 2.6
     },
     {
-     "t": "Marschflugkörper aus Russland: Finnland hat wohl russischen Marschflugkörper abgeschossen",
-     "p": "zeit.de",
-     "h": 3.8,
-     "u": "https://www.zeit.de/politik/ausland/2026-12/marschflugkoerper-russland-finnland-abgeschoss-typ-ch-101-gxe"
+     "t": "Weihnachts-Waffenruhe in der Ukraine beendet",
+     "p": "ZDFheute",
+     "h": 4.9
     },
     {
-     "t": "Marschflugkörper aus Russland: Finnland hat wohl russischen Marschflugkörper abgeschossen",
+     "t": "Ukraine-Krieg: Weihnachts-Waffenruhe in der Ukraine beendet",
      "p": "DIE ZEIT",
-     "h": 3.8
+     "h": 6.8
     },
     {
-     "t": "Marschflugkörper aus Russland: Finnland hat wohl russischen Marschflugkörper abgeschossen",
-     "p": "DIE ZEIT",
-     "h": 3.8
+     "t": "Ukraine-Krieg: Weihnachts-Waffenruhe in der Ukraine beendet",
+     "p": "Tagesspiegel",
+     "h": 7.2
     },
     {
-     "t": "Russischer Marschflugkörper abgeschossen – Nato-Abschreckung auf dem Prüfstand - Politik - SZ.de",
-     "p": "SZ.de",
-     "h": 5.3
+     "t": "Ukraine: Was die weihnachtliche Waffenruhe gebracht hat",
+     "p": "Grenchner Tagblatt",
+     "h": 14.0
     }
    ],
    "gross": true,
@@ -232,7 +165,7 @@
    "bereich": "news",
    "thema": "Finnland meldet weitere mutmaßliche Verletzung des Luftraums durch Russland",
    "kategorie": "Geopolitik",
-   "score": 14.2,
+   "score": 14.9,
    "urgency": "HEUTE",
    "sources": 4,
    "trend": [
@@ -243,46 +176,112 @@
    "kleinteilig": false,
    "tokens": [
     "finnland",
-    "luftraum",
-    "weiter",
-    "verletzun",
     "russland",
-    "aßlich",
     "meldet",
+    "luftraum",
+    "verletzun",
+    "weiter",
+    "aßlich",
     "mutmaßlic"
    ],
    "stichworte": [
     "Finnland",
+    "Russland",
+    "meldet",
     "Luftraums",
-    "weitere",
     "Verletzung",
-    "Russland"
+    "weitere"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Finnland meldet Luftraumverletzung durch Russland",
+     "p": "tagesschau.de",
+     "h": 1.5,
+     "u": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
+    },
+    {
+     "t": "Finnland meldet Luftraumverletzung durch Russland",
+     "p": "tagesschau.de",
+     "h": 1.5,
+     "u": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
+    },
+    {
      "t": "Finnland meldet weitere mutmaßliche Verletzung des Luftraums durch Russland",
      "p": "spiegel.de",
-     "h": 0.7,
+     "h": 5.7,
      "u": "https://www.spiegel.de/ausland/finnland-meldet-weitere-mutmassliche-verletzung-des-luftraums-durch-russland-a-b55841a8-d6c7-479b-a125-c9586230212a#ref=rss"
     },
     {
-     "t": "Finnland: Russisches Militärflugzeug offenbar in Finnlands Luftraum eingedrungen",
-     "p": "zeit.de",
-     "h": 0.9,
-     "u": "https://www.zeit.de/politik/ausland/2026-12/luftraumverletzung-finnland-russland-militaerflugzeug-antti-hakkanen"
+     "t": "Finnland meldet weitere mutmaßliche Verletzung des Luftraums durch Russland",
+     "p": "Spiegel",
+     "h": 5.7
     },
     {
-     "t": "Finnland: Ist der Marschflugkörper eine weitere Eskalation in Russlands hybridem Krieg?",
-     "p": "faz.net",
-     "h": 7.0,
-     "u": "https://www.faz.net/aktuell/politik/ukraine/russischer-marschflugkoerper-ueber-finnland-war-es-ein-gezielter-angriff-accg-201805484.html"
+     "t": "Finnland meldet weitere mutmaßliche Verletzung des Luftraums durch Russland",
+     "p": "Spiegel",
+     "h": 5.7
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Finnland: Abgeschossenes Flugobjekt wohl russischer Marschflugkörper",
+   "kategorie": "Geopolitik",
+   "score": 14.5,
+   "urgency": "HEUTE",
+   "sources": 5,
+   "trend": [
+    "X-Trend: Finnland"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "abgeschos",
+    "russisch",
+    "finnland",
+    "ossen",
+    "gkörp",
+    "marschflu",
+    "flugobjek",
+    "wohl"
+   ],
+   "stichworte": [
+    "Abgeschossenes",
+    "russischer",
+    "Finnland",
+    "Marschflugkörper"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Finnland: Abgeschossenes Flugobjekt wohl russischer Marschflugkörper",
+     "p": "ZDFheute",
+     "h": 3.3
     },
     {
-     "t": "NATO will Verteidigung nach Verletzung des finnischen Luftraums verstärken",
-     "p": "MarketScreener Schweiz",
-     "h": 11.5
+     "t": "Russischer Marschflugkörper abgeschossen – Nato-Abschreckung auf dem Prüfstand - Politik - SZ.de",
+     "p": "SZ.de",
+     "h": 10.3
+    },
+    {
+     "t": "Finnland: Abgeschossenes Flugobjekt war Russen-Marschflugkörper",
+     "p": "BILD",
+     "h": 12.5
+    },
+    {
+     "t": "Finnland identifiziert abgeschossenes Flugobjekt als höchstwahrscheinlich russische Drohne mit Sprengstoff",
+     "p": "SZ.de",
+     "h": 13.9
+    },
+    {
+     "t": "Finnland: Abgeschossenes Flugobjekt wohl russischer Marschflugkörper, von Kampfjet gestartet",
+     "p": "DW.com",
+     "h": 14.2
     }
    ],
    "gross": true,
@@ -292,9 +291,9 @@
    "bereich": "news",
    "thema": "Zwischenfall am Mittwoch: Finnland schießt russische Rakete ab - Nato reagiert",
    "kategorie": "Wissenschaft & Raumfahrt",
-   "score": 17.9,
+   "score": 22.5,
    "urgency": "HEUTE",
-   "sources": 8,
+   "sources": 12,
    "trend": [
     "X-Trend: Finnland",
     "X-Trend: Rakete"
@@ -306,18 +305,18 @@
     "russisch",
     "raket",
     "nato",
-    "mittwoch",
     "schießt",
     "reagiert",
-    "vorfall"
+    "mittwoch",
+    "reaktio"
    ],
    "stichworte": [
     "Finnland",
     "russische",
     "Rakete",
     "Nato",
-    "Mittwoch",
-    "schießt"
+    "schießt",
+    "reagiert"
    ],
    "keywords": [
     "kurssprung"
@@ -325,29 +324,29 @@
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Reaktion der NATO, nachdem eine unbekannte Rakete 35 Minuten nach Finnland einschlug.",
+     "p": "Vietnam.vn",
+     "h": 2.8
+    },
+    {
+     "t": "Russische Rakete über Finnland: NATO verstärkt Schutz an der Ostflanke",
+     "p": "Dosya Haber",
+     "h": 6.8
+    },
+    {
+     "t": "Dan Neculăescu, Reaktion darauf, dass eine russische Rakete den finnischen Luftraum verletzt hat: „Ich bekräftige das unerschütterliche Enga",
+     "p": "Informat.ro",
+     "h": 11.8
+    },
+    {
      "t": "Russische Rakete über Finnland: Wie gefährlich ist der Vorfall?",
      "p": "SRF",
-     "h": 7.4
+     "h": 12.4
     },
     {
      "t": "NATO und die EU verurteilen den Vorfall in Finnland, nachdem die Luftwaffe ein als mögliche russische Rakete identifiziertes Objekt abgefang",
      "p": "Informat.ro",
-     "h": 8.8
-    },
-    {
-     "t": "Zwischenfall am Mittwoch: Finnland schießt russische Rakete ab - Nato reagiert",
-     "p": "Tagesspiegel",
-     "h": 9.3
-    },
-    {
-     "t": "Zwischenfall am Mittwoch: Finnland schießt russische Rakete ab - Nato reagiert",
-     "p": "Westdeutsche Zeitung",
-     "h": 9.3
-    },
-    {
-     "t": "Zwischenfall am Mittwoch: Finnland schießt russische Rakete ab - Nato reagiert",
-     "p": "Saarbrücker Zeitung",
-     "h": 9.3
+     "h": 13.8
     }
    ],
    "gross": true,
@@ -355,121 +354,118 @@
   },
   {
    "bereich": "news",
-   "thema": "Schwarz-rote Koalition - Reiche zu Reformen: „Erwartung noch einmal gestiegen“ - Wirtschaft - SZ.de",
-   "kategorie": "Politik Deutschland",
-   "score": 13.6,
+   "thema": "Iran: Anstieg der Zahl der verletzenden Schiffe, die mit Seeminen in der Straße von Hormus zusammenstießen, zu",
+   "kategorie": "Geopolitik",
+   "score": 12.2,
    "urgency": "WOCHE",
-   "sources": 6,
+   "sources": 5,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "reich",
-    "gestieg",
-    "koalitio",
-    "erwartung",
-    "reform",
-    "einmal",
-    "wirtschaf",
-    "schwarz-r"
+    "hormu",
+    "straß",
+    "öltank",
+    "iran",
+    "zwei",
+    "schiff",
+    "öffnet",
+    "bedingung"
    ],
    "stichworte": [
-    "Reiche",
-    "gestiegen",
-    "Koalition",
-    "Erwartung",
-    "Reformen",
-    "einmal"
+    "Hormus",
+    "Straße",
+    "Öltanker",
+    "Iran",
+    "zwei",
+    "Schiffen"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "„Erwartung noch einmal gestiegen“: Reiche sieht Koalition unter Reformdruck",
-     "p": "myheimat.de",
-     "h": 4.4
+     "t": "Spannungen in der Straße von Hormus: Sechs Öltanker angegriffen",
+     "p": "Periskopi",
+     "h": 5.8
     },
     {
-     "t": "\"Erwartung nochmal gestiegen\": Wirtschaftsministerin Reiche kann Reform-Frust verstehen",
-     "p": "n-tv.de",
-     "h": 15.7,
-     "u": "https://www.n-tv.de/wirtschaft/Wirtschaftsministerin-Reiche-kann-Reform-Frust-verstehen-id31678463.html"
+     "t": "IRGC: Explosion von 2 Öltankern in der Straße von Hormus",
+     "p": "وكالة سبأ",
+     "h": 11.0
     },
     {
-     "t": "Reiche mahnt Koalition: Reformen müssen jetzt kommen, Streit enttäuscht Bürger",
-     "p": "upday News",
-     "h": 18.3
+     "t": "Seitenhieb der Revolutionsgarden auf US-Darstellung zum Verlust einer MQ-9-Drohne – Drei Öltanker geraten in der Straße von Hormus in Brand",
+     "p": "Parstoday English",
+     "h": 11.2
     },
     {
-     "t": "Schwarz-rote Koalition: Reiche zu Reformen: «Erwartung noch einmal gestiegen»",
-     "p": "DIE ZEIT",
-     "h": 18.4
+     "t": "Ausbruch eines Feuers in zwei anderen Öltankern östlich der Straße von Hormus",
+     "p": "وكالة سبأ",
+     "h": 14.1
     },
     {
-     "t": "Schwarz-rote Koalition - Reiche zu Reformen: „Erwartung noch einmal gestiegen“ - Wirtschaft - SZ.de",
-     "p": "SZ.de",
-     "h": 18.4
+     "t": "Iran erlaubt chinesischen Schiffen trotz der von den Vereinigten Staaten verhängten Seeblockade die Durchfahrt durch die Straße von Hormus",
+     "p": "Informat.ro",
+     "h": 14.4
     }
    ],
-   "gross": true,
-   "passt_zur_reihe": false
+   "gross": false,
+   "passt_zur_reihe": true
   },
   {
    "bereich": "news",
    "thema": "Ukraine-Krieg: Kurz nach Waffenruhe-Ende: Explosionen in Kiew gemeldet",
    "kategorie": "Geopolitik",
-   "score": 20.7,
+   "score": 19.0,
    "urgency": "HEUTE",
-   "sources": 9,
-   "trend": [
-    "X-Trend: Waffenruhe"
-   ],
+   "sources": 14,
+   "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
    "tokens": [
-    "kurz",
-    "kiew",
+    "osion",
     "explosion",
     "waffenruh",
-    "osion",
+    "kiew",
+    "kurz",
     "gemeldet",
-    "ukraine-k",
-    "weihnacht"
+    "ende",
+    "ukraine-k"
    ],
    "stichworte": [
-    "Kurz",
-    "Kiew",
     "Explosionen",
     "Waffenruhe-Ende",
+    "Kiew",
+    "Kurz",
     "gemeldet"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Russland attackiert Kiew kurz nach Ablauf der Weihnachts-Waffenruhe",
-     "p": "Investing.com Deutsch",
-     "h": 0.2
+     "t": "Kurz nach Waffenruhe-Ende: Explosionen in Kiew gemeldet",
+     "p": "Der Patriot",
+     "h": 2.1
+    },
+    {
+     "t": "Russland startete Luftangriffe auf Kiew, wobei es nach dem Ende der Waffenruhe zu einer Reihe von Explosionen kam.",
+     "p": "Vietnam.vn",
+     "h": 3.1
     },
     {
      "t": "Kurz nach Waffenruhe-Ende: Explosionen in Kiew gemeldet",
-     "p": "Vodafone live",
-     "h": 0.7
+     "p": "Sarganserländer",
+     "h": 4.8
     },
     {
      "t": "Kurz nach Waffenruhe-Ende: Explosionen in Kiew gemeldet",
-     "p": "Ludwigsburger Kreiszeitung",
-     "h": 0.7
+     "p": "blue News",
+     "h": 5.1
     },
     {
      "t": "Kurz nach Waffenruhe-Ende: Explosionen in Kiew gemeldet",
-     "p": "T-Online",
-     "h": 0.7
-    },
-    {
-     "t": "Ukraine-Krieg: Kurz nach Waffenruhe-Ende: Explosionen in Kiew gemeldet",
-     "p": "Tagesspiegel",
-     "h": 0.8
+     "p": "Kleine Zeitung",
+     "h": 5.3
     }
    ],
    "gross": true,
@@ -477,62 +473,61 @@
   },
   {
    "bereich": "news",
-   "thema": "Ukraine-Krieg aktuell: Waffenruhe offiziell beendet - Verstöße an der Front",
+   "thema": "Krieg gegen die Ukraine: Ukraine meldet Angriff auf Kyjiw nach Ende der Waffenruhe",
    "kategorie": "Geopolitik",
-   "score": 15.8,
+   "score": 18.5,
    "urgency": "HEUTE",
-   "sources": 7,
+   "sources": 9,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
    "tokens": [
-    "ukraine-k",
-    "weihnacht",
-    "beendet",
-    "offiziell",
-    "ukrain",
-    "aktuell",
     "waffenruh",
-    "ende"
+    "ukrain",
+    "angriff",
+    "meldet",
+    "verletzt",
+    "ende",
+    "krieg",
+    "kyjiw"
    ],
    "stichworte": [
-    "Ukraine-Krieg",
-    "Weihnachts-Waffenruhe",
-    "beendet",
-    "offiziell",
+    "Waffenruhe",
     "Ukraine",
-    "aktuell"
+    "Angriffe",
+    "meldet",
+    "Verletzten",
+    "Ende"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Ukraine-Krieg aktuell: Waffenruhe offiziell beendet - Verstöße an der Front",
-     "p": "T-Online",
-     "h": 0.6
+     "t": "Krieg in der Ukraine: Luftalarm und Angriffe auf Kyjiw nach Ende der Waffenruhe",
+     "p": "zeit.de",
+     "h": 0.6,
+     "u": "https://www.zeit.de/politik/ausland/2026-12/waffenruhe-ukraine-russland-feuerpause-angriffe"
     },
     {
-     "t": "Ukraine-Krieg: Weihnachts-Waffenruhe offiziell beendet",
-     "p": "spiegel.de",
-     "h": 1.4,
-     "u": "https://www.spiegel.de/ausland/ukraine-krieg-weihnachts-waffenruhe-offiziell-beendet-a-834859b8-cf08-4e01-8c7f-ea9a941a1862#ref=rss"
+     "t": "Neue Angriffe in der Ukraine kurz nach Ende der Waffenruhe",
+     "p": "come-on.de",
+     "h": 1.2
     },
     {
-     "t": "Ukraine-Krieg: Weihnachts-Waffenruhe offiziell beendet",
-     "p": "Spiegel",
-     "h": 1.4
+     "t": "Ende der 48-stündigen Waffenruhe zwischen Russland und der Ukraine: In Kiew heulen die Luftschutzsirenen.",
+     "p": "Vietnam.vn",
+     "h": 1.8
     },
     {
-     "t": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
-     "p": "tagesschau.de",
-     "h": 1.7,
-     "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html"
+     "t": "Krieg gegen die Ukraine: Ukraine meldet Angriff auf Kyjiw nach Ende der Waffenruhe",
+     "p": "zeit.de",
+     "h": 3.6,
+     "u": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog"
     },
     {
-     "t": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
-     "p": "tagesschau.de",
-     "h": 1.7,
-     "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html"
+     "t": "Kyjiws Bürgermeister meldet Raketenangriff auf die Stadt nach Ende der Weihnachts-Waffenruhe",
+     "p": "MarketScreener Schweiz",
+     "h": 4.7
     }
    ],
    "gross": true,
