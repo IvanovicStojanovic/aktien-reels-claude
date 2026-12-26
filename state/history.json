@@ -283,10 +283,10 @@
  {
   "company": "Rente mit 63",
   "date": "2026-12-26",
-  "ts": "2026-12-26T04:43:40+00:00",
+  "ts": "2026-12-26T06:08:27+00:00",
   "id": "2026-12-26-rente-63",
-  "status": "entwurf",
-  "media_id": null,
+  "status": "gepostet",
+  "media_id": "18024969203960386",
   "bereich": "news",
   "tokens": [
    "rente",
