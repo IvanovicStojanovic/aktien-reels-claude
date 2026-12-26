@@ -24,7 +24,7 @@
   "standard": "frage",
   "anleitung": "Endet mit einem konkreten Ausblick (was als Nächstes passiert, mit Datum)"
  },
- "caption": "Finnland hat am Mittwoch höchstwahrscheinlich einen russischen Marschflugkörper mit Sprengstoff abgeschossen. Laut Luftwaffe flog er auf ein Munitionslager zu. Hinweise auf einen gezielten Angriff sieht Präsident Stubb bisher nicht. Der Kreml will laut AFP erst eine Untersuchung abwarten. Am Freitagabend meldete Finnland schon den nächsten Verdacht.\n\nWie sollte die Nato auf solche Vorfälle reagieren?\n\nQuellen: Regierung Schweden (Erklärung der nordischen und baltischen Länder), Reuters, AP, AFP, dpa, Yle, ZDFheute, Daily Finland, TASS\nStand: Samstagmorgen. Mit KI erstellt.\n\n#news #finnland #nato #russland #geopolitik #europa",
+ "caption": "Finnland hat am Mittwoch höchstwahrscheinlich einen russischen Marschflugkörper mit Sprengstoff abgeschossen. Laut Luftwaffe flog er auf ein Munitionslager zu. Hinweise auf einen gezielten Angriff sieht Präsident Stubb bisher nicht. Der Kreml will laut AFP erst eine Untersuchung abwarten. Am Freitagabend meldete Finnland schon den nächsten Verdacht.\n\nWie sollte die Nato auf solche Vorfälle reagieren?\n\nQuellen: Regierung Schweden (Erklärung der nordischen und baltischen Länder), Reuters, AP, AFP, dpa, Yle, ZDFheute, Daily Finland, TASS\nStand: Samstagmorgen. Mit KI erstellt.\nTitelbild: Foto von Ronnie Macdonald from Chelmsford, United Kingdom · CC BY 2.0 · Wikimedia Commons\n\n#news #finnland #nato #russland #geopolitik #europa",
  "erster_kommentar": "Hat Finnland richtig reagiert, oder hättest du anders entschieden?",
  "story": {
   "text": "Ein Flugobjekt über Finnland. Und dann steigen die *Kampfjets* auf.",
@@ -387,5 +387,47 @@
     "agent": "unabhaengig"
    }
   ]
+ },
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 1: Satz 1 Objekt -> ok",
+  "Szene 2: Satz 1 Foto -> ok",
+  "Szene 4: Satz 1 Foto -> ok",
+  "Szene 5: Satz 1 Foto -> ok",
+  "Szene 6: Satz 1 Foto -> ok",
+  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A"
+ ],
+ "cover_ms": 5580,
+ "titelbild_tag": "2026-12-26",
+ "titelbild_datei": "drafts/2026-12-26-finnland-rakete_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [],
+  "werte": {
+   "dauer": 29.0,
+   "groesse_mb": 33.9,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.8,
+   "spitze_dbfs": -4.3,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.82
+  }
+ },
+ "render": {
+  "run_id": "51896879765",
+  "artifact": "reels-48",
+  "ts": "2026-12-26T04:34:49+00:00"
  }
 }
