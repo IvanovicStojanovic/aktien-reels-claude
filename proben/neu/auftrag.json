@@ -71,21 +71,21 @@
   },
   {
    "kind": "einordnung",
-   "text": "Laut Tagesspiegel und AFP sagte Melnyk: Stünden russische Truppen vor Berlin, würde die AfD ihnen den Schlüssel zur Hauptstadt „auf einem silbernen oder braunen Tablett“ servieren und die Soldaten „mit Blumen in Empfang nehmen“. Das ist ein gedachtes Szenario Melnyks.",
+   "text": "Laut Tagesspiegel sagte Melnyk: Stünden russische Truppen vor Berlin, würde die AfD ihnen den Schlüssel zur Hauptstadt „auf einem silbernen oder braunen Tablett“ servieren und die Soldaten „mit Blumen in Empfang nehmen“. Das ist ein gedachtes Szenario Melnyks.",
    "sources": [
     {
      "url": "https://www.tagesspiegel.de/politik/ex-botschafter-der-ukraine-melnyk-nennt-afd-funfte-kolonne-putins-in-deutschland-16453223.html",
      "tier": "B"
     },
     {
-     "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101592586/melnyk-nennt-afd-russlands-fuenfte-kolonne-in-der-bundesrepublik-.html",
+     "url": "https://web.de/magazine/politik/russland-krieg-ukraine/melnyk-attackiert-afd-putins-fuenfte-kolonne-43087854",
      "tier": "B"
     }
    ]
   },
   {
    "kind": "einordnung",
-   "text": "Laut Tagesspiegel, AFP und dpa vermutet Melnyk, dass die AfD finanziell aus Moskau unterstützt wird. Belege dafür hat er nach eigenen Angaben nicht.",
+   "text": "Laut Tagesspiegel und AFP vermutet Melnyk, dass die AfD finanziell aus Moskau unterstützt wird. Belege dafür hat er nach eigenen Angaben nicht.",
    "sources": [
     {
      "url": "https://www.tagesspiegel.de/politik/ex-botschafter-der-ukraine-melnyk-nennt-afd-funfte-kolonne-putins-in-deutschland-16453223.html",
@@ -96,7 +96,7 @@
      "tier": "B"
     },
     {
-     "url": "https://www.news.de/politik/860297254/melnyk-bezeichnet-afd-als-fuenfte-kolonne-putins-wladimir-putin-news-der-dpa-aktuell-zu-krieg-konflikte-partei-und-afd/1/",
+     "url": "https://web.de/magazine/politik/russland-krieg-ukraine/melnyk-attackiert-afd-putins-fuenfte-kolonne-43087854",
      "tier": "B"
     }
    ]
@@ -190,7 +190,7 @@
      "query": "Andrij Melnyk",
      "person": true
     },
-    "source": "Quellen: RND, AFP, dpa",
+    "source": "Quellen: RND, Tagesspiegel, AFP",
     "beats": [
      {
       "say": "Und er vermutet Geld aus Moskau.",
@@ -245,5 +245,16 @@
     ]
    }
   ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "geprueft": 5,
+  "probleme": [],
+  "nicht_pruefbar": [
+   "RND-Interview selbst nicht geöffnet (Bezahlinhalt), Zitate über berichtende Medien geprüft.",
+   "Caption: 'keine direkte Antwort gefunden' ist eine eigene Rechercheaussage; in den vier geöffneten Artikeln fand sich keine direkte Reaktion."
+  ],
+  "agent": "unabhaengig",
+  "nachpruefung": "Erster Prüfer meldete zwei falsche dpa-Zuordnungen (Fakt 4 und Quellenzeile Szene 4). Behoben, zweiter Prüfer: ok, keine Probleme."
  }
 }
