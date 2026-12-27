@@ -16,7 +16,7 @@
  "gespraech": "VW-Warnstreiks, das Chip-Gesetz und vor allem der Streit um eine AfD-Prüfung liefen die ganze Woche in allen großen Redaktionen, und heute kündigen die Grünen dazu eine Abstimmung im Bundestag an.",
  "folge": null,
  "experiment": null,
- "caption": "VW, China und die AfD: drei Konflikte dieser Woche.\n\nDie IG Metall will bei VW ab Anfang Januar zu Warnstreiks aufrufen.\nDonald Trump will laut ZDFheute ein Gesetz gegen den Export starker KI-Chips nach China unterschreiben, Peking droht laut dpa mit Gegenmaßnahmen.\nDie Grünen bereiten laut dpa eine Abstimmung im Bundestag über eine AfD-Prüfung vor. Der Bundesrat hatte eine Prüfung gefordert, Kanzler Merz hält ein Verbotsverfahren laut dpa für falsch. AfD-Politiker Ulrich Siegmund nennt den Antrag der Länder laut dpa einen „Angriff auf unsere Demokratie“.\n\nWas war für dich die wichtigste Nachricht der Woche?\n\nQuellen: IG Metall, Bundesrat, ZDFheute, dpa, Handelsblatt\nStand: Sonntagnachmittag. Mit KI erstellt.\n\n#news #wochenrückblick #vw #china #afd #politik #deutschland",
+ "caption": "VW, China und die AfD: drei Konflikte dieser Woche.\n\nDie IG Metall will bei VW ab Anfang Januar zu Warnstreiks aufrufen.\nDonald Trump will laut ZDFheute ein Gesetz gegen den Export starker KI-Chips nach China unterschreiben, Peking droht laut dpa mit Gegenmaßnahmen.\nDie Grünen bereiten laut dpa eine Abstimmung im Bundestag über eine AfD-Prüfung vor. Der Bundesrat hatte eine Prüfung gefordert, Kanzler Merz hält ein Verbotsverfahren laut dpa für falsch. AfD-Politiker Ulrich Siegmund nennt den Antrag der Länder laut dpa einen „Angriff auf unsere Demokratie“.\n\nWas war für dich die wichtigste Nachricht der Woche?\n\nQuellen: IG Metall, Bundesrat, ZDFheute, dpa, Handelsblatt\nStand: Sonntagnachmittag. Mit KI erstellt.\nTitelbild: Foto von Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons\n\n#news #wochenrückblick #vw #china #afd #politik #deutschland",
  "erster_kommentar": "Welches Thema hat in dieser Woche bei euch am Tisch für Diskussionen gesorgt?",
  "story": {
   "text": "VW, China, AfD. Welcher *Streit* geht im neuen Jahr weiter?",
@@ -372,5 +372,62 @@
    "Fakt 7 (Einordnung): Zitat und Amt von Siegmund sind bei ZDFheute belegt. Die Zuschreibung an dpa in der Caption habe ich nicht geprüft, weil die ariva.de-Quelle nicht geöffnet wurde."
   ],
   "agent": "unabhaengig"
+ },
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 1: Satz 1 Foto -> ok",
+  "Szene 1: Satz 2 Foto -> ok",
+  "Szene 2: Satz 1 Foto -> ok",
+  "Szene 2: Satz 2 Foto -> ok",
+  "Szene 3: Satz 1 Foto -> ok",
+  "Szene 3: Satz 2 Foto -> ok",
+  "Szene 4: Satz 1 Foto -> ok",
+  "Szene 4: Satz 2 Foto fehlgeschlagen, Bild der Szene bleibt",
+  "Szene 5: Satz 1 Foto -> ok",
+  "Szene 6: Satz 1 Foto -> ok",
+  "Szene 1: Satz 1 Film -> ok",
+  "Szene 1: Satz 2 Film -> ok",
+  "Szene 2: Satz 1 Film -> ok",
+  "Szene 2: Satz 2 Film -> ok",
+  "Szene 4: Satz 1 Film -> ok",
+  "Szene 4: Satz 2 Film -> ok",
+  "Szene 5: Satz 1 Film -> ok",
+  "Szene 6: Satz 1 Film -> ok",
+  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 3: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons: kein freies Foto für Friedrich Merz (1 Treffer geprüft)"
+ ],
+ "cover_ms": 3860,
+ "titelbild_tag": "2026-12-27",
+ "titelbild_datei": "drafts/2026-12-27-wochenrueckblick_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Sehr schnell gesprochen: 'Es ist einer von drei Konflikten dieser …' (3.7 Wörter/s)"
+  ],
+  "werte": {
+   "dauer": 28.7,
+   "groesse_mb": 37.2,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.8,
+   "spitze_dbfs": -4.3,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.93
+  }
+ },
+ "render": {
+  "run_id": "52115419043",
+  "artifact": "reels-52",
+  "ts": "2026-12-27T13:30:04+00:00"
  }
 }
