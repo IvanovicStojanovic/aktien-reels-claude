@@ -1,0 +1,376 @@
+{
+ "id": "2026-12-27-wochenrueckblick",
+ "company": "Wochenrückblick",
+ "bereich": "news",
+ "reihe": "woche",
+ "urgency": "HEUTE",
+ "heikel": null,
+ "themen_tokens": [
+  "afd-prüfu",
+  "afd-verbo",
+  "warnstrei",
+  "ki-chip",
+  "wochenrückblick"
+ ],
+ "intern": "Interessant: drei große Streitthemen der Woche mit Wirkung über den Jahreswechsel, das AfD-Thema ist heute frisch.",
+ "gespraech": "VW-Warnstreiks, das Chip-Gesetz und vor allem der Streit um eine AfD-Prüfung liefen die ganze Woche in allen großen Redaktionen, und heute kündigen die Grünen dazu eine Abstimmung im Bundestag an.",
+ "folge": null,
+ "experiment": null,
+ "caption": "VW, China und die AfD: drei Konflikte dieser Woche.\n\nDie IG Metall will bei VW ab Anfang Januar zu Warnstreiks aufrufen.\nDonald Trump will laut ZDFheute ein Gesetz gegen den Export starker KI-Chips nach China unterschreiben, Peking droht laut dpa mit Gegenmaßnahmen.\nDie Grünen bereiten laut dpa eine Abstimmung im Bundestag über eine AfD-Prüfung vor. Der Bundesrat hatte eine Prüfung gefordert, Kanzler Merz hält ein Verbotsverfahren laut dpa für falsch. AfD-Politiker Ulrich Siegmund nennt den Antrag der Länder laut dpa einen „Angriff auf unsere Demokratie“.\n\nWas war für dich die wichtigste Nachricht der Woche?\n\nQuellen: IG Metall, Bundesrat, ZDFheute, dpa, Handelsblatt\nStand: Sonntagnachmittag. Mit KI erstellt.\n\n#news #wochenrückblick #vw #china #afd #politik #deutschland",
+ "erster_kommentar": "Welches Thema hat in dieser Woche bei euch am Tisch für Diskussionen gesorgt?",
+ "story": {
+  "text": "VW, China, AfD. Welcher *Streit* geht im neuen Jahr weiter?",
+  "land": "DE"
+ },
+ "titelbild": {
+  "zeilen": [
+   "VW, CHINA UND",
+   "DIE *AFD*"
+  ],
+  "land": [
+   "DE"
+  ],
+  "foto": {
+   "commons": "File:Wolfsburg, Volkswagenwerk -- 2009 -- 0822.jpg",
+   "query": "Volkswagen Werk Wolfsburg",
+   "kind": "photo"
+  }
+ },
+ "facts": [
+  {
+   "text": "Die Tarifkommission der IG Metall für Volkswagen hat am 21. Dezember 2026 einstimmig beschlossen, ab Anfang Januar zu Warnstreiks aufzurufen.",
+   "sources": [
+    {
+     "url": "https://berlin-brandenburg-sachsen.igmetall.de/aktuell/meldungen/2026/vw-tarifverhandlung",
+     "tier": "A"
+    },
+    {
+     "url": "https://zdfheute.de/wirtschaft/unternehmen/vw-warnstreik-108.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://boerse.de/nachrichten/ROUNDUP-VW-Tarifstreit-IG-Metall-macht-Weg-fuer-Warnstreiks-frei/38780892",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Laut IG Metall und dpa-AFX fordert VW Nullrunden für die Jahre 2027 und 2028, also zwei Jahre lang.",
+   "sources": [
+    {
+     "url": "https://www.igmetall.de/tarif/tarifrunden/tarifrunde-volkswagen-2026",
+     "tier": "A"
+    },
+    {
+     "url": "https://boerse.de/nachrichten/ROUNDUP-VW-Tarifstreit-IG-Metall-macht-Weg-fuer-Warnstreiks-frei/38780892",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut ZDFheute und dpa-AFX sagte US-Präsident Donald Trump am 24. Dezember 2026 dem Sender NBC, er werde das Gesetz zu Exporten von KI-Chips unterzeichnen. Unterschrieben ist es nach diesem Stand noch nicht. Es soll laut dpa-AFX verhindern, dass Nvidia und andere Hersteller leistungsstarke KI-Chips nach China liefern.",
+   "sources": [
+    {
+     "url": "https://www.zdfheute.de/wirtschaft/usa-trump-ki-chip-export-gesetz-unterschrift-china-100.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.onvista.de/news/2026/12-25-china-droht-den-usa-im-chipstreit-erneut-mit-gegenmassnahmen-0-10-26596918",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa-AFX drohte der Sprecher des chinesischen Außenministeriums in Peking am 25. Dezember 2026 mit „entschlossenen Gegenmaßnahmen“, falls die USA das Gesetz umsetzen.",
+   "sources": [
+    {
+     "url": "https://www.onvista.de/news/2026/12-25-china-droht-den-usa-im-chipstreit-erneut-mit-gegenmassnahmen-0-10-26596918",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.brusselstimes.com/news-contents/world-news/2464002/china-threatens-to-hit-back-after-trumps-announcement-on-chip-exports",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Der Bundesrat hat am 18. Dezember 2026 die Bundesregierung aufgefordert, eine Bund-Länder-Arbeitsgruppe einzurichten. Sie soll ergebnisoffen den Umgang mit der AfD prüfen, darunter ein Verbotsverfahren.",
+   "sources": [
+    {
+     "url": "https://dserver.bundestag.de/brd/2026/0741-26B.pdf",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.zdfheute.de/politik/deutschland/bundesrat-afd-verbot-pruefverfahren-beschluss-100.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa (27. Dezember 2026) bereiten die Grünen im Bundestag eine Abstimmung zur Prüfung eines AfD-Verbots vor. Das kündigte Fraktionschefin Katharina Dröge an. Der Ausgang ist offen. Kanzler Friedrich Merz (CDU) hält ein Verbotsverfahren laut dpa für falsch.",
+   "sources": [
+    {
+     "url": "https://www.handelsblatt.com/politik/deutschland/abgeordnete-sollen-entscheiden-gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor/100280382.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/parteien/id_101593400/gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa und ZDFheute nannte Ulrich Siegmund (AfD), Ministerpräsident von Sachsen-Anhalt, den Antrag der Länder einen „Angriff auf unsere Demokratie“.",
+   "sources": [
+    {
+     "url": "https://www.zdfheute.de/politik/deutschland/bundesrat-afd-verbot-pruefverfahren-beschluss-100.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.ariva.de/news/roundup-3-bundesrat-stimmt-fuer-arbeitsgruppe-zu-12246643",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Die Woche · VW, China, AfD",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Die Woche in 30 Sekunden",
+    "accent": "amber",
+    "text": "Bei *VW* drohen im Januar *Warnstreiks*.",
+    "bg": {
+     "commons": "File:Wolfsburg, Volkswagenwerk -- 2009 -- 0822.jpg",
+     "query": "Volkswagen Werk Wolfsburg",
+     "kind": "photo"
+    },
+    "source": "Quelle: IG Metall",
+    "beats": [
+     {
+      "say": "Bei VW drohen im Januar Warnstreiks.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Wolfsburg, Volkswagenwerk -- 2009 -- 0822.jpg",
+       "query": "Volkswagen Werk Wolfsburg"
+      },
+      "film": {
+       "vorrat": "berlin-strassen",
+       "nur": "grund"
+      },
+      "wichtig": "warnstreiks"
+     },
+     {
+      "say": "Es ist einer von drei Konflikten dieser Woche.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Berlin Reichstag BW 1.jpg",
+       "query": "Reichstag Berlin"
+      },
+      "film": {
+       "vorrat": "berlin-fernsehturm",
+       "nur": "grund"
+      },
+      "wichtig": "drei konflikten"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Einstimmig beschlossen",
+    "media": {
+     "commons": "File:VW ID.3 an Ladesäule Januar 2020.jpg",
+     "query": "VW ID.3",
+     "kind": "photo"
+    },
+    "source": "Quellen: IG Metall, dpa",
+    "beats": [
+     {
+      "say": "Die IG Metall hat den Aufruf einstimmig beschlossen.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:VW ID.3 an Ladesäule Januar 2020.jpg",
+       "query": "VW ID.3"
+      },
+      "film": {
+       "vorrat": "zeitungsdruck",
+       "nur": "grund"
+      },
+      "wichtig": "einstimmig"
+     },
+     {
+      "say": "VW will laut dpa zwei Jahre lang Nullrunden.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Wolfsburg, Volkswagenwerk -- 2009 -- 0822.jpg",
+       "query": "Volkswagen Werk Wolfsburg"
+      },
+      "film": {
+       "vorrat": "berlin-hochhaus",
+       "nur": "grund"
+      },
+      "wichtig": "nullrunden"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "KI-Chips für China",
+    "media": {
+     "wiki": "Donald Trump",
+     "query": "Donald Trump",
+     "person": true,
+     "kind": "photo"
+    },
+    "source": "Quellen: ZDFheute, dpa",
+    "beats": [
+     {
+      "say": "Trump will laut ZDF ein Gesetz gegen KI-Chips für China unterschreiben.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Donald Trump",
+       "query": "Donald Trump",
+       "person": true
+      },
+      "wichtig": "ki-chips",
+      "schild": {
+       "text": "Donald Trump",
+       "sub": "US-Präsident"
+      }
+     },
+     {
+      "say": "Peking droht laut dpa mit Gegenmaßnahmen.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Tiananmen and flag of the PRC 2010 April.jpg",
+       "query": "Tiananmen Beijing"
+      },
+      "wichtig": "gegenmaßnahmen"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "AfD-Verbot prüfen",
+    "media": {
+     "commons": "File:Bundesrat Plenarsaal 1.jpg",
+     "query": "Bundesrat Plenarsaal",
+     "kind": "photo"
+    },
+    "source": "Quellen: Bundesrat, dpa",
+    "beats": [
+     {
+      "say": "Der Bundesrat will ein AfD-Verbot prüfen lassen.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Bundesrat Plenarsaal 1.jpg",
+       "query": "Bundesrat Plenarsaal"
+      },
+      "film": {
+       "vorrat": "berlin-mitte",
+       "nur": "grund"
+      },
+      "wichtig": "afd-verbot"
+     },
+     {
+      "say": "Kanzler Merz hält ein Verbotsverfahren laut dpa für falsch.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Friedrich Merz",
+       "query": "Friedrich Merz",
+       "person": true
+      },
+      "film": {
+       "commons": "File:Conversation with Friedrich Merz, Leader of the Opposition, Federal Assembly of Germany - Davos 2025.webm",
+       "ab": 93.6,
+       "person": true
+      },
+      "wichtig": "falsch",
+      "schild": {
+       "text": "Friedrich Merz",
+       "sub": "Bundeskanzler, CDU"
+      }
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Abstimmung im Bundestag",
+    "media": {
+     "wiki": "Katharina Dröge",
+     "query": "Katharina Dröge",
+     "person": true,
+     "kind": "photo"
+    },
+    "source": "Quellen: dpa, Handelsblatt",
+    "beats": [
+     {
+      "say": "Jetzt bereiten die Grünen laut dpa eine Abstimmung im Bundestag vor.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Katharina Dröge",
+       "query": "Katharina Dröge",
+       "person": true
+      },
+      "film": {
+       "vorrat": "berlin-museum",
+       "nur": "grund"
+      },
+      "wichtig": "abstimmung",
+      "schild": {
+       "text": "Katharina Dröge",
+       "sub": "Fraktionschefin, Grüne"
+      }
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Welcher Konflikt betrifft dich am meisten?",
+    "bg": {
+     "commons": "File:Bundestag Plenarsaal 24.06.2023 2.jpg",
+     "query": "Bundestag Plenarsaal",
+     "kind": "photo"
+    },
+    "lines": [
+     "Quellen: IG Metall, Bundesrat, ZDFheute, dpa, Handelsblatt",
+     "Stand: Sonntagnachmittag",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Welcher Konflikt betrifft dich am meisten?",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Bundestag Plenarsaal 24.06.2023 2.jpg",
+       "query": "Bundestag Plenarsaal"
+      },
+      "film": {
+       "vorrat": "berlin-strassen",
+       "nur": "grund"
+      },
+      "wichtig": "betrifft"
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "geprueft": 3,
+  "probleme": [],
+  "nicht_pruefbar": [
+   "Fakt 2: Nullrunden 2027 und 2028 sind bei der IG Metall (Tier A) belegt. Die Zuschreibung an dpa im Sprechtext (\"laut dpa\") habe ich nicht geprüft, weil die boerse.de-Quelle wegen des Budgets von 5 WebFetch nicht geöffnet wurde.",
+   "Fakten 3 und 4 (Einordnung): auftragsgemäß nur die Zuschreibung mit \"laut ...\" geprüft (vorhanden), der Inhalt wurde nicht an der Quelle geprüft.",
+   "Fakt 7 (Einordnung): Zitat und Amt von Siegmund sind bei ZDFheute belegt. Die Zuschreibung an dpa in der Caption habe ich nicht geprüft, weil die ariva.de-Quelle nicht geöffnet wurde."
+  ],
+  "agent": "unabhaengig"
+ }
+}
