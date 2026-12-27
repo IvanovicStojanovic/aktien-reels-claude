@@ -466,7 +466,21 @@
    "szenen": 7,
    "dauer": 29.3,
    "experiment": null,
-   "reihe": "erklaert"
+   "reihe": "erklaert",
+   "h24": {
+    "views": 139,
+    "reach": 116,
+    "likes": 2,
+    "comments": 2,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 9081,
+    "ig_reels_video_view_total_time": 1089808,
+    "haltequote": 0.31,
+    "teilen_speichern_pro_1000": 17.2,
+    "abgerufen": "2026-12-27T06:32+00:00"
+   }
   },
   "2026-12-26-muenchen-flughafen": {
    "id": "2026-12-26-muenchen-flughafen",
@@ -488,5 +502,5 @@
    "reihe": "erklaert"
   }
  },
- "stand": "2026-12-26T22:24+00:00"
+ "stand": "2026-12-27T06:32+00:00"
 }
