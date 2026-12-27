@@ -301,17 +301,18 @@ class Ausgabe:
             if bild is not None:
                 dazu(abzug(bild, 520, 560, unterzeile=frei), W / 2 + 190, 615, 4, an, "druck")
             z = 170
-            while max(serif(z).getlength(x) for x in text.split()) > 860 or len(umbruch(text, serif(z), 880)) * z * 1.2 > 460:
+            davor = [x for x in w if x[0] < von - .05]
+            danach = w[len(davor) + len(text.split()):]
+            platz = 290 if len(danach) > 1 else 460  # ab 1310 steht der Rest des Satzes
+            while max(serif(z).getlength(x) for x in text.split()) > 860 or len(umbruch(text, serif(z), 880)) * z * 1.2 > platz:
                 z -= 6
             for i, zl in enumerate(umbruch(text, serif(z), 880)):
                 dazu(streifen(zl, z, "papier"), W / 2 - 30 + 40 * (i % 2), 1000 + i * z * 1.2, -2 + 3 * (i % 2), von + .16 * i, "stempel", 1.05)
             dazu(anfuehrung(), 190, 600, -4, an + .15, "druck")
-            davor = [x for x in w if x[0] < von - .05]
-            danach = w[len(davor) + len(text.split()):]
             s["block"] = bloecke(davor, wichtig, 1310, 1535, 96)
+            if s["block"]:  # der Untertitel macht dem Zitat Platz
+                s["block"][-1]["bis"] = von - .06
             if len(danach) > 1:  # nach dem Zitat geht der Satz weiter
-                if s["block"]:
-                    s["block"][-1]["bis"] = danach[0][0] - .06
                 s["block"] += bloecke(danach, wichtig, 1310, 1535, 96)
             if name:
                 dazu(schild(name, unter), 330, 850, 0, an + .3, "wisch", 1.08)
