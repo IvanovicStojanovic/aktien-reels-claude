@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-27 13:21 UTC",
+ "stand": "2026-12-27 17:55 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2026-12-27",
@@ -9,107 +9,44 @@
   "name": "Die Woche in 30 Sekunden",
   "anleitung": "Die drei wichtigsten Nachrichten der Woche, je eine Szene mit zwei kurzen Sätzen, höchstens 30 Sekunden. Die wichtigsten zählen, nicht unsere eigenen Reels; belegte Fakten aus reels_der_woche dürfen nach einem Aktualitätscheck wiederverwendet werden. company = \"Wochenrückblick\", bereich = \"news\"."
  },
- "heute_produziert": 1,
+ "heute_produziert": 2,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 1764,
+ "meldungen": 1788,
  "trends": {
   "google": [
-   "apple martin",
-   "schlägerei",
-   "vulkanherzen",
-   "chemnitz",
-   "alejandro garnacho",
-   "carl icahn",
-   "adam gawlas",
-   "wilmersdorf",
-   "twilight",
-   "yan diomande"
+   "steelers – panthers",
+   "falcons – buccaneers",
+   "johan heins",
+   "jarrad drizners",
+   "fast verheiratet",
+   "zara tindall",
+   "polizei hamburg",
+   "notfall",
+   "gta 6 für pc",
+   "jets – patriots"
   ],
   "x": [
    "Pro Asyl",
    "Einreise",
-   "Syrien",
    "Cuba",
    "Christmas",
-   "Abschiebung",
+   "Syrien",
    "Kuba",
+   "Abschiebung",
    "Weihnachten",
-   "Gesetze",
-   "Schönen Sonntag"
+   "Schönen Sonntag",
+   "Gesetze"
   ]
  },
  "kandidaten": [
   {
    "bereich": "news",
-   "thema": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
-   "kategorie": "Geopolitik",
-   "score": 14.9,
-   "urgency": "HEUTE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Kuba"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "kuba",
-    "einsatz",
-    "militärei",
-    "ugzeug",
-    "verlegt",
-    "tankflugz",
-    "ation",
-    "spekulati"
-   ],
-   "stichworte": [
-    "Kuba",
-    "Militäreinsatz",
-    "verlegt",
-    "Tankflugzeuge"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Spekulationen über einen möglichen Militäreinsatz der USA in Kuba",
-     "p": "tagesschau.de",
-     "h": 1.4,
-     "u": "https://www.tagesschau.de/video/video-1707246.html"
-    },
-    {
-     "t": "Karibik - Widerstand von Republikanern und Demokraten gegen möglichen US-Einsatz in Kuba",
-     "p": "Deutschlandfunk",
-     "h": 1.5
-    },
-    {
-     "t": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
-     "p": "tagesschau.de",
-     "h": 3.7,
-     "u": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html"
-    },
-    {
-     "t": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
-     "p": "tagesschau.de",
-     "h": 3.7,
-     "u": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html"
-    },
-    {
-     "t": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
-     "p": "tagesschau.de",
-     "h": 3.7
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Stresstest für die Koalition: Grüne bereiten Abstimmung zu AfD-Verbot im Bundestag vor",
+   "thema": "„Jetzt ist der Zeitpunkt gekommen“ – Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
    "kategorie": "Politik Deutschland",
-   "score": 14.6,
+   "score": 16.1,
    "urgency": "HEUTE",
-   "sources": 6,
+   "sources": 8,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
@@ -117,49 +54,167 @@
     "grüne",
     "bundestag",
     "abstimmun",
-    "bereit",
-    "afd-verbo",
     "afd-prüfu",
+    "bereit",
     "koalitio",
-    "stresstes"
+    "afd-verbo",
+    "gekomm"
    ],
    "stichworte": [
     "Grüne",
     "Bundestag",
     "Abstimmung",
+    "AfD-Prüfung",
     "bereiten",
-    "AfD-Verbotsverfahren",
-    "AfD-Prüfung"
+    "Koalition"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "„Jetzt ist der Zeitpunkt gekommen“ – Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
+     "p": "WELT",
+     "h": 4.0
+    },
+    {
      "t": "Belastungstest für Koalition: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
      "p": "spiegel.de",
-     "h": 0.4,
+     "h": 5.0,
      "u": "https://www.spiegel.de/politik/deutschland/belastungstest-fuer-koalition-gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor-a-dc9ec94b-15e7-4840-999c-6da9c5607556#ref=rss"
     },
     {
-     "t": "AfD-Verbotsverfahren im Bundestag: Grüne bereiten Abstimmung zu AfD-Prüfung vor",
-     "p": "taz.de",
-     "h": 2.5
-    },
-    {
-     "t": "AfD-Verbotsverfahren im Bundestag: Grüne bereiten Abstimmung zu AfD-Prüfung vor",
-     "p": "taz.de",
-     "h": 2.5
+     "t": "Belastungstest für Koalition: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
+     "p": "Spiegel",
+     "h": 5.0
     },
     {
      "t": "Deutschland Liveblog: Grüne wollen im Bundestag über AfD-Prüfung entscheiden",
      "p": "faz.net",
-     "h": 5.5,
+     "h": 10.1,
      "u": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-gruene-wollen-im-bundestag-ueber-afd-pruefung-entscheiden-faz-110093143.html"
     },
     {
      "t": "AfD-Verbotsverfahren: Grüne planen Abstimmung im Bundestag",
      "p": "Audimax.de",
-     "h": 6.5
+     "h": 11.1
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Kretschmer kritisiert die Bundesregierung von Merz: Koalitionsbruch von Schwarz-Rot wäre „Harakiri“",
+   "kategorie": "Politik Deutschland",
+   "score": 16.1,
+   "urgency": "HEUTE",
+   "sources": 8,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "kretschm",
+    "nsbruch",
+    "koalition",
+    "gierung",
+    "bundesreg",
+    "wäre",
+    "harakiri",
+    "schwarz-r"
+   ],
+   "stichworte": [
+    "Kretschmer",
+    "Koalitionsbruch",
+    "Bundesregierung",
+    "wäre"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Kretschmer warnt vor Koalitionsbruch: Ein Ende von Schwarz-Rot wäre politisches \"Harakiri\"",
+     "p": "Joyn",
+     "h": 5.7
+    },
+    {
+     "t": "Kretschmer kritisiert die Bundesregierung von Merz: Koalitionsbruch von Schwarz-Rot wäre „Harakiri“",
+     "p": "Soester Anzeiger",
+     "h": 8.7
+    },
+    {
+     "t": "Kretschmer kritisiert die Bundesregierung von Merz: Koalitionsbruch von Schwarz-Rot wäre „Harakiri“",
+     "p": "Chiemgau24",
+     "h": 8.7
+    },
+    {
+     "t": "Kretschmer kritisiert die Bundesregierung von Merz: Koalitionsbruch von Schwarz-Rot wäre „Harakiri“",
+     "p": "HNA",
+     "h": 8.7
+    },
+    {
+     "t": "Sachsens Landeschef Kretschmer: Bundesregierung muss liefern",
+     "p": "WEB.DE",
+     "h": 13.0
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Seitenhieb der Revolutionsgarden auf US-Darstellung zum Verlust einer MQ-9-Drohne – Drei Öltanker geraten in d",
+   "kategorie": "Geopolitik",
+   "score": 13.8,
+   "urgency": "WOCHE",
+   "sources": 6,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "hormu",
+    "straß",
+    "iran",
+    "tank",
+    "gerat",
+    "brand",
+    "öltank",
+    "washingto"
+   ],
+   "stichworte": [
+    "Hormus",
+    "Straße",
+    "Iran",
+    "Tanker",
+    "geraten",
+    "Brand"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Washington Institute: 39 Schiffe binnen 25 Tagen in der Straße von Hormus angegriffen",
+     "p": "Kurdistan TV",
+     "h": 2.3
+    },
+    {
+     "t": "Zwei weitere Tanker liefen in der Straße von Hormus auf Minen und brannten – Iran behauptet, sie hätten Warnungen ignoriert – Free Press",
+     "p": "Слободен печат",
+     "h": 5.3
+    },
+    {
+     "t": "Pistazienexporte aus Iran durch Störungen der Schifffahrt in der Straße von Hormus belastet",
+     "p": "CMB News",
+     "h": 8.6
+    },
+    {
+     "t": "USA werfen Iran vor, Mineinschläge bei Tankern zu erfinden - Eskalation im Hormus",
+     "p": "Howl.link",
+     "h": 16.9
+    },
+    {
+     "t": "Seitenhieb der Revolutionsgarden auf US-Darstellung zum Verlust einer MQ-9-Drohne – Drei Öltanker geraten in der Straße von Hormus in Brand",
+     "p": "Parstoday English",
+     "h": 21.9
     }
    ],
    "gross": true,
@@ -169,28 +224,28 @@
    "bereich": "news",
    "thema": "Lawinengefahr in Tirol: Viele Straßen in Österreich nach Schneefall gesperrt",
    "kategorie": "Klima & Wetter",
-   "score": 14.2,
-   "urgency": "HEUTE",
+   "score": 13.2,
+   "urgency": "WOCHE",
    "sources": 3,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
     "österreic",
+    "lawinenge",
     "ngefahr",
     "gesperrt",
-    "lawinenge",
     "schneefal",
-    "tirol",
     "straß",
-    "sonntag"
+    "tirol",
+    "streik"
    ],
    "stichworte": [
     "Österreich",
-    "gesperrt",
     "Lawinengefahr",
+    "gesperrt",
     "Schneefall",
-    "Tirol"
+    "Straßen"
    ],
    "keywords": [
     "arbeitskampf"
@@ -199,25 +254,81 @@
    "headlines": [
     {
      "t": "Lawinengefahr in Tirol: Viele Straßen in Österreich nach Schneefall gesperrt",
-     "p": "zeit.de",
-     "h": 1.0,
-     "u": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/lawinengefahr-tirol-strassensperren-schneefall-gxe"
+     "p": "DIE ZEIT",
+     "h": 5.6
     },
     {
      "t": "Lawinengefahr in Tirol: Viele Straßen in Österreich nach Schneefall gesperrt",
      "p": "DIE ZEIT",
-     "h": 1.0
+     "h": 5.6
     },
     {
      "t": "Kein Streik am Sonntag in Österreich – aber Stau und Wiener Stammstrecke gesperrt",
      "p": "myheimat.de",
-     "h": 9.5
+     "h": 14.1
     },
     {
      "t": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
      "p": "tagesschau.de",
-     "h": 30.0,
+     "h": 34.6,
      "u": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html"
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
+   "kategorie": "Wirtschaft",
+   "score": 12.9,
+   "urgency": "WOCHE",
+   "sources": 3,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "industrie",
+    "betrieb",
+    "jeder",
+    "viert",
+    "stell",
+    "konjunktu",
+    "streicht",
+    "umfrag"
+   ],
+   "stichworte": [
+    "Industriebetrieb",
+    "Jeder",
+    "vierte",
+    "Stellen",
+    "Konjunkturumfrage"
+   ],
+   "keywords": [
+    "stellenabbau"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "DIHK-Umfrage: Über jeder vierte Industriebetrieb baut Stellen ab",
+     "p": "Dosya Haber",
+     "h": 3.2
+    },
+    {
+     "t": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
+     "p": "tagesschau.de",
+     "h": 3.9,
+     "u": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html"
+    },
+    {
+     "t": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
+     "p": "tagesschau.de",
+     "h": 4.8
+    },
+    {
+     "t": "Industriebetriebe in Deutschland: Wirtschaftsverbände gehen von weiterem Abbau von Industriejobs aus",
+     "p": "DIE ZEIT",
+     "h": 6.0
     }
    ],
    "gross": false,
@@ -227,27 +338,28 @@
    "bereich": "news",
    "thema": "Bus, S- und U-Bahn: Tickets im öffentlichen Nahverkehr werden teurer – auch Deutschlandticket kostet ab Januar",
    "kategorie": "Geld & Alltag",
-   "score": 13.7,
+   "score": 12.4,
    "urgency": "WOCHE",
-   "sources": 4,
+   "sources": 3,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "teur",
     "deutschla",
-    "januar",
+    "teur",
     "dticket",
-    "nahverkeh",
+    "kostet",
+    "januar",
+    "öpnv-tick",
     "tlich",
-    "öffentlic",
-    "kostet"
+    "ticket"
    ],
    "stichworte": [
-    "teurer",
     "Deutschlandticket",
+    "teurer",
+    "kostet",
     "Januar",
-    "Nahverkehr"
+    "ÖPNV-Tickets"
    ],
    "keywords": [
     "marke_im_wandel"
@@ -255,24 +367,19 @@
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "ÖPNV-Tickets werden 2027 teurer: Deutschlandticket kostet 66,80 Euro",
+     "p": "aktien.news",
+     "h": 1.4
+    },
+    {
      "t": "Bus, S- und U-Bahn: Tickets im öffentlichen Nahverkehr werden teurer – auch Deutschlandticket kostet ab Januar mehr",
      "p": "WELT",
-     "h": 2.9
+     "h": 7.5
     },
     {
      "t": "Deutschlandticket wird teurer: Ab Januar steigt der Monatspreis für Pendler auf 66,80 Euro",
      "p": "Merkur.de",
-     "h": 6.0
-    },
-    {
-     "t": "Fahrpreise im Nahverkehr: Bus- und Bahnfahrten werden 2027 vielerorts wieder teurer",
-     "p": "STERN.de",
-     "h": 10.1
-    },
-    {
-     "t": "Was wird ab Januar 2027 teurer? Deutschlandticket, Porto, Sprit und Zigaretten im Überblick",
-     "p": "Nacionale",
-     "h": 23.7
+     "h": 10.6
     }
    ],
    "gross": false,
@@ -280,179 +387,64 @@
   },
   {
    "bereich": "news",
-   "thema": "Max Verstappen erwog 2026 seinen Rücktritt aus der Formel 1",
-   "kategorie": "Sport",
-   "score": 13.5,
-   "urgency": "WOCHE",
-   "sources": 5,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "rücktritt",
-    "formel",
-    "verstapp",
-    "sein",
-    "fernando",
-    "alonso",
-    "erwog",
-    "dicht"
-   ],
-   "stichworte": [
-    "Rücktritt",
-    "Formel",
-    "Verstappen",
-    "seinen",
-    "Fernando",
-    "Alonso"
-   ],
-   "keywords": [
-    "fuehrungswechsel"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Formel 1: So nah war Max Verstappen 2026 am Rücktritt",
-     "p": "SPORT1",
-     "h": 0.9
-    },
-    {
-     "t": "Max Verstappen erwog 2026 seinen Rücktritt aus der Formel 1",
-     "p": "KarloBag.eu",
-     "h": 1.2
-    },
-    {
-     "t": "So dicht stand Max Verstappen 2026 vor dem Rücktritt aus der Formel 1",
-     "p": "Formel1.de",
-     "h": 1.6
-    },
-    {
-     "t": "Fernando Alonso: Das Tempo entscheidet über seinen Rücktritt",
-     "p": "KarloBag.eu",
-     "h": 13.8
-    },
-    {
-     "t": "„Ich werde wissen, wann der Zeitpunkt richtig ist“: Max Verstappen spricht offen über seinen F1-Rücktritt",
-     "p": "Lente Desportiva",
-     "h": 20.4
-    }
-   ],
-   "gross": false,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Kretschmer kritisiert die Bundesregierung von Merz: Koalitionsbruch von Schwarz-Rot wäre „Harakiri“",
-   "kategorie": "Politik Deutschland",
-   "score": 13.2,
-   "urgency": "WOCHE",
-   "sources": 5,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "kretschm",
-    "gierung",
-    "bundesreg",
-    "harakiri",
-    "nsbruch",
-    "wäre",
-    "koalition",
-    "schwarz-r"
-   ],
-   "stichworte": [
-    "Kretschmer",
-    "Bundesregierung",
-    "Harakiri",
-    "wäre"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Kretschmer warnt vor Koalitionsbruch: Ein Ende von Schwarz-Rot wäre politisches \"Harakiri\"",
-     "p": "Joyn",
-     "h": 1.1
-    },
-    {
-     "t": "Kretschmer kritisiert die Bundesregierung von Merz: Koalitionsbruch von Schwarz-Rot wäre „Harakiri“",
-     "p": "Soester Anzeiger",
-     "h": 4.1
-    },
-    {
-     "t": "Kretschmer warnt vor Bruch der schwarz-roten Bundesregierung",
-     "p": "Bad Honnef heute",
-     "h": 13.3
-    },
-    {
-     "t": "Bundesregierung: Kretschmer: Koalitionsbruch im Bund wäre «Harakiri»",
-     "p": "DIE ZEIT",
-     "h": 13.4
-    },
-    {
-     "t": "Bundesregierung: Kretschmer: Koalitionsbruch im Bund wäre «Harakiri»",
-     "p": "DIE ZEIT",
-     "h": 13.4
-    }
-   ],
-   "gross": false,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "20 Kilometer tief im Nato-Gebiet: Russische Drohne stürzt in Polen ab",
+   "thema": "Besucher niedergetrampelt: Mindestens 21 Tote bei Gedränge vor Konzert in Kamerun",
    "kategorie": "Geopolitik",
-   "score": 18.8,
+   "score": 14.6,
    "urgency": "HEUTE",
-   "sources": 11,
+   "sources": 6,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
    "tokens": [
-    "polen",
-    "drohn",
+    "tote",
+    "kameru",
+    "konzert",
+    "mindesten",
+    "angriff",
     "russisch",
-    "stürzt",
-    "nato",
-    "unfall",
-    "mehrer",
-    "tief"
+    "enpanik",
+    "massenpan"
    ],
    "stichworte": [
-    "Polen",
-    "Drohne",
-    "Russische",
-    "stürzt",
-    "Nato",
-    "Unfall"
+    "Tote",
+    "Kamerun",
+    "Konzert",
+    "Mindestens",
+    "Angriffen",
+    "russischen"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Schlimmer Unfall im Circus Krone: Artist stürzt mehrere Meter tief",
-     "p": "Merkur.de",
-     "h": 4.3
+     "t": "Besucher niedergetrampelt: Mindestens 21 Tote bei Gedränge vor Konzert in Kamerun",
+     "p": "zeit.de",
+     "h": 0.8,
+     "u": "https://www.zeit.de/news/2026-12/27/mindestens-21-tote-bei-gedraenge-vor-konzert-in-kamerun"
     },
     {
-     "t": "Auto fährt in Gegenverkehr: Mehrere Schwerverletzte bei Unfall am zweiten Weihnachtstag",
-     "p": "NDR.de",
-     "h": 4.9
+     "t": "Kamerun: Mehr als 20 Tote bei Konzert in Kamerun",
+     "p": "tagesschau.de",
+     "h": 1.9,
+     "u": "https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html"
     },
     {
-     "t": "20 Kilometer tief im Nato-Gebiet: Russische Drohne stürzt in Polen ab",
-     "p": "BILD",
-     "h": 5.8
+     "t": "Kamerun: Mehr als 20 Tote bei Konzert in Kamerun",
+     "p": "tagesschau.de",
+     "h": 1.9,
+     "u": "https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html"
     },
     {
-     "t": "20 Kilometer tief im Nato-Gebiet: Russische Drohne stürzt in Polen ab",
-     "p": "BILD",
-     "h": 5.8
+     "t": "Mindestens vier Tote bei russischen Angriffen in der Ukraine",
+     "p": "tagesschau.de",
+     "h": 2.6,
+     "u": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html"
     },
     {
-     "t": "Ukraine-Krieg aktuell: Russische Drohne stürzt in Polen ab – Blackout in Dnipro",
-     "p": "Frankfurter Rundschau",
-     "h": 6.2
+     "t": "Mindestens vier Tote bei russischen Angriffen in der Ukraine",
+     "p": "tagesschau.de",
+     "h": 2.6,
+     "u": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html"
     }
    ],
    "gross": true,
@@ -460,59 +452,61 @@
   },
   {
    "bereich": "news",
-   "thema": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
+   "thema": "20 Kilometer tief im Nato-Gebiet: Russische Drohne stürzt in Polen ab",
    "kategorie": "Geopolitik",
-   "score": 17.7,
+   "score": 14.6,
    "urgency": "HEUTE",
-   "sources": 9,
+   "sources": 6,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
    "tokens": [
-    "waffenruh",
+    "drohn",
+    "polen",
+    "russisch",
+    "tief",
+    "stürzt",
+    "nato",
     "ukrain",
-    "russland",
-    "ende",
-    "raket",
-    "greift",
-    "erneut",
-    "kiew"
+    "erlässt"
    ],
    "stichworte": [
-    "Waffenruhe",
-    "Ukraine",
-    "Russland",
-    "Ende",
-    "Raketen",
-    "greift"
+    "Drohne",
+    "Polen",
+    "Russische",
+    "tiefen",
+    "stürzt",
+    "Nato"
    ],
-   "keywords": [],
+   "keywords": [
+    "kurssturz"
+   ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Nuntius in der Ukraine zu Ende der Waffenruhe: Raketen in Kyiv",
-     "p": "Vatican News",
-     "h": 1.5
+     "t": "Krieg in der Ukraine: Absturz einer Drohne in Polen hinterlässt tiefen Krater – Ermittler finden Hinweise auf Explosion",
+     "p": "WELT",
+     "h": 4.5
     },
     {
-     "t": "Krieg in der Ukraine: Unmittelbar nach Ende der Waffenruhe greift Russland Kiew an",
-     "p": "NZZ",
-     "h": 2.6
+     "t": "Krieg in der Ukraine: Absturz einer Drohne in Polen hinterlässt tiefen Krater – Ermittler finden Hinweise auf Explosion",
+     "p": "WELT",
+     "h": 4.5
     },
     {
-     "t": "Waffenruhe beendet: Nach der kurzen Weihnachtsruhe fallen wieder Raketen auf die Ukraine",
-     "p": "DerWesten",
-     "h": 7.0
+     "t": "20 Kilometer tief im Nato-Gebiet: Russische Drohne stürzt in Polen ab",
+     "p": "BILD",
+     "h": 10.3
     },
     {
-     "t": "Russland überzieht Ukraine mit Raketen – Waffenruhe ist gerade eine Stunde zu Ende",
-     "p": "Joyn",
-     "h": 16.8
+     "t": "20 Kilometer tief im Nato-Gebiet: Russische Drohne stürzt in Polen ab",
+     "p": "BILD",
+     "h": 10.3
     },
     {
-     "t": "Waffenruhe beendet: Russland greift Kyjiw erneut mit Raketen an",
-     "p": "Dosya Haber",
-     "h": 17.5
+     "t": "Polen wirft russischen Drohnen die Verletzung seines Luftraums vor und fordert die NATO auf, die Verteidigung zu verstärken.",
+     "p": "Vietnam.vn",
+     "h": 11.7
     }
    ],
    "gross": true,
