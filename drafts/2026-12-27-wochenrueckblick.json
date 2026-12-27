@@ -429,5 +429,13 @@
   "run_id": "52115419043",
   "artifact": "reels-52",
   "ts": "2026-12-27T13:30:04+00:00"
+ },
+ "sichtkontrolle": {
+  "ok": false,
+  "probleme": [
+   "Szene 5: Der Untertitel \"eine Abstimmung\" verdeckt die Quellenzeile \"Quellen: dpa, Handelsblatt\" (etwa Sekunde 24). Grund: drei Nachweiszeilen statt zwei."
+  ],
+  "durch": "claude",
+  "ts": "2026-12-27T13:30:45+00:00"
  }
 }
