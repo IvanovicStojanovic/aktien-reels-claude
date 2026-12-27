@@ -1,418 +1,296 @@
 {
- "stand": "2026-12-27 04:21 UTC",
+ "stand": "2026-12-27 11:39 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2026-12-27",
   "tag": "So",
-  "platz": "morgen",
-  "reihe": "erklaert",
-  "name": "Kurz erklärt",
-  "anleitung": "Die wichtigste Nachricht des Tages, verständlich erklärt, immer mit der Folge für den Zuschauer."
+  "platz": "nachmittag",
+  "reihe": "woche",
+  "name": "Die Woche in 30 Sekunden",
+  "anleitung": "Die drei wichtigsten Nachrichten der Woche, je eine Szene mit zwei kurzen Sätzen, höchstens 30 Sekunden. Die wichtigsten zählen, nicht unsere eigenen Reels; belegte Fakten aus reels_der_woche dürfen nach einem Aktualitätscheck wiederverwendet werden. company = \"Wochenrückblick\", bereich = \"news\"."
  },
- "heute_produziert": 0,
+ "heute_produziert": 1,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 1761,
+ "meldungen": 1746,
  "trends": {
   "google": [
-   "h&m",
-   "steuer",
-   "sogenannte pufferzonen",
-   "vikings – commanders",
-   "magic – raptors",
-   "nets – pelicans",
-   "laura wontorra babybauch",
-   "denise richards",
-   "avengers 6: secret wars",
-   "jazz – pacers"
+   "singulus aktie",
+   "arved fuchs",
+   "kim min-jae",
+   "meteorologie",
+   "nico patschinski",
+   "al pacino",
+   "mette-marit",
+   "facharzt",
+   "rey mysterio",
+   "frank ocean"
   ],
   "x": [
-   "Christmas",
-   "Weihnachten",
-   "Syrien",
    "Einreise",
+   "Pro Asyl",
+   "Syrien",
    "Cuba",
-   "Malediven",
-   "#traumschiff",
-   "weihnachtstag",
+   "Christmas",
    "Abschiebung",
-   "Pro Asyl"
+   "Weihnachten",
+   "Kuba",
+   "Malediven",
+   "Gesetze"
   ]
  },
  "kandidaten": [
   {
    "bereich": "news",
-   "thema": "Polen: Russische Drohne verletzt Luftraum des Nato-Lands",
+   "thema": "Waffenruhe beendet: Nach der kurzen Weihnachtsruhe fallen wieder Raketen auf die Ukraine",
    "kategorie": "Geopolitik",
-   "score": 14.9,
-   "urgency": "HEUTE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Luftraum"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "luftraum",
-    "drohn",
-    "russisch",
-    "polnisch",
-    "nato-land",
-    "verletzt",
-    "polen",
-    "vorfall"
-   ],
-   "stichworte": [
-    "Luftraum",
-    "Drohne",
-    "Russische",
-    "polnischen",
-    "Nato-Lands",
-    "verletzt"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Französische Rafale-Kampfjets schossen eine Drohne ab, die in den lettischen Luftraum eingedrungen war.",
-     "p": "Vietnam.vn",
-     "h": 1.8
-    },
-    {
-     "t": "Nach Vorfall über Ostsee: Nun russische Drohne im polnischen Luftraum",
-     "p": "T-Online",
-     "h": 7.0
-    },
-    {
-     "t": "Nach Vorfall über Ostsee: Nun russische Drohne im polnischen Luftraum",
-     "p": "T-Online",
-     "h": 7.0
-    },
-    {
-     "t": "Russische Drohne gerät in polnischen Luftraum",
-     "p": "Watson",
-     "h": 7.3
-    },
-    {
-     "t": "Polen: Russische Drohne verletzt Luftraum des Nato-Lands",
-     "p": "spiegel.de",
-     "h": 7.8,
-     "u": "https://www.spiegel.de/ausland/polen-russische-drohne-verletzt-luftraum-des-nato-lands-a-e2e28e08-006b-4f21-9d75-82ed3f1794a5#ref=rss"
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "USA: Spannungen mit Kuba – US-Luftwaffe verlegt Tankflugzeuge nach Florida",
-   "kategorie": "Geopolitik",
-   "score": 13.9,
-   "urgency": "WOCHE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Kuba"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "tankflugz",
-    "verlegt",
-    "florida",
-    "ugzeug",
-    "kuba",
-    "us-militä",
-    "spannung",
-    "usa"
-   ],
-   "stichworte": [
-    "Tankflugzeuge",
-    "verlegt",
-    "Florida",
-    "Kuba",
-    "US-Militär"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "USA: Spannungen mit Kuba – US-Luftwaffe verlegt Tankflugzeuge nach Florida",
-     "p": "sueddeutsche.de",
-     "h": 3.0,
-     "u": "https://www.sueddeutsche.de/politik/usa-news-liveblog-china-handelsstreit-kuba-li.3593852"
-    },
-    {
-     "t": "Kuba: US-Militär verlegt mehrere Tankflugzeuge nach Florida",
-     "p": "DIE ZEIT",
-     "h": 3.2
-    },
-    {
-     "t": "Flugdaten: In unmittelbare Nähe zu Kuba – US-Armee verlegt fast 20 Tankflugzeuge nach Florida",
-     "p": "WELT",
-     "h": 7.6
-    },
-    {
-     "t": "Kuba-Krise: US-Militär spricht von »Übungen« – Tankflugzeuge nach Florida verlegt",
-     "p": "spiegel.de",
-     "h": 11.2,
-     "u": "https://www.spiegel.de/ausland/kuba-krise-us-militaer-spricht-von-uebungen-tankflugzeuge-nach-florida-verlegt-a-58001b51-fdbc-4731-b2e9-c299f063a4d2#ref=rss"
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Ein Satz bringt die AfD-Debatte zum Entgleisen: Kanzler Merz brüskiert eigene CDU-Freunde",
-   "kategorie": "Politik Deutschland",
-   "score": 12.8,
+   "score": 13.8,
    "urgency": "WOCHE",
    "sources": 6,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "kanzl",
-    "merz",
-    "eigen",
-    "bundeskan",
-    "brüskiert",
-    "bringt",
-    "entgleis",
-    "satz"
-   ],
-   "stichworte": [
-    "Kanzler",
-    "Merz",
-    "eigene",
-    "Bundeskanzler",
-    "brüskiert",
-    "bringt"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Ein Satz bringt die AfD-Debatte zum Entgleisen: Kanzler Merz brüskiert eigene CDU-Freunde",
-     "p": "T-Online",
-     "h": 3.0
-    },
-    {
-     "t": "Bundeskanzler: Merz und die falsche Rede von der „ethnischen Säuberung“",
-     "p": "WELT",
-     "h": 4.0
-    },
-    {
-     "t": "Weihnachten bei Merz und Co. – der Kanzler hat eine besondere Regel",
-     "p": "DerWesten",
-     "h": 6.5
-    },
-    {
-     "t": ":newstime – Peru: Wie geht es für Kanzler Merz weiter?",
-     "p": "Joyn",
-     "h": 13.5
-    },
-    {
-     "t": "Rente ohne eigene Einzahlungen: So großzügig ist die Altersversorgung vom Bundeskanzler",
-     "p": "Yahoo Nachrichten",
-     "h": 17.2
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Kurz nach Waffenruhe: Russische Raketen treffen Kiew",
-   "kategorie": "Geopolitik",
-   "score": 12.5,
-   "urgency": "WOCHE",
-   "sources": 5,
-   "trend": [
-    "X-Trend: Rakete"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "kiew",
-    "raket",
     "waffenruh",
-    "treff",
-    "russisch",
-    "kurz",
+    "raket",
+    "ukrain",
+    "russland",
+    "weihnacht",
     "beendet",
-    "ttelbar"
+    "kurz",
+    "fall"
    ],
    "stichworte": [
-    "Kiew",
-    "Raketen",
     "Waffenruhe",
-    "treffen",
-    "Russische",
-    "Kurz"
+    "Raketen",
+    "Ukraine",
+    "Russland",
+    "Weihnachtsruhe",
+    "beendet"
    ],
-   "keywords": [],
+   "keywords": [
+    "kurssprung"
+   ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Unmittelbar nach Waffenruhe: Russische Raketen treffen Kiew",
-     "p": "faz.net",
-     "h": 12.7,
-     "u": "https://www.faz.net/video/kurz-nach-waffenruhe-russische-raketen-treffen-kiew-201806372.html"
+     "t": "Waffenruhe beendet: Nach der kurzen Weihnachtsruhe fallen wieder Raketen auf die Ukraine",
+     "p": "DerWesten",
+     "h": 5.3
     },
     {
-     "t": "Kurz nach Waffenruhe: Russische Raketen treffen Kiew",
-     "p": "FAZ",
-     "h": 12.7
+     "t": "Russland überzieht Ukraine mit Raketen – Waffenruhe ist gerade eine Stunde zu Ende",
+     "p": "Joyn",
+     "h": 15.1
     },
     {
-     "t": "Raketen auf Kiew kurz nach Ende der Weihnachts-Waffenruhe – mindestens elf Verletzte",
-     "p": "Newsflash24",
-     "h": 20.6
+     "t": "Waffenruhe beendet: Russland greift Kyjiw erneut mit Raketen an",
+     "p": "Dosya Haber",
+     "h": 15.8
     },
     {
-     "t": "„Bleiben Sie in Schutzräumen!“: Eine Stunde nach der Waffenruhe schlagen in Kiew wieder Raketen ein",
-     "p": "Gießener Anzeiger",
-     "h": 21.2
+     "t": "BR24 - Ukraine: Beschuss kurz nach der Waffenruhe - hier anschauen",
+     "p": "ARD Mediathek",
+     "h": 18.3
     },
     {
-     "t": "Waffenruhe beendet: Russische Raketen treffen Kiew",
-     "p": "WEB.DE",
-     "h": 22.8
+     "t": "Nach Weihnachtspause schießt Russland wieder mit Raketen",
+     "p": "Lippische Landes-Zeitung",
+     "h": 22.3
     }
    ],
    "gross": true,
-   "passt_zur_reihe": true
+   "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Finnland meldet erneut Verletzung seines Luftraums durch Russland",
+   "thema": "Bus, S- und U-Bahn: Tickets im öffentlichen Nahverkehr werden teurer – auch Deutschlandticket kostet ab Januar",
+   "kategorie": "Geld & Alltag",
+   "score": 15.0,
+   "urgency": "HEUTE",
+   "sources": 5,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "teur",
+    "dticket",
+    "januar",
+    "deutschla",
+    "nahverkeh",
+    "u-bah",
+    "kostet",
+    "öffentlic"
+   ],
+   "stichworte": [
+    "teurer",
+    "Januar",
+    "Deutschlandticket",
+    "Nahverkehr",
+    "U-Bahn"
+   ],
+   "keywords": [
+    "marke_im_wandel"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Bus, S- und U-Bahn: Tickets im öffentlichen Nahverkehr werden teurer – auch Deutschlandticket kostet ab Januar mehr",
+     "p": "WELT",
+     "h": 1.2
+    },
+    {
+     "t": "Deutschlandticket wird teurer: Ab Januar steigt der Monatspreis für Pendler auf 66,80 Euro",
+     "p": "Merkur.de",
+     "h": 4.4
+    },
+    {
+     "t": "Fahrpreise im Nahverkehr: Bus- und Bahnfahrten werden 2027 vielerorts wieder teurer",
+     "p": "STERN.de",
+     "h": 8.4
+    },
+    {
+     "t": "Was wird ab Januar 2027 teurer? Deutschlandticket, Porto, Sprit und Zigaretten im Überblick",
+     "p": "Nacionale",
+     "h": 22.0
+    },
+    {
+     "t": "Wichtige Änderung zum 1. Januar: Deutschlandticket wird teurer – erstmals greift die neue Preisformel",
+     "p": "Frankfurter Rundschau",
+     "h": 22.5
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
    "kategorie": "Geopolitik",
-   "score": 12.2,
+   "score": 13.7,
    "urgency": "WOCHE",
-   "sources": 4,
+   "sources": 3,
    "trend": [
-    "X-Trend: Finnland",
-    "X-Trend: Luftraum"
+    "X-Trend: Kuba"
    ],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "russland",
-    "finnland",
-    "meldet",
-    "luftraum",
-    "luftraumv",
-    "letzung",
-    "erneut",
-    "sein"
+    "kuba",
+    "einsatz",
+    "militärei",
+    "tankflugz",
+    "verlegt",
+    "ugzeug",
+    "nahe",
+    "spekulati"
    ],
    "stichworte": [
-    "Russland",
-    "Finnland",
-    "meldet",
-    "Luftraum",
-    "Luftraumverletzung"
+    "Kuba",
+    "Militäreinsatz",
+    "Tankflugzeuge",
+    "verlegt"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Finnland meldet erneut Verletzung seines Luftraums durch Russland",
+     "t": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
      "p": "tagesschau.de",
-     "h": 8.6,
-     "u": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707108.html"
+     "h": 2.0,
+     "u": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html"
     },
     {
-     "t": "Vorfälle in Nato-Staat - Irrtum oder Angriff? Russland verletzt erneut finnischen Luftraum",
-     "p": "SRF",
-     "h": 12.9
-    },
-    {
-     "t": "EU und NATO stehen Finnland bei, nachdem es eine russische Rakete abgeschossen hat, die in seinen Luftraum eingedrungen war",
-     "p": "Informat.ro",
-     "h": 13.2
-    },
-    {
-     "t": "Finnland meldet neue Luftraumverletzung durch Russland",
-     "p": "STERN.de",
-     "h": 20.4
-    },
-    {
-     "t": "Finnland meldet Luftraumverletzung durch Russland",
+     "t": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
      "p": "tagesschau.de",
-     "h": 25.5,
-     "u": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
+     "h": 2.0,
+     "u": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html"
+    },
+    {
+     "t": "Spekulationen über möglichen Militäreinsatz der USA in Kuba",
+     "p": "tagesschau.de",
+     "h": 2.9,
+     "u": "https://www.tagesschau.de/video/video-1707192.html"
+    },
+    {
+     "t": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
+     "p": "tagesschau.de",
+     "h": 2.9
+    },
+    {
+     "t": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
+     "p": "tagesschau.de",
+     "h": 2.9
     }
    ],
-   "gross": true,
-   "passt_zur_reihe": true
+   "gross": false,
+   "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Israel mit neuer Regierung: Wadephul an Israels Regierung: Gaza-Hilfe schnell umsetzen",
-   "kategorie": "Geopolitik",
-   "score": 12.5,
+   "thema": "„Jetzt ist der Zeitpunkt gekommen“ – Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
+   "kategorie": "Politik Deutschland",
+   "score": 12.2,
    "urgency": "WOCHE",
    "sources": 5,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "schnell",
-    "wadephul",
-    "gaza-hilf",
-    "umsetz",
-    "regierung",
-    "israel",
-    "lisch",
-    "fordert"
+    "grüne",
+    "bundestag",
+    "abstimmun",
+    "bereit",
+    "afd-prüfu",
+    "afd-verbo",
+    "zeitpunkt",
+    "gekomm"
    ],
    "stichworte": [
-    "schnell",
-    "Wadephul",
-    "Gaza-Hilfe",
-    "umsetzen",
-    "Regierung",
-    "Israels"
+    "Grüne",
+    "Bundestag",
+    "Abstimmung",
+    "bereiten",
+    "AfD-Prüfung",
+    "AfD-Verbot"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Israel mit neuer Regierung: Wadephul an Israels Regierung: Gaza-Hilfe schnell umsetzen",
-     "p": "Westdeutsche Zeitung",
-     "h": 0.1
+     "t": "„Jetzt ist der Zeitpunkt gekommen“ – Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
+     "p": "WELT",
+     "h": 3.5
     },
     {
-     "t": "Israel mit neuer Regierung: Wadephul an Israels Regierung: Gaza-Hilfe schnell umsetzen",
-     "p": "Saarbrücker Zeitung",
-     "h": 0.2
+     "t": "„Jetzt ist der Zeitpunkt gekommen“ – Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
+     "p": "WELT",
+     "h": 3.5
     },
     {
-     "t": "Wadephul an Israels Regierung: Gaza-Hilfe schnell umsetzen",
-     "p": "Freie Presse",
-     "h": 0.2
+     "t": "Deutschland Liveblog: Grüne wollen im Bundestag über AfD-Prüfung entscheiden",
+     "p": "faz.net",
+     "h": 3.8,
+     "u": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-gruene-wollen-im-bundestag-ueber-afd-pruefung-entscheiden-faz-110093143.html"
     },
     {
-     "t": "Israel mit neuer Regierung: Wadephul an Israels Regierung: Gaza-Hilfe schnell umsetzen",
-     "p": "zeit.de",
-     "h": 0.3,
-     "u": "https://www.zeit.de/news/2026-12/27/wadephul-an-israels-regierung-gaza-hilfe-schnell-umsetzen"
+     "t": "AfD-Verbotsverfahren: Grüne planen Abstimmung im Bundestag",
+     "p": "Audimax.de",
+     "h": 4.9
     },
     {
-     "t": "Gaza-Hilfe: Wadephul fordert schnelle Umsetzung israelischer Zusagen",
-     "p": "AD HOC NEWS",
-     "h": 0.3
+     "t": "AfD-Verbot: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
+     "p": "DIE ZEIT",
+     "h": 5.2
     }
    ],
    "gross": false,
-   "passt_zur_reihe": true
+   "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Wladimir Putin: Seine Spione kreisen vor der Nato-Haustür",
-   "kategorie": "Geopolitik",
+   "thema": "Bundesregierung: Kretschmer: Koalitionsbruch im Bund wäre «Harakiri»",
+   "kategorie": "Politik Deutschland",
    "score": 11.9,
    "urgency": "WOCHE",
    "sources": 4,
@@ -420,62 +298,120 @@
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "putin",
-    "wladimir",
-    "nato-haus",
-    "kreis",
-    "flieg",
-    "ostse",
-    "spion",
-    "spionagef"
+    "gierung",
+    "bundesreg",
+    "kretschm",
+    "wäre",
+    "koalition",
+    "harakiri",
+    "nsbruch",
+    "bund"
    ],
    "stichworte": [
-    "Putin",
-    "Wladimir",
-    "Nato-Haustür",
-    "kreisen",
-    "Ostsee"
+    "Bundesregierung",
+    "Kretschmer",
+    "wäre",
+    "Koalitionsbruch",
+    "Harakiri"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Wladimir Putin: Seine Spione kreisen vor der Nato-Haustür",
-     "p": "Nau.ch",
-     "h": 1.3
+     "t": "Kretschmer kritisiert die Bundesregierung von Merz: Koalitionsbruch von Schwarz-Rot wäre „Harakiri“",
+     "p": "Soester Anzeiger",
+     "h": 2.4
     },
     {
-     "t": "Vorfälle über Ostsee - Putins Spionageflieger kreisen vor NATO-Haustür",
-     "p": "Kronen Zeitung",
-     "h": 8.4
+     "t": "Sachsens Landeschef Kretschmer: Bundesregierung muss liefern",
+     "p": "WEB.DE",
+     "h": 6.8
     },
     {
-     "t": "Polen fängt Aufklärungsflieger Russlands über der Ostsee ab",
-     "p": "spiegel.de",
-     "h": 11.1,
-     "u": "https://www.spiegel.de/ausland/polen-faengt-aufklaerungsflieger-russlands-ueber-der-ostsee-ab-a-a03755de-c264-4f56-8240-587caeead8ad#ref=rss"
+     "t": "Bundesregierung: Kretschmer: Koalitionsbruch im Bund wäre «Harakiri»",
+     "p": "DIE ZEIT",
+     "h": 11.7
     },
     {
-     "t": "Wladimir Putin: Russischer Zwischenfall an Nato-Grenze – gezielter Angriff auf Finnland?",
-     "p": "News.de",
-     "h": 20.7
+     "t": "Bundesregierung: Kretschmer: Koalitionsbruch im Bund wäre «Harakiri»",
+     "p": "DIE ZEIT",
+     "h": 11.7
     },
     {
-     "t": "Andrij Melnyk nennt AfD »fünfte Kolonne« Wladimir Putins in Deutschland",
-     "p": "Spiegel",
-     "h": 21.3
+     "t": "Bundesregierung: Kretschmer warnt vor Bruch der Koalition",
+     "p": "AD HOC NEWS",
+     "h": 11.7
     }
    ],
    "gross": false,
-   "passt_zur_reihe": true
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Meinungsforscher Matthias Jung: „Merz hat den Aufstieg der AfD befördert“",
+   "kategorie": "Wissenschaft & Raumfahrt",
+   "score": 11.4,
+   "urgency": "WOCHE",
+   "sources": 4,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "merz",
+    "orsch",
+    "meinungsf",
+    "befördert",
+    "jung",
+    "aufstieg",
+    "afd-aufst",
+    "matthia"
+   ],
+   "stichworte": [
+    "Merz",
+    "Meinungsforscher",
+    "befördert",
+    "Jung",
+    "Aufstieg"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Meinungsforscher Jung macht Merz für AfD-Aufstieg und Unionstief verantwortlich",
+     "p": "upday News",
+     "h": 0.2
+    },
+    {
+     "t": "Meinungsforscher Matthias Jung: „Merz hat den Aufstieg der AfD befördert“",
+     "p": "Der Tagesspiegel",
+     "h": 4.7
+    },
+    {
+     "t": "Meinungsforscher Matthias Jung: „Merz hat den Aufstieg der AfD befördert“",
+     "p": "Der Tagesspiegel",
+     "h": 4.7
+    },
+    {
+     "t": "Meinungsforscher: Merz hat Aufstieg der AfD befördert",
+     "p": "Presse Augsburg",
+     "h": 7.6
+    },
+    {
+     "t": "Merz befördert laut Meinungsforscher den AfD-Aufstieg auf knapp 30 Prozent",
+     "p": "AD HOC NEWS",
+     "h": 7.7
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": false
   },
   {
    "bereich": "news",
    "thema": "Krieg in der Ukraine: Unmittelbar nach Ende der Waffenruhe greift Russland Kiew an",
    "kategorie": "Geopolitik",
-   "score": 18.0,
+   "score": 17.7,
    "urgency": "HEUTE",
-   "sources": 20,
+   "sources": 9,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
@@ -483,47 +419,109 @@
     "waffenruh",
     "russland",
     "ukrain",
+    "greift",
     "ende",
     "angriff",
-    "kiew",
-    "greift",
-    "erneut"
+    "erneut",
+    "kiew"
    ],
    "stichworte": [
     "Waffenruhe",
     "Russland",
     "Ukraine",
+    "greift",
     "Ende",
-    "Angriffe",
-    "Kiew"
+    "Angriffe"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Krieg in der Ukraine: Unmittelbar nach Ende der Waffenruhe greift Russland Kiew an",
+     "p": "NZZ",
+     "h": 0.9
+    },
+    {
+     "t": "Kaum ist die Waffenruhe vorbei, greift Russland wieder an",
+     "p": "VOL.AT",
+     "h": 3.6
+    },
+    {
      "t": "Nach Ablauf der 48-stündigen Waffenruhe griff Russland ein Kraftwerk und ein Frachtschiff in der Ukraine an.",
      "p": "Vietnam.vn",
-     "h": 4.2
+     "h": 11.5
     },
     {
      "t": "Russland greift nach der Waffenruhe eine Reihe von Zielen an; die Ukraine warnt vor einer neuen Operation.",
      "p": "Vietnam.vn",
-     "h": 4.3
+     "h": 11.6
     },
     {
      "t": "Russland greift Ukraine nach Waffenruhe erneut an",
      "p": "ORF ON",
-     "h": 5.7
+     "h": 13.0
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Hisbollah bestätigt Tod ihres Generalstabschefs im Libanon",
+   "kategorie": "Geopolitik",
+   "score": 14.6,
+   "urgency": "HEUTE",
+   "sources": 6,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "kleinteilig": false,
+   "tokens": [
+    "hisbollah",
+    "libano",
+    "israel",
+    "tötet",
+    "bschef",
+    "bestätigt",
+    "ihres",
+    "generalst"
+   ],
+   "stichworte": [
+    "Hisbollah",
+    "Libanon",
+    "Israel",
+    "tötet",
+    "bestätigt"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Konflikt im Libanon: Israel tötet Hisbollah-Militärchef - Libanon unter Druck",
+     "p": "zeit.de",
+     "h": 0.6,
+     "u": "https://www.zeit.de/news/2026-12/27/hisbollah-bestaetigt-tod-eines-kommandeurs-durch-israel"
     },
     {
-     "t": "Russland überzieht Ukraine mit Raketen – Waffenruhe ist gerade eine Stunde zu Ende",
-     "p": "Joyn",
-     "h": 7.8
+     "t": "Israel tötet Hisbollah-Generalstabschef Bilal Abu Issa bei Beirut",
+     "p": "AD HOC NEWS",
+     "h": 0.6
     },
     {
-     "t": "Waffenruhe beendet: Russland greift Kyjiw erneut mit Raketen an",
-     "p": "Dosya Haber",
-     "h": 8.5
+     "t": "Israel tötet ranghohen Hisbollah-Kommandeur im Libanon",
+     "p": "dw.com",
+     "h": 2.3,
+     "u": "https://www.dw.com/de/israel-tötet-ranghohen-hisbollah-kommandeur-im-libanon/a-80300070?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "t": "Hisbollah bestätigt Tod ihres Generalstabschefs im Libanon",
+     "p": "spiegel.de",
+     "h": 3.8,
+     "u": "https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon-a-42153d1d-10fd-4e79-9e23-89f1d84bff9a#ref=rss"
+    },
+    {
+     "t": "Hisbollah bestätigt Tod ihres Generalstabschefs im Libanon",
+     "p": "Spiegel",
+     "h": 3.8
     }
    ],
    "gross": true,
