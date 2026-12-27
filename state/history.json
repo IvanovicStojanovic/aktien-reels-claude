@@ -317,25 +317,6 @@
   ]
  },
  {
-  "company": "Merz und AfD-Prüfung",
-  "date": "2026-12-27",
-  "ts": "2026-12-27T04:34:39+00:00",
-  "id": "2026-12-27-merz-afd",
-  "status": "entwurf",
-  "media_id": null,
-  "bereich": "news",
-  "tokens": [
-   "kanzl",
-   "merz",
-   "eigen",
-   "bundeskan",
-   "brüskiert",
-   "bringt",
-   "entgleis",
-   "satz"
-  ]
- },
- {
   "company": "Wochenrückblick",
   "date": "2026-12-27",
   "ts": "2026-12-27T13:30:04+00:00",
@@ -349,6 +330,25 @@
    "warnstrei",
    "ki-chip",
    "wochenrückblick"
+  ]
+ },
+ {
+  "company": "Merz und AfD-Prüfung",
+  "date": "2026-12-27",
+  "ts": "2026-12-27T14:27:08+00:00",
+  "id": "2026-12-27-merz-afd",
+  "status": "gepostet",
+  "media_id": "17963441643297316",
+  "bereich": "news",
+  "tokens": [
+   "kanzl",
+   "merz",
+   "eigen",
+   "bundeskan",
+   "brüskiert",
+   "bringt",
+   "entgleis",
+   "satz"
   ]
  }
 ]
