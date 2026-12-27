@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26 21:36 UTC",
+ "stand": "2026-12-27 04:21 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2026-12-27",
@@ -9,92 +9,95 @@
   "name": "Kurz erklärt",
   "anleitung": "Die wichtigste Nachricht des Tages, verständlich erklärt, immer mit der Folge für den Zuschauer."
  },
- "heute_produziert": 3,
+ "heute_produziert": 0,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 1823,
+ "meldungen": 1761,
  "trends": {
   "google": [
-   "circus krone unfall",
-   "elizabeth debicki",
-   "meloni",
-   "niederlande",
-   "james bond",
-   "colts – bengals",
-   "kreuzfahrt ins glück heute",
-   "george lazenby",
-   "im geheimdienst ihrer majestät",
-   "queen"
+   "h&m",
+   "steuer",
+   "sogenannte pufferzonen",
+   "vikings – commanders",
+   "magic – raptors",
+   "nets – pelicans",
+   "laura wontorra babybauch",
+   "denise richards",
+   "avengers 6: secret wars",
+   "jazz – pacers"
   ],
   "x": [
    "Christmas",
-   "#Traumschiff",
    "Weihnachten",
-   "#Tatort",
    "Syrien",
    "Einreise",
-   "Malediven",
-   "Weihnachtstag",
    "Cuba",
-   "Donnarumma"
+   "Malediven",
+   "#traumschiff",
+   "weihnachtstag",
+   "Abschiebung",
+   "Pro Asyl"
   ]
  },
  "kandidaten": [
   {
    "bereich": "news",
-   "thema": "Vier Tanker nahe Straße von Hormus in Brand",
+   "thema": "Polen: Russische Drohne verletzt Luftraum des Nato-Lands",
    "kategorie": "Geopolitik",
-   "score": 17.1,
+   "score": 14.9,
    "urgency": "HEUTE",
-   "sources": 8,
-   "trend": [],
+   "sources": 4,
+   "trend": [
+    "X-Trend: Luftraum"
+   ],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "straß",
-    "hormu",
-    "brand",
-    "vier",
-    "öltank",
-    "tank",
-    "nahe",
-    "reff"
+    "luftraum",
+    "drohn",
+    "russisch",
+    "polnisch",
+    "nato-land",
+    "verletzt",
+    "polen",
+    "vorfall"
    ],
    "stichworte": [
-    "Straße",
-    "Hormus",
-    "Brand",
-    "Vier",
-    "Öltanker",
-    "Tanker"
+    "Luftraum",
+    "Drohne",
+    "Russische",
+    "polnischen",
+    "Nato-Lands",
+    "verletzt"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Seitenhieb der Revolutionsgarden auf US-Darstellung zum Verlust einer MQ-9-Drohne – Drei Öltanker geraten in der Straße von Hormus in Brand",
-     "p": "Parstoday English",
-     "h": 1.6
+     "t": "Französische Rafale-Kampfjets schossen eine Drohne ab, die in den lettischen Luftraum eingedrungen war.",
+     "p": "Vietnam.vn",
+     "h": 1.8
     },
     {
-     "t": "Vier regelwidrig fahrende Öltanker in der Straße von Hormus in Brand geraten",
-     "p": "Parstoday English",
-     "h": 1.6
+     "t": "Nach Vorfall über Ostsee: Nun russische Drohne im polnischen Luftraum",
+     "p": "T-Online",
+     "h": 7.0
     },
     {
-     "t": "Vier Tanker brennen nach Minentreffern nahe der Straße von Hormus",
-     "p": "aktien.news",
-     "h": 3.7
+     "t": "Nach Vorfall über Ostsee: Nun russische Drohne im polnischen Luftraum",
+     "p": "T-Online",
+     "h": 7.0
     },
     {
-     "t": "Iranische Marine: Brand auf einem dritten, regelwidrigen Öltanker östlich der Straße von Hormus",
-     "p": "وكالة سبأ",
+     "t": "Russische Drohne gerät in polnischen Luftraum",
+     "p": "Watson",
      "h": 7.3
     },
     {
-     "t": "Iranische Marine: Explosion auf 2 weiteren Öltankern westlich der Straße von Hormus",
-     "p": "وكالة سبأ",
-     "h": 8.0
+     "t": "Polen: Russische Drohne verletzt Luftraum des Nato-Lands",
+     "p": "spiegel.de",
+     "h": 7.8,
+     "u": "https://www.spiegel.de/ausland/polen-russische-drohne-verletzt-luftraum-des-nato-lands-a-e2e28e08-006b-4f21-9d75-82ed3f1794a5#ref=rss"
     }
    ],
    "gross": true,
@@ -102,65 +105,180 @@
   },
   {
    "bereich": "news",
-   "thema": "Premier League: Wirtz und Liverpool verpassen Sieg gegen Hull",
-   "kategorie": "Wirtschaft",
-   "score": 16.9,
-   "urgency": "HEUTE",
-   "sources": 7,
+   "thema": "USA: Spannungen mit Kuba – US-Luftwaffe verlegt Tankflugzeuge nach Florida",
+   "kategorie": "Geopolitik",
+   "score": 13.9,
+   "urgency": "WOCHE",
+   "sources": 4,
+   "trend": [
+    "X-Trend: Kuba"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "tankflugz",
+    "verlegt",
+    "florida",
+    "ugzeug",
+    "kuba",
+    "us-militä",
+    "spannung",
+    "usa"
+   ],
+   "stichworte": [
+    "Tankflugzeuge",
+    "verlegt",
+    "Florida",
+    "Kuba",
+    "US-Militär"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "USA: Spannungen mit Kuba – US-Luftwaffe verlegt Tankflugzeuge nach Florida",
+     "p": "sueddeutsche.de",
+     "h": 3.0,
+     "u": "https://www.sueddeutsche.de/politik/usa-news-liveblog-china-handelsstreit-kuba-li.3593852"
+    },
+    {
+     "t": "Kuba: US-Militär verlegt mehrere Tankflugzeuge nach Florida",
+     "p": "DIE ZEIT",
+     "h": 3.2
+    },
+    {
+     "t": "Flugdaten: In unmittelbare Nähe zu Kuba – US-Armee verlegt fast 20 Tankflugzeuge nach Florida",
+     "p": "WELT",
+     "h": 7.6
+    },
+    {
+     "t": "Kuba-Krise: US-Militär spricht von »Übungen« – Tankflugzeuge nach Florida verlegt",
+     "p": "spiegel.de",
+     "h": 11.2,
+     "u": "https://www.spiegel.de/ausland/kuba-krise-us-militaer-spricht-von-uebungen-tankflugzeuge-nach-florida-verlegt-a-58001b51-fdbc-4731-b2e9-c299f063a4d2#ref=rss"
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Ein Satz bringt die AfD-Debatte zum Entgleisen: Kanzler Merz brüskiert eigene CDU-Freunde",
+   "kategorie": "Politik Deutschland",
+   "score": 12.8,
+   "urgency": "WOCHE",
+   "sources": 6,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "leagu",
-    "premi",
-    "liverpool",
-    "sieg",
-    "wirtz",
-    "hull",
-    "brighto",
-    "city"
+    "kanzl",
+    "merz",
+    "eigen",
+    "bundeskan",
+    "brüskiert",
+    "bringt",
+    "entgleis",
+    "satz"
    ],
    "stichworte": [
-    "League",
-    "Premier",
-    "Liverpool",
-    "Sieg",
-    "Wirtz",
-    "Hull"
+    "Kanzler",
+    "Merz",
+    "eigene",
+    "Bundeskanzler",
+    "brüskiert",
+    "bringt"
    ],
-   "keywords": [
-    "zahlen"
-   ],
+   "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Premier League: Wirtz und Liverpool verpassen Sieg gegen Hull",
+     "t": "Ein Satz bringt die AfD-Debatte zum Entgleisen: Kanzler Merz brüskiert eigene CDU-Freunde",
+     "p": "T-Online",
+     "h": 3.0
+    },
+    {
+     "t": "Bundeskanzler: Merz und die falsche Rede von der „ethnischen Säuberung“",
+     "p": "WELT",
+     "h": 4.0
+    },
+    {
+     "t": "Weihnachten bei Merz und Co. – der Kanzler hat eine besondere Regel",
+     "p": "DerWesten",
+     "h": 6.5
+    },
+    {
+     "t": ":newstime – Peru: Wie geht es für Kanzler Merz weiter?",
+     "p": "Joyn",
+     "h": 13.5
+    },
+    {
+     "t": "Rente ohne eigene Einzahlungen: So großzügig ist die Altersversorgung vom Bundeskanzler",
+     "p": "Yahoo Nachrichten",
+     "h": 17.2
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Kurz nach Waffenruhe: Russische Raketen treffen Kiew",
+   "kategorie": "Geopolitik",
+   "score": 12.5,
+   "urgency": "WOCHE",
+   "sources": 5,
+   "trend": [
+    "X-Trend: Rakete"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "kiew",
+    "raket",
+    "waffenruh",
+    "treff",
+    "russisch",
+    "kurz",
+    "beendet",
+    "ttelbar"
+   ],
+   "stichworte": [
+    "Kiew",
+    "Raketen",
+    "Waffenruhe",
+    "treffen",
+    "Russische",
+    "Kurz"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Unmittelbar nach Waffenruhe: Russische Raketen treffen Kiew",
      "p": "faz.net",
-     "h": 1.6,
-     "u": "https://www.faz.net/aktuell/sport/fussball/wirtz-und-liverpool-verpassen-sieg-gegen-hull-accg-201806341.html"
+     "h": 12.7,
+     "u": "https://www.faz.net/video/kurz-nach-waffenruhe-russische-raketen-treffen-kiew-201806372.html"
     },
     {
-     "t": "DFB-Star angeschlagen: Wirtz schmort 70 Minuten auf der Bank, Liverpool stolpert über Aufsteiger",
-     "p": "n-tv.de",
-     "h": 2.2,
-     "u": "https://www.n-tv.de/sport/fussball/Wirtz-schmort-70-Minuten-auf-der-Bank-Liverpool-stolpert-ueber-Aufsteiger-id31680505.html"
+     "t": "Kurz nach Waffenruhe: Russische Raketen treffen Kiew",
+     "p": "FAZ",
+     "h": 12.7
     },
     {
-     "t": "Premier League: Nach Babynachricht: Vuskovic gewinnt mit Brighton bei Fulham",
-     "p": "zeit.de",
-     "h": 2.2,
-     "u": "https://www.zeit.de/news/2026-12/26/nach-slapstick-eigentor-leeds-verliert-bei-aston-villa"
+     "t": "Raketen auf Kiew kurz nach Ende der Weihnachts-Waffenruhe – mindestens elf Verletzte",
+     "p": "Newsflash24",
+     "h": 20.6
     },
     {
-     "t": "Premier League - Hull City vs. FC Liverpool heute live im Ticker: Reds kassiert Ausgleich in Hull - Liveticker",
-     "p": "Eurosport",
-     "h": 4.1
+     "t": "„Bleiben Sie in Schutzräumen!“: Eine Stunde nach der Waffenruhe schlagen in Kiew wieder Raketen ein",
+     "p": "Gießener Anzeiger",
+     "h": 21.2
     },
     {
-     "t": "Boxing Day in Premier League: Seitfallzieher und Flipper-Tor: Brighton klettert fulminant, Spurs atmen auf",
-     "p": "n-tv.de",
-     "h": 4.4,
-     "u": "https://www.n-tv.de/sport/fussball/Seitfallzieher-und-Flipper-Tor-Brighton-klettert-fulminant-Spurs-atmen-auf-id31680382.html"
+     "t": "Waffenruhe beendet: Russische Raketen treffen Kiew",
+     "p": "WEB.DE",
+     "h": 22.8
     }
    ],
    "gross": true,
@@ -170,8 +288,8 @@
    "bereich": "news",
    "thema": "Finnland meldet erneut Verletzung seines Luftraums durch Russland",
    "kategorie": "Geopolitik",
-   "score": 14.2,
-   "urgency": "HEUTE",
+   "score": 12.2,
+   "urgency": "WOCHE",
    "sources": 4,
    "trend": [
     "X-Trend: Finnland",
@@ -186,14 +304,14 @@
     "luftraum",
     "luftraumv",
     "letzung",
-    "verletzun",
-    "erneut"
+    "erneut",
+    "sein"
    ],
    "stichworte": [
     "Russland",
     "Finnland",
     "meldet",
-    "Luftraums",
+    "Luftraum",
     "Luftraumverletzung"
    ],
    "keywords": [],
@@ -202,29 +320,28 @@
     {
      "t": "Finnland meldet erneut Verletzung seines Luftraums durch Russland",
      "p": "tagesschau.de",
-     "h": 1.9,
+     "h": 8.6,
      "u": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707108.html"
     },
     {
      "t": "Vorfälle in Nato-Staat - Irrtum oder Angriff? Russland verletzt erneut finnischen Luftraum",
      "p": "SRF",
-     "h": 6.1
+     "h": 12.9
+    },
+    {
+     "t": "EU und NATO stehen Finnland bei, nachdem es eine russische Rakete abgeschossen hat, die in seinen Luftraum eingedrungen war",
+     "p": "Informat.ro",
+     "h": 13.2
     },
     {
      "t": "Finnland meldet neue Luftraumverletzung durch Russland",
      "p": "STERN.de",
-     "h": 13.7
+     "h": 20.4
     },
     {
      "t": "Finnland meldet Luftraumverletzung durch Russland",
      "p": "tagesschau.de",
-     "h": 18.8,
-     "u": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
-    },
-    {
-     "t": "Finnland meldet Luftraumverletzung durch Russland",
-     "p": "tagesschau.de",
-     "h": 18.8,
+     "h": 25.5,
      "u": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
     }
    ],
@@ -233,156 +350,132 @@
   },
   {
    "bereich": "news",
-   "thema": "Unmittelbar nach Waffenruhe: Russische Raketen treffen Kiew",
+   "thema": "Israel mit neuer Regierung: Wadephul an Israels Regierung: Gaza-Hilfe schnell umsetzen",
    "kategorie": "Geopolitik",
-   "score": 13.2,
+   "score": 12.5,
    "urgency": "WOCHE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Rakete"
-   ],
+   "sources": 5,
+   "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "treff",
-    "russisch",
-    "kiew",
-    "raket",
-    "waffenruh",
-    "beendet",
-    "unmittelb",
-    "ttelbar"
+    "schnell",
+    "wadephul",
+    "gaza-hilf",
+    "umsetz",
+    "regierung",
+    "israel",
+    "lisch",
+    "fordert"
    ],
    "stichworte": [
-    "treffen",
-    "Russische",
-    "Kiew",
-    "Raketen",
-    "Waffenruhe",
-    "beendet"
+    "schnell",
+    "Wadephul",
+    "Gaza-Hilfe",
+    "umsetzen",
+    "Regierung",
+    "Israels"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Unmittelbar nach Waffenruhe: Russische Raketen treffen Kiew",
-     "p": "faz.net",
-     "h": 5.9,
-     "u": "https://www.faz.net/video/kurz-nach-waffenruhe-russische-raketen-treffen-kiew-201806372.html"
+     "t": "Israel mit neuer Regierung: Wadephul an Israels Regierung: Gaza-Hilfe schnell umsetzen",
+     "p": "Westdeutsche Zeitung",
+     "h": 0.1
     },
     {
-     "t": "Kurz nach Waffenruhe: Russische Raketen treffen Kiew",
-     "p": "FAZ",
-     "h": 5.9
+     "t": "Israel mit neuer Regierung: Wadephul an Israels Regierung: Gaza-Hilfe schnell umsetzen",
+     "p": "Saarbrücker Zeitung",
+     "h": 0.2
     },
     {
-     "t": "Waffenruhe beendet: Russische Raketen treffen Kiew",
-     "p": "WEB.DE",
-     "h": 16.1
+     "t": "Wadephul an Israels Regierung: Gaza-Hilfe schnell umsetzen",
+     "p": "Freie Presse",
+     "h": 0.2
     },
     {
-     "t": "Waffenruhe beendet: Russische Raketen treffen Kiew",
-     "p": "GMX",
-     "h": 16.1
+     "t": "Israel mit neuer Regierung: Wadephul an Israels Regierung: Gaza-Hilfe schnell umsetzen",
+     "p": "zeit.de",
+     "h": 0.3,
+     "u": "https://www.zeit.de/news/2026-12/27/wadephul-an-israels-regierung-gaza-hilfe-schnell-umsetzen"
     },
     {
-     "t": "Russische Raketen treffen Kiew nach dem Ende der Weihnachtswaffenruhe",
-     "p": "Blick",
-     "h": 21.0
+     "t": "Gaza-Hilfe: Wadephul fordert schnelle Umsetzung israelischer Zusagen",
+     "p": "AD HOC NEWS",
+     "h": 0.3
     }
    ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "company": "Rewe",
-   "score": 19.7,
-   "urgency": "HEUTE",
-   "sources": 6,
-   "keywords": [
-    "marke_im_wandel",
-    "rueckruf_streik_hack"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Rückrufe bei Lidl, Rewe, Netto, Edeka und weiteren Märkten: Salmonellen in Geflügelprodukten festgestellt",
-     "p": "SOL.DE",
-     "h": 2.7
-    },
-    {
-     "t": "Mit Süßwaren durch saure Zeiten – Rewe-Chef lässt sich in die Karten gucken",
-     "p": "DerWesten",
-     "h": 6.3
-    },
-    {
-     "t": "Rewe ruft Backfisch-Stäbchen zurück",
-     "p": "GMX",
-     "h": 6.6
-    },
-    {
-     "t": "Edeka und Rewe erwischte es hart: Bäcker-Kette machte 59 Filialen dicht",
-     "p": "DerWesten",
-     "h": 8.4
-    },
-    {
-     "t": "Edeka, Rewe & Co.: Diese Supermärkte in Berlin haben am 2. Weihnachtsfeiertag geöffnet",
-     "p": "t-online – Berlin",
-     "h": 16.0
-    }
-   ],
-   "bereich": "finanzen",
-   "gross": false,
-   "passt_zur_reihe": true
-  },
-  {
-   "company": "Edeka",
-   "score": 18.5,
-   "urgency": "HEUTE",
-   "sources": 5,
-   "keywords": [
-    "marke_im_wandel",
-    "rueckruf_streik_hack"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Rückrufe bei Lidl, Rewe, Netto, Edeka und weiteren Märkten: Salmonellen in Geflügelprodukten festgestellt",
-     "p": "SOL.DE",
-     "h": 2.7
-    },
-    {
-     "t": "In der Erkältungswelle: Preiskampf mit Tempo und Zewa reißt Lücken in Edeka-Regale",
-     "p": "DerWesten",
-     "h": 4.8
-    },
-    {
-     "t": "Edeka und Rewe erwischte es hart: Bäcker-Kette machte 59 Filialen dicht",
-     "p": "DerWesten",
-     "h": 8.4
-    },
-    {
-     "t": "Edeka, Rewe & Co.: Diese Supermärkte in Berlin haben am 2. Weihnachtsfeiertag geöffnet",
-     "p": "t-online – Berlin",
-     "h": 16.0
-    },
-    {
-     "t": "Edeka Vahrendorf bei Hamburg am 26. Dezember geöffnet: So funktioniert der Einkauf",
-     "p": "Hamburger Abendblatt",
-     "h": 16.4
-    }
-   ],
-   "bereich": "finanzen",
    "gross": false,
    "passt_zur_reihe": true
   },
   {
    "bereich": "news",
-   "thema": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
+   "thema": "Wladimir Putin: Seine Spione kreisen vor der Nato-Haustür",
    "kategorie": "Geopolitik",
-   "score": 19.8,
+   "score": 11.9,
+   "urgency": "WOCHE",
+   "sources": 4,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "putin",
+    "wladimir",
+    "nato-haus",
+    "kreis",
+    "flieg",
+    "ostse",
+    "spion",
+    "spionagef"
+   ],
+   "stichworte": [
+    "Putin",
+    "Wladimir",
+    "Nato-Haustür",
+    "kreisen",
+    "Ostsee"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Wladimir Putin: Seine Spione kreisen vor der Nato-Haustür",
+     "p": "Nau.ch",
+     "h": 1.3
+    },
+    {
+     "t": "Vorfälle über Ostsee - Putins Spionageflieger kreisen vor NATO-Haustür",
+     "p": "Kronen Zeitung",
+     "h": 8.4
+    },
+    {
+     "t": "Polen fängt Aufklärungsflieger Russlands über der Ostsee ab",
+     "p": "spiegel.de",
+     "h": 11.1,
+     "u": "https://www.spiegel.de/ausland/polen-faengt-aufklaerungsflieger-russlands-ueber-der-ostsee-ab-a-a03755de-c264-4f56-8240-587caeead8ad#ref=rss"
+    },
+    {
+     "t": "Wladimir Putin: Russischer Zwischenfall an Nato-Grenze – gezielter Angriff auf Finnland?",
+     "p": "News.de",
+     "h": 20.7
+    },
+    {
+     "t": "Andrij Melnyk nennt AfD »fünfte Kolonne« Wladimir Putins in Deutschland",
+     "p": "Spiegel",
+     "h": 21.3
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Krieg in der Ukraine: Unmittelbar nach Ende der Waffenruhe greift Russland Kiew an",
+   "kategorie": "Geopolitik",
+   "score": 18.0,
    "urgency": "HEUTE",
-   "sources": 22,
+   "sources": 20,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
@@ -393,7 +486,7 @@
     "ende",
     "angriff",
     "kiew",
-    "raket",
+    "greift",
     "erneut"
    ],
    "stichworte": [
@@ -408,89 +501,29 @@
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Nach Ablauf der 48-stündigen Waffenruhe griff Russland ein Kraftwerk und ein Frachtschiff in der Ukraine an.",
+     "p": "Vietnam.vn",
+     "h": 4.2
+    },
+    {
+     "t": "Russland greift nach der Waffenruhe eine Reihe von Zielen an; die Ukraine warnt vor einer neuen Operation.",
+     "p": "Vietnam.vn",
+     "h": 4.3
+    },
+    {
+     "t": "Russland greift Ukraine nach Waffenruhe erneut an",
+     "p": "ORF ON",
+     "h": 5.7
+    },
+    {
      "t": "Russland überzieht Ukraine mit Raketen – Waffenruhe ist gerade eine Stunde zu Ende",
      "p": "Joyn",
-     "h": 1.1
+     "h": 7.8
     },
     {
-     "t": "Erneut gegenseitige Angriffe zwischen Russland und der Ukraine nach Waffenruhe",
-     "p": "tagesschau.de",
-     "h": 1.9,
-     "u": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707104.html"
-    },
-    {
-     "t": "Erneut gegenseitige Angriffe zwischen Russland und der Ukraine nach Waffenruhe",
-     "p": "tagesschau.de",
-     "h": 1.9
-    },
-    {
-     "t": "MDR aktuell 19:30 Uhr - Russland greift Ukraine nach Ende der Waffenruhe wieder massiv an - hier anschauen",
-     "p": "ARD Mediathek",
-     "h": 2.9
-    },
-    {
-     "t": "Vor allem auf Kiew: Schwere Angriffe nach Ende der Waffenruhe",
-     "p": "ORF",
-     "h": 4.5
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Ukraine-Krieg: Explosionen in Kiew kurz nach Ende der Waffenruhe",
-   "kategorie": "Geopolitik",
-   "score": 17.0,
-   "urgency": "HEUTE",
-   "sources": 14,
-   "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "kleinteilig": false,
-   "tokens": [
-    "explosion",
-    "osion",
-    "kurz",
-    "waffenruh",
-    "kiew",
-    "gemeldet",
-    "ende",
-    "ukraine-k"
-   ],
-   "stichworte": [
-    "Explosionen",
-    "Kurz",
-    "Waffenruhe-Ende",
-    "Kiew",
-    "gemeldet"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Ukraine-Krieg: Explosionen in Kyjiw – kurz nach Ende der Weihnachts-Waffenruhe",
-     "p": "Spiegel",
-     "h": 10.9
-    },
-    {
-     "t": "Ukraine-Krieg: Explosionen in Kiew kurz nach Ende der Waffenruhe",
-     "p": "TAG24",
-     "h": 15.2
-    },
-    {
-     "t": "Kurz nach Waffenruhe-Ende Explosionen in Kyjiw gemeldet - Livebericht - Ukraine",
-     "p": "derStandard.de",
-     "h": 15.4
-    },
-    {
-     "t": "Kurz nach Waffenruhe-Ende: Explosionen in Kiew gemeldet",
-     "p": "Watson",
-     "h": 15.9
-    },
-    {
-     "t": "Explosionen in Kiew kurz nach Ende der Waffenruhe",
-     "p": "VOL.AT",
-     "h": 16.4
+     "t": "Waffenruhe beendet: Russland greift Kyjiw erneut mit Raketen an",
+     "p": "Dosya Haber",
+     "h": 8.5
     }
    ],
    "gross": true,
