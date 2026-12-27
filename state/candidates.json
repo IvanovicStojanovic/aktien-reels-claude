@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-27 11:39 UTC",
+ "stand": "2026-12-27 13:21 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2026-12-27",
@@ -12,164 +12,41 @@
  "heute_produziert": 1,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 1746,
+ "meldungen": 1764,
  "trends": {
   "google": [
-   "singulus aktie",
-   "arved fuchs",
-   "kim min-jae",
-   "meteorologie",
-   "nico patschinski",
-   "al pacino",
-   "mette-marit",
-   "facharzt",
-   "rey mysterio",
-   "frank ocean"
+   "apple martin",
+   "schlägerei",
+   "vulkanherzen",
+   "chemnitz",
+   "alejandro garnacho",
+   "carl icahn",
+   "adam gawlas",
+   "wilmersdorf",
+   "twilight",
+   "yan diomande"
   ],
   "x": [
-   "Einreise",
    "Pro Asyl",
+   "Einreise",
    "Syrien",
    "Cuba",
    "Christmas",
    "Abschiebung",
-   "Weihnachten",
    "Kuba",
-   "Malediven",
-   "Gesetze"
+   "Weihnachten",
+   "Gesetze",
+   "Schönen Sonntag"
   ]
  },
  "kandidaten": [
   {
    "bereich": "news",
-   "thema": "Waffenruhe beendet: Nach der kurzen Weihnachtsruhe fallen wieder Raketen auf die Ukraine",
-   "kategorie": "Geopolitik",
-   "score": 13.8,
-   "urgency": "WOCHE",
-   "sources": 6,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "waffenruh",
-    "raket",
-    "ukrain",
-    "russland",
-    "weihnacht",
-    "beendet",
-    "kurz",
-    "fall"
-   ],
-   "stichworte": [
-    "Waffenruhe",
-    "Raketen",
-    "Ukraine",
-    "Russland",
-    "Weihnachtsruhe",
-    "beendet"
-   ],
-   "keywords": [
-    "kurssprung"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Waffenruhe beendet: Nach der kurzen Weihnachtsruhe fallen wieder Raketen auf die Ukraine",
-     "p": "DerWesten",
-     "h": 5.3
-    },
-    {
-     "t": "Russland überzieht Ukraine mit Raketen – Waffenruhe ist gerade eine Stunde zu Ende",
-     "p": "Joyn",
-     "h": 15.1
-    },
-    {
-     "t": "Waffenruhe beendet: Russland greift Kyjiw erneut mit Raketen an",
-     "p": "Dosya Haber",
-     "h": 15.8
-    },
-    {
-     "t": "BR24 - Ukraine: Beschuss kurz nach der Waffenruhe - hier anschauen",
-     "p": "ARD Mediathek",
-     "h": 18.3
-    },
-    {
-     "t": "Nach Weihnachtspause schießt Russland wieder mit Raketen",
-     "p": "Lippische Landes-Zeitung",
-     "h": 22.3
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Bus, S- und U-Bahn: Tickets im öffentlichen Nahverkehr werden teurer – auch Deutschlandticket kostet ab Januar",
-   "kategorie": "Geld & Alltag",
-   "score": 15.0,
-   "urgency": "HEUTE",
-   "sources": 5,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "teur",
-    "dticket",
-    "januar",
-    "deutschla",
-    "nahverkeh",
-    "u-bah",
-    "kostet",
-    "öffentlic"
-   ],
-   "stichworte": [
-    "teurer",
-    "Januar",
-    "Deutschlandticket",
-    "Nahverkehr",
-    "U-Bahn"
-   ],
-   "keywords": [
-    "marke_im_wandel"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Bus, S- und U-Bahn: Tickets im öffentlichen Nahverkehr werden teurer – auch Deutschlandticket kostet ab Januar mehr",
-     "p": "WELT",
-     "h": 1.2
-    },
-    {
-     "t": "Deutschlandticket wird teurer: Ab Januar steigt der Monatspreis für Pendler auf 66,80 Euro",
-     "p": "Merkur.de",
-     "h": 4.4
-    },
-    {
-     "t": "Fahrpreise im Nahverkehr: Bus- und Bahnfahrten werden 2027 vielerorts wieder teurer",
-     "p": "STERN.de",
-     "h": 8.4
-    },
-    {
-     "t": "Was wird ab Januar 2027 teurer? Deutschlandticket, Porto, Sprit und Zigaretten im Überblick",
-     "p": "Nacionale",
-     "h": 22.0
-    },
-    {
-     "t": "Wichtige Änderung zum 1. Januar: Deutschlandticket wird teurer – erstmals greift die neue Preisformel",
-     "p": "Frankfurter Rundschau",
-     "h": 22.5
-    }
-   ],
-   "gross": false,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
    "thema": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
    "kategorie": "Geopolitik",
-   "score": 13.7,
-   "urgency": "WOCHE",
-   "sources": 3,
+   "score": 14.9,
+   "urgency": "HEUTE",
+   "sources": 4,
    "trend": [
     "X-Trend: Kuba"
    ],
@@ -179,60 +56,60 @@
     "kuba",
     "einsatz",
     "militärei",
-    "tankflugz",
-    "verlegt",
     "ugzeug",
-    "nahe",
+    "verlegt",
+    "tankflugz",
+    "ation",
     "spekulati"
    ],
    "stichworte": [
     "Kuba",
     "Militäreinsatz",
-    "Tankflugzeuge",
-    "verlegt"
+    "verlegt",
+    "Tankflugzeuge"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Spekulationen über einen möglichen Militäreinsatz der USA in Kuba",
+     "p": "tagesschau.de",
+     "h": 1.4,
+     "u": "https://www.tagesschau.de/video/video-1707246.html"
+    },
+    {
+     "t": "Karibik - Widerstand von Republikanern und Demokraten gegen möglichen US-Einsatz in Kuba",
+     "p": "Deutschlandfunk",
+     "h": 1.5
+    },
+    {
      "t": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
      "p": "tagesschau.de",
-     "h": 2.0,
+     "h": 3.7,
      "u": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html"
     },
     {
      "t": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
      "p": "tagesschau.de",
-     "h": 2.0,
+     "h": 3.7,
      "u": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html"
     },
     {
-     "t": "Spekulationen über möglichen Militäreinsatz der USA in Kuba",
-     "p": "tagesschau.de",
-     "h": 2.9,
-     "u": "https://www.tagesschau.de/video/video-1707192.html"
-    },
-    {
      "t": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
      "p": "tagesschau.de",
-     "h": 2.9
-    },
-    {
-     "t": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
-     "p": "tagesschau.de",
-     "h": 2.9
+     "h": 3.7
     }
    ],
-   "gross": false,
+   "gross": true,
    "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "„Jetzt ist der Zeitpunkt gekommen“ – Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
+   "thema": "Stresstest für die Koalition: Grüne bereiten Abstimmung zu AfD-Verbot im Bundestag vor",
    "kategorie": "Politik Deutschland",
-   "score": 12.2,
-   "urgency": "WOCHE",
-   "sources": 5,
+   "score": 14.6,
+   "urgency": "HEUTE",
+   "sources": 6,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
@@ -241,47 +118,106 @@
     "bundestag",
     "abstimmun",
     "bereit",
-    "afd-prüfu",
     "afd-verbo",
-    "zeitpunkt",
-    "gekomm"
+    "afd-prüfu",
+    "koalitio",
+    "stresstes"
    ],
    "stichworte": [
     "Grüne",
     "Bundestag",
     "Abstimmung",
     "bereiten",
-    "AfD-Prüfung",
-    "AfD-Verbot"
+    "AfD-Verbotsverfahren",
+    "AfD-Prüfung"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "„Jetzt ist der Zeitpunkt gekommen“ – Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
-     "p": "WELT",
-     "h": 3.5
+     "t": "Belastungstest für Koalition: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
+     "p": "spiegel.de",
+     "h": 0.4,
+     "u": "https://www.spiegel.de/politik/deutschland/belastungstest-fuer-koalition-gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor-a-dc9ec94b-15e7-4840-999c-6da9c5607556#ref=rss"
     },
     {
-     "t": "„Jetzt ist der Zeitpunkt gekommen“ – Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
-     "p": "WELT",
-     "h": 3.5
+     "t": "AfD-Verbotsverfahren im Bundestag: Grüne bereiten Abstimmung zu AfD-Prüfung vor",
+     "p": "taz.de",
+     "h": 2.5
+    },
+    {
+     "t": "AfD-Verbotsverfahren im Bundestag: Grüne bereiten Abstimmung zu AfD-Prüfung vor",
+     "p": "taz.de",
+     "h": 2.5
     },
     {
      "t": "Deutschland Liveblog: Grüne wollen im Bundestag über AfD-Prüfung entscheiden",
      "p": "faz.net",
-     "h": 3.8,
+     "h": 5.5,
      "u": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-gruene-wollen-im-bundestag-ueber-afd-pruefung-entscheiden-faz-110093143.html"
     },
     {
      "t": "AfD-Verbotsverfahren: Grüne planen Abstimmung im Bundestag",
      "p": "Audimax.de",
-     "h": 4.9
+     "h": 6.5
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Lawinengefahr in Tirol: Viele Straßen in Österreich nach Schneefall gesperrt",
+   "kategorie": "Klima & Wetter",
+   "score": 14.2,
+   "urgency": "HEUTE",
+   "sources": 3,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "österreic",
+    "ngefahr",
+    "gesperrt",
+    "lawinenge",
+    "schneefal",
+    "tirol",
+    "straß",
+    "sonntag"
+   ],
+   "stichworte": [
+    "Österreich",
+    "gesperrt",
+    "Lawinengefahr",
+    "Schneefall",
+    "Tirol"
+   ],
+   "keywords": [
+    "arbeitskampf"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Lawinengefahr in Tirol: Viele Straßen in Österreich nach Schneefall gesperrt",
+     "p": "zeit.de",
+     "h": 1.0,
+     "u": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/lawinengefahr-tirol-strassensperren-schneefall-gxe"
     },
     {
-     "t": "AfD-Verbot: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
+     "t": "Lawinengefahr in Tirol: Viele Straßen in Österreich nach Schneefall gesperrt",
      "p": "DIE ZEIT",
-     "h": 5.2
+     "h": 1.0
+    },
+    {
+     "t": "Kein Streik am Sonntag in Österreich – aber Stau und Wiener Stammstrecke gesperrt",
+     "p": "myheimat.de",
+     "h": 9.5
+    },
+    {
+     "t": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
+     "p": "tagesschau.de",
+     "h": 30.0,
+     "u": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html"
     }
    ],
    "gross": false,
@@ -289,58 +225,174 @@
   },
   {
    "bereich": "news",
-   "thema": "Bundesregierung: Kretschmer: Koalitionsbruch im Bund wäre «Harakiri»",
-   "kategorie": "Politik Deutschland",
-   "score": 11.9,
+   "thema": "Bus, S- und U-Bahn: Tickets im öffentlichen Nahverkehr werden teurer – auch Deutschlandticket kostet ab Januar",
+   "kategorie": "Geld & Alltag",
+   "score": 13.7,
    "urgency": "WOCHE",
    "sources": 4,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "gierung",
-    "bundesreg",
-    "kretschm",
-    "wäre",
-    "koalition",
-    "harakiri",
-    "nsbruch",
-    "bund"
+    "teur",
+    "deutschla",
+    "januar",
+    "dticket",
+    "nahverkeh",
+    "tlich",
+    "öffentlic",
+    "kostet"
    ],
    "stichworte": [
-    "Bundesregierung",
-    "Kretschmer",
+    "teurer",
+    "Deutschlandticket",
+    "Januar",
+    "Nahverkehr"
+   ],
+   "keywords": [
+    "marke_im_wandel"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Bus, S- und U-Bahn: Tickets im öffentlichen Nahverkehr werden teurer – auch Deutschlandticket kostet ab Januar mehr",
+     "p": "WELT",
+     "h": 2.9
+    },
+    {
+     "t": "Deutschlandticket wird teurer: Ab Januar steigt der Monatspreis für Pendler auf 66,80 Euro",
+     "p": "Merkur.de",
+     "h": 6.0
+    },
+    {
+     "t": "Fahrpreise im Nahverkehr: Bus- und Bahnfahrten werden 2027 vielerorts wieder teurer",
+     "p": "STERN.de",
+     "h": 10.1
+    },
+    {
+     "t": "Was wird ab Januar 2027 teurer? Deutschlandticket, Porto, Sprit und Zigaretten im Überblick",
+     "p": "Nacionale",
+     "h": 23.7
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Max Verstappen erwog 2026 seinen Rücktritt aus der Formel 1",
+   "kategorie": "Sport",
+   "score": 13.5,
+   "urgency": "WOCHE",
+   "sources": 5,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "rücktritt",
+    "formel",
+    "verstapp",
+    "sein",
+    "fernando",
+    "alonso",
+    "erwog",
+    "dicht"
+   ],
+   "stichworte": [
+    "Rücktritt",
+    "Formel",
+    "Verstappen",
+    "seinen",
+    "Fernando",
+    "Alonso"
+   ],
+   "keywords": [
+    "fuehrungswechsel"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Formel 1: So nah war Max Verstappen 2026 am Rücktritt",
+     "p": "SPORT1",
+     "h": 0.9
+    },
+    {
+     "t": "Max Verstappen erwog 2026 seinen Rücktritt aus der Formel 1",
+     "p": "KarloBag.eu",
+     "h": 1.2
+    },
+    {
+     "t": "So dicht stand Max Verstappen 2026 vor dem Rücktritt aus der Formel 1",
+     "p": "Formel1.de",
+     "h": 1.6
+    },
+    {
+     "t": "Fernando Alonso: Das Tempo entscheidet über seinen Rücktritt",
+     "p": "KarloBag.eu",
+     "h": 13.8
+    },
+    {
+     "t": "„Ich werde wissen, wann der Zeitpunkt richtig ist“: Max Verstappen spricht offen über seinen F1-Rücktritt",
+     "p": "Lente Desportiva",
+     "h": 20.4
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Kretschmer kritisiert die Bundesregierung von Merz: Koalitionsbruch von Schwarz-Rot wäre „Harakiri“",
+   "kategorie": "Politik Deutschland",
+   "score": 13.2,
+   "urgency": "WOCHE",
+   "sources": 5,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "kretschm",
+    "gierung",
+    "bundesreg",
+    "harakiri",
+    "nsbruch",
     "wäre",
-    "Koalitionsbruch",
-    "Harakiri"
+    "koalition",
+    "schwarz-r"
+   ],
+   "stichworte": [
+    "Kretschmer",
+    "Bundesregierung",
+    "Harakiri",
+    "wäre"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
+    {
+     "t": "Kretschmer warnt vor Koalitionsbruch: Ein Ende von Schwarz-Rot wäre politisches \"Harakiri\"",
+     "p": "Joyn",
+     "h": 1.1
+    },
     {
      "t": "Kretschmer kritisiert die Bundesregierung von Merz: Koalitionsbruch von Schwarz-Rot wäre „Harakiri“",
      "p": "Soester Anzeiger",
-     "h": 2.4
+     "h": 4.1
     },
     {
-     "t": "Sachsens Landeschef Kretschmer: Bundesregierung muss liefern",
-     "p": "WEB.DE",
-     "h": 6.8
-    },
-    {
-     "t": "Bundesregierung: Kretschmer: Koalitionsbruch im Bund wäre «Harakiri»",
-     "p": "DIE ZEIT",
-     "h": 11.7
+     "t": "Kretschmer warnt vor Bruch der schwarz-roten Bundesregierung",
+     "p": "Bad Honnef heute",
+     "h": 13.3
     },
     {
      "t": "Bundesregierung: Kretschmer: Koalitionsbruch im Bund wäre «Harakiri»",
      "p": "DIE ZEIT",
-     "h": 11.7
+     "h": 13.4
     },
     {
-     "t": "Bundesregierung: Kretschmer warnt vor Bruch der Koalition",
-     "p": "AD HOC NEWS",
-     "h": 11.7
+     "t": "Bundesregierung: Kretschmer: Koalitionsbruch im Bund wäre «Harakiri»",
+     "p": "DIE ZEIT",
+     "h": 13.4
     }
    ],
    "gross": false,
@@ -348,66 +400,67 @@
   },
   {
    "bereich": "news",
-   "thema": "Meinungsforscher Matthias Jung: „Merz hat den Aufstieg der AfD befördert“",
-   "kategorie": "Wissenschaft & Raumfahrt",
-   "score": 11.4,
-   "urgency": "WOCHE",
-   "sources": 4,
+   "thema": "20 Kilometer tief im Nato-Gebiet: Russische Drohne stürzt in Polen ab",
+   "kategorie": "Geopolitik",
+   "score": 18.8,
+   "urgency": "HEUTE",
+   "sources": 11,
    "trend": [],
-   "heikel": null,
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
    "tokens": [
-    "merz",
-    "orsch",
-    "meinungsf",
-    "befördert",
-    "jung",
-    "aufstieg",
-    "afd-aufst",
-    "matthia"
+    "polen",
+    "drohn",
+    "russisch",
+    "stürzt",
+    "nato",
+    "unfall",
+    "mehrer",
+    "tief"
    ],
    "stichworte": [
-    "Merz",
-    "Meinungsforscher",
-    "befördert",
-    "Jung",
-    "Aufstieg"
+    "Polen",
+    "Drohne",
+    "Russische",
+    "stürzt",
+    "Nato",
+    "Unfall"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Meinungsforscher Jung macht Merz für AfD-Aufstieg und Unionstief verantwortlich",
-     "p": "upday News",
-     "h": 0.2
+     "t": "Schlimmer Unfall im Circus Krone: Artist stürzt mehrere Meter tief",
+     "p": "Merkur.de",
+     "h": 4.3
     },
     {
-     "t": "Meinungsforscher Matthias Jung: „Merz hat den Aufstieg der AfD befördert“",
-     "p": "Der Tagesspiegel",
-     "h": 4.7
+     "t": "Auto fährt in Gegenverkehr: Mehrere Schwerverletzte bei Unfall am zweiten Weihnachtstag",
+     "p": "NDR.de",
+     "h": 4.9
     },
     {
-     "t": "Meinungsforscher Matthias Jung: „Merz hat den Aufstieg der AfD befördert“",
-     "p": "Der Tagesspiegel",
-     "h": 4.7
+     "t": "20 Kilometer tief im Nato-Gebiet: Russische Drohne stürzt in Polen ab",
+     "p": "BILD",
+     "h": 5.8
     },
     {
-     "t": "Meinungsforscher: Merz hat Aufstieg der AfD befördert",
-     "p": "Presse Augsburg",
-     "h": 7.6
+     "t": "20 Kilometer tief im Nato-Gebiet: Russische Drohne stürzt in Polen ab",
+     "p": "BILD",
+     "h": 5.8
     },
     {
-     "t": "Merz befördert laut Meinungsforscher den AfD-Aufstieg auf knapp 30 Prozent",
-     "p": "AD HOC NEWS",
-     "h": 7.7
+     "t": "Ukraine-Krieg aktuell: Russische Drohne stürzt in Polen ab – Blackout in Dnipro",
+     "p": "Frankfurter Rundschau",
+     "h": 6.2
     }
    ],
-   "gross": false,
+   "gross": true,
    "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Krieg in der Ukraine: Unmittelbar nach Ende der Waffenruhe greift Russland Kiew an",
+   "thema": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
    "kategorie": "Geopolitik",
    "score": 17.7,
    "urgency": "HEUTE",
@@ -417,111 +470,49 @@
    "kleinteilig": false,
    "tokens": [
     "waffenruh",
-    "russland",
     "ukrain",
-    "greift",
+    "russland",
     "ende",
-    "angriff",
+    "raket",
+    "greift",
     "erneut",
     "kiew"
    ],
    "stichworte": [
     "Waffenruhe",
-    "Russland",
     "Ukraine",
-    "greift",
+    "Russland",
     "Ende",
-    "Angriffe"
+    "Raketen",
+    "greift"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
+    {
+     "t": "Nuntius in der Ukraine zu Ende der Waffenruhe: Raketen in Kyiv",
+     "p": "Vatican News",
+     "h": 1.5
+    },
     {
      "t": "Krieg in der Ukraine: Unmittelbar nach Ende der Waffenruhe greift Russland Kiew an",
      "p": "NZZ",
-     "h": 0.9
+     "h": 2.6
     },
     {
-     "t": "Kaum ist die Waffenruhe vorbei, greift Russland wieder an",
-     "p": "VOL.AT",
-     "h": 3.6
+     "t": "Waffenruhe beendet: Nach der kurzen Weihnachtsruhe fallen wieder Raketen auf die Ukraine",
+     "p": "DerWesten",
+     "h": 7.0
     },
     {
-     "t": "Nach Ablauf der 48-stündigen Waffenruhe griff Russland ein Kraftwerk und ein Frachtschiff in der Ukraine an.",
-     "p": "Vietnam.vn",
-     "h": 11.5
+     "t": "Russland überzieht Ukraine mit Raketen – Waffenruhe ist gerade eine Stunde zu Ende",
+     "p": "Joyn",
+     "h": 16.8
     },
     {
-     "t": "Russland greift nach der Waffenruhe eine Reihe von Zielen an; die Ukraine warnt vor einer neuen Operation.",
-     "p": "Vietnam.vn",
-     "h": 11.6
-    },
-    {
-     "t": "Russland greift Ukraine nach Waffenruhe erneut an",
-     "p": "ORF ON",
-     "h": 13.0
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Hisbollah bestätigt Tod ihres Generalstabschefs im Libanon",
-   "kategorie": "Geopolitik",
-   "score": 14.6,
-   "urgency": "HEUTE",
-   "sources": 6,
-   "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "kleinteilig": false,
-   "tokens": [
-    "hisbollah",
-    "libano",
-    "israel",
-    "tötet",
-    "bschef",
-    "bestätigt",
-    "ihres",
-    "generalst"
-   ],
-   "stichworte": [
-    "Hisbollah",
-    "Libanon",
-    "Israel",
-    "tötet",
-    "bestätigt"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Konflikt im Libanon: Israel tötet Hisbollah-Militärchef - Libanon unter Druck",
-     "p": "zeit.de",
-     "h": 0.6,
-     "u": "https://www.zeit.de/news/2026-12/27/hisbollah-bestaetigt-tod-eines-kommandeurs-durch-israel"
-    },
-    {
-     "t": "Israel tötet Hisbollah-Generalstabschef Bilal Abu Issa bei Beirut",
-     "p": "AD HOC NEWS",
-     "h": 0.6
-    },
-    {
-     "t": "Israel tötet ranghohen Hisbollah-Kommandeur im Libanon",
-     "p": "dw.com",
-     "h": 2.3,
-     "u": "https://www.dw.com/de/israel-tötet-ranghohen-hisbollah-kommandeur-im-libanon/a-80300070?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "t": "Hisbollah bestätigt Tod ihres Generalstabschefs im Libanon",
-     "p": "spiegel.de",
-     "h": 3.8,
-     "u": "https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon-a-42153d1d-10fd-4e79-9e23-89f1d84bff9a#ref=rss"
-    },
-    {
-     "t": "Hisbollah bestätigt Tod ihres Generalstabschefs im Libanon",
-     "p": "Spiegel",
-     "h": 3.8
+     "t": "Waffenruhe beendet: Russland greift Kyjiw erneut mit Raketen an",
+     "p": "Dosya Haber",
+     "h": 17.5
     }
    ],
    "gross": true,
