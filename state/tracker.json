@@ -499,8 +499,22 @@
    "szenen": 6,
    "dauer": 29.7,
    "experiment": null,
-   "reihe": "erklaert"
+   "reihe": "erklaert",
+   "h24": {
+    "views": 169,
+    "reach": 157,
+    "likes": 2,
+    "comments": 0,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 4659,
+    "ig_reels_video_view_total_time": 750160,
+    "haltequote": 0.157,
+    "teilen_speichern_pro_1000": 6.4,
+    "abgerufen": "2026-12-27T13:57+00:00"
+   }
   }
  },
- "stand": "2026-12-27T06:32+00:00"
+ "stand": "2026-12-27T13:57+00:00"
 }
