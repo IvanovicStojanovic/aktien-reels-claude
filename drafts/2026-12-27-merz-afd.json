@@ -418,5 +418,13 @@
   "run_id": "52057026125",
   "artifact": "reels-51",
   "ts": "2026-12-27T04:34:39+00:00"
+ },
+ "sichtkontrolle": {
+  "ok": false,
+  "probleme": [
+   "Szene 5: Das Zitat „Angriff auf unsere Demokratie“ überlappt den Untertitel „Länder einen“ (etwa Sekunde 23 bis 24)."
+  ],
+  "durch": "claude",
+  "ts": "2026-12-27T04:35:35+00:00"
  }
 }
