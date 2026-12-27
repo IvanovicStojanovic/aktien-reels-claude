@@ -19,7 +19,7 @@
  "gespraech": "Merz lehnt eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots ab, obwohl fünf CDU-Ministerpräsidenten dafür waren, und SPD, Grüne und Teile der CDU streiten seit Tagen darüber.",
  "folge": null,
  "experiment": null,
- "caption": "Merz sagt Nein zu einer Arbeitsgruppe von Bund und Ländern, die ein AfD-Verbot prüfen soll. Gefordert hatte sie der Bundesrat am 18. Dezember, dafür waren laut dpa auch fünf Ministerpräsidenten der CDU. Merz sagt im Podcast „Machtwechsel“, der Bundesrat könne selbst einen Verbotsantrag stellen. AfD-Politiker Ulrich Siegmund nennt den Antrag der Länder einen „Angriff auf unsere Demokratie“. Kanzleramtsministerin Nina Warken (CDU) erwartet laut Tagesspiegel eine einvernehmliche Lösung.\n\nWie siehst du das?\n\nQuellen: Bundesrat, dpa, ZDFheute, Tagesspiegel\nStand: Sonntagmorgen. Mit KI erstellt.\n\n#news #politik #merz #afd #bundesrat #cdu #deutschland",
+ "caption": "Merz sagt Nein zu einer Arbeitsgruppe von Bund und Ländern, die ein AfD-Verbot prüfen soll. Gefordert hatte sie der Bundesrat am 18. Dezember, dafür waren laut dpa auch fünf Ministerpräsidenten der CDU. Merz sagt im Podcast „Machtwechsel“, der Bundesrat könne selbst einen Verbotsantrag stellen. AfD-Politiker Ulrich Siegmund nennt den Antrag der Länder einen „Angriff auf unsere Demokratie“. Kanzleramtsministerin Nina Warken (CDU) erwartet laut Tagesspiegel eine einvernehmliche Lösung.\n\nWie siehst du das?\n\nQuellen: Bundesrat, dpa, ZDFheute, Tagesspiegel\nStand: Sonntagmorgen. Mit KI erstellt.\nTitelbild: Foto von Steffen Prößdorf · CC BY-SA 4.0 · Wikimedia Commons\n\n#news #politik #merz #afd #bundesrat #cdu #deutschland",
  "erster_kommentar": "Wer sollte darüber entscheiden, ob geprüft wird: Bund oder Länder?",
  "story": {
   "text": "Merz sagt *Nein*. Auch gegen die eigenen Leute?",
@@ -367,5 +367,56 @@
   "nicht_pruefbar": [],
   "agent": "unabhaengig",
   "nachpruefung": "Erster Prüfer (6 Fakten geprüft) meldete 5 Probleme: Hook überzogen, Merz-Aussage zum Verbotsantrag ungenau, dreimal fehlte die Zuschreibung. Behoben, zweiter Prüfer: ok, keine Probleme."
+ },
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 5: Karte 1 Foto -> ok",
+  "Szene 1: Satz 1 Foto -> ok",
+  "Szene 1: Satz 2 Foto -> ok",
+  "Szene 2: Satz 1 Foto -> ok",
+  "Szene 3: Satz 1 Foto -> ok",
+  "Szene 4: Satz 1 Foto -> ok",
+  "Szene 4: Satz 2 Foto -> ok",
+  "Szene 5: Satz 1 Foto -> ok",
+  "Szene 6: Satz 1 Foto -> ok",
+  "Szene 6: Satz 2 Foto -> ok",
+  "Szene 1: Satz 1 Film -> ok",
+  "Szene 1: Satz 2 Film -> ok",
+  "Szene 2: Satz 1 Film -> ok",
+  "Szene 3: Satz 1 Film -> ok",
+  "Szene 4: Satz 1 Film -> ok",
+  "Szene 4: Satz 2 Film -> ok",
+  "Szene 5: Satz 1 Film -> ok",
+  "Szene 6: Satz 1 Film -> ok",
+  "Szene 6: Satz 2 Film -> ok"
+ ],
+ "cover_ms": 6350,
+ "titelbild_tag": "2026-12-27",
+ "titelbild_datei": "drafts/2026-12-27-merz-afd_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [],
+  "werte": {
+   "dauer": 30.1,
+   "groesse_mb": 37.9,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.9,
+   "spitze_dbfs": -4.4,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.79
+  }
+ },
+ "render": {
+  "run_id": "52057026125",
+  "artifact": "reels-51",
+  "ts": "2026-12-27T04:34:39+00:00"
  }
 }

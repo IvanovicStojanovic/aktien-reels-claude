@@ -315,5 +315,24 @@
    "abgeschob",
    "schob"
   ]
+ },
+ {
+  "company": "Merz und AfD-Prüfung",
+  "date": "2026-12-27",
+  "ts": "2026-12-27T04:34:39+00:00",
+  "id": "2026-12-27-merz-afd",
+  "status": "entwurf",
+  "media_id": null,
+  "bereich": "news",
+  "tokens": [
+   "kanzl",
+   "merz",
+   "eigen",
+   "bundeskan",
+   "brüskiert",
+   "bringt",
+   "entgleis",
+   "satz"
+  ]
  }
 ]
