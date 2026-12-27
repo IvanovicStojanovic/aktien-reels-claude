@@ -514,7 +514,26 @@
     "teilen_speichern_pro_1000": 6.4,
     "abgerufen": "2026-12-27T13:57+00:00"
    }
+  },
+  "2026-12-27-merz-afd": {
+   "id": "2026-12-27-merz-afd",
+   "media_id": "17963441643297316",
+   "permalink": "https://www.instagram.com/reel/DhdI63zhqI6/",
+   "gepostet": "2026-12-27T14:27+00:00",
+   "datum": "2026-12-27",
+   "uhrzeit": "15:27",
+   "wochentag": "So",
+   "firma": "Merz und AfD-Prüfung",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Kurz erklärt",
+   "hook": "Merz sagt Nein zur Arbeitsgruppe über ein AfD-Verbot.",
+   "hook_frage": false,
+   "szenen": 6,
+   "dauer": 30.1,
+   "experiment": null,
+   "reihe": "erklaert"
   }
  },
- "stand": "2026-12-27T13:57+00:00"
+ "stand": "2026-12-27T22:39+00:00"
 }
