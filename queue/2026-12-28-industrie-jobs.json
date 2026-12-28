@@ -1,0 +1,330 @@
+{
+ "id": "2026-12-28-industrie-jobs",
+ "company": "Stellenabbau in der Industrie",
+ "bereich": "news",
+ "reihe": "erklaert",
+ "urgency": "HEUTE",
+ "heikel": null,
+ "themen_tokens": [
+  "industrie",
+  "viert",
+  "betrieb",
+  "jeder",
+  "stell",
+  "streicht",
+  "umfrag",
+  "konjunktu"
+ ],
+ "intern": "Interessant: Jobs, viele Betroffene, Streit zwischen Arbeitgebern und Gewerkschaft.",
+ "gespraech": "Mehr als jeder vierte Industriebetrieb plant laut DIHK mit weniger Personal, viele Redaktionen berichten seit Sonntag darüber, und Kammern und IG Metall streiten über die Gründe.",
+ "folge": null,
+ "experiment": null,
+ "caption": "Mehr als jeder vierte Industriebetrieb in Deutschland plant für die nächsten zwölf Monate mit weniger Personal. Das zeigt die Herbstumfrage der Deutschen Industrie- und Handelskammer (DIHK). Im Autobau sind es 46 Prozent. DIHK-Chefin Helena Melnikov sieht keine Trendwende, weil Reformen immer wieder aufgeschoben würden. Die IG Metall hielt im September dagegen: Jedes sechste Unternehmen mit guten Aussichten baue trotzdem Personal ab.\n\nWie ist die Stimmung in deinem Betrieb?\n\nQuellen: DIHK, IG Metall, Reuters\nStand: Montagmorgen, Umfrage vom Herbst 2026. Mit KI erstellt.\n\n#news #wirtschaft #industrie #jobs #autoindustrie #igmetall #deutschland",
+ "erster_kommentar": "Würdest du heute noch einen Job in der Industrie anfangen?",
+ "story": {
+  "text": "In einer Branche planen besonders viele Betriebe *Jobabbau*. Welche?",
+  "land": "DE"
+ },
+ "titelbild": {
+  "zeilen": [
+   "INDUSTRIE PLANT",
+   "*JOBABBAU*"
+  ],
+  "land": [
+   "DE"
+  ],
+  "foto": {
+   "kind": "photo",
+   "commons": "File:1210-10~082 - Pott Duisburg Stahlwerk Hochofenbetrieb Schwelgern (cropped).jpg",
+   "query": "Hochofen Schwelgern Duisburg"
+  }
+ },
+ "facts": [
+  {
+   "text": "DIHK-Konjunkturumfrage Herbst 2026 (rund 23.500 Antworten, befragt vom 7. September bis 2. Oktober 2026): 28 Prozent der Industriebetriebe planen für die nächsten zwölf Monate mit weniger Personal (zuvor 31 Prozent), 12 Prozent planen mit mehr Beschäftigten. Die DIHK ist die Dachorganisation der Industrie- und Handelskammern.",
+   "sources": [
+    {
+     "url": "https://www.dihk.de/resource/blob/192434/adcc51ce5734c6fef773cc6d91287449/dihk-konjunkturumfrage-herbst-2026-data.pdf",
+     "tier": "A"
+    },
+    {
+     "url": "https://sn.at/wirtschaft/welt/ein-viertel-der-deutschen-industriebetriebe-will-jobs-kuerzen-art-691218",
+     "tier": "B"
+    },
+    {
+     "url": "https://ms-aktuell.de/welt/dihk-stellenabbau-industrie-27-12-2026/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Im Kraftfahrzeugbau plant laut DIHK-Konjunkturumfrage Herbst 2026 fast die Hälfte der Betriebe Personalabbau, nämlich 46 Prozent.",
+   "sources": [
+    {
+     "url": "https://www.dihk.de/resource/blob/192434/adcc51ce5734c6fef773cc6d91287449/dihk-konjunkturumfrage-herbst-2026-data.pdf",
+     "tier": "A"
+    },
+    {
+     "url": "https://ms-aktuell.de/welt/dihk-stellenabbau-industrie-27-12-2026/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Reuters (27. Dezember 2026) sagte DIHK-Hauptgeschäftsführerin Helena Melnikov: „Spürbare Reformen zur Verbesserung der Standortfaktoren werden immer wieder aufgeschoben“, daher sei auch eine Trendwende in der Industrie nicht in Sicht.",
+   "sources": [
+    {
+     "url": "https://sn.at/wirtschaft/welt/ein-viertel-der-deutschen-industriebetriebe-will-jobs-kuerzen-art-691218",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101593492/dihk-rechnet-mit-weiterem-stellenabbau-in-industrie-keine-trendwende-2027.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "IG Metall, 16. September 2026, Umfrage unter Betriebsräten: Jedes sechste Unternehmen mit guten oder sehr guten Aussichten baut trotzdem Personal ab. Erste Vorsitzende ist Christiane Benner. Sie kritisierte, die Wirtschaftsdaten seien positiver, als es das „rückwärtsgewandte Gejammer vieler Arbeitgeber“ glauben mache.",
+   "sources": [
+    {
+     "url": "https://www.igmetall.de/presse/pressemitteilungen/2026/lage-der-industrie-hellt-sich-auf-beschaeftigte-im-unklaren",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.leinetal24.de/wirtschaft/ig-metall-industrie-erholt-sich-trotzdem-werden-jobs-gestrichen-zr-94496131.html",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Wirtschaft · Jobs in der Industrie",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Kurz erklärt",
+    "accent": "amber",
+    "text": "In der Industrie sollen weiter *Jobs* *wegfallen*.",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:1210-10~082 - Pott Duisburg Stahlwerk Hochofenbetrieb Schwelgern (cropped).jpg",
+     "query": "Hochofen Schwelgern Duisburg"
+    },
+    "source": "Quellen: DIHK, Reuters",
+    "beats": [
+     {
+      "say": "In der deutschen Industrie sollen weiter Jobs wegfallen.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:1210-10~082 - Pott Duisburg Stahlwerk Hochofenbetrieb Schwelgern (cropped).jpg",
+       "query": "Hochofen Schwelgern Duisburg"
+      },
+      "film": {
+       "vorrat": "berlin-hochhaus",
+       "nur": "grund"
+      },
+      "wichtig": "jobs wegfallen"
+     },
+     {
+      "say": "Und eine Branche trifft es besonders.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:1210-10~082 - Pott Duisburg Stahlwerk Hochofenbetrieb Schwelgern (cropped).jpg",
+       "query": "Hochofen Schwelgern Duisburg"
+      },
+      "film": {
+       "vorrat": "berlin-strassen",
+       "nur": "grund"
+      },
+      "wichtig": "besonders"
+     }
+    ]
+   },
+   {
+    "type": "bignumber",
+    "label": "Industriebetriebe",
+    "value": "28 %",
+    "sub": "planen mit weniger Personal",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:Haus der Deutschen Wirtschaft.jpg",
+     "query": "Haus der Deutschen Wirtschaft Berlin"
+    },
+    "source": "Quelle: DIHK, Herbst 2026",
+    "beats": [
+     {
+      "say": "Laut Industrie- und Handelskammern planen 28 Prozent der Industriebetriebe mit weniger Personal.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Haus der Deutschen Wirtschaft.jpg",
+       "query": "Haus der Deutschen Wirtschaft Berlin"
+      },
+      "film": {
+       "vorrat": "berlin-mitte",
+       "nur": "grund"
+      },
+      "wichtig": "weniger",
+      "zahl": "28 %"
+     },
+     {
+      "say": "Mit mehr Leuten planen nur 12 Prozent.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Haus der Deutschen Wirtschaft.jpg",
+       "query": "Haus der Deutschen Wirtschaft Berlin"
+      },
+      "film": {
+       "vorrat": "berlin-museum",
+       "nur": "grund"
+      },
+      "wichtig": "nur",
+      "zahl": "12 %"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Im Autobau sogar 46 Prozent",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Wolfsburg, Volkswagenwerk -- 2009 -- 0822.jpg",
+     "query": "Volkswagenwerk Wolfsburg"
+    },
+    "source": "Quelle: DIHK, Herbst 2026",
+    "beats": [
+     {
+      "say": "Im Autobau sind es sogar... 46 Prozent.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Wolfsburg, Volkswagenwerk -- 2009 -- 0822.jpg",
+       "query": "Volkswagenwerk Wolfsburg"
+      },
+      "film": {
+       "vorrat": "berlin-strassen",
+       "nur": "grund"
+      },
+      "wichtig": "autobau",
+      "zahl": "46 %"
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Die Kammer",
+    "cards": [
+     {
+      "big": "Helena Melnikov",
+      "small": "Reformen immer wieder aufgeschoben",
+      "color": "amber",
+      "stage": 0,
+      "photo": {
+       "wiki": "Helena Melnikov",
+       "query": "Helena Melnikov",
+       "person": true
+      }
+     }
+    ],
+    "source": "Quelle: Reuters",
+    "beats": [
+     {
+      "say": "Laut Reuters sagt Kammer-Chefin Helena Melnikov, spürbare Reformen würden immer wieder aufgeschoben.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Helena Melnikov",
+       "query": "Helena Melnikov",
+       "person": true
+      },
+      "film": {
+       "vorrat": "berlin-fernsehturm",
+       "nur": "grund"
+      },
+      "wichtig": "aufgeschoben",
+      "schild": {
+       "text": "Helena Melnikov",
+       "sub": "DIHK"
+      }
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Jedes sechste Unternehmen mit guten Aussichten baut Personal ab",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Ig-metall-haus-2010-ffm-028.jpg",
+     "query": "IG Metall Frankfurt"
+    },
+    "source": "Quelle: IG Metall, September 2026",
+    "beats": [
+     {
+      "say": "Doch die IG Metall hält dagegen.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Christiane Benner",
+       "query": "Christiane Benner",
+       "person": true
+      },
+      "wichtig": "metall",
+      "schild": {
+       "text": "Christiane Benner",
+       "sub": "IG Metall"
+      }
+     },
+     {
+      "say": "Jedes sechste Unternehmen mit guten Aussichten baut laut ihrer Umfrage trotzdem Personal ab.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Ig-metall-haus-2010-ffm-028.jpg",
+       "query": "IG Metall Frankfurt"
+      },
+      "film": {
+       "vorrat": "berlin-hochhaus",
+       "nur": "grund"
+      },
+      "wichtig": "trotzdem"
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Wem glaubst du mehr?",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:1210-10~082 - Pott Duisburg Stahlwerk Hochofenbetrieb Schwelgern (cropped).jpg",
+     "query": "Hochofen Schwelgern Duisburg"
+    },
+    "lines": [
+     "Quellen: DIHK, IG Metall, Reuters",
+     "Stand: Montagmorgen",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Wem glaubst du mehr... den Kammern oder der Gewerkschaft?",
+      "stage": 0,
+      "foto": {
+       "commons": "File:1210-10~082 - Pott Duisburg Stahlwerk Hochofenbetrieb Schwelgern (cropped).jpg",
+       "query": "Hochofen Schwelgern Duisburg"
+      },
+      "film": {
+       "vorrat": "berlin-mitte",
+       "nur": "grund"
+      },
+      "wichtig": "glaubst"
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "probleme": [],
+  "geprueft": 4,
+  "nicht_pruefbar": [],
+  "agent": "unabhaengig",
+  "nachpruefung": "Erster Prüfer (4 Fakten geprüft) meldete 3 Probleme: Reuters-Zuschreibung im Sprechtext, Bezug im Kartentext Szene 5, Story-Text nicht belegt; dpa als Quelle nicht prüfbar (entfernt). Behoben, zweiter Prüfer: ok, keine Probleme."
+ }
+}
