@@ -92,6 +92,10 @@ def cmd_erster(rid):
     if RULES.get("erster_kommentar") is not True or not erster_text(item):
         print("Erster Kommentar ist aus oder ohne Text.")
         return 0
+    pause = str(RULES.get("erster_kommentar_pause_bis") or "")
+    if datetime.now(timezone.utc).date().isoformat() < pause:
+        note(f"⏸️ Erster Kommentar pausiert bis {pause}. Von Hand möglich: „{erster_text(item)}“")
+        return 0
     time.sleep(max(0, float(RULES["erster_kommentar_warten_sekunden"])))
     try:
         info["erster_kommentar_id"] = erster_kommentar(item, info["media_id"])

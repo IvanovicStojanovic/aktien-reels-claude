@@ -647,6 +647,7 @@
   "automatisch": false,
   "_automatisch": "Antworten auf Kommentare unter den eigenen Reels ohne Einzelfreigabe posten. Heikle Kommentare nie.",
   "erster_kommentar": true,
+  "erster_kommentar_pause_bis": "2027-01-02",
   "_erster_kommentar": "Nach jedem Post kommentiert der Kanal sein Reel mit einer Frage (Feld erster_kommentar im Auftrag, sonst eine allgemeine).",
   "max_pro_lauf": 10,
   "tage": 14

@@ -1,0 +1,436 @@
+{
+ "id": "2026-12-27-merz-afd",
+ "company": "Merz und AfD-Prüfung",
+ "bereich": "news",
+ "reihe": "erklaert",
+ "urgency": "HEUTE",
+ "heikel": null,
+ "themen_tokens": [
+  "kanzl",
+  "merz",
+  "eigen",
+  "bundeskan",
+  "brüskiert",
+  "bringt",
+  "entgleis",
+  "satz"
+ ],
+ "intern": "Interessant: Kanzler gegen eigene Ministerpräsidenten, Streitthema mit vielen Kommentaren.",
+ "gespraech": "Merz lehnt eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots ab, obwohl fünf CDU-Ministerpräsidenten dafür waren, und SPD, Grüne und Teile der CDU streiten seit Tagen darüber.",
+ "folge": null,
+ "experiment": null,
+ "caption": "Merz sagt Nein zu einer Arbeitsgruppe von Bund und Ländern, die ein AfD-Verbot prüfen soll. Gefordert hatte sie der Bundesrat am 18. Dezember, dafür waren laut dpa auch fünf Ministerpräsidenten der CDU. Merz sagt im Podcast „Machtwechsel“, der Bundesrat könne selbst einen Verbotsantrag stellen. AfD-Politiker Ulrich Siegmund nennt den Antrag der Länder einen „Angriff auf unsere Demokratie“. Kanzleramtsministerin Nina Warken (CDU) erwartet laut Tagesspiegel eine einvernehmliche Lösung.\n\nWie siehst du das?\n\nQuellen: Bundesrat, dpa, ZDFheute, Tagesspiegel\nStand: Sonntagmorgen. Mit KI erstellt.\nTitelbild: Foto von Steffen Prößdorf · CC BY-SA 4.0 · Wikimedia Commons\n\n#news #politik #merz #afd #bundesrat #cdu #deutschland",
+ "erster_kommentar": "Wer sollte darüber entscheiden, ob geprüft wird: Bund oder Länder?",
+ "story": {
+  "text": "Merz sagt *Nein*. Auch gegen die eigenen Leute?",
+  "land": "DE"
+ },
+ "titelbild": {
+  "zeilen": [
+   "STREIT UMS",
+   "*AFD-VERBOT*"
+  ],
+  "land": [
+   "DE"
+  ],
+  "person": true,
+  "foto": {
+   "kind": "photo",
+   "wiki": "Friedrich Merz",
+   "query": "Friedrich Merz",
+   "person": true
+  }
+ },
+ "facts": [
+  {
+   "text": "Der Bundesrat hat am 18. Dezember 2026 die Bundesregierung aufgefordert, eine Bund-Länder-Arbeitsgruppe einzurichten. Sie soll ergebnisoffen den Umgang mit der AfD prüfen, darunter ein Verbotsverfahren.",
+   "sources": [
+    {
+     "url": "https://dserver.bundestag.de/brd/2026/0741-26B.pdf",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.zdfheute.de/politik/deutschland/bundesrat-afd-verbot-pruefverfahren-beschluss-100.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa stimmten im Bundesrat auch fünf CDU-Ministerpräsidenten für den Antrag, darunter Hendrik Wüst (Nordrhein-Westfalen).",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/politik/dpa-streit-uber-afd-verbot-merz-erteilt-bund-lander-arbeitsgruppe-zur-afd-eine-absage-16442685.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.zdfheute.de/politik/deutschland/bund-laender-arbeitsgruppe-afd-verbotsverfahren-merz-100.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/politik/mit-einem-einzigen-satz-die-arbeit-kaputt-zu-machen-merz-sorgt-mit-absage-von-bund-lander-gruppe-fur-breite-irritation-16445755.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa sagte Bundeskanzler Friedrich Merz (CDU) im Podcast „Machtwechsel“ (22. Dezember 2026): „Es wird eine solche Arbeitsgruppe zwischen den Ländern und dem Bund nicht geben.“ Der Bundesrat könne selbst einen Antrag auf Verbot stellen. Damit stellt er sich laut ZDFheute gegen fünf CDU-Ministerpräsidenten.",
+   "sources": [
+    {
+     "url": "https://www.zdfheute.de/politik/deutschland/bund-laender-arbeitsgruppe-afd-verbotsverfahren-merz-100.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/politik/dpa-streit-uber-afd-verbot-merz-erteilt-bund-lander-arbeitsgruppe-zur-afd-eine-absage-16442685.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut dpa und ZDFheute nannte Ulrich Siegmund (AfD), Ministerpräsident von Sachsen-Anhalt, den Antrag der Länder einen „Angriff auf unsere Demokratie“.",
+   "sources": [
+    {
+     "url": "https://www.zdfheute.de/politik/deutschland/bundesrat-afd-verbot-pruefverfahren-beschluss-100.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.ariva.de/news/roundup-3-bundesrat-stimmt-fuer-arbeitsgruppe-zu-12246643",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Über ein Parteiverbot entscheidet nach Artikel 21 Grundgesetz allein das Bundesverfassungsgericht.",
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/gg/art_21.html",
+     "tier": "A"
+    },
+    {
+     "url": "https://de.nachrichten.yahoo.com/pr%C3%BCfung-verbotsverfahrens-merz-argumente-zahlen-182346950.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Tagesspiegel erwartet Kanzleramtsministerin Nina Warken (CDU), dass eine einvernehmliche Lösung gefunden werden kann.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/politik/mit-einem-einzigen-satz-die-arbeit-kaputt-zu-machen-merz-sorgt-mit-absage-von-bund-lander-gruppe-fur-breite-irritation-16445755.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://de.nachrichten.yahoo.com/pr%C3%BCfung-verbotsverfahrens-merz-argumente-zahlen-182346950.html",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Politik · Merz und AfD",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Kurz erklärt",
+    "accent": "amber",
+    "text": "Merz sagt *Nein* zur Arbeitsgruppe über ein *AfD-Verbot*.",
+    "bg": {
+     "kind": "photo",
+     "wiki": "Friedrich Merz",
+     "query": "Friedrich Merz",
+     "person": true
+    },
+    "source": "Quellen: dpa, ZDFheute",
+    "beats": [
+     {
+      "say": "Merz sagt Nein zur Arbeitsgruppe über ein AfD-Verbot.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Friedrich Merz",
+       "query": "Friedrich Merz",
+       "person": true
+      },
+      "film": {
+       "commons": "File:Conversation with Friedrich Merz, Leader of the Opposition, Federal Assembly of Germany - Davos 2025.webm",
+       "ab": 93.6,
+       "person": true
+      },
+      "wichtig": "nein",
+      "schild": {
+       "text": "Friedrich Merz",
+       "sub": "Bundeskanzler, CDU"
+      }
+     },
+     {
+      "say": "Laut ZDF stellt er sich damit gegen CDU-Ministerpräsidenten.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Berlin Reichstag BW 1.jpg",
+       "query": "Reichstag Berlin"
+      },
+      "film": {
+       "vorrat": "berlin-mitte",
+       "nur": "grund"
+      },
+      "wichtig": "cdu-ministerpräsidenten"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Sie soll ein Verbot prüfen",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Bundesrat Plenarsaal 1.jpg",
+     "query": "Bundesrat Plenarsaal"
+    },
+    "source": "Quelle: Bundesrat",
+    "beats": [
+     {
+      "say": "Sie soll ein Verbot prüfen, fordert der Bundesrat.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Bundesrat Plenarsaal 1.jpg",
+       "query": "Bundesrat Plenarsaal"
+      },
+      "film": {
+       "vorrat": "berlin-museum",
+       "nur": "grund"
+      },
+      "wichtig": "prüfen"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Auch fünf Ministerpräsidenten der CDU",
+    "media": {
+     "kind": "photo",
+     "wiki": "Hendrik Wüst",
+     "query": "Hendrik Wüst",
+     "person": true
+    },
+    "source": "Quelle: dpa",
+    "beats": [
+     {
+      "say": "Dafür waren laut dpa auch fünf Ministerpräsidenten der CDU.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Hendrik Wüst",
+       "query": "Hendrik Wüst",
+       "person": true
+      },
+      "film": {
+       "vorrat": "berlin-strassen",
+       "nur": "grund"
+      },
+      "wichtig": "cdu",
+      "schild": {
+       "text": "Hendrik Wüst",
+       "sub": "Nordrhein-Westfalen, CDU"
+      }
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Diese Arbeitsgruppe werde es nicht geben",
+    "media": {
+     "kind": "photo",
+     "wiki": "Friedrich Merz",
+     "query": "Friedrich Merz",
+     "person": true
+    },
+    "source": "Quellen: Podcast „Machtwechsel“, dpa",
+    "beats": [
+     {
+      "say": "Doch laut dpa sagt Merz, diese Arbeitsgruppe werde es nicht geben.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Friedrich Merz",
+       "query": "Friedrich Merz",
+       "person": true
+      },
+      "film": {
+       "commons": "File:Conversation with Friedrich Merz, Leader of the Opposition, Federal Assembly of Germany - Davos 2025.webm",
+       "ab": 161,
+       "person": true
+      },
+      "wichtig": "nicht geben"
+     },
+     {
+      "say": "Der Bundesrat könne selbst ein Verbot beantragen.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Bundeskanzleramt (Berlin)",
+       "query": "Bundeskanzleramt Berlin"
+      },
+      "film": {
+       "vorrat": "berlin-fernsehturm",
+       "nur": "grund"
+      },
+      "wichtig": "selbst"
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "title": "Die AfD",
+    "cards": [
+     {
+      "big": "Siegmund",
+      "small": "„Angriff auf unsere Demokratie“",
+      "color": "amber",
+      "stage": 0,
+      "photo": {
+       "wiki": "Ulrich Siegmund",
+       "query": "Ulrich Siegmund AfD",
+       "person": true
+      }
+     }
+    ],
+    "source": "Quellen: dpa, ZDFheute",
+    "beats": [
+     {
+      "say": "Laut ZDF nennt AfD-Politiker Siegmund den Antrag der Länder einen Angriff auf unsere Demokratie.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Ulrich Siegmund",
+       "query": "Ulrich Siegmund AfD",
+       "person": true
+      },
+      "film": {
+       "vorrat": "zeitungsdruck",
+       "nur": "grund"
+      },
+      "wichtig": "demokratie",
+      "schild": {
+       "text": "Ulrich Siegmund",
+       "sub": "Sachsen-Anhalt, AfD"
+      }
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Soll ein Verbot der AfD geprüft werden?",
+    "bg": {
+     "kind": "photo",
+     "wiki": "Bundesverfassungsgericht",
+     "query": "Bundesverfassungsgericht Karlsruhe"
+    },
+    "lines": [
+     "Quellen: Bundesrat, dpa, ZDFheute, Tagesspiegel",
+     "Stand: Sonntagmorgen",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Über ein Verbot entscheidet nur... das Bundesverfassungsgericht.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Bundesverfassungsgericht",
+       "query": "Bundesverfassungsgericht Karlsruhe"
+      },
+      "film": {
+       "vorrat": "berlin-museum",
+       "nur": "grund"
+      },
+      "wichtig": "bundesverfassungsgericht"
+     },
+     {
+      "say": "Soll ein Verbot der AfD geprüft werden?",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Bundestag Plenarsaal 24.06.2023 2.jpg",
+       "query": "Bundestag Plenarsaal"
+      },
+      "film": {
+       "vorrat": "berlin-strassen",
+       "nur": "grund"
+      },
+      "wichtig": "geprüft"
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "probleme": [],
+  "geprueft": 6,
+  "nicht_pruefbar": [],
+  "agent": "unabhaengig",
+  "nachpruefung": "Erster Prüfer (6 Fakten geprüft) meldete 5 Probleme: Hook überzogen, Merz-Aussage zum Verbotsantrag ungenau, dreimal fehlte die Zuschreibung. Behoben, zweiter Prüfer: ok, keine Probleme."
+ },
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 5: Karte 1 Foto -> ok",
+  "Szene 1: Satz 1 Foto -> ok",
+  "Szene 1: Satz 2 Foto -> ok",
+  "Szene 2: Satz 1 Foto -> ok",
+  "Szene 3: Satz 1 Foto -> ok",
+  "Szene 4: Satz 1 Foto -> ok",
+  "Szene 4: Satz 2 Foto -> ok",
+  "Szene 5: Satz 1 Foto -> ok",
+  "Szene 6: Satz 1 Foto -> ok",
+  "Szene 6: Satz 2 Foto -> ok",
+  "Szene 1: Satz 1 Film -> ok",
+  "Szene 1: Satz 2 Film -> ok",
+  "Szene 2: Satz 1 Film -> ok",
+  "Szene 3: Satz 1 Film -> ok",
+  "Szene 4: Satz 1 Film -> ok",
+  "Szene 4: Satz 2 Film -> ok",
+  "Szene 5: Satz 1 Film -> ok",
+  "Szene 6: Satz 1 Film -> ok",
+  "Szene 6: Satz 2 Film -> ok"
+ ],
+ "cover_ms": 6350,
+ "titelbild_tag": "2026-12-27",
+ "titelbild_datei": "drafts/2026-12-27-merz-afd_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [],
+  "werte": {
+   "dauer": 30.1,
+   "groesse_mb": 37.9,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.9,
+   "spitze_dbfs": -4.4,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.79
+  }
+ },
+ "render": {
+  "run_id": "52057026125",
+  "artifact": "reels-51",
+  "ts": "2026-12-27T04:34:39+00:00"
+ },
+ "sichtkontrolle": {
+  "ok": false,
+  "probleme": [
+   "Szene 5: Das Zitat „Angriff auf unsere Demokratie“ überlappt den Untertitel „Länder einen“ (etwa Sekunde 23 bis 24)."
+  ],
+  "durch": "claude",
+  "ts": "2026-12-27T04:35:35+00:00"
+ },
+ "gepostet": {
+  "media_id": "17963441643297316",
+  "ts": "2026-12-27T14:27:08+00:00",
+  "permalink": "https://www.instagram.com/reel/DhdI63zhqI6/",
+  "timestamp": "2026-12-27T14:27:00+0000"
+ }
+}

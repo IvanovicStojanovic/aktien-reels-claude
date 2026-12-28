@@ -1,322 +1,194 @@
 {
- "stand": "2026-12-26 04:21 UTC",
+ "stand": "2026-12-28 13:59 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
-  "datum": "2026-12-26",
-  "tag": "Sa",
-  "platz": "morgen",
-  "reihe": "welt",
-  "name": "Was die Welt bewegt",
-  "anleitung": "Geopolitik (Ivan, 22.12.2026): In den ersten Sekunden sagen, was passiert ist, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit 'laut ...', jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Heikle Themen (Krieg, Opfer) nicht für diesen Platz nehmen, sondern nur in der Abschlussmeldung vorschlagen."
+  "datum": "2026-12-28",
+  "tag": "Mo",
+  "platz": "nachmittag",
+  "reihe": "marken",
+  "name": "Marken im Wandel",
+  "anleitung": "Ein Name, den jeder kennt, und etwas Konkretes, das sich gerade ändert (Name, Besitzer, Filialen, Preis) oder ein Duell zweier Marken."
  },
- "heute_produziert": 0,
+ "heute_produziert": 2,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 1834,
+ "meldungen": 1969,
  "trends": {
   "google": [
-   "doomsday",
-   "claude ai",
-   "iphone 18e",
-   "bmw rückruf brandgefahr",
-   "timberwolves – thunder",
-   "markt",
-   "nfl spielplan",
-   "seahawks – rams",
-   "tim allen",
-   "braunschweig schüsse"
+   "cathie wood",
+   "lindsey vonn",
+   "meetingpoint brandenburg",
+   "sc dhfk leipzig",
+   "manuel neuer",
+   "mönchengladbach",
+   "fischbach",
+   "bundespolizei",
+   "gift orban",
+   "gianluigi donnarumma"
   ],
   "x": [
-   "Christmas",
-   "Frohe Weihnachten",
-   "#BUFvsDEN",
-   "#HeleneFischerShow",
-   "Rams",
-   "#SmackDown",
-   "Luftraum",
-   "Finnland",
-   "Jesus",
-   "Santa"
+   "Kuba",
+   "Trump",
+   "Cuba",
+   "Völkerrecht",
+   "Regime",
+   "Kommunisten",
+   "Sanktionen",
+   "Venezuela",
+   "Diktatur",
+   "Kommunismus"
   ]
  },
  "kandidaten": [
   {
    "bereich": "news",
-   "thema": "Video: Russland und Ukraine melden Verstöße gegen Waffenruhe",
-   "kategorie": "Geopolitik",
-   "score": 15.7,
+   "thema": "Rüstungsexporte auf Rekordwert: Regierung genehmigt Exporte von über 20 Milliarden Euro",
+   "kategorie": "Gesellschaft & Kurioses",
+   "score": 18.8,
    "urgency": "HEUTE",
-   "sources": 9,
+   "sources": 10,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "waffenruh",
-    "ukrain",
-    "verstöß",
-    "russland",
-    "meld",
-    "kiew",
-    "gegenseit",
-    "inbart"
+    "export",
+    "rüstungse",
+    "genehmigt",
+    "rekordwer",
+    "erreich",
+    "deutsch",
+    "bundesreg",
+    "gierung"
    ],
    "stichworte": [
-    "Waffenruhe",
-    "Ukraine",
-    "Verstöße",
-    "Russland",
-    "melden",
-    "Kiew"
+    "Exporte",
+    "Rüstungsexporte",
+    "genehmigt",
+    "Rekordwert",
+    "erreichen",
+    "Deutsche"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Video: Russland und Ukraine melden Verstöße gegen Waffenruhe",
-     "p": "MDR.de",
-     "h": 7.4
+     "t": "Rüstungsexporte auf Rekordwert: Regierung genehmigt Exporte von über 20 Milliarden Euro",
+     "p": "ZDFheute",
+     "h": 0.8
     },
     {
-     "t": "Russland und die Ukraine werfen sich gegenseitig Verstöße gegen vereinbarte Waffenruhe vor",
+     "t": "Rüstungsexporte 2026: Bundesregierung genehmigt 20,71 Milliarden",
+     "p": "AD HOC NEWS",
+     "h": 1.8
+    },
+    {
+     "t": "Bundesregierung genehmigt Rüstungsexporte in Rekordhöhe",
+     "p": "GMX",
+     "h": 3.1
+    },
+    {
+     "t": "20 Milliarden: Deutsche Rüstungsexporte erreichen Rekordwert",
+     "p": "Aachener Zeitung",
+     "h": 3.8
+    },
+    {
+     "t": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
      "p": "tagesschau.de",
-     "h": 9.1,
-     "u": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706876.html"
-    },
-    {
-     "t": "Mariia Fedorova, ARD Kiew, zu den Verstößen gegen die vereinbarte Waffenruhe",
-     "p": "tagesschau.de",
-     "h": 13.2,
-     "u": "https://www.tagesschau.de/video/video-1706792.html"
-    },
-    {
-     "t": "Mehrere Verletzte – Waffenruhe-Eklat! Russland und Ukraine melden Angriffe",
-     "p": "Heute",
-     "h": 13.7
-    },
-    {
-     "t": "Ukraine-Waffenruhe: Moskau und Kiew werfen sich gegenseitig zahlreiche Verstöße vor",
-     "p": "Berliner Zeitung",
-     "h": 14.7
+     "h": 6.1,
+     "u": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html"
     }
    ],
    "gross": true,
-   "passt_zur_reihe": true
+   "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Die weihnachtliche Waffenruhe zwischen Russland und der Ukraine ist beendet, was Hoffnungen auf Friedensgesprä",
-   "kategorie": "Geopolitik",
-   "score": 15.1,
+   "thema": "Industrie-Jobs: Mehr als jedes vierte Unternehmen plant Stellenabbau",
+   "kategorie": "Wirtschaft",
+   "score": 17.8,
    "urgency": "HEUTE",
-   "sources": 7,
+   "sources": 6,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "ukrain",
-    "weihnacht",
-    "beendet",
-    "waffenruh",
-    "htlich",
-    "gebracht",
-    "ukraine-k",
-    "weckt"
+    "stellenab",
+    "enabbau",
+    "viert",
+    "plant",
+    "industri",
+    "jedes",
+    "rnehm",
+    "industrie"
    ],
    "stichworte": [
-    "Ukraine",
-    "weihnachtliche",
-    "beendet",
-    "Waffenruhe",
-    "gebracht"
+    "Stellenabbau",
+    "vierte",
+    "plant",
+    "Industrie",
+    "jedes"
    ],
-   "keywords": [],
+   "keywords": [
+    "stellenabbau"
+   ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Die weihnachtliche Waffenruhe zwischen Russland und der Ukraine ist beendet, was Hoffnungen auf Friedensgespräche im Jahr 2027 weckt.",
-     "p": "Vietnam.vn",
-     "h": 2.6
+     "t": "Stellenabbau Industrie: Jedes vierte Unternehmen streicht Jobs – Was die DIHK-Umfrage für den DAX heißt",
+     "p": "AktienCheck.de",
+     "h": 2.8
     },
     {
-     "t": "Weihnachts-Waffenruhe in der Ukraine beendet",
-     "p": "ZDFheute",
-     "h": 4.9
+     "t": "Industrie plant weiteren Stellenabbau",
+     "p": "Hit Radio FFH",
+     "h": 4.2
     },
     {
-     "t": "Ukraine-Krieg: Weihnachts-Waffenruhe in der Ukraine beendet",
-     "p": "DIE ZEIT",
-     "h": 6.8
+     "t": ":newstime – Industrie plant weiteren Stellenabbau",
+     "p": "Joyn",
+     "h": 4.4
     },
     {
-     "t": "Ukraine-Krieg: Weihnachts-Waffenruhe in der Ukraine beendet",
-     "p": "Tagesspiegel",
-     "h": 7.2
+     "t": "Industrie-Jobs: Mehr als jedes vierte Unternehmen plant Stellenabbau",
+     "p": "AD HOC NEWS",
+     "h": 15.7
     },
     {
-     "t": "Ukraine: Was die weihnachtliche Waffenruhe gebracht hat",
-     "p": "Grenchner Tagblatt",
-     "h": 14.0
+     "t": "Mehr als jeder vierte deutsche Industriebetrieb plant Stellenabbau",
+     "p": "Traders Union",
+     "h": 23.8
     }
    ],
    "gross": true,
-   "passt_zur_reihe": true
+   "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Finnland meldet weitere mutmaßliche Verletzung des Luftraums durch Russland",
+   "thema": "Iranische Armee schießt US-Drohne vom Typ MQM-170 ab/ Drei regelwidrig fahrende Öltanker östlich der Straße vo",
    "kategorie": "Geopolitik",
-   "score": 14.9,
+   "score": 14.8,
    "urgency": "HEUTE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Luftraum",
-    "X-Trend: Finnland"
-   ],
+   "sources": 6,
+   "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "finnland",
-    "russland",
-    "meldet",
-    "luftraum",
-    "verletzun",
-    "weiter",
-    "aßlich",
-    "mutmaßlic"
+    "hormu",
+    "straß",
+    "drei",
+    "öltank",
+    "fahrend",
+    "armee",
+    "gerat",
+    "regelwidr"
    ],
    "stichworte": [
-    "Finnland",
-    "Russland",
-    "meldet",
-    "Luftraums",
-    "Verletzung",
-    "weitere"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Finnland meldet Luftraumverletzung durch Russland",
-     "p": "tagesschau.de",
-     "h": 1.5,
-     "u": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
-    },
-    {
-     "t": "Finnland meldet Luftraumverletzung durch Russland",
-     "p": "tagesschau.de",
-     "h": 1.5,
-     "u": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
-    },
-    {
-     "t": "Finnland meldet weitere mutmaßliche Verletzung des Luftraums durch Russland",
-     "p": "spiegel.de",
-     "h": 5.7,
-     "u": "https://www.spiegel.de/ausland/finnland-meldet-weitere-mutmassliche-verletzung-des-luftraums-durch-russland-a-b55841a8-d6c7-479b-a125-c9586230212a#ref=rss"
-    },
-    {
-     "t": "Finnland meldet weitere mutmaßliche Verletzung des Luftraums durch Russland",
-     "p": "Spiegel",
-     "h": 5.7
-    },
-    {
-     "t": "Finnland meldet weitere mutmaßliche Verletzung des Luftraums durch Russland",
-     "p": "Spiegel",
-     "h": 5.7
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Finnland: Abgeschossenes Flugobjekt wohl russischer Marschflugkörper",
-   "kategorie": "Geopolitik",
-   "score": 14.5,
-   "urgency": "HEUTE",
-   "sources": 5,
-   "trend": [
-    "X-Trend: Finnland"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "abgeschos",
-    "russisch",
-    "finnland",
-    "ossen",
-    "gkörp",
-    "marschflu",
-    "flugobjek",
-    "wohl"
-   ],
-   "stichworte": [
-    "Abgeschossenes",
-    "russischer",
-    "Finnland",
-    "Marschflugkörper"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Finnland: Abgeschossenes Flugobjekt wohl russischer Marschflugkörper",
-     "p": "ZDFheute",
-     "h": 3.3
-    },
-    {
-     "t": "Russischer Marschflugkörper abgeschossen – Nato-Abschreckung auf dem Prüfstand - Politik - SZ.de",
-     "p": "SZ.de",
-     "h": 10.3
-    },
-    {
-     "t": "Finnland: Abgeschossenes Flugobjekt war Russen-Marschflugkörper",
-     "p": "BILD",
-     "h": 12.5
-    },
-    {
-     "t": "Finnland identifiziert abgeschossenes Flugobjekt als höchstwahrscheinlich russische Drohne mit Sprengstoff",
-     "p": "SZ.de",
-     "h": 13.9
-    },
-    {
-     "t": "Finnland: Abgeschossenes Flugobjekt wohl russischer Marschflugkörper, von Kampfjet gestartet",
-     "p": "DW.com",
-     "h": 14.2
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Zwischenfall am Mittwoch: Finnland schießt russische Rakete ab - Nato reagiert",
-   "kategorie": "Wissenschaft & Raumfahrt",
-   "score": 22.5,
-   "urgency": "HEUTE",
-   "sources": 12,
-   "trend": [
-    "X-Trend: Finnland",
-    "X-Trend: Rakete"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "finnland",
-    "russisch",
-    "raket",
-    "nato",
-    "schießt",
-    "reagiert",
-    "mittwoch",
-    "reaktio"
-   ],
-   "stichworte": [
-    "Finnland",
-    "russische",
-    "Rakete",
-    "Nato",
-    "schießt",
-    "reagiert"
+    "Hormus",
+    "Straße",
+    "Drei",
+    "Öltanker",
+    "fahrende",
+    "Armee"
    ],
    "keywords": [
     "kurssprung"
@@ -324,29 +196,29 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Reaktion der NATO, nachdem eine unbekannte Rakete 35 Minuten nach Finnland einschlug.",
-     "p": "Vietnam.vn",
-     "h": 2.8
+     "t": "Drei Öltanker in der Straße von Hormus auf Seeminen gestoßen",
+     "p": "mallorca-services.es",
+     "h": 1.0
     },
     {
-     "t": "Russische Rakete über Finnland: NATO verstärkt Schutz an der Ostflanke",
-     "p": "Dosya Haber",
-     "h": 6.8
+     "t": "Iranische Armee schießt US-Drohne vom Typ MQM-170 ab/ Drei regelwidrig fahrende Öltanker östlich der Straße von Hormus in Brand geraten",
+     "p": "Parstoday English",
+     "h": 1.7
     },
     {
-     "t": "Dan Neculăescu, Reaktion darauf, dass eine russische Rakete den finnischen Luftraum verletzt hat: „Ich bekräftige das unerschütterliche Enga",
-     "p": "Informat.ro",
-     "h": 11.8
+     "t": "Straße von Hormus: Rekordzahl von Angriffen, neue Taktik setzt Handelsschiffe unter Druck",
+     "p": "NDR.de",
+     "h": 4.5
     },
     {
-     "t": "Russische Rakete über Finnland: Wie gefährlich ist der Vorfall?",
-     "p": "SRF",
-     "h": 12.4
+     "t": "Straße von Hormus: Keine Aussicht auf schnelle Besserung",
+     "p": "NDR.de",
+     "h": 4.5
     },
     {
-     "t": "NATO und die EU verurteilen den Vorfall in Finnland, nachdem die Luftwaffe ein als mögliche russische Rakete identifiziertes Objekt abgefang",
-     "p": "Informat.ro",
-     "h": 13.8
+     "t": "Iran: Straße von Hormus und Landesgrenzen stehen unter vollständiger Aufsicht der Streitkräfte",
+     "p": "وكالة سبأ",
+     "h": 5.8
     }
    ],
    "gross": true,
@@ -354,118 +226,249 @@
   },
   {
    "bereich": "news",
-   "thema": "Iran: Anstieg der Zahl der verletzenden Schiffe, die mit Seeminen in der Straße von Hormus zusammenstießen, zu",
-   "kategorie": "Geopolitik",
-   "score": 12.2,
-   "urgency": "WOCHE",
+   "thema": "Sheikh Hasina: Bangladesch verweigert Ex-Premier die Einreise",
+   "kategorie": "Politik Deutschland",
+   "score": 18.2,
+   "urgency": "HEUTE",
    "sources": 5,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "hormu",
-    "straß",
-    "öltank",
-    "iran",
-    "zwei",
-    "schiff",
-    "öffnet",
-    "bedingung"
+    "hasina",
+    "banglades",
+    "ladesch",
+    "sheikh",
+    "ex-regier",
+    "rückkehr",
+    "einreis",
+    "verweiger"
    ],
    "stichworte": [
-    "Hormus",
-    "Straße",
-    "Öltanker",
-    "Iran",
-    "zwei",
-    "Schiffen"
+    "Hasina",
+    "Bangladesch",
+    "Sheikh",
+    "Ex-Regierungschefin",
+    "Rückkehr"
    ],
-   "keywords": [],
+   "keywords": [
+    "fuehrungswechsel",
+    "rueckkehr"
+   ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Spannungen in der Straße von Hormus: Sechs Öltanker angegriffen",
-     "p": "Periskopi",
-     "h": 5.8
+     "t": "Bangladesch: Tote bei Ausschreitungen: Hasina an Grenze abgewiesen",
+     "p": "faz.net",
+     "h": 1.8,
+     "u": "https://www.faz.net/video/tote-bei-ausschreitungen-hasina-an-grenze-abgewiesen-201809942.html"
     },
     {
-     "t": "IRGC: Explosion von 2 Öltankern in der Straße von Hormus",
-     "p": "وكالة سبأ",
-     "h": 11.0
+     "t": "Bangladesch verhindert Einreise von Ex-Regierungschefin Hasina",
+     "p": "dw.com",
+     "h": 2.9,
+     "u": "https://www.dw.com/de/bangladesch-verhindert-einreise-von-ex-regierungschefin-hasina/a-80305291?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "t": "Seitenhieb der Revolutionsgarden auf US-Darstellung zum Verlust einer MQ-9-Drohne – Drei Öltanker geraten in der Straße von Hormus in Brand",
-     "p": "Parstoday English",
-     "h": 11.2
+     "t": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+     "p": "bbc.co.uk",
+     "h": 3.0,
+     "u": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "t": "Ausbruch eines Feuers in zwei anderen Öltankern östlich der Straße von Hormus",
-     "p": "وكالة سبأ",
-     "h": 14.1
+     "t": "Nach Flucht: Bangladesch verweigert früherer Premierministerin Hasina die Rückkehr",
+     "p": "faz.net",
+     "h": 3.9,
+     "u": "https://www.faz.net/aktuell/politik/ausland/sheikh-hasina-scheitert-an-der-grenze-bangladesch-verweigert-rueckkehr-accg-201809200.html"
     },
     {
-     "t": "Iran erlaubt chinesischen Schiffen trotz der von den Vereinigten Staaten verhängten Seeblockade die Durchfahrt durch die Straße von Hormus",
-     "p": "Informat.ro",
-     "h": 14.4
+     "t": "Sheikh Hasina: Bangladesch verweigert Ex-Premier die Einreise",
+     "p": "tagesschau.de",
+     "h": 4.6,
+     "u": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-102.html"
     }
    ],
    "gross": false,
-   "passt_zur_reihe": true
+   "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Ukraine-Krieg: Kurz nach Waffenruhe-Ende: Explosionen in Kiew gemeldet",
-   "kategorie": "Geopolitik",
-   "score": 19.0,
+   "thema": "„Unwürdig und unerträglich“: Ex-Minister rechnet mit Friedrich Merz ab",
+   "kategorie": "Politik Deutschland",
+   "score": 16.5,
    "urgency": "HEUTE",
-   "sources": 14,
+   "sources": 5,
    "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "unwürdig",
+    "merz",
+    "räglich",
+    "unerträgl",
+    "ex-minist",
+    "schnied",
+    "rechnet",
+    "weiß"
+   ],
+   "stichworte": [
+    "Unwürdig",
+    "Merz",
+    "unerträglich",
+    "Ex-Minister",
+    "Schnieder"
+   ],
+   "keywords": [
+    "fuehrungswechsel"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "„Unwürdig und unerträglich“: Ex-Minister rechnet mit Friedrich Merz ab",
+     "p": "DerWesten",
+     "h": 3.9
+    },
+    {
+     "t": "Ex-Minister Schnieder nennt Merz' Umgang mit Rauswurf «unwürdig»",
+     "p": "upday News",
+     "h": 6.8
+    },
+    {
+     "t": "„Unwürdig“, „unerträglich“: Von Merz entlassener Ex-Minister rechnet mit dem Kanzler ab",
+     "p": "Berliner Zeitung",
+     "h": 7.5
+    },
+    {
+     "t": "\"Unwürdig\" und \"unerträglich\": Schnieder weiß noch immer nicht, warum Merz ihn entlassen hat",
+     "p": "n-tv.de",
+     "h": 15.0,
+     "u": "https://www.n-tv.de/politik/Schnieder-weiss-noch-immer-nicht-warum-Merz-ihn-entlassen-hat-id31681497.html"
+    },
+    {
+     "t": "\"Unwürdig\" und \"unerträglich\": Schnieder weiß noch immer nicht, warum Merz ihn entlassen hat",
+     "p": "n-tv.de",
+     "h": 15.0
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Israels Zentralbankchef kündigt Rücktritt für März an",
+   "kategorie": "Geopolitik",
+   "score": 15.2,
+   "urgency": "HEUTE",
+   "sources": 4,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "rücktritt",
+    "israel",
+    "kündigt",
+    "zentralba",
+    "ankchef",
+    "märz",
+    "handelsst",
+    "märkt"
+   ],
+   "stichworte": [
+    "Rücktritt",
+    "Israels",
+    "kündigt",
+    "Zentralbankchef",
+    "März"
+   ],
+   "keywords": [
+    "fuehrungswechsel"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Israels Zentralbankchef kündigt Rücktritt für März an",
+     "p": "Investing.com Deutsch",
+     "h": 4.4
+    },
+    {
+     "t": "Israelische Märkte geben zum Handelsstart nach Rücktritt des Zentralbankchefs nach",
+     "p": "MarketScreener Schweiz",
+     "h": 5.6
+    },
+    {
+     "t": "Der Gouverneur der Zentralbank von Israel kündigt seinen Rücktritt an.",
+     "p": "Vietnam.vn",
+     "h": 13.7
+    },
+    {
+     "t": "Israels Notenbankchef kündigt Rücktritt an",
+     "p": "DiePresse.com",
+     "h": 23.7
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Bundesregierung verlangt Klarstellung der USA nach Angriff auf Kuba",
+   "kategorie": "Geopolitik",
+   "score": 19.4,
+   "urgency": "HEUTE",
+   "sources": 8,
+   "trend": [
+    "X-Trend: Kuba"
+   ],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
    "tokens": [
-    "osion",
-    "explosion",
-    "waffenruh",
-    "kiew",
-    "kurz",
-    "gemeldet",
-    "ende",
-    "ukraine-k"
+    "kuba",
+    "angriff",
+    "trump",
+    "usa",
+    "verlangt",
+    "bundesreg",
+    "tellung",
+    "klarstell"
    ],
    "stichworte": [
-    "Explosionen",
-    "Waffenruhe-Ende",
-    "Kiew",
-    "Kurz",
-    "gemeldet"
+    "Kuba",
+    "Angriff",
+    "Trump",
+    "USA",
+    "verlangt",
+    "Bundesregierung"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Kurz nach Waffenruhe-Ende: Explosionen in Kiew gemeldet",
-     "p": "Der Patriot",
+     "t": "Bundesregierung verlangt Klarstellung der USA nach Angriff auf Kuba",
+     "p": "Deutschlandfunk",
+     "h": 1.0
+    },
+    {
+     "t": "Kuba vs. USA: Donald Trump erhöht mit seinem Angriff auf Kuba den Druck – auf sich selbst – Kommentar",
+     "p": "spiegel.de",
+     "h": 1.4,
+     "u": "https://www.spiegel.de/ausland/kuba-vs-usa-donald-trump-erhoeht-mit-seinem-angriff-auf-kuba-den-druck-auf-sich-selbst-kommentar-a-e2d58212-54ba-4b76-a2dc-1c32e763ca74#ref=rss"
+    },
+    {
+     "t": "Angriffe der USA: Was Trump von Kuba verlangt",
+     "p": "tagesschau.de",
+     "h": 1.7,
+     "u": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html"
+    },
+    {
+     "t": "Angriffe der USA: Was Trump von Kuba verlangt",
+     "p": "tagesschau.de",
+     "h": 1.7,
+     "u": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html"
+    },
+    {
+     "t": "Angriff auf Kuba: „Trump bricht erneut das Völkerrecht“ – Merz äußert Zweifel",
+     "p": "Berliner Morgenpost",
      "h": 2.1
-    },
-    {
-     "t": "Russland startete Luftangriffe auf Kiew, wobei es nach dem Ende der Waffenruhe zu einer Reihe von Explosionen kam.",
-     "p": "Vietnam.vn",
-     "h": 3.1
-    },
-    {
-     "t": "Kurz nach Waffenruhe-Ende: Explosionen in Kiew gemeldet",
-     "p": "Sarganserländer",
-     "h": 4.8
-    },
-    {
-     "t": "Kurz nach Waffenruhe-Ende: Explosionen in Kiew gemeldet",
-     "p": "blue News",
-     "h": 5.1
-    },
-    {
-     "t": "Kurz nach Waffenruhe-Ende: Explosionen in Kiew gemeldet",
-     "p": "Kleine Zeitung",
-     "h": 5.3
     }
    ],
    "gross": true,
@@ -473,61 +476,60 @@
   },
   {
    "bereich": "news",
-   "thema": "Krieg gegen die Ukraine: Ukraine meldet Angriff auf Kyjiw nach Ende der Waffenruhe",
-   "kategorie": "Geopolitik",
-   "score": 18.5,
+   "thema": "US-Militärschlag gegen Kuba: Bundesregierung mahnt nach US-Angriff auf Kuba zur Deeskalation",
+   "kategorie": "Politik Deutschland",
+   "score": 15.5,
    "urgency": "HEUTE",
-   "sources": 9,
-   "trend": [],
+   "sources": 5,
+   "trend": [
+    "X-Trend: Kuba"
+   ],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
    "tokens": [
-    "waffenruh",
-    "ukrain",
-    "angriff",
-    "meldet",
-    "verletzt",
-    "ende",
-    "krieg",
-    "kyjiw"
+    "bundesreg",
+    "gierung",
+    "kuba",
+    "us-angrif",
+    "deeskalat",
+    "alatio",
+    "us-militä",
+    "mahnt"
    ],
    "stichworte": [
-    "Waffenruhe",
-    "Ukraine",
-    "Angriffe",
-    "meldet",
-    "Verletzten",
-    "Ende"
+    "Bundesregierung",
+    "Kuba",
+    "US-Angriff",
+    "Deeskalation"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Krieg in der Ukraine: Luftalarm und Angriffe auf Kyjiw nach Ende der Waffenruhe",
+     "t": "US-Militärschlag gegen Kuba: Bundesregierung mahnt nach US-Angriff auf Kuba zur Deeskalation",
      "p": "zeit.de",
-     "h": 0.6,
-     "u": "https://www.zeit.de/politik/ausland/2026-12/waffenruhe-ukraine-russland-feuerpause-angriffe"
+     "h": 0.3,
+     "u": "https://www.zeit.de/politik/ausland/2026-12/us-militaerschlag-kuba-donald-trump-bundesregierung-lars-klingbeil-gxe"
     },
     {
-     "t": "Neue Angriffe in der Ukraine kurz nach Ende der Waffenruhe",
-     "p": "come-on.de",
+     "t": "US-Militärschlag gegen Kuba: Bundesregierung mahnt nach US-Angriff auf Kuba zur Deeskalation",
+     "p": "DIE ZEIT",
+     "h": 1.1
+    },
+    {
+     "t": "US-Angriff auf Kuba im Ticker: +++ 13:48 Bundesregierung ruft zu Deeskalation auf +++",
+     "p": "n-tv.de",
      "h": 1.2
     },
     {
-     "t": "Ende der 48-stündigen Waffenruhe zwischen Russland und der Ukraine: In Kiew heulen die Luftschutzsirenen.",
-     "p": "Vietnam.vn",
-     "h": 1.8
+     "t": "Bundesregierung zweifelt an Rechtmäßigkeit des US-Angriffs auf Kuba – Kritik von SPD, BSW und Grünen",
+     "p": "WELT",
+     "h": 1.4
     },
     {
-     "t": "Krieg gegen die Ukraine: Ukraine meldet Angriff auf Kyjiw nach Ende der Waffenruhe",
-     "p": "zeit.de",
-     "h": 3.6,
-     "u": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog"
-    },
-    {
-     "t": "Kyjiws Bürgermeister meldet Raketenangriff auf die Stadt nach Ende der Weihnachts-Waffenruhe",
-     "p": "MarketScreener Schweiz",
-     "h": 4.7
+     "t": "Bundesregierung sieht US-Militärschlag gegen Kuba nicht gerechtfertigt",
+     "p": "Presse Augsburg",
+     "h": 1.5
     }
    ],
    "gross": true,
