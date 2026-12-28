@@ -13,7 +13,7 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 - Wenige Zahlen, eine Kernaussage pro Szene. "Millionen Euro" nur einmal pro Satz.
 - Natürliche Berichterstattung mit Fragen als Überleitung, nicht trocken.
 - Bildtext und Sprechtext passen Wort für Wort zusammen.
-- Stimme: ElevenLabs Jessica (eleven_v4, Ivans Wahl 28.12.), ganzes Skript am Stück, sobald das Secret ELEVENLABS_API_KEY da ist. Ersatz: Google Charon im Takt-Modus, dann Piper. Audio-Tags wie [excited] nur sparsam und nur mit ElevenLabs.
+- Stimme: ElevenLabs Jessica (eleven_v4, Ivans Wahl 28.12.), ganzes Skript am Stück, sobald das Secret ELEVENLABS_API_KEY da ist. Ersatz: Google Charon im Takt-Modus, dann Piper.
 - **Vor jedem Skript state/sprechregeln.md lesen und befolgen** (Ivan 25.12.: Betonung falsch). Kurz: Wichtigstes ans Satzende, ganze Sätze mit Verb, kein Doppelpunkt, Zitate indirekt, Fragen mit 3 bis 6 Wörtern. check.py prüft das mit.
 - Preise (Ivan 22.12.): gesprochen "sieben fünfzig", nie "sieben Komma fünf null". Macht der Code automatisch (engine/tts.py), im Skript einfach "7,50 Euro" oder "7,50 statt 5 Euro" schreiben.
 - Länge (Ivan 22.12.: kürzer, die Leute schalten schnell ab): 25 bis 30 Sekunden, `max_seconds` 30, 65 bis 80 gesprochene Wörter, 5 bis 6 Szenen. Geht vor allen anderen Längenangaben, auch im Skill. Ein Thema, ein Grund, eine Folge für den Zuschauer. Kürzen heißt streichen, nicht schneller sprechen.
