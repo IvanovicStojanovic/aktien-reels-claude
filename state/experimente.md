@@ -1,29 +1,29 @@
 # Experimente (Neugier)
 
-Anteil Experimente gerade: 32 %. Eine Variante gilt erst ab 3 Posts als belegt. Verglichen wird der Median nach 24 Stunden.
+Anteil Experimente gerade: 31 %. Eine Variante gilt erst ab 3 Posts als belegt. Verglichen wird der Median nach 24 Stunden.
 
 ## Hook-Art
 
-- frage (Standard): 11 Posts, Median erreicht 119, Haltequote 25 %
-- zahl: 1 Posts, Median erreicht 105, Haltequote 18 %, -12 % gegenüber Standard (noch zu wenig Posts)
-- schockfakt: 1 Posts, Median erreicht 255, Haltequote 17 %, +114 % gegenüber Standard (noch zu wenig Posts)
-- direkt: 1 Posts, Median erreicht 210, Haltequote 18 %, +76 % gegenüber Standard (noch zu wenig Posts)
+- frage (Standard): 12 Posts, Median erreicht 138, Haltequote 27 %
+- zahl: 1 Posts, Median erreicht 105, Haltequote 18 %, -24 % gegenüber Standard (noch zu wenig Posts)
+- schockfakt: 1 Posts, Median erreicht 255, Haltequote 17 %, +85 % gegenüber Standard (noch zu wenig Posts)
+- direkt: 1 Posts, Median erreicht 210, Haltequote 18 %, +52 % gegenüber Standard (noch zu wenig Posts)
 - wandel: noch nicht getestet
 
 ## Länge
 
-- normal (Standard): 14 Posts, Median erreicht 138, Haltequote 24 %
+- normal (Standard): 15 Posts, Median erreicht 157, Haltequote 25 %
 - kurz: noch nicht getestet
 
 ## Bildmaterial
 
-- gemischt (Standard): 13 Posts, Median erreicht 119, Haltequote 25 %
+- gemischt (Standard): 14 Posts, Median erreicht 138, Haltequote 25 %
 - screenshots: noch nicht getestet
-- fotos: 1 Posts, Median erreicht 160, Haltequote 21 %, +34 % gegenüber Standard (noch zu wenig Posts)
+- fotos: 1 Posts, Median erreicht 160, Haltequote 21 %, +16 % gegenüber Standard (noch zu wenig Posts)
 
 ## Schluss
 
-- frage (Standard): 14 Posts, Median erreicht 138, Haltequote 24 %
+- frage (Standard): 15 Posts, Median erreicht 157, Haltequote 25 %
 - ausblick: noch nicht getestet
 - weiterleiten: noch nicht getestet
 
