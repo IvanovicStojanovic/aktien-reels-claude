@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-28 13:21 UTC",
+ "stand": "2026-12-28 13:59 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2026-12-28",
@@ -9,37 +9,98 @@
   "name": "Marken im Wandel",
   "anleitung": "Ein Name, den jeder kennt, und etwas Konkretes, das sich gerade ändert (Name, Besitzer, Filialen, Preis) oder ein Duell zweier Marken."
  },
- "heute_produziert": 1,
+ "heute_produziert": 2,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 1955,
+ "meldungen": 1969,
  "trends": {
   "google": [
-   "italien",
-   "arijon ibrahimović",
-   "merkurist",
-   "gta update",
-   "einkommen",
-   "michael leiters",
-   "deutscher wetterdienst",
-   "t-aktie",
-   "jens spahn",
-   "playstation 5"
+   "cathie wood",
+   "lindsey vonn",
+   "meetingpoint brandenburg",
+   "sc dhfk leipzig",
+   "manuel neuer",
+   "mönchengladbach",
+   "fischbach",
+   "bundespolizei",
+   "gift orban",
+   "gianluigi donnarumma"
   ],
   "x": [
    "Kuba",
-   "Völkerrecht",
-   "Cuba",
    "Trump",
+   "Cuba",
+   "Völkerrecht",
    "Regime",
-   "Sanktionen",
-   "Diktatur",
    "Kommunisten",
+   "Sanktionen",
    "Venezuela",
+   "Diktatur",
    "Kommunismus"
   ]
  },
  "kandidaten": [
+  {
+   "bereich": "news",
+   "thema": "Rüstungsexporte auf Rekordwert: Regierung genehmigt Exporte von über 20 Milliarden Euro",
+   "kategorie": "Gesellschaft & Kurioses",
+   "score": 18.8,
+   "urgency": "HEUTE",
+   "sources": 10,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "export",
+    "rüstungse",
+    "genehmigt",
+    "rekordwer",
+    "erreich",
+    "deutsch",
+    "bundesreg",
+    "gierung"
+   ],
+   "stichworte": [
+    "Exporte",
+    "Rüstungsexporte",
+    "genehmigt",
+    "Rekordwert",
+    "erreichen",
+    "Deutsche"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Rüstungsexporte auf Rekordwert: Regierung genehmigt Exporte von über 20 Milliarden Euro",
+     "p": "ZDFheute",
+     "h": 0.8
+    },
+    {
+     "t": "Rüstungsexporte 2026: Bundesregierung genehmigt 20,71 Milliarden",
+     "p": "AD HOC NEWS",
+     "h": 1.8
+    },
+    {
+     "t": "Bundesregierung genehmigt Rüstungsexporte in Rekordhöhe",
+     "p": "GMX",
+     "h": 3.1
+    },
+    {
+     "t": "20 Milliarden: Deutsche Rüstungsexporte erreichen Rekordwert",
+     "p": "Aachener Zeitung",
+     "h": 3.8
+    },
+    {
+     "t": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
+     "p": "tagesschau.de",
+     "h": 6.1,
+     "u": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html"
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
   {
    "bereich": "news",
    "thema": "Industrie-Jobs: Mehr als jedes vierte Unternehmen plant Stellenabbau",
@@ -51,19 +112,20 @@
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "enabbau",
     "stellenab",
+    "enabbau",
     "viert",
     "plant",
+    "industri",
     "jedes",
     "rnehm",
-    "industri",
     "industrie"
    ],
    "stichworte": [
     "Stellenabbau",
     "vierte",
     "plant",
+    "Industrie",
     "jedes"
    ],
    "keywords": [
@@ -74,27 +136,27 @@
     {
      "t": "Stellenabbau Industrie: Jedes vierte Unternehmen streicht Jobs – Was die DIHK-Umfrage für den DAX heißt",
      "p": "AktienCheck.de",
-     "h": 2.1
+     "h": 2.8
     },
     {
      "t": "Industrie plant weiteren Stellenabbau",
      "p": "Hit Radio FFH",
-     "h": 3.6
+     "h": 4.2
     },
     {
      "t": ":newstime – Industrie plant weiteren Stellenabbau",
      "p": "Joyn",
-     "h": 3.8
+     "h": 4.4
     },
     {
      "t": "Industrie-Jobs: Mehr als jedes vierte Unternehmen plant Stellenabbau",
      "p": "AD HOC NEWS",
-     "h": 15.0
+     "h": 15.7
     },
     {
      "t": "Mehr als jeder vierte deutsche Industriebetrieb plant Stellenabbau",
      "p": "Traders Union",
-     "h": 23.2
+     "h": 23.8
     }
    ],
    "gross": true,
@@ -102,62 +164,61 @@
   },
   {
    "bereich": "news",
-   "thema": "Irritationen über Post auf Truth Social: Trump bezeichnet Taiwan als Teil Chinas",
+   "thema": "Iranische Armee schießt US-Drohne vom Typ MQM-170 ab/ Drei regelwidrig fahrende Öltanker östlich der Straße vo",
    "kategorie": "Geopolitik",
-   "score": 17.6,
+   "score": 14.8,
    "urgency": "HEUTE",
    "sources": 6,
-   "trend": [
-    "X-Trend: Taiwan"
-   ],
+   "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "taiwa",
-    "china",
-    "trump",
-    "teil",
-    "bezeichne",
-    "post",
-    "truth",
-    "social"
+    "hormu",
+    "straß",
+    "drei",
+    "öltank",
+    "fahrend",
+    "armee",
+    "gerat",
+    "regelwidr"
    ],
    "stichworte": [
-    "Taiwan",
-    "Chinas",
-    "Trump",
-    "Teil",
-    "bezeichnet",
-    "Post"
+    "Hormus",
+    "Straße",
+    "Drei",
+    "Öltanker",
+    "fahrende",
+    "Armee"
    ],
-   "keywords": [],
+   "keywords": [
+    "kurssprung"
+   ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Donald Trump bezeichnet Taiwan als Teil von China",
-     "p": "spiegel.de",
-     "h": 1.6,
-     "u": "https://www.spiegel.de/ausland/donald-trump-bezeichnet-taiwan-als-teil-von-china-a-b5bcd7f8-6174-4115-a924-a002fe0d2cb8#ref=rss"
+     "t": "Drei Öltanker in der Straße von Hormus auf Seeminen gestoßen",
+     "p": "mallorca-services.es",
+     "h": 1.0
     },
     {
-     "t": "Irritationen über Post auf Truth Social: Trump bezeichnet Taiwan als Teil Chinas",
-     "p": "Spiegel",
-     "h": 1.6
+     "t": "Iranische Armee schießt US-Drohne vom Typ MQM-170 ab/ Drei regelwidrig fahrende Öltanker östlich der Straße von Hormus in Brand geraten",
+     "p": "Parstoday English",
+     "h": 1.7
     },
     {
-     "t": "Irritationen über Post auf Truth Social: Trump bezeichnet Taiwan als Teil Chinas",
-     "p": "Spiegel",
-     "h": 1.6
+     "t": "Straße von Hormus: Rekordzahl von Angriffen, neue Taktik setzt Handelsschiffe unter Druck",
+     "p": "NDR.de",
+     "h": 4.5
     },
     {
-     "t": "Irritationen über Post auf Truth Social: Trump bezeichnet Taiwan als Teil Chinas",
-     "p": "Spiegel",
-     "h": 1.6
+     "t": "Straße von Hormus: Keine Aussicht auf schnelle Besserung",
+     "p": "NDR.de",
+     "h": 4.5
     },
     {
-     "t": "Eklat im Nvidia-Skandal: Trump deutet an, Taiwan sei Teil Chinas und beunruhigt Verbündete",
-     "p": "TZ",
-     "h": 3.6
+     "t": "Iran: Straße von Hormus und Landesgrenzen stehen unter vollständiger Aufsicht der Streitkräfte",
+     "p": "وكالة سبأ",
+     "h": 5.8
     }
    ],
    "gross": true,
@@ -199,31 +260,31 @@
     {
      "t": "Bangladesch: Tote bei Ausschreitungen: Hasina an Grenze abgewiesen",
      "p": "faz.net",
-     "h": 1.1,
+     "h": 1.8,
      "u": "https://www.faz.net/video/tote-bei-ausschreitungen-hasina-an-grenze-abgewiesen-201809942.html"
     },
     {
      "t": "Bangladesch verhindert Einreise von Ex-Regierungschefin Hasina",
      "p": "dw.com",
-     "h": 2.3,
+     "h": 2.9,
      "u": "https://www.dw.com/de/bangladesch-verhindert-einreise-von-ex-regierungschefin-hasina/a-80305291?maca=de-rss-de-all-1119-rdf"
     },
     {
      "t": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
      "p": "bbc.co.uk",
-     "h": 2.4,
+     "h": 3.0,
      "u": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
     },
     {
      "t": "Nach Flucht: Bangladesch verweigert früherer Premierministerin Hasina die Rückkehr",
      "p": "faz.net",
-     "h": 3.3,
+     "h": 3.9,
      "u": "https://www.faz.net/aktuell/politik/ausland/sheikh-hasina-scheitert-an-der-grenze-bangladesch-verweigert-rueckkehr-accg-201809200.html"
     },
     {
      "t": "Sheikh Hasina: Bangladesch verweigert Ex-Premier die Einreise",
      "p": "tagesschau.de",
-     "h": 3.9,
+     "h": 4.6,
      "u": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-102.html"
     }
    ],
@@ -232,27 +293,27 @@
   },
   {
    "bereich": "news",
-   "thema": "\"Unwürdig\" und \"unerträglich\": Schnieder weiß noch immer nicht, warum Merz ihn entlassen hat",
+   "thema": "„Unwürdig und unerträglich“: Ex-Minister rechnet mit Friedrich Merz ab",
    "kategorie": "Politik Deutschland",
-   "score": 17.2,
+   "score": 16.5,
    "urgency": "HEUTE",
    "sources": 5,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "merz",
     "unwürdig",
+    "merz",
     "räglich",
     "unerträgl",
     "ex-minist",
     "schnied",
-    "entlass",
+    "rechnet",
     "weiß"
    ],
    "stichworte": [
-    "Merz",
     "Unwürdig",
+    "Merz",
     "unerträglich",
     "Ex-Minister",
     "Schnieder"
@@ -265,28 +326,28 @@
     {
      "t": "„Unwürdig und unerträglich“: Ex-Minister rechnet mit Friedrich Merz ab",
      "p": "DerWesten",
-     "h": 3.3
+     "h": 3.9
     },
     {
      "t": "Ex-Minister Schnieder nennt Merz' Umgang mit Rauswurf «unwürdig»",
      "p": "upday News",
-     "h": 6.1
+     "h": 6.8
     },
     {
      "t": "„Unwürdig“, „unerträglich“: Von Merz entlassener Ex-Minister rechnet mit dem Kanzler ab",
      "p": "Berliner Zeitung",
-     "h": 6.8
+     "h": 7.5
     },
     {
      "t": "\"Unwürdig\" und \"unerträglich\": Schnieder weiß noch immer nicht, warum Merz ihn entlassen hat",
      "p": "n-tv.de",
-     "h": 14.3,
+     "h": 15.0,
      "u": "https://www.n-tv.de/politik/Schnieder-weiss-noch-immer-nicht-warum-Merz-ihn-entlassen-hat-id31681497.html"
     },
     {
      "t": "\"Unwürdig\" und \"unerträglich\": Schnieder weiß noch immer nicht, warum Merz ihn entlassen hat",
      "p": "n-tv.de",
-     "h": 14.3
+     "h": 15.0
     }
    ],
    "gross": false,
@@ -305,18 +366,18 @@
    "tokens": [
     "rücktritt",
     "israel",
-    "zentralba",
     "kündigt",
+    "zentralba",
     "ankchef",
     "märz",
-    "märkt",
-    "israelisc"
+    "handelsst",
+    "märkt"
    ],
    "stichworte": [
     "Rücktritt",
     "Israels",
-    "Zentralbankchef",
     "kündigt",
+    "Zentralbankchef",
     "März"
    ],
    "keywords": [
@@ -327,85 +388,22 @@
     {
      "t": "Israels Zentralbankchef kündigt Rücktritt für März an",
      "p": "Investing.com Deutsch",
-     "h": 3.8
+     "h": 4.4
     },
     {
      "t": "Israelische Märkte geben zum Handelsstart nach Rücktritt des Zentralbankchefs nach",
      "p": "MarketScreener Schweiz",
-     "h": 4.9
+     "h": 5.6
     },
     {
      "t": "Der Gouverneur der Zentralbank von Israel kündigt seinen Rücktritt an.",
      "p": "Vietnam.vn",
-     "h": 13.0
+     "h": 13.7
     },
     {
      "t": "Israels Notenbankchef kündigt Rücktritt an",
      "p": "DiePresse.com",
-     "h": 23.1
-    }
-   ],
-   "gross": false,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Trump will Gesetz zu Chip-Exporten doch nicht unterzeichnen und warnt vor drittem Weltkrieg",
-   "kategorie": "Geopolitik",
-   "score": 13.5,
-   "urgency": "WOCHE",
-   "sources": 5,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "trump",
-    "gesetz",
-    "unterzeic",
-    "eichn",
-    "weltkrieg",
-    "drittem",
-    "chip-expo",
-    "ki-chip-e"
-   ],
-   "stichworte": [
-    "Trump",
-    "Gesetz",
-    "unterzeichnen",
-    "Weltkrieg",
-    "drittem"
-   ],
-   "keywords": [
-    "politik"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Trump will Gesetz zu Chip-Exporten doch nicht unterzeichnen und warnt vor drittem Weltkrieg",
-     "p": "Der Standard",
-     "h": 4.9
-    },
-    {
-     "t": "Trump will Gesetz zur Kontrolle von KI-Chip-Exporten nicht unterzeichnen",
-     "p": "tagesschau.de",
-     "h": 8.6,
-     "u": "https://www.tagesschau.de/video/video-1707458.html"
-    },
-    {
-     "t": "Donald Trump soll wegen Chipgesetz vor drittem Weltkrieg gewarnt haben",
-     "p": "Spiegel",
-     "h": 9.9
-    },
-    {
-     "t": "Es tritt wohl trotzdem in Kraft: Trump will Gesetz für schärfere Chip-Exportkontrollen doch nicht unterzeichnen",
-     "p": "n-tv.de",
-     "h": 14.5,
-     "u": "https://www.n-tv.de/politik/Trump-will-Gesetz-fuer-schaerfere-Chip-Exportkontrollen-doch-nicht-unterzeichnen-id31681900.html"
-    },
-    {
-     "t": "Trump weigert sich angesichts einer Warnung vor einem Angriff auf Taiwan, Gesetz zu KI-Chip-Exporten zu unterzeichnen",
-     "p": "Unite.AI",
-     "h": 14.8
+     "h": 23.7
     }
    ],
    "gross": false,
@@ -425,21 +423,21 @@
    "kleinteilig": false,
    "tokens": [
     "kuba",
-    "trump",
     "angriff",
+    "trump",
     "usa",
     "verlangt",
-    "präzision",
     "bundesreg",
-    "gierung"
+    "tellung",
+    "klarstell"
    ],
    "stichworte": [
     "Kuba",
-    "Trump",
     "Angriff",
+    "Trump",
     "USA",
     "verlangt",
-    "Präzisionsangriff"
+    "Bundesregierung"
    ],
    "keywords": [],
    "neue_entwicklung": false,
@@ -447,31 +445,30 @@
     {
      "t": "Bundesregierung verlangt Klarstellung der USA nach Angriff auf Kuba",
      "p": "Deutschlandfunk",
-     "h": 0.4
+     "h": 1.0
     },
     {
      "t": "Kuba vs. USA: Donald Trump erhöht mit seinem Angriff auf Kuba den Druck – auf sich selbst – Kommentar",
      "p": "spiegel.de",
-     "h": 0.8,
+     "h": 1.4,
      "u": "https://www.spiegel.de/ausland/kuba-vs-usa-donald-trump-erhoeht-mit-seinem-angriff-auf-kuba-den-druck-auf-sich-selbst-kommentar-a-e2d58212-54ba-4b76-a2dc-1c32e763ca74#ref=rss"
     },
     {
      "t": "Angriffe der USA: Was Trump von Kuba verlangt",
      "p": "tagesschau.de",
-     "h": 1.0,
+     "h": 1.7,
      "u": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html"
     },
     {
      "t": "Angriffe der USA: Was Trump von Kuba verlangt",
      "p": "tagesschau.de",
-     "h": 1.0,
+     "h": 1.7,
      "u": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html"
     },
     {
-     "t": "Angriff auf Kuba: Teddy Trump",
-     "p": "faz.net",
-     "h": 1.7,
-     "u": "https://www.faz.net/aktuell/feuilleton/debatten/trump-und-kuba-will-er-ruhm-wie-theodore-roosevelt-ernten-201809041.html"
+     "t": "Angriff auf Kuba: „Trump bricht erneut das Völkerrecht“ – Merz äußert Zweifel",
+     "p": "Berliner Morgenpost",
+     "h": 2.1
     }
    ],
    "gross": true,
@@ -481,9 +478,9 @@
    "bereich": "news",
    "thema": "US-Militärschlag gegen Kuba: Bundesregierung mahnt nach US-Angriff auf Kuba zur Deeskalation",
    "kategorie": "Politik Deutschland",
-   "score": 18.1,
+   "score": 15.5,
    "urgency": "HEUTE",
-   "sources": 7,
+   "sources": 5,
    "trend": [
     "X-Trend: Kuba"
    ],
@@ -491,48 +488,48 @@
    "kleinteilig": false,
    "tokens": [
     "bundesreg",
-    "kuba",
     "gierung",
+    "kuba",
     "us-angrif",
-    "us-militä",
-    "alatio",
     "deeskalat",
-    "lösung"
+    "alatio",
+    "us-militä",
+    "mahnt"
    ],
    "stichworte": [
     "Bundesregierung",
     "Kuba",
     "US-Angriff",
-    "US-Militärschlag"
+    "Deeskalation"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "US-Militärschlag auf Kuba: Bundesregierung ruft zu diplomatischer Lösung auf",
-     "p": "Stuttgarter Nachrichten",
-     "h": 0.1
-    },
-    {
-     "t": "US-Angriff auf Kuba: Bundesregierung fordert diplomatische Lösung",
-     "p": "EU-Schwerbehinderung",
-     "h": 0.1
-    },
-    {
      "t": "US-Militärschlag gegen Kuba: Bundesregierung mahnt nach US-Angriff auf Kuba zur Deeskalation",
      "p": "zeit.de",
-     "h": 0.4,
+     "h": 0.3,
      "u": "https://www.zeit.de/politik/ausland/2026-12/us-militaerschlag-kuba-donald-trump-bundesregierung-lars-klingbeil-gxe"
     },
     {
      "t": "US-Militärschlag gegen Kuba: Bundesregierung mahnt nach US-Angriff auf Kuba zur Deeskalation",
      "p": "DIE ZEIT",
-     "h": 0.4
+     "h": 1.1
     },
     {
      "t": "US-Angriff auf Kuba im Ticker: +++ 13:48 Bundesregierung ruft zu Deeskalation auf +++",
      "p": "n-tv.de",
-     "h": 0.5
+     "h": 1.2
+    },
+    {
+     "t": "Bundesregierung zweifelt an Rechtmäßigkeit des US-Angriffs auf Kuba – Kritik von SPD, BSW und Grünen",
+     "p": "WELT",
+     "h": 1.4
+    },
+    {
+     "t": "Bundesregierung sieht US-Militärschlag gegen Kuba nicht gerechtfertigt",
+     "p": "Presse Augsburg",
+     "h": 1.5
     }
    ],
    "gross": true,
