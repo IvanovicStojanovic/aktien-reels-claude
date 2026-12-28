@@ -447,9 +447,9 @@
  "sichtkontrolle": {
   "ok": false,
   "probleme": [
-   "Angehalten: Ivan findet das Thema zu alt. Nicht posten, bis er entscheidet."
+   "Verworfen: Ivan will das Reel nicht (29.12.). Nicht posten."
   ],
   "durch": "claude",
-  "ts": "2026-12-28T23:16:05+00:00"
+  "ts": "2026-12-28T23:20:31+00:00"
  }
 }
