@@ -24,7 +24,7 @@
   "thema": "Entlassung seines Verkehrsministers per Anruf im Urlaub",
   "reaktion": "Patrick Schnieder nennt die Situation danach unwürdig"
  },
- "caption": "Friedrich Merz rief seinen Verkehrsminister im Juli im Island-Urlaub an, um ihn zu entlassen. Dann sagte der geplante Nachfolger ab, und Patrick Schnieder war formal noch Minister, „aber eigentlich auch nicht mehr“. Diese Situation nennt er im Stern „unwürdig“. Am Ende bat er selbst um seine Entlassung. Merz sagte im Juli, er habe ihm die Gründe persönlich genannt, und bedauerte die entstandene Situation „sehr“. Schnieder sagt, er kenne die Gründe bis heute nicht. Groll hege er aber keinen.\n\nMuss ein Kanzler so etwas öffentlich erklären?\n\nQuellen: Stern, t-online, Berliner Zeitung, Tagesspiegel, ZDFheute, Reuters, dpa\nStand: Montagabend. Mit KI erstellt.\n\n#news #politik #merz #schnieder #cdu #bundesregierung #deutschland",
+ "caption": "Friedrich Merz rief seinen Verkehrsminister im Juli im Island-Urlaub an, um ihn zu entlassen. Dann sagte der geplante Nachfolger ab, und Patrick Schnieder war formal noch Minister, „aber eigentlich auch nicht mehr“. Diese Situation nennt er im Stern „unwürdig“. Am Ende bat er selbst um seine Entlassung. Merz sagte im Juli, er habe ihm die Gründe persönlich genannt, und bedauerte die entstandene Situation „sehr“. Schnieder sagt, er kenne die Gründe bis heute nicht. Groll hege er aber keinen.\n\nMuss ein Kanzler so etwas öffentlich erklären?\n\nQuellen: Stern, t-online, Berliner Zeitung, Tagesspiegel, ZDFheute, Reuters, dpa\nStand: Montagabend. Mit KI erstellt.\nTitelbild: Foto von European People's Party · CC BY 2.0 · Wikimedia Commons\n\n#news #politik #merz #schnieder #cdu #bundesregierung #deutschland",
  "erster_kommentar": "Kündigung per Anruf im Urlaub: Geht das in der Politik in Ordnung?",
  "story": {
   "text": "Merz ruft im *Urlaub* an. Und dann?",
@@ -403,5 +403,57 @@
   ],
   "agent": "unabhaengig",
   "nachpruefung": "Erster Prüfer (7 Fakten): nicht ok, in Szene 4 fehlten Stern und Tagesspiegel in der Quellenzeile. Ergänzt. Danach Szene 1 'Verkehrsminister' zu 'Minister' geändert. Zweiter Prüfer: ok für den endgültigen Stand."
+ },
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 1: Satz 1 Foto -> ok",
+  "Szene 1: Satz 2 Foto -> ok",
+  "Szene 2: Satz 1 Foto -> ok",
+  "Szene 2: Satz 2 Foto -> ok",
+  "Szene 3: Satz 1 Foto -> ok",
+  "Szene 3: Satz 2 Foto -> ok",
+  "Szene 4: Satz 1 Foto -> ok",
+  "Szene 4: Satz 2 Foto -> ok",
+  "Szene 5: Satz 1 Foto -> ok",
+  "Szene 1: Satz 1 Film -> ok",
+  "Szene 1: Satz 2 Film -> ok",
+  "Szene 2: Satz 1 Film -> ok",
+  "Szene 2: Satz 2 Film -> ok",
+  "Szene 3: Satz 1 Film -> ok",
+  "Szene 3: Satz 2 Film -> ok",
+  "Szene 4: Satz 1 Film -> ok",
+  "Szene 4: Satz 2 Film -> ok",
+  "Szene 5: Satz 1 Film -> ok"
+ ],
+ "cover_ms": 4650,
+ "titelbild_tag": "2026-12-28",
+ "titelbild_datei": "drafts/2026-12-29-merz-schnieder_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Sehr schnell gesprochen: 'Merz rief seinen Minister im Urlaub an u…' (4.0 Wörter/s); 'Dann sagte auch noch der geplante Nachfo…' (3.8 Wörter/s); 'Doch Schnieder sagt, er kenne sie bis he…' (4.0 Wörter/s)"
+  ],
+  "werte": {
+   "dauer": 24.0,
+   "groesse_mb": 30.5,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.7,
+   "spitze_dbfs": -4.3,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 3.4
+  }
+ },
+ "render": {
+  "run_id": "52402784328",
+  "artifact": "reels-59",
+  "ts": "2026-12-28T22:55:10+00:00"
  }
 }
