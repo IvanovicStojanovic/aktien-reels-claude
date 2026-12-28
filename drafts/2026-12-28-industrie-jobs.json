@@ -166,7 +166,7 @@
        "vorrat": "berlin-mitte",
        "nur": "grund"
       },
-      "wichtig": "weniger personal",
+      "wichtig": "weniger",
       "zahl": "28 %"
      },
      {
@@ -271,7 +271,7 @@
        "vorrat": "zeitungsdruck",
        "nur": "grund"
       },
-      "wichtig": "dagegen",
+      "wichtig": "metall",
       "schild": {
        "text": "Christiane Benner",
        "sub": "IG Metall"
@@ -345,7 +345,7 @@
   "Szene 3: Satz 1 Foto -> ok",
   "Szene 4: Satz 1 Foto -> ok",
   "Szene 5: Satz 1 Foto -> ok",
-  "Szene 5: Satz 2 Foto fehlgeschlagen, Bild der Szene bleibt",
+  "Szene 5: Satz 2 Foto -> ok",
   "Szene 6: Satz 1 Foto -> ok",
   "Szene 1: Satz 1 Film -> ok",
   "Szene 1: Satz 2 Film -> ok",
@@ -355,17 +355,9 @@
   "Szene 4: Satz 1 Film -> ok",
   "Szene 5: Satz 1 Film -> ok",
   "Szene 5: Satz 2 Film -> ok",
-  "Szene 6: Satz 1 Film -> ok",
-  "  Commons-Download: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
-  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 3: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 3: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons: kein freies Foto für File:Ig-metall-haus-2010-ffm-028.jpg (1 Treffer geprüft)"
+  "Szene 6: Satz 1 Film -> ok"
  ],
- "cover_ms": 4230,
+ "cover_ms": 4180,
  "titelbild_tag": "2026-12-28",
  "titelbild_datei": "drafts/2026-12-28-industrie-jobs_titelbild.jpg",
  "story_video": true,
@@ -374,28 +366,20 @@
   "fehler": [],
   "hinweise": [],
   "werte": {
-   "dauer": 29.8,
-   "groesse_mb": 38.8,
+   "dauer": 29.4,
+   "groesse_mb": 38.2,
    "aufloesung": "1080x1920",
    "fps": 30.0,
-   "lautheit_lufs": -15.7,
+   "lautheit_lufs": -15.6,
    "spitze_dbfs": -4.3,
    "lange_pausen": [],
    "schwarze_stellen": [],
-   "woerter_pro_sekunde": 2.78
+   "woerter_pro_sekunde": 2.83
   }
  },
  "render": {
-  "run_id": "52224878098",
-  "artifact": "reels-53",
-  "ts": "2026-12-28T04:36:59+00:00"
- },
- "sichtkontrolle": {
-  "ok": false,
-  "probleme": [
-   "Szene 5: Untertitel-Streifen 'dagegen.' verdeckt die Quellenzeile (IG Metall, September 2026)."
-  ],
-  "durch": "claude",
-  "ts": "2026-12-28T04:38:11+00:00"
+  "run_id": "52225599509",
+  "artifact": "reels-54",
+  "ts": "2026-12-28T04:40:41+00:00"
  }
 }
