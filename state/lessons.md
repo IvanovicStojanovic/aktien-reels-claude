@@ -3,10 +3,25 @@
 Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 Zeilen. Der Gehirn-Lauf liest sie vor jedem Skript. Nur Muster aufnehmen, die auf mehreren Posts beruhen.
 
 ## Was gut ankommt (belegt durch Zahlen)
-- Erstes Zeichen, noch kein Muster (je 1 Post, nach 24 Stunden): VW-Warnstreik 245 Aufrufe und 9 Kommentare (darunter eigene Antworten), Druck der USA auf Europa 177, Chip-Exportkontrollen 63.
+- **Bekannte Person im ersten Bild und im ersten Satz** (17 Reels, Stand 28.12.): Ricarda Lang 1.594 und 921 Aufrufe, Trump 1.584 (nach 9 Stunden) und 1.431, Merz 443. Alle zwölf anderen 63 bis 274.
+- **Sofort eine Handlung und eine Reaktion** haben die vier besten: "Trump ordnet Taiwan China zu. Taiwan widerspricht sofort." Bei Merz (443) fehlte die Reaktion im ersten Satz.
+- Uhrzeit und neuer Stil allein erklären es nicht: Zwei der besten liefen gegen 15 Uhr, drei Reels im neuen Stil ohne bekannte Person kamen auf 120 bis 169.
 
 ## Was schwach ankommt (belegt durch Zahlen)
-- Noch keine Daten.
+- Sachthemen ohne bekannte Person: Kindergeld 130, Rezept-Zuzahlung 129, Pflege 140, Rente mit 63 139, Berlin Steuern 129, Galeria 115, Industrie-Jobs 120 (nach 17 Stunden).
+
+## Erfolgsmuster (Ivan, 28.12.2026: nur noch nach dem Muster, schwach gelaufene Themenarten nicht mehr)
+Geht vor allen anderen Regeln zu Themenwahl, Hook und Zuschreibung, hier, im Skill und in `anleitungen/`. `engine/check.py` prüft es ab 29.12.
+1. **Thema:** Nur Themen mit einer Person, die in Deutschland fast jeder kennt (Trump, Merz, Lang, Söder, Weidel, Musk), und mit Streit, Wende oder Reaktion. Das gilt auch gegen `gross` und gegen die Reihe. Die Person muss wirklich handeln oder etwas sagen, nie nur als Gesicht für ein fremdes Thema.
+2. **Sachthemen** (Rente, Jobs, Preise) nur, wenn eine solche Person heute darüber streitet. Dann erzählt das Reel den Streit, nicht die Regelung.
+3. **Nichts Passendes in der Liste:** bis zu 2 Suchen nach dem Streit des Tages. Gibt es keinen, lieber kein Reel bauen und das in der Meldung sagen. Ausnahme: echte Eilmeldung.
+4. **Hook sagt sofort, worum es geht:** Der erste Satz nennt Person, Handlung und Thema, so dass ihn jemand ohne Vorwissen versteht. Der zweite bringt die Reaktion oder die offene Frage. Gut: "Trump ordnet Taiwan in einem Post China zu. Taiwan widerspricht sofort." Schlecht: "Ein UN-Ausschuss will den Stopp." (Stopp wovon?)
+5. **Erstes Bild** ist ein großes Foto dieser Person (`bg` mit `"wiki"` und `"person": true`), auch im Titelbild.
+6. **Keine Medien im Sprechtext.** Nie "laut dpa", "berichtet Reuters" oder "sagt er dem ZDF". Die Quelle steht in jeder Szene im Feld `source` und in der Caption. Wer selbst etwas sagt oder fordert, wird genannt: "Merz sagt", "die IG Metall fordert". "laut" höchstens einmal pro Reel.
+7. **Ohne Quelle im Ton bleibt es genau:** Was nur ein Medium meldet oder nicht bestätigt ist, bekommt "soll" oder "offenbar". Vorwürfe bleiben Vorwürfe mit Namen dahinter. Beide Seiten kommen vor.
+8. **Personen und Parteien abwechseln**, damit der Kanal nicht einseitig wirkt.
+9. Auftrag bekommt `"muster": {"person": "Donald Trump", "thema": "Taiwan", "reaktion": "Taiwan widerspricht sofort"}`.
+10. **Faktencheck:** immer den Text aus `anleitungen/faktencheck.md` nehmen, nicht den aus dem Skill. Der alte verlangt "laut ..." im Sprechtext.
 
 ## Feedback vom Nutzer (gilt immer)
 - Hook als Geschichte oder Frage, nicht als Zahl: "Puma operativ im Minus. Aber warum?"
@@ -47,18 +62,18 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 - Eigenes Titelbild (Ivans Wahl 22.12., Variante A: Reihe groß oben, ein großes Motiv vor dem Globus, unten die Schlagzeile). Jeder Auftrag bekommt neben "spec" das Feld `"titelbild"`: `{"zeilen": ["REZEPT WIRD", "*TEURER*"], "land": ["DE"]}`. Zusammen 2 bis 5 Wörter in ein oder zwei Zeilen, höchstens 18 Zeichen je Zeile, genau ein `*Wort*` im gelben Kasten, keine Behauptung, die nicht in den Fakten steht. `"land"` nur, wenn das Thema ein Land hat. Motiv ist sonst das Foto der ersten Szene; besser ein eigenes `"foto"` (`commons`/`query`) mit EINEM klaren, großen Gegenstand oder Gebäude vor ruhigem Hintergrund. Bei Personen `"person": true` setzen, dann bleibt das Foto unverändert. Wird schlecht freigestellt, `"umriss"` mit Punkten von 0 bis 1 angeben. Ergebnis ist `drafts/<id>_titelbild.jpg`: in der Sichtkontrolle ansehen. Fehlt das Feld, nimmt Instagram wie bisher das Bild am Ende des Hooks.
 
 ## Leitlinie (Ivan, 22.12.2026): "Was heute passiert ist und was es für dich bedeutet"
-- **Große Nachrichten zuerst (Ivan, 24.12.: "Die letzten sind fast schon belanglos", VW-Warnstreik war das beste Reel).** Vor jeder Themenwahl drei Fragen: 1. Reden heute viele Leute in Deutschland darüber? Zeichen: `gross` true, viele Redaktionen, Trend. 2. Gibt es einen Konflikt, eine Wende oder viele Betroffene (Streik, Stellenabbau, Machtkampf, Entscheidung in der Politik, bekannte Marke vor dem Umbruch)? 3. Versteht man es ohne Vorwissen? Kandidaten mit `gross` true gewinnen gegen alles, auch gegen die Reihe.
+- **Große Nachrichten zuerst (Ivan, 24.12.: "Die letzten sind fast schon belanglos", VW-Warnstreik war das beste Reel).** Vor jeder Themenwahl drei Fragen: 1. Reden heute viele Leute in Deutschland darüber? Zeichen: `gross` true, viele Redaktionen, Trend. 2. Gibt es einen Konflikt, eine Wende oder viele Betroffene (Streik, Stellenabbau, Machtkampf, Entscheidung in der Politik, bekannte Marke vor dem Umbruch)? 3. Versteht man es ohne Vorwissen? Kandidaten mit `gross` true gewinnen gegen die Reihe, wenn sie das Erfolgsmuster erfüllen.
 - Nicht mehr nehmen: Service-Kleinkram wie Rezept-Zuzahlung, Gutscheine, Freibeträge, Krankengeld, "Das ändert sich ab ...". Auch bei großen Themen den Kern erzählen (Galeria: 4. Insolvenz und die Jobs, nicht der Gutschein). Ausnahme: Geldthemen, über die das ganze Land streitet (Rente, Deutschlandticket).
 - Kein `gross` in der Liste: selbst bis zu 2 Suchen nach dem Aufmacher des Tages (tagesschau, ZDFheute, Spiegel) machen, bevor ein kleines Thema genommen wird.
 - Auftrag bekommt `"gespraech"`: ein Satz, warum heute viele darüber reden. `"folge": {"satz": "...", "fakt": <Nummer>}` nur, wenn ein Fakt sie trägt, sonst null. Nie eine Folge konstruieren.
 - Reine Kursbewegungen sind kein Thema. Der Anlass dahinter (Übernahme, Stellenabbau, Führungswechsel) schon.
 
 ## Sendeplan (Ivan, 22.12.2026)
-- Vor der Themenwahl `python3 engine/plan.py` ausführen. Reihenfolge: `gross` vor `passt_zur_reihe` vor dem Rest. Ein großes Thema bekommt die Reihe, die am besten passt, meist `erklaert` oder `welt`.
+- Vor der Themenwahl `python3 engine/plan.py` ausführen. Reihenfolge: Erfolgsmuster (Abschnitt oben), dann `gross`, dann `passt_zur_reihe`, dann der Rest. Ein großes Thema bekommt die Reihe, die am besten passt, meist `erklaert` oder `welt`.
 - Auftrag bekommt `"reihe": "<Schlüssel>"`, der Hook-`kicker` ist der Name der Reihe (nur bei EIL "Eilmeldung").
-- Geopolitik (Ivan, 22.12.): eigene Reihe `welt` morgens Di, Do, Sa, an anderen Tagen auch in `erklaert`. Erst was passiert ist, dann was es hier bedeutet (nur, wenn ein Fakt es trägt). Neutral, beide Seiten mit "laut ...", Globus mit Flaggen. Heikles (Krieg, Opfer) nur mit Ivans Ok: nicht für den festen Platz nehmen, sondern in der Abschlussmeldung vorschlagen.
+- Geopolitik (Ivan, 22.12.): eigene Reihe `welt` morgens Di, Do, Sa, an anderen Tagen auch in `erklaert`. Erst was passiert ist, dann was es hier bedeutet (nur, wenn ein Fakt es trägt). Neutral, beide Seiten mit Namen, Globus mit Flaggen. Heikles (Krieg, Opfer) nur mit Ivans Ok: nicht für den festen Platz nehmen, sondern in der Abschlussmeldung vorschlagen.
 - EIL nur, wenn es viele Menschen in Deutschland direkt betrifft oder alle darüber reden, zwei verlässliche Redaktionen es bestätigen und `eilmeldung_moeglich` true ist. Sonst HEUTE.
-- Sonntagnachmittag: Reihe `woche` auch ohne passenden Kandidaten (Test, viermal). Heikle Themen darin weglassen.
+- Sonntagnachmittag: Reihe `woche` auch ohne passenden Kandidaten (Test, viermal). Sie beginnt mit der Nachricht, die eine bekannte Person hat. Heikle Themen darin weglassen.
 - Nach vier Wochen (Wochenbericht, Abschnitt "Reihe") Ivan die Reihen im Vergleich vorlegen.
 
 ## Aus viralen Videos der Nische (Annahmen, noch nicht mit eigenen Zahlen belegt)
@@ -73,6 +88,7 @@ Wird jeden Montag von Claude aus state/wochenbericht.md gepflegt. Höchstens 40 
 - Neugier-Modus aktiv (seit 21.12.2026): vor jedem Skript `python3 engine/neugier.py vorschlag --id <id>` ausführen und das Ergebnis als Feld "experiment" übernehmen. Auswertung in state/experimente.md.
 
 ## Verlauf
+- 2026-12-28: Erfolgsmuster und Sprechtext ohne Quellen als feste Regeln (Ivan). Hook- und Bild-Experimente pausieren. Prüfen, sobald 5 weitere Reels 24-Stunden-Zahlen haben.
 - 2026-12-21: Datei angelegt.
 - 2026-12-21: 2 Posts pro Tag, Neugier-Modus eingeführt (Ivan).
 - KW 52: Bericht noch ohne Posts mit 24-Stunden-Zahlen, daher keine Muster. Test bleibt der Neugier-Modus.

@@ -199,6 +199,54 @@ def sprech_lint(spec):
     return errs
 
 
+# Medien und Agenturen gehören in die Quellenzeile im Bild, nicht in den Sprechtext (Ivan, 28.12.2026)
+MEDIEN = re.compile(r"\b(?:dpa(?:-AFX)?|AFP|AP|Reuters|Bloomberg|ZDF(?:heute)?|ARD|Tagesschau|n-tv|ntv|RTL|WDR|NDR|MDR|SWR|"
+                    r"Deutschlandfunk|Deutsche Welle|Tagesspiegels?|Handelsblatts?|FAZ|Süddeutschen?|Rheinischen? Post|"
+                    r"Stuttgarter Nachrichten|Berliner Zeitung|inFranken|CNN|CNBC|NBC|BBC|CNA|Al Jazeera|TechCrunch|"
+                    r"New York Times|Washington Post|Wall Street Journal|Financial Times|Politico|Politbarometers?)\b")
+# Namen, die auch normale Wörter sind, nur nach einer Zuschreibung
+MEDIEN_NACH = re.compile(r"\b(?:laut|berichtet|meldet|schreibt|sagt|sagte)\s+(?:der|dem|die)?\s*"
+                         r"(?:Spiegel|Welt|Bild|Zeit|Stern|Focus|Medien\w*|Berichten)\b", re.I)
+
+
+def quellen_lint(item):
+    """Keine Medien im Sprechtext, höchstens einmal "laut", dafür in jeder Szene eine Quellenzeile im Bild."""
+    errs, laut = [], 0
+    for i, sc in enumerate(item["spec"].get("scenes", []), 1):
+        for j, b in enumerate(sc.get("beats") or [], 1):
+            say = b.get("say", "")
+            laut += len(re.findall(r"\blaut\b", say, re.I))
+            for m in list(MEDIEN.finditer(say)) + list(MEDIEN_NACH.finditer(say)):
+                if m.group().lower() not in str(item.get("company", "")).lower():  # das Medium ist selbst das Thema
+                    errs.append(f"Quelle im Sprechtext: Szene {i} Beat {j}: '{m.group()}' nicht sprechen, "
+                                "sondern in source der Szene schreiben. Unbestätigtes mit 'soll' oder 'offenbar'")
+        if sc.get("type") != "question" and not str(sc.get("source") or "").strip():
+            errs.append(f"Szene {i}: source fehlt. Die Quelle wird nicht gesprochen, also muss sie im Bild stehen")
+    if laut > 1:
+        errs.append(f"Quelle im Sprechtext: {laut}-mal 'laut'. Höchstens einmal, sonst 'sagt', 'schreibt' oder 'fordert' mit Namen")
+    return errs
+
+
+def muster_lint(item):
+    """Erfolgsmuster (state/lessons.md): bekannte Person im ersten Bild und im ersten Satz. Ausnahme EIL."""
+    if item.get("urgency") == "EIL":
+        return []
+    m = item.get("muster")
+    if not isinstance(m, dict) or not all(str(m.get(k) or "").strip() for k in ("person", "thema", "reaktion")):
+        return ['Muster: Feld muster fehlt oder ist unvollständig: {"person": "Donald Trump", "thema": "worum es geht", '
+                '"reaktion": "wer wie reagiert oder was kippt"}']
+    errs = []
+    hook = next((s for s in item["spec"].get("scenes", []) if s.get("type") == "hook"), {})
+    satz = ((hook.get("beats") or [{}])[0]).get("say", "")
+    name = str(m["person"]).split()[-1]
+    if not re.search(rf"\b{re.escape(name)}s?\b", satz):
+        errs.append(f"Muster: '{name}' muss im ersten gesprochenen Satz vorkommen")
+    bg = hook.get("bg") or {}
+    if not bg.get("person") or name.lower() not in " ".join(str(bg.get(k) or "") for k in ("wiki", "query", "commons")).lower():
+        errs.append(f'Muster: Das erste Bild muss {m["person"]} zeigen (Hook bg mit "wiki" und "person": true)')
+    return errs
+
+
 def run(item):
     errors, warns = [], []
     for f in ("id", "company", "caption", "facts", "spec"):
@@ -301,6 +349,8 @@ def run(item):
         errors += sprech_lint(item["spec"])
     else:
         warns += sprech_lint(item["spec"])
+    if item["id"][:10] >= (cfg.get("muster") or {}).get("ab", "9999"):
+        errors += quellen_lint(item) + muster_lint(item)
     beats = [b for sc in scenes for b in sc.get("beats", [])]
     est = sum(len(b.get("say", "").split()) for b in beats) / WPS + 0.25 * len(beats)
     limit = item["spec"].get("max_seconds", 70)

@@ -82,6 +82,8 @@ def vorschlag(reel_id):
     # Am wenigsten getestete Nicht-Standard-Variante zuerst; Gleichstand per Reel-ID aufloesen.
     kandidaten = []
     for d, spec in c["dimensionen"].items():
+        if spec.get("pausiert"):
+            continue
         for v in spec["varianten"]:
             if v != spec["standard"]:
                 kandidaten.append((cnt[d][v], zufall(f"{reel_id}:{d}:{v}"), d, v))
