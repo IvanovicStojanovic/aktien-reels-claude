@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-27 22:03 UTC",
+ "stand": "2026-12-28 04:21 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2026-12-28",
@@ -9,357 +9,44 @@
   "name": "Kurz erklärt",
   "anleitung": "Die wichtigste Nachricht des Tages, verständlich erklärt, immer mit der Folge für den Zuschauer."
  },
- "heute_produziert": 2,
+ "heute_produziert": 0,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 1828,
+ "meldungen": 1799,
  "trends": {
   "google": [
-   "super bowl 2027",
-   "gefragt gejagt heute",
-   "maximilian arnold",
-   "cyberangriff vodafone",
-   "richling",
-   "fallon sherrock",
-   "beau greaves",
-   "greaves",
-   "raiders – titans",
-   "drew allar"
+   "putin news",
+   "russland finnland",
+   "lakers – grizzlies",
+   "warriors – timberwolves",
+   "ai",
+   "cowboys – jaguars",
+   "spurs – hawks",
+   "polizei gelsenkirchen",
+   "kevin costner",
+   "paris"
   ],
   "x": [
-   "#DartsWM",
-   "Martin Schindler",
-   "#Tatort",
-   "Pro Asyl",
-   "Darter",
-   "Cuba",
    "Christmas",
-   "Einreise",
+   "Cuba",
+   "Pro Asyl",
    "Kuba",
-   "Syrien"
+   "Einreise",
+   "#Tatort",
+   "Syrien",
+   "Weihnachten",
+   "Abschiebung",
+   "MARTIN SCHINDLER"
   ]
  },
  "kandidaten": [
   {
    "bereich": "news",
-   "thema": "Zum ersten Mal kein Toter: So endete der letzte Wiener \"Tatort\" mit Eisner und Fellner",
-   "kategorie": "Wirtschaft",
-   "score": 20.5,
-   "urgency": "HEUTE",
-   "sources": 5,
-   "trend": [
-    "X-Trend: #Tatort"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "wien",
-    "tatort",
-    "kein",
-    "endet",
-    "letzt",
-    "toter",
-    "eisn",
-    "felln"
-   ],
-   "stichworte": [
-    "Wien",
-    "Tatort",
-    "kein",
-    "endete",
-    "letzte",
-    "Toter"
-   ],
-   "keywords": [
-    "arbeitskampf"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Zum ersten Mal kein Toter: So endete der letzte Wiener \"Tatort\" mit Eisner und Fellner",
-     "p": "n-tv.de",
-     "h": 1.3,
-     "u": "https://www.n-tv.de/leute/tv/So-endete-der-letzte-Wiener-Tatort-mit-Eisner-und-Fellner-id31675473.html"
-    },
-    {
-     "t": "»Tatort« Wien: Das war’s eigentlich schon",
-     "p": "zeit.de",
-     "h": 1.3,
-     "u": "https://www.zeit.de/feuilleton/film/2026-12/tatort-wien-ard-dann-sind-wir-helden-krassnitzer-neuhauser-abschied"
-    },
-    {
-     "t": "»Tatort«-Finale heute aus Wien: »Dann sind wir Helden« im Schnellcheck",
-     "p": "spiegel.de",
-     "h": 6.2,
-     "u": "https://www.spiegel.de/kultur/tv/tatort-finale-heute-aus-wien-dann-sind-wir-helden-im-schnellcheck-a-da02852b-4a79-4e62-8f76-e791559d9c79#ref=rss"
-    },
-    {
-     "t": "„Tatort“ aus Wien: Der Wahnsinn dreht sich weiter",
-     "p": "faz.net",
-     "h": 9.1,
-     "u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/letzter-tatort-mit-neuhauser-und-krassnitzer-aus-wien-ohne-leiche-201786773.html"
-    },
-    {
-     "t": "Kein Streik am Sonntag in Österreich – aber Stau und Wiener Stammstrecke gesperrt",
-     "p": "myheimat.de",
-     "h": 18.2
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Kurs auf die EU?: Kandidat der Studentenliste gewinnt Präsidentenwahl in Serbien",
-   "kategorie": "Politik Deutschland",
-   "score": 15.6,
-   "urgency": "HEUTE",
-   "sources": 6,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "präsident",
-    "serbi",
-    "ftswahl",
-    "radomir",
-    "gewinnt",
-    "tenwahl",
-    "kandidat",
-    "studenten"
-   ],
-   "stichworte": [
-    "Präsidentschaftswahl",
-    "Serbien",
-    "Radomir",
-    "gewinnt"
-   ],
-   "keywords": [
-    "zahlen"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Serbien: Radomir Saičić gewinnt die Präsidentschaftswahl in Serbien",
-     "p": "zeit.de",
-     "h": 0.3,
-     "u": "https://www.zeit.de/politik/ausland/2026-12/serbien-praesident-wahl-saicic-studentenbewegung"
-    },
-    {
-     "t": "Serbien: Radomir Saičić gewinnt die Präsidentschaftswahl in Serbien",
-     "p": "DIE ZEIT",
-     "h": 0.3
-    },
-    {
-     "t": "Serbien: Oppositionskandidat Radomir Saičić liegt bei Präsidentenwahl klar vorn",
-     "p": "spiegel.de",
-     "h": 0.8,
-     "u": "https://www.spiegel.de/ausland/serbien-oppositionskandidat-radomir-saicic-liegt-bei-praesidentenwahl-klar-vorn-a-ed257543-9e9e-409e-bb46-8354ba0fb0c5#ref=rss"
-    },
-    {
-     "t": "Kurs auf die EU?: Kandidat der Studentenliste gewinnt Präsidentenwahl in Serbien",
-     "p": "n-tv.de",
-     "h": 1.2,
-     "u": "https://www.n-tv.de/politik/Kandidat-der-Studentenliste-gewinnt-Praesidentenwahl-in-Serbien-id31681816.html"
-    },
-    {
-     "t": "Serbien: Die Studenten gewinnen auch die Präsidentenwahl",
-     "p": "faz.net",
-     "h": 1.3,
-     "u": "https://www.faz.net/aktuell/politik/ausland/radomir-saii-gewinnt-praesidentenwahl-in-serbien-triumphal-accg-201808132.html"
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Kretschmer kritisiert die Bundesregierung von Merz: Koalitionsbruch von Schwarz-Rot wäre „Harakiri“",
-   "kategorie": "Politik Deutschland",
-   "score": 15.2,
-   "urgency": "HEUTE",
-   "sources": 8,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "kretschm",
-    "koalition",
-    "nsbruch",
-    "bundesreg",
-    "gierung",
-    "wäre",
-    "harakiri",
-    "schwarz-r"
-   ],
-   "stichworte": [
-    "Kretschmer",
-    "Koalitionsbruch",
-    "Bundesregierung",
-    "wäre"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Kretschmer warnt vor Koalitionsbruch: Ein Ende von Schwarz-Rot wäre politisches \"Harakiri\"",
-     "p": "Joyn",
-     "h": 9.8
-    },
-    {
-     "t": "Kretschmer kritisiert die Bundesregierung von Merz: Koalitionsbruch von Schwarz-Rot wäre „Harakiri“",
-     "p": "Soester Anzeiger",
-     "h": 12.8
-    },
-    {
-     "t": "Kretschmer kritisiert die Bundesregierung von Merz: Koalitionsbruch von Schwarz-Rot wäre „Harakiri“",
-     "p": "Chiemgau24",
-     "h": 12.8
-    },
-    {
-     "t": "Kretschmer kritisiert die Bundesregierung von Merz: Koalitionsbruch von Schwarz-Rot wäre „Harakiri“",
-     "p": "HNA",
-     "h": 12.8
-    },
-    {
-     "t": "Sachsens Landeschef Kretschmer: Bundesregierung muss liefern",
-     "p": "WEB.DE",
-     "h": 17.2
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "„Jetzt ist der Zeitpunkt gekommen“ – Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
-   "kategorie": "Politik Deutschland",
-   "score": 13.8,
-   "urgency": "WOCHE",
-   "sources": 7,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "abstimmun",
-    "bundestag",
-    "grüne",
-    "bereit",
-    "afd-prüfu",
-    "afd-verbo",
-    "gekomm",
-    "zeitpunkt"
-   ],
-   "stichworte": [
-    "Abstimmung",
-    "Bundestag",
-    "Grüne",
-    "bereiten",
-    "AfD-Prüfung",
-    "AfD-Verbot"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "„Jetzt ist der Zeitpunkt gekommen“ – Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
-     "p": "WELT",
-     "h": 8.1
-    },
-    {
-     "t": "AfD: Die Grünen bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
-     "p": "spiegel.de",
-     "h": 9.1,
-     "u": "https://www.spiegel.de/politik/deutschland/afd-die-gruenen-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor-a-dc9ec94b-15e7-4840-999c-6da9c5607556#ref=rss"
-    },
-    {
-     "t": "AfD-Verbotsverfahren: Grüne planen Abstimmung im Bundestag",
-     "p": "Audimax.de",
-     "h": 15.2
-    },
-    {
-     "t": "AfD-Verbot: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
-     "p": "DIE ZEIT",
-     "h": 15.6
-    },
-    {
-     "t": "Stresstest für die Koalition: Grüne bereiten Abstimmung zu AfD-Verbot im Bundestag vor",
-     "p": "n-tv.de",
-     "h": 16.0
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "20 Kilometer tief im Nato-Gebiet: Russische Drohne stürzt in Polen ab",
-   "kategorie": "Geopolitik",
-   "score": 13.6,
-   "urgency": "WOCHE",
-   "sources": 6,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "polen",
-    "drohn",
-    "russisch",
-    "stürzt",
-    "tief",
-    "nato",
-    "nato-gebi",
-    "kilomet"
-   ],
-   "stichworte": [
-    "Polen",
-    "Drohne",
-    "Russische",
-    "stürzt",
-    "tief",
-    "Nato"
-   ],
-   "keywords": [
-    "kurssturz"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Krieg in der Ukraine: Absturz einer Drohne in Polen hinterlässt tiefen Krater – Ermittler finden Hinweise auf Explosion",
-     "p": "WELT",
-     "h": 8.6
-    },
-    {
-     "t": "Russische Drohne in Polen abgestürzt: Sprengkopf wohl an Bord",
-     "p": "Euronews.com",
-     "h": 13.0
-    },
-    {
-     "t": "20 Kilometer tief im Nato-Gebiet: Russische Drohne stürzt in Polen ab",
-     "p": "BILD",
-     "h": 14.5
-    },
-    {
-     "t": "20 Kilometer tief im Nato-Gebiet: Russische Drohne stürzt in Polen ab",
-     "p": "BILD",
-     "h": 14.5
-    },
-    {
-     "t": "Polen wirft russischen Drohnen die Verletzung seines Luftraums vor und fordert die NATO auf, die Verteidigung zu verstärken.",
-     "p": "Vietnam.vn",
-     "h": 15.8
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
    "thema": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
    "kategorie": "Wirtschaft",
-   "score": 16.2,
+   "score": 16.6,
    "urgency": "HEUTE",
-   "sources": 5,
+   "sources": 6,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
@@ -370,8 +57,8 @@
     "jeder",
     "stell",
     "streicht",
-    "konjunktu",
-    "umfrag"
+    "umfrag",
+    "konjunktu"
    ],
    "stichworte": [
     "Industriebetrieb",
@@ -386,119 +73,439 @@
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Industrie-Jobs: Mehr als jedes vierte Unternehmen plant Stellenabbau",
+     "p": "AD HOC NEWS",
+     "h": 6.1
+    },
+    {
      "t": "Jeder vierte Industriebetrieb will 2027 Jobs abbauen – DIHK sieht keine Trendwende",
      "p": "myheimat.de",
-     "h": 3.1
+     "h": 9.4
     },
     {
      "t": "DIHK-Umfrage: Über jeder vierte Industriebetrieb baut Stellen ab",
      "p": "Dosya Haber",
-     "h": 7.3
+     "h": 13.6
     },
     {
      "t": "Mehr als jedes vierte Industrieunternehmen kündigt Stellenabbau an",
      "p": "www.dukagjini.com",
-     "h": 8.0
+     "h": 14.3
     },
     {
      "t": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
      "p": "tagesschau.de",
-     "h": 8.1,
+     "h": 14.4,
      "u": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html"
-    },
-    {
-     "t": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
-     "p": "tagesschau.de",
-     "h": 9.0
     }
    ],
-   "gross": false,
-   "passt_zur_reihe": true
-  },
-  {
-   "company": "PayPal",
-   "score": 10.2,
-   "urgency": "WOCHE",
-   "sources": 1,
-   "keywords": [
-    "uebernahme"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Enrique Lores, the PayPal chief who began as an HP intern and outlasted two takeover bids",
-     "p": "Martin Cid Magazine",
-     "h": 10.2
-    },
-    {
-     "t": "Enrique Lores: Der PayPal-Chef, der bei HP als Praktikant anfing und Xerox abwehrte",
-     "p": "Martin Cid Magazine",
-     "h": 10.2
-    }
-   ],
-   "bereich": "finanzen",
-   "gross": false,
+   "gross": true,
    "passt_zur_reihe": true
   },
   {
    "bereich": "news",
-   "thema": "Waffenruhe in der Ukraine: Russland greift erneut massiv an",
-   "kategorie": "Geopolitik",
-   "score": 14.1,
-   "urgency": "HEUTE",
-   "sources": 7,
+   "thema": "„Jetzt ist der Zeitpunkt gekommen“ – Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
+   "kategorie": "Politik Deutschland",
+   "score": 11.6,
+   "urgency": "WOCHE",
+   "sources": 6,
    "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "waffenruh",
-    "ukrain",
-    "russland",
-    "greift",
-    "raket",
-    "erneut",
-    "massiv",
-    "krieg"
+    "grüne",
+    "abstimmun",
+    "bereit",
+    "bundestag",
+    "afd-prüfu",
+    "afd-verbo",
+    "zeitpunkt",
+    "gekomm"
    ],
    "stichworte": [
-    "Waffenruhe",
-    "Ukraine",
-    "Russland",
-    "greift",
-    "Raketen",
-    "erneut"
+    "Grüne",
+    "Abstimmung",
+    "bereiten",
+    "Bundestag",
+    "AfD-Prüfung",
+    "AfD-Verbot"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Waffenruhe in der Ukraine: Russland greift erneut massiv an",
-     "p": "Kleine Zeitung",
-     "h": 4.1
+     "t": "„Jetzt ist der Zeitpunkt gekommen“ – Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
+     "p": "WELT",
+     "h": 14.4
     },
     {
-     "t": "Krieg in der Ukraine: Selenskij: Ukraine greift Russland erstmals nur mit eigenen Raketen an",
-     "p": "sueddeutsche.de",
-     "h": 6.1,
-     "u": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-selenskij-raketen-russland-li.3597521"
+     "t": "AfD-Verbotsverfahren: Grüne planen Abstimmung im Bundestag",
+     "p": "Audimax.de",
+     "h": 21.5
     },
     {
-     "t": "Nuntius in der Ukraine zu Ende der Waffenruhe: Raketen in Kyiv",
-     "p": "Vatican News",
-     "h": 10.2
+     "t": "AfD-Verbot: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
+     "p": "DIE ZEIT",
+     "h": 21.9
     },
     {
-     "t": "Kaum ist die Waffenruhe vorbei, greift Russland wieder an",
-     "p": "VOL.AT",
-     "h": 14.0
+     "t": "Stresstest für die Koalition: Grüne bereiten Abstimmung zu AfD-Verbot im Bundestag vor",
+     "p": "n-tv.de",
+     "h": 22.3
     },
     {
-     "t": "Waffenruhe beendet: Nach der kurzen Weihnachtsruhe fallen wieder Raketen auf die Ukraine",
-     "p": "DerWesten",
-     "h": 15.7
+     "t": "Grüne bereiten Abstimmung zu AfD-Prüfung vor: \"Jetzt ist der Zeitpunkt gekommen\"",
+     "p": "WEB.DE",
+     "h": 23.0
     }
    ],
    "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Sorgen vor einer möglichen Invasion des US-Militärs in Kuba",
+   "kategorie": "Geopolitik",
+   "score": 15.7,
+   "urgency": "HEUTE",
+   "sources": 3,
+   "trend": [
+    "X-Trend: Kuba"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "us-militä",
+    "möglich",
+    "sorg",
+    "kuba",
+    "sieht",
+    "invasio",
+    "gewappnet",
+    "ermittlun"
+   ],
+   "stichworte": [
+    "US-Militärs",
+    "möglichen",
+    "Sorgen",
+    "Kuba",
+    "sieht",
+    "Invasion"
+   ],
+   "keywords": [
+    "justiz"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Sorgen vor einer möglichen Invasion des US-Militärs in Kuba",
+     "p": "tagesschau.de",
+     "h": 5.9,
+     "u": "https://www.tagesschau.de/tagesthemen/video-1707426.html"
+    },
+    {
+     "t": "Kuba sieht sich für möglichen US-Militäreinsatz gewappnet",
+     "p": "dw.com",
+     "h": 12.4,
+     "u": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "t": "Gefälschte Puma-Fotos sorgen für Ärger – doch Staatsanwaltschaft sieht von Ermittlungen ab",
+     "p": "Merkur.de",
+     "h": 17.6
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Kandidat der Studentenliste Saičić gewinnt Präsidentenwahl in Serbien",
+   "kategorie": "Wirtschaft",
+   "score": 12.9,
+   "urgency": "WOCHE",
+   "sources": 4,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "präsident",
+    "gewinnt",
+    "tenwahl",
+    "serbi",
+    "saicic",
+    "enlist",
+    "kandidat",
+    "studenten"
+   ],
+   "stichworte": [
+    "Präsidentenwahl",
+    "gewinnt",
+    "Serbien",
+    "Saicic"
+   ],
+   "keywords": [
+    "zahlen"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Kandidat der Studentenliste Saičić gewinnt Präsidentenwahl in Serbien",
+     "p": "tagesschau.de",
+     "h": 2.3,
+     "u": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html"
+    },
+    {
+     "t": "Kandidat der Studentenliste Saičić gewinnt Präsidentenwahl in Serbien",
+     "p": "tagesschau.de",
+     "h": 2.3,
+     "u": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html"
+    },
+    {
+     "t": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
+     "p": "tagesschau.de",
+     "h": 4.7,
+     "u": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html"
+    },
+    {
+     "t": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
+     "p": "tagesschau.de",
+     "h": 4.7,
+     "u": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html"
+    },
+    {
+     "t": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
+     "p": "tagesschau.de",
+     "h": 4.8
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Russlands Provokationen: Jetzt bloß nicht in Wladimir Putins Falle tappen",
+   "kategorie": "Geopolitik",
+   "score": 10.9,
+   "urgency": "WOCHE",
+   "sources": 3,
+   "trend": [
+    "Google-Suche: putin news"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "ation",
+    "provokati",
+    "putin",
+    "wladimir",
+    "russland",
+    "tapp",
+    "falle",
+    "bloß"
+   ],
+   "stichworte": [
+    "Provokationen",
+    "Putins",
+    "Wladimir",
+    "Russlands",
+    "tappen"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Russlands Provokationen: Jetzt bloß nicht in Wladimir Putins Falle tappen",
+     "p": "Nordkurier",
+     "h": 12.3
+    },
+    {
+     "t": "Putins Provokationen: Die Nato und Europa suchen nach der roten Linie",
+     "p": "RP Online",
+     "h": 14.1
+    },
+    {
+     "t": "Wladimir Solowjow: Gewaltfantasien im Staatsfernsehen - die wildesten Eskalationen des Putin-Propagandisten",
+     "p": "News.de",
+     "h": 23.8
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Mindestlohn in Deutschland steigt zum 1. Januar: Bis zu sieben Millionen Menschen profitieren",
+   "kategorie": "Geld & Alltag",
+   "score": 10.7,
+   "urgency": "WOCHE",
+   "sources": 4,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "steigt",
+    "mindestlo",
+    "estloh",
+    "deutschla",
+    "januar",
+    "sieb",
+    "mensch",
+    "itier"
+   ],
+   "stichworte": [
+    "steigt",
+    "Mindestlohn",
+    "Deutschland",
+    "Januar",
+    "sieben"
+   ],
+   "keywords": [
+    "marke_im_wandel"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Im neuen Jahr steigt der Mindestlohn",
+     "p": "nnz-online",
+     "h": 14.8
+    },
+    {
+     "t": "Mindestlohn steigt auf 14,60 Euro",
+     "p": "NIUS",
+     "h": 15.3
+    },
+    {
+     "t": "Mindestlohn in Deutschland steigt zum 1. Januar: Bis zu sieben Millionen Menschen profitieren",
+     "p": "Nacionale",
+     "h": 17.2
+    },
+    {
+     "t": "Deutschlandticket wird teurer: Ab Januar steigt der Monatspreis für Pendler auf 66,80 Euro",
+     "p": "Merkur.de",
+     "h": 21.0
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Kretschmer kritisiert die Bundesregierung von Merz: Koalitionsbruch von Schwarz-Rot wäre „Harakiri“",
+   "kategorie": "Politik Deutschland",
+   "score": 10.2,
+   "urgency": "WOCHE",
+   "sources": 5,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "kretschm",
+    "koalition",
+    "harakiri",
+    "nsbruch",
+    "wäre",
+    "schwarz-r",
+    "bundesreg",
+    "gierung"
+   ],
+   "stichworte": [
+    "Kretschmer",
+    "Koalitionsbruch",
+    "Harakiri",
+    "wäre",
+    "Schwarz-Rot"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Kretschmer warnt vor Koalitionsbruch: Ein Ende von Schwarz-Rot wäre politisches \"Harakiri\"",
+     "p": "Joyn",
+     "h": 16.1
+    },
+    {
+     "t": "Kretschmer kritisiert die Bundesregierung von Merz: Koalitionsbruch von Schwarz-Rot wäre „Harakiri“",
+     "p": "Soester Anzeiger",
+     "h": 19.1
+    },
+    {
+     "t": "Kretschmer kritisiert die Bundesregierung von Merz: Koalitionsbruch von Schwarz-Rot wäre „Harakiri“",
+     "p": "Chiemgau24",
+     "h": 19.1
+    },
+    {
+     "t": "Kretschmer kritisiert die Bundesregierung von Merz: Koalitionsbruch von Schwarz-Rot wäre „Harakiri“",
+     "p": "HNA",
+     "h": 19.1
+    },
+    {
+     "t": "Bundesregierung: Kretschmer: Koalitionsbruch im Bund wäre «Harakiri»",
+     "p": "DIE ZEIT",
+     "h": 28.4
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Waffenlieferungen: Deutsche Rüstungsexporte erreichen Rekordwert",
+   "kategorie": "Gesellschaft & Kurioses",
+   "score": 10.2,
+   "urgency": "WOCHE",
+   "sources": 4,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "rüstungse",
+    "erreich",
+    "export",
+    "deutsch",
+    "rekordwer",
+    "erung",
+    "waffenlie",
+    "bundespol"
+   ],
+   "stichworte": [
+    "Rüstungsexporte",
+    "erreichen",
+    "Deutsche",
+    "Rekordwert"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "20 Milliarden: Deutsche Rüstungsexporte erreichen Rekordwert",
+     "p": "Aachener Zeitung",
+     "h": 0.3
+    },
+    {
+     "t": "20 Milliarden: Deutsche Rüstungsexporte erreichen Rekordwert",
+     "p": "Aachener Zeitung",
+     "h": 0.3
+    },
+    {
+     "t": "Waffenlieferungen: Deutsche Rüstungsexporte erreichen Rekordwert",
+     "p": "faz.net",
+     "h": 0.6,
+     "u": "https://www.faz.net/aktuell/politik/inland/deutsche-ruestungsexporte-2026-bundesregierung-uebertrifft-rekord-um-55-prozent-accg-201808428.html"
+    },
+    {
+     "t": "Bundespolitik: Deutsche Rüstungsexporte erreichen Rekordwert",
+     "p": "sueddeutsche.de",
+     "h": 1.0,
+     "u": "https://www.sueddeutsche.de/politik/bundesregierung-ruestungsexporte-rekord-ukraine-israel-li.3600890"
+    },
+    {
+     "t": "Rüstungsexporte erreichen 20,71 Milliarden Euro, Ukraine vorn",
+     "p": "AD HOC NEWS",
+     "h": 1.3
+    }
+   ],
+   "gross": false,
    "passt_zur_reihe": false
   }
  ]
