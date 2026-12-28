@@ -267,10 +267,6 @@
        "query": "Christiane Benner",
        "person": true
       },
-      "film": {
-       "vorrat": "zeitungsdruck",
-       "nur": "grund"
-      },
       "wichtig": "metall",
       "schild": {
        "text": "Christiane Benner",
@@ -353,9 +349,15 @@
   "Szene 2: Satz 2 Film -> ok",
   "Szene 3: Satz 1 Film -> ok",
   "Szene 4: Satz 1 Film -> ok",
-  "Szene 5: Satz 1 Film -> ok",
   "Szene 5: Satz 2 Film -> ok",
-  "Szene 6: Satz 1 Film -> ok"
+  "Szene 6: Satz 1 Film -> ok",
+  "  Commons-Download: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+  "  Commons-Download: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+  "  Commons-Download: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons-Download: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+  "  Commons-Download: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+  "  Commons-Download: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
  ],
  "cover_ms": 4180,
  "titelbild_tag": "2026-12-28",
@@ -366,28 +368,20 @@
   "fehler": [],
   "hinweise": [],
   "werte": {
-   "dauer": 29.4,
-   "groesse_mb": 38.2,
+   "dauer": 29.2,
+   "groesse_mb": 38.0,
    "aufloesung": "1080x1920",
    "fps": 30.0,
-   "lautheit_lufs": -15.6,
-   "spitze_dbfs": -4.3,
+   "lautheit_lufs": -15.7,
+   "spitze_dbfs": -4.4,
    "lange_pausen": [],
    "schwarze_stellen": [],
-   "woerter_pro_sekunde": 2.83
+   "woerter_pro_sekunde": 2.84
   }
  },
  "render": {
-  "run_id": "52225599509",
-  "artifact": "reels-54",
-  "ts": "2026-12-28T04:40:41+00:00"
- },
- "sichtkontrolle": {
-  "ok": false,
-  "probleme": [
-   "Szene 5: Untertitel 'dagegen.' überlappt noch knapp die Quellenzeile."
-  ],
-  "durch": "claude",
-  "ts": "2026-12-28T04:41:38+00:00"
+  "run_id": "52226022057",
+  "artifact": "reels-55",
+  "ts": "2026-12-28T04:45:50+00:00"
  }
 }
