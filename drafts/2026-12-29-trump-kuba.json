@@ -247,12 +247,7 @@
       "wichtig": "bricht",
       "foto": {
        "wiki": "Havanna",
-       "query": "Havana skyline"
-      },
-      "schild": {
-       "text": "Kuba",
-       "sub": "Havanna",
-       "land": "CU"
+       "query": "Havana Malecon"
       }
      }
     ]
@@ -263,7 +258,7 @@
     "media": {
      "kind": "photo",
      "wiki": "Havanna",
-     "query": "Havana skyline"
+     "query": "Havana Malecon"
     },
     "source": "Quellen: dpa, t-online, Al Jazeera",
     "beats": [
@@ -314,9 +309,8 @@
     "text": "Trump: noch nicht fertig",
     "media": {
      "kind": "photo",
-     "wiki": "Donald Trump",
-     "query": "Donald Trump",
-     "person": true
+     "wiki": "Havanna",
+     "query": "Havana Malecon"
     },
     "source": "Quellen: t-online, ORF",
     "beats": [
@@ -344,7 +338,7 @@
       "wichtig": "bestreitet",
       "foto": {
        "wiki": "Havanna",
-       "query": "Havana skyline"
+       "query": "Havana Malecon"
       }
      },
      {
@@ -353,7 +347,12 @@
       "ort": {
        "land": "CU"
       },
-      "wichtig": "nicht fertig"
+      "wichtig": "nicht fertig",
+      "foto": {
+       "wiki": "Donald Trump",
+       "query": "Donald Trump",
+       "person": true
+      }
      }
     ]
    },
@@ -390,7 +389,7 @@
       "wichtig": "warnt",
       "foto": {
        "wiki": "Havanna",
-       "query": "Havana skyline"
+       "query": "Havana Malecon"
       }
      },
      {
@@ -446,33 +445,20 @@
   "nachpruefung": "Derselbe Prüfer in drei Runden: erst 4 Probleme (Skript neu geschrieben), dann 1 Problem ('alle Beziehungen', gestrichen), dann ok für den endgültigen Stand. Danach nur Bilder und der große Titel 'Kuba' geändert, gesprochene Texte und Fakten gleich."
  },
  "medien": [
-  "Szene 2: photo fehlgeschlagen, ohne Bild",
+  "Szene 2: photo -> photo",
   "Szene 3: photo -> photo",
   "Szene 4: photo -> photo",
   "Szene 1: photo -> photo",
   "Szene 1: Satz 1 Foto -> ok",
-  "Szene 1: Satz 2 Foto fehlgeschlagen, Bild der Szene bleibt",
+  "Szene 1: Satz 2 Foto -> ok",
   "Szene 2: Satz 1 Objekt -> ok",
   "Szene 2: Satz 2 Foto -> ok",
   "Szene 3: Satz 1 Foto -> ok",
-  "Szene 3: Satz 2 Foto fehlgeschlagen, Bild der Szene bleibt",
+  "Szene 3: Satz 2 Foto -> ok",
+  "Szene 3: Satz 3 Foto -> ok",
   "Szene 4: Satz 1 Foto -> ok",
   "Szene 4: Satz 2 Foto -> ok",
-  "Szene 4: Satz 3 Foto -> ok",
-  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 3: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons: kein freies Foto für Havanna (1 Treffer geprüft)",
-  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 3: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons: kein freies Foto für Havanna (1 Treffer geprüft)",
-  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 3: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons: kein freies Foto für Havanna (1 Treffer geprüft)",
-  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A"
+  "Szene 4: Satz 3 Foto -> ok"
  ],
  "cover_ms": 4650,
  "titelbild_tag": "2026-12-29",
@@ -482,23 +468,23 @@
   "ok": true,
   "fehler": [],
   "hinweise": [
-   "Sehr schnell gesprochen: 'Und was heißt das für uns?…' (5.1 Wörter/s); 'Das Auswärtige Amt warnt jetzt vor Reise…' (3.8 Wörter/s)"
+   "Sehr schnell gesprochen: 'Trump sagt, es ging um Drohnen und Raket…' (3.7 Wörter/s); 'Und was heißt das für uns?…' (5.0 Wörter/s)"
   ],
   "werte": {
-   "dauer": 25.5,
-   "groesse_mb": 29.7,
+   "dauer": 26.7,
+   "groesse_mb": 31.9,
    "aufloesung": "1080x1920",
    "fps": 30.0,
-   "lautheit_lufs": -15.8,
-   "spitze_dbfs": -4.3,
+   "lautheit_lufs": -16.0,
+   "spitze_dbfs": -4.4,
    "lange_pausen": [],
    "schwarze_stellen": [],
-   "woerter_pro_sekunde": 3.15
+   "woerter_pro_sekunde": 3.0
   }
  },
  "render": {
-  "run_id": "52409348418",
-  "artifact": "reels-63",
-  "ts": "2026-12-28T23:39:11+00:00"
+  "run_id": "52410171736",
+  "artifact": "reels-64",
+  "ts": "2026-12-28T23:45:10+00:00"
  }
 }
