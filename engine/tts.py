@@ -15,6 +15,7 @@ import sys
 import wave
 
 SR = 24000
+STIMME = ""  # welche Stimme das letzte Reel wirklich gesprochen hat (ElevenLabs, Google, Piper)
 GAP = 0.18  # Pause nach jedem Satz in Sekunden
 
 
@@ -218,6 +219,110 @@ class Google:
         os.remove(raw)
 
 
+class ElevenLabs:
+    """ElevenLabs (Ivans Wahl 28.12.: Stimme Jessica, Modell eleven_v4). Braucht das Secret ELEVENLABS_API_KEY.
+    Spricht das ganze Skript in einem Aufruf (Text to Dialogue, ein Eintrag pro Beat, gleiche Stimme):
+    natuerlicher Spannungsbogen, und die Zeitmarken je Beat kommen exakt von ElevenLabs."""
+    API = "https://api.elevenlabs.io"
+
+    def __init__(self, voice, model="eleven_v4", stability=0.4):
+        self.key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+        if not self.key:
+            raise RuntimeError("ElevenLabs braucht das Secret ELEVENLABS_API_KEY")
+        self.voice, self.model, self.stability = voice, model, float(stability)
+        self.voice_id = None
+
+    def _req(self, method, path, body=None):
+        import urllib.error
+        import urllib.request
+        req = urllib.request.Request(self.API + path, method=method,
+                                     data=json.dumps(body).encode() if body is not None else None,
+                                     headers={"xi-api-key": self.key, "Content-Type": "application/json"})
+        import time
+        for attempt in range(3):
+            try:
+                with urllib.request.urlopen(req, timeout=180) as r:
+                    return json.loads(r.read())
+            except urllib.error.HTTPError as e:
+                msg = f"ElevenLabs {e.code}: {e.read().decode(errors='replace')[:300]}"
+                if e.code < 500 and e.code != 429 or attempt == 2:
+                    raise RuntimeError(msg) from None
+            except (urllib.error.URLError, TimeoutError, OSError) as e:
+                if attempt == 2:
+                    raise RuntimeError(f"ElevenLabs nicht erreichbar: {e}") from None
+            time.sleep(4 * (attempt + 1))
+
+    def _id(self):
+        """voice ist eine ID (20 Zeichen) oder ein Name wie 'Jessica'."""
+        if self.voice_id:
+            return self.voice_id
+        if re.fullmatch(r"[A-Za-z0-9]{20}", self.voice):
+            self.voice_id = self.voice
+        else:
+            import urllib.parse
+            r = self._req("GET", "/v2/voices?page_size=50&search=" + urllib.parse.quote(self.voice))
+            treffer = [v for v in r.get("voices", []) if v.get("name", "").lower().startswith(self.voice.lower())]
+            if not treffer:
+                raise RuntimeError(f"ElevenLabs-Stimme '{self.voice}' nicht gefunden")
+            self.voice_id = treffer[0]["voice_id"]
+        return self.voice_id
+
+    def _dialog(self, texts, mp3):
+        import base64
+        body = {"inputs": [{"text": t, "voice_id": self._id()} for t in texts], "model_id": self.model,
+                "language_code": "de", "settings": {"stability": self.stability}}
+        r = self._req("POST", "/v1/text-to-dialogue/with-timestamps?output_format=mp3_44100_128", body)
+        with open(mp3, "wb") as f:
+            f.write(base64.b64decode(r["audio_base64"]))
+        return r.get("voice_segments") or []
+
+    def say(self, text, path):
+        mp3 = path + ".mp3"
+        self._dialog([sprechtext(text)], mp3)
+        subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, path])
+        os.remove(mp3)
+
+    def synth_skript(self, spec, out_dir):
+        """Ganzes Skript am Stueck; Beat-Grenzen aus voice_segments (dialogue_input_index)."""
+        import numpy as np
+        os.makedirs(out_dir, exist_ok=True)
+        texts = [sprechtext(b["say"]) for sc in spec["scenes"] for b in sc["beats"]]
+        if sum(len(t) for t in texts) > 1900:
+            raise RuntimeError("Skript zu lang fuer einen ElevenLabs-Aufruf")
+        mp3 = os.path.join(out_dir, "eleven.mp3")
+        segs = self._dialog(texts, mp3)
+        norm = os.path.join(out_dir, "eleven.wav")
+        subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3,
+                               "-ar", str(SR), "-ac", "1", "-sample_fmt", "s16", norm])
+        with wave.open(norm) as r:
+            x = np.frombuffer(r.readframes(r.getnframes()), dtype=np.int16)
+        os.remove(mp3)
+        os.remove(norm)
+        start, ende = {}, {}
+        for s in segs:
+            i = s.get("dialogue_input_index")
+            if i is None:
+                continue
+            start[i] = min(start.get(i, 1e9), s["start_time_seconds"])
+            ende[i] = max(ende.get(i, 0), s["end_time_seconds"])
+        if sorted(start) != list(range(len(texts))):
+            raise RuntimeError(f"ElevenLabs: Zeitmarken fehlen ({len(start)} von {len(texts)} Beats)")
+        total = len(x) / SR
+        cuts = [0.0] + [(ende[i] + start[i + 1]) / 2 for i in range(len(texts) - 1)] + [total]
+        if any(b <= a for a, b in zip(cuts, cuts[1:])):
+            raise RuntimeError("ElevenLabs: Zeitmarken nicht aufsteigend")
+        voice_wav = os.path.join(out_dir, "voice.wav")
+        with wave.open(voice_wav, "wb") as out:
+            out.setnchannels(1)
+            out.setsampwidth(2)
+            out.setframerate(SR)
+            out.writeframes(x.tobytes())
+        durs = [b - a for a, b in zip(cuts, cuts[1:])]
+        dur_path = os.path.join(out_dir, "durations.json")
+        json.dump([round(d, 4) for d in durs], open(dur_path, "w"))
+        return voice_wav, dur_path
+
+
 class Silence:
     def say(self, text, path):
         n = int(SR * (len(text.split()) / 2.9 + 0.2))
@@ -245,6 +350,16 @@ def make_engine(name, voice="de_DE-thorsten-high", voices_dir="voices", ref=None
         # Faellt Google aus, wird das ganze Reel mit Piper gesprochen (nie gemischte Stimmen).
         eng.fallback = lambda: make_engine("piper", voice, voices_dir)
         return eng
+    if name == "elevenlabs":
+        try:
+            eng = ElevenLabs(os.environ.get("ELEVEN_VOICE", "Jessica"), os.environ.get("ELEVEN_MODEL", "eleven_v4"),
+                             os.environ.get("ELEVEN_STABILITY", "0.4"))
+        except RuntimeError as e:
+            print(f"Warnung: {e}. Ersatzstimme Google.", flush=True)
+            return make_engine("google", voice, voices_dir)
+        # Faellt ElevenLabs aus (Guthaben leer, Stoerung), spricht Google Charon das ganze Reel.
+        eng.fallback = lambda: make_engine("google", voice, voices_dir)
+        return eng
     if name == "azure":
         return Azure(os.environ.get("AZURE_VOICE", "de-DE-ConradNeural"), os.environ.get("AZURE_RATE", "+15%"))
     if name == "chatterbox":
@@ -257,14 +372,16 @@ def make_engine(name, voice="de_DE-thorsten-high", voices_dir="voices", ref=None
 def synth(spec, out_dir, engine):
     """Gibt (Pfad zu voice.wav, Pfad zu durations.json) zurueck.
     Hat die Stimme einen Ersatz (fallback) und schlaegt sie fehl, wird alles mit dem Ersatz neu gesprochen."""
+    global STIMME
     fallback = getattr(engine, "fallback", None)
+    STIMME = type(engine).__name__
     if fallback is None:
         return _synth(spec, out_dir, engine)
     try:
         return _synth(spec, out_dir, engine)
     except Exception as e:  # noqa: BLE001
         print(f"Warnung: Stimme fehlgeschlagen ({str(e)[:200]}). Ganzes Reel mit Ersatzstimme.", flush=True)
-        return _synth(spec, out_dir, fallback())
+        return synth(spec, out_dir, fallback())
 
 
 def _pausen(x, sr):
@@ -403,6 +520,8 @@ def _synth_am_stueck(spec, out_dir, engine, modus):
 
 
 def _synth(spec, out_dir, engine):
+    if isinstance(engine, ElevenLabs):
+        return engine.synth_skript(spec, out_dir)
     modus = os.environ.get("GOOGLE_AM_STUECK", "") if isinstance(engine, Google) else ""
     if modus in ("skript", "szene"):
         try:

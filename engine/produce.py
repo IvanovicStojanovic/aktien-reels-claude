@@ -92,6 +92,9 @@ def build(item, engine):
     json.dump(item, open(os.path.join(out, "auftrag.json"), "w", encoding="utf-8"), ensure_ascii=False)
     json.dump(spec, open(spec_path, "w", encoding="utf-8"), ensure_ascii=False)
     voice, durs = tts.synth(item["spec"], out, engine)
+    item["stimme"] = tts.STIMME
+    if tts.STIMME != type(engine).__name__:
+        note(f"🎙️ {item['id']}: Ersatzstimme {tts.STIMME} statt {type(engine).__name__}")
     mp4 = os.path.join(out, "reel.mp4")
     cfg = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
     stil = (cfg.get("stil_je_reihe") or {}).get(item.get("reihe")) or cfg.get("stil", "v2")
