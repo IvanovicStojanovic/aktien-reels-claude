@@ -443,5 +443,13 @@
   "run_id": "52405074377",
   "artifact": "reels-60",
   "ts": "2026-12-28T23:10:20+00:00"
+ },
+ "sichtkontrolle": {
+  "ok": false,
+  "probleme": [
+   "Angehalten: Ivan findet das Thema zu alt. Nicht posten, bis er entscheidet."
+  ],
+  "durch": "claude",
+  "ts": "2026-12-28T23:16:05+00:00"
  }
 }
