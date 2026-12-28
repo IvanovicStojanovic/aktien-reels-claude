@@ -1,71 +1,70 @@
 {
- "stand": "2026-12-28 04:21 UTC",
+ "stand": "2026-12-28 13:21 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2026-12-28",
   "tag": "Mo",
-  "platz": "morgen",
-  "reihe": "erklaert",
-  "name": "Kurz erklärt",
-  "anleitung": "Die wichtigste Nachricht des Tages, verständlich erklärt, immer mit der Folge für den Zuschauer."
+  "platz": "nachmittag",
+  "reihe": "marken",
+  "name": "Marken im Wandel",
+  "anleitung": "Ein Name, den jeder kennt, und etwas Konkretes, das sich gerade ändert (Name, Besitzer, Filialen, Preis) oder ein Duell zweier Marken."
  },
- "heute_produziert": 0,
+ "heute_produziert": 1,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 1799,
+ "meldungen": 1955,
  "trends": {
   "google": [
-   "putin news",
-   "russland finnland",
-   "lakers – grizzlies",
-   "warriors – timberwolves",
-   "ai",
-   "cowboys – jaguars",
-   "spurs – hawks",
-   "polizei gelsenkirchen",
-   "kevin costner",
-   "paris"
+   "italien",
+   "arijon ibrahimović",
+   "merkurist",
+   "gta update",
+   "einkommen",
+   "michael leiters",
+   "deutscher wetterdienst",
+   "t-aktie",
+   "jens spahn",
+   "playstation 5"
   ],
   "x": [
-   "Christmas",
-   "Cuba",
-   "Pro Asyl",
    "Kuba",
-   "Einreise",
-   "#Tatort",
-   "Syrien",
-   "Weihnachten",
-   "Abschiebung",
-   "MARTIN SCHINDLER"
+   "Völkerrecht",
+   "Cuba",
+   "Trump",
+   "Regime",
+   "Sanktionen",
+   "Diktatur",
+   "Kommunisten",
+   "Venezuela",
+   "Kommunismus"
   ]
  },
  "kandidaten": [
   {
    "bereich": "news",
-   "thema": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
+   "thema": "Industrie-Jobs: Mehr als jedes vierte Unternehmen plant Stellenabbau",
    "kategorie": "Wirtschaft",
-   "score": 16.6,
+   "score": 17.8,
    "urgency": "HEUTE",
    "sources": 6,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "industrie",
+    "enabbau",
+    "stellenab",
     "viert",
-    "betrieb",
-    "jeder",
-    "stell",
-    "streicht",
-    "umfrag",
-    "konjunktu"
+    "plant",
+    "jedes",
+    "rnehm",
+    "industri",
+    "industrie"
    ],
    "stichworte": [
-    "Industriebetrieb",
+    "Stellenabbau",
     "vierte",
-    "Jeder",
-    "Stellen",
-    "streicht"
+    "plant",
+    "jedes"
    ],
    "keywords": [
     "stellenabbau"
@@ -73,439 +72,470 @@
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Stellenabbau Industrie: Jedes vierte Unternehmen streicht Jobs – Was die DIHK-Umfrage für den DAX heißt",
+     "p": "AktienCheck.de",
+     "h": 2.1
+    },
+    {
+     "t": "Industrie plant weiteren Stellenabbau",
+     "p": "Hit Radio FFH",
+     "h": 3.6
+    },
+    {
+     "t": ":newstime – Industrie plant weiteren Stellenabbau",
+     "p": "Joyn",
+     "h": 3.8
+    },
+    {
      "t": "Industrie-Jobs: Mehr als jedes vierte Unternehmen plant Stellenabbau",
      "p": "AD HOC NEWS",
+     "h": 15.0
+    },
+    {
+     "t": "Mehr als jeder vierte deutsche Industriebetrieb plant Stellenabbau",
+     "p": "Traders Union",
+     "h": 23.2
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Irritationen über Post auf Truth Social: Trump bezeichnet Taiwan als Teil Chinas",
+   "kategorie": "Geopolitik",
+   "score": 17.6,
+   "urgency": "HEUTE",
+   "sources": 6,
+   "trend": [
+    "X-Trend: Taiwan"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "taiwa",
+    "china",
+    "trump",
+    "teil",
+    "bezeichne",
+    "post",
+    "truth",
+    "social"
+   ],
+   "stichworte": [
+    "Taiwan",
+    "Chinas",
+    "Trump",
+    "Teil",
+    "bezeichnet",
+    "Post"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Donald Trump bezeichnet Taiwan als Teil von China",
+     "p": "spiegel.de",
+     "h": 1.6,
+     "u": "https://www.spiegel.de/ausland/donald-trump-bezeichnet-taiwan-als-teil-von-china-a-b5bcd7f8-6174-4115-a924-a002fe0d2cb8#ref=rss"
+    },
+    {
+     "t": "Irritationen über Post auf Truth Social: Trump bezeichnet Taiwan als Teil Chinas",
+     "p": "Spiegel",
+     "h": 1.6
+    },
+    {
+     "t": "Irritationen über Post auf Truth Social: Trump bezeichnet Taiwan als Teil Chinas",
+     "p": "Spiegel",
+     "h": 1.6
+    },
+    {
+     "t": "Irritationen über Post auf Truth Social: Trump bezeichnet Taiwan als Teil Chinas",
+     "p": "Spiegel",
+     "h": 1.6
+    },
+    {
+     "t": "Eklat im Nvidia-Skandal: Trump deutet an, Taiwan sei Teil Chinas und beunruhigt Verbündete",
+     "p": "TZ",
+     "h": 3.6
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Sheikh Hasina: Bangladesch verweigert Ex-Premier die Einreise",
+   "kategorie": "Politik Deutschland",
+   "score": 18.2,
+   "urgency": "HEUTE",
+   "sources": 5,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "hasina",
+    "banglades",
+    "ladesch",
+    "sheikh",
+    "ex-regier",
+    "rückkehr",
+    "einreis",
+    "verweiger"
+   ],
+   "stichworte": [
+    "Hasina",
+    "Bangladesch",
+    "Sheikh",
+    "Ex-Regierungschefin",
+    "Rückkehr"
+   ],
+   "keywords": [
+    "fuehrungswechsel",
+    "rueckkehr"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Bangladesch: Tote bei Ausschreitungen: Hasina an Grenze abgewiesen",
+     "p": "faz.net",
+     "h": 1.1,
+     "u": "https://www.faz.net/video/tote-bei-ausschreitungen-hasina-an-grenze-abgewiesen-201809942.html"
+    },
+    {
+     "t": "Bangladesch verhindert Einreise von Ex-Regierungschefin Hasina",
+     "p": "dw.com",
+     "h": 2.3,
+     "u": "https://www.dw.com/de/bangladesch-verhindert-einreise-von-ex-regierungschefin-hasina/a-80305291?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "t": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+     "p": "bbc.co.uk",
+     "h": 2.4,
+     "u": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "t": "Nach Flucht: Bangladesch verweigert früherer Premierministerin Hasina die Rückkehr",
+     "p": "faz.net",
+     "h": 3.3,
+     "u": "https://www.faz.net/aktuell/politik/ausland/sheikh-hasina-scheitert-an-der-grenze-bangladesch-verweigert-rueckkehr-accg-201809200.html"
+    },
+    {
+     "t": "Sheikh Hasina: Bangladesch verweigert Ex-Premier die Einreise",
+     "p": "tagesschau.de",
+     "h": 3.9,
+     "u": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-102.html"
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "\"Unwürdig\" und \"unerträglich\": Schnieder weiß noch immer nicht, warum Merz ihn entlassen hat",
+   "kategorie": "Politik Deutschland",
+   "score": 17.2,
+   "urgency": "HEUTE",
+   "sources": 5,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "merz",
+    "unwürdig",
+    "räglich",
+    "unerträgl",
+    "ex-minist",
+    "schnied",
+    "entlass",
+    "weiß"
+   ],
+   "stichworte": [
+    "Merz",
+    "Unwürdig",
+    "unerträglich",
+    "Ex-Minister",
+    "Schnieder"
+   ],
+   "keywords": [
+    "fuehrungswechsel"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "„Unwürdig und unerträglich“: Ex-Minister rechnet mit Friedrich Merz ab",
+     "p": "DerWesten",
+     "h": 3.3
+    },
+    {
+     "t": "Ex-Minister Schnieder nennt Merz' Umgang mit Rauswurf «unwürdig»",
+     "p": "upday News",
      "h": 6.1
     },
     {
-     "t": "Jeder vierte Industriebetrieb will 2027 Jobs abbauen – DIHK sieht keine Trendwende",
-     "p": "myheimat.de",
-     "h": 9.4
+     "t": "„Unwürdig“, „unerträglich“: Von Merz entlassener Ex-Minister rechnet mit dem Kanzler ab",
+     "p": "Berliner Zeitung",
+     "h": 6.8
     },
     {
-     "t": "DIHK-Umfrage: Über jeder vierte Industriebetrieb baut Stellen ab",
-     "p": "Dosya Haber",
-     "h": 13.6
-    },
-    {
-     "t": "Mehr als jedes vierte Industrieunternehmen kündigt Stellenabbau an",
-     "p": "www.dukagjini.com",
-     "h": 14.3
-    },
-    {
-     "t": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
-     "p": "tagesschau.de",
-     "h": 14.4,
-     "u": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html"
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "„Jetzt ist der Zeitpunkt gekommen“ – Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
-   "kategorie": "Politik Deutschland",
-   "score": 11.6,
-   "urgency": "WOCHE",
-   "sources": 6,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "grüne",
-    "abstimmun",
-    "bereit",
-    "bundestag",
-    "afd-prüfu",
-    "afd-verbo",
-    "zeitpunkt",
-    "gekomm"
-   ],
-   "stichworte": [
-    "Grüne",
-    "Abstimmung",
-    "bereiten",
-    "Bundestag",
-    "AfD-Prüfung",
-    "AfD-Verbot"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "„Jetzt ist der Zeitpunkt gekommen“ – Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
-     "p": "WELT",
-     "h": 14.4
-    },
-    {
-     "t": "AfD-Verbotsverfahren: Grüne planen Abstimmung im Bundestag",
-     "p": "Audimax.de",
-     "h": 21.5
-    },
-    {
-     "t": "AfD-Verbot: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
-     "p": "DIE ZEIT",
-     "h": 21.9
-    },
-    {
-     "t": "Stresstest für die Koalition: Grüne bereiten Abstimmung zu AfD-Verbot im Bundestag vor",
+     "t": "\"Unwürdig\" und \"unerträglich\": Schnieder weiß noch immer nicht, warum Merz ihn entlassen hat",
      "p": "n-tv.de",
-     "h": 22.3
+     "h": 14.3,
+     "u": "https://www.n-tv.de/politik/Schnieder-weiss-noch-immer-nicht-warum-Merz-ihn-entlassen-hat-id31681497.html"
     },
     {
-     "t": "Grüne bereiten Abstimmung zu AfD-Prüfung vor: \"Jetzt ist der Zeitpunkt gekommen\"",
-     "p": "WEB.DE",
-     "h": 23.0
+     "t": "\"Unwürdig\" und \"unerträglich\": Schnieder weiß noch immer nicht, warum Merz ihn entlassen hat",
+     "p": "n-tv.de",
+     "h": 14.3
     }
    ],
-   "gross": true,
-   "passt_zur_reihe": true
+   "gross": false,
+   "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Sorgen vor einer möglichen Invasion des US-Militärs in Kuba",
+   "thema": "Israels Zentralbankchef kündigt Rücktritt für März an",
    "kategorie": "Geopolitik",
-   "score": 15.7,
+   "score": 15.2,
    "urgency": "HEUTE",
-   "sources": 3,
-   "trend": [
-    "X-Trend: Kuba"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "us-militä",
-    "möglich",
-    "sorg",
-    "kuba",
-    "sieht",
-    "invasio",
-    "gewappnet",
-    "ermittlun"
-   ],
-   "stichworte": [
-    "US-Militärs",
-    "möglichen",
-    "Sorgen",
-    "Kuba",
-    "sieht",
-    "Invasion"
-   ],
-   "keywords": [
-    "justiz"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Sorgen vor einer möglichen Invasion des US-Militärs in Kuba",
-     "p": "tagesschau.de",
-     "h": 5.9,
-     "u": "https://www.tagesschau.de/tagesthemen/video-1707426.html"
-    },
-    {
-     "t": "Kuba sieht sich für möglichen US-Militäreinsatz gewappnet",
-     "p": "dw.com",
-     "h": 12.4,
-     "u": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "t": "Gefälschte Puma-Fotos sorgen für Ärger – doch Staatsanwaltschaft sieht von Ermittlungen ab",
-     "p": "Merkur.de",
-     "h": 17.6
-    }
-   ],
-   "gross": false,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Kandidat der Studentenliste Saičić gewinnt Präsidentenwahl in Serbien",
-   "kategorie": "Wirtschaft",
-   "score": 12.9,
-   "urgency": "WOCHE",
    "sources": 4,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "präsident",
-    "gewinnt",
-    "tenwahl",
-    "serbi",
-    "saicic",
-    "enlist",
-    "kandidat",
-    "studenten"
+    "rücktritt",
+    "israel",
+    "zentralba",
+    "kündigt",
+    "ankchef",
+    "märz",
+    "märkt",
+    "israelisc"
    ],
    "stichworte": [
-    "Präsidentenwahl",
-    "gewinnt",
-    "Serbien",
-    "Saicic"
+    "Rücktritt",
+    "Israels",
+    "Zentralbankchef",
+    "kündigt",
+    "März"
    ],
    "keywords": [
-    "zahlen"
+    "fuehrungswechsel"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Kandidat der Studentenliste Saičić gewinnt Präsidentenwahl in Serbien",
-     "p": "tagesschau.de",
-     "h": 2.3,
-     "u": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html"
+     "t": "Israels Zentralbankchef kündigt Rücktritt für März an",
+     "p": "Investing.com Deutsch",
+     "h": 3.8
     },
     {
-     "t": "Kandidat der Studentenliste Saičić gewinnt Präsidentenwahl in Serbien",
-     "p": "tagesschau.de",
-     "h": 2.3,
-     "u": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html"
+     "t": "Israelische Märkte geben zum Handelsstart nach Rücktritt des Zentralbankchefs nach",
+     "p": "MarketScreener Schweiz",
+     "h": 4.9
     },
     {
-     "t": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
-     "p": "tagesschau.de",
-     "h": 4.7,
-     "u": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html"
+     "t": "Der Gouverneur der Zentralbank von Israel kündigt seinen Rücktritt an.",
+     "p": "Vietnam.vn",
+     "h": 13.0
     },
     {
-     "t": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
-     "p": "tagesschau.de",
-     "h": 4.7,
-     "u": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html"
-    },
-    {
-     "t": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
-     "p": "tagesschau.de",
-     "h": 4.8
+     "t": "Israels Notenbankchef kündigt Rücktritt an",
+     "p": "DiePresse.com",
+     "h": 23.1
     }
    ],
    "gross": false,
-   "passt_zur_reihe": true
+   "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Russlands Provokationen: Jetzt bloß nicht in Wladimir Putins Falle tappen",
+   "thema": "Trump will Gesetz zu Chip-Exporten doch nicht unterzeichnen und warnt vor drittem Weltkrieg",
    "kategorie": "Geopolitik",
-   "score": 10.9,
-   "urgency": "WOCHE",
-   "sources": 3,
-   "trend": [
-    "Google-Suche: putin news"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "ation",
-    "provokati",
-    "putin",
-    "wladimir",
-    "russland",
-    "tapp",
-    "falle",
-    "bloß"
-   ],
-   "stichworte": [
-    "Provokationen",
-    "Putins",
-    "Wladimir",
-    "Russlands",
-    "tappen"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Russlands Provokationen: Jetzt bloß nicht in Wladimir Putins Falle tappen",
-     "p": "Nordkurier",
-     "h": 12.3
-    },
-    {
-     "t": "Putins Provokationen: Die Nato und Europa suchen nach der roten Linie",
-     "p": "RP Online",
-     "h": 14.1
-    },
-    {
-     "t": "Wladimir Solowjow: Gewaltfantasien im Staatsfernsehen - die wildesten Eskalationen des Putin-Propagandisten",
-     "p": "News.de",
-     "h": 23.8
-    }
-   ],
-   "gross": false,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Mindestlohn in Deutschland steigt zum 1. Januar: Bis zu sieben Millionen Menschen profitieren",
-   "kategorie": "Geld & Alltag",
-   "score": 10.7,
-   "urgency": "WOCHE",
-   "sources": 4,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "steigt",
-    "mindestlo",
-    "estloh",
-    "deutschla",
-    "januar",
-    "sieb",
-    "mensch",
-    "itier"
-   ],
-   "stichworte": [
-    "steigt",
-    "Mindestlohn",
-    "Deutschland",
-    "Januar",
-    "sieben"
-   ],
-   "keywords": [
-    "marke_im_wandel"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Im neuen Jahr steigt der Mindestlohn",
-     "p": "nnz-online",
-     "h": 14.8
-    },
-    {
-     "t": "Mindestlohn steigt auf 14,60 Euro",
-     "p": "NIUS",
-     "h": 15.3
-    },
-    {
-     "t": "Mindestlohn in Deutschland steigt zum 1. Januar: Bis zu sieben Millionen Menschen profitieren",
-     "p": "Nacionale",
-     "h": 17.2
-    },
-    {
-     "t": "Deutschlandticket wird teurer: Ab Januar steigt der Monatspreis für Pendler auf 66,80 Euro",
-     "p": "Merkur.de",
-     "h": 21.0
-    }
-   ],
-   "gross": false,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Kretschmer kritisiert die Bundesregierung von Merz: Koalitionsbruch von Schwarz-Rot wäre „Harakiri“",
-   "kategorie": "Politik Deutschland",
-   "score": 10.2,
+   "score": 13.5,
    "urgency": "WOCHE",
    "sources": 5,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "kretschm",
-    "koalition",
-    "harakiri",
-    "nsbruch",
-    "wäre",
-    "schwarz-r",
+    "trump",
+    "gesetz",
+    "unterzeic",
+    "eichn",
+    "weltkrieg",
+    "drittem",
+    "chip-expo",
+    "ki-chip-e"
+   ],
+   "stichworte": [
+    "Trump",
+    "Gesetz",
+    "unterzeichnen",
+    "Weltkrieg",
+    "drittem"
+   ],
+   "keywords": [
+    "politik"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Trump will Gesetz zu Chip-Exporten doch nicht unterzeichnen und warnt vor drittem Weltkrieg",
+     "p": "Der Standard",
+     "h": 4.9
+    },
+    {
+     "t": "Trump will Gesetz zur Kontrolle von KI-Chip-Exporten nicht unterzeichnen",
+     "p": "tagesschau.de",
+     "h": 8.6,
+     "u": "https://www.tagesschau.de/video/video-1707458.html"
+    },
+    {
+     "t": "Donald Trump soll wegen Chipgesetz vor drittem Weltkrieg gewarnt haben",
+     "p": "Spiegel",
+     "h": 9.9
+    },
+    {
+     "t": "Es tritt wohl trotzdem in Kraft: Trump will Gesetz für schärfere Chip-Exportkontrollen doch nicht unterzeichnen",
+     "p": "n-tv.de",
+     "h": 14.5,
+     "u": "https://www.n-tv.de/politik/Trump-will-Gesetz-fuer-schaerfere-Chip-Exportkontrollen-doch-nicht-unterzeichnen-id31681900.html"
+    },
+    {
+     "t": "Trump weigert sich angesichts einer Warnung vor einem Angriff auf Taiwan, Gesetz zu KI-Chip-Exporten zu unterzeichnen",
+     "p": "Unite.AI",
+     "h": 14.8
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Bundesregierung verlangt Klarstellung der USA nach Angriff auf Kuba",
+   "kategorie": "Geopolitik",
+   "score": 19.4,
+   "urgency": "HEUTE",
+   "sources": 8,
+   "trend": [
+    "X-Trend: Kuba"
+   ],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "kleinteilig": false,
+   "tokens": [
+    "kuba",
+    "trump",
+    "angriff",
+    "usa",
+    "verlangt",
+    "präzision",
     "bundesreg",
     "gierung"
    ],
    "stichworte": [
-    "Kretschmer",
-    "Koalitionsbruch",
-    "Harakiri",
-    "wäre",
-    "Schwarz-Rot"
+    "Kuba",
+    "Trump",
+    "Angriff",
+    "USA",
+    "verlangt",
+    "Präzisionsangriff"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Kretschmer warnt vor Koalitionsbruch: Ein Ende von Schwarz-Rot wäre politisches \"Harakiri\"",
-     "p": "Joyn",
-     "h": 16.1
+     "t": "Bundesregierung verlangt Klarstellung der USA nach Angriff auf Kuba",
+     "p": "Deutschlandfunk",
+     "h": 0.4
     },
     {
-     "t": "Kretschmer kritisiert die Bundesregierung von Merz: Koalitionsbruch von Schwarz-Rot wäre „Harakiri“",
-     "p": "Soester Anzeiger",
-     "h": 19.1
+     "t": "Kuba vs. USA: Donald Trump erhöht mit seinem Angriff auf Kuba den Druck – auf sich selbst – Kommentar",
+     "p": "spiegel.de",
+     "h": 0.8,
+     "u": "https://www.spiegel.de/ausland/kuba-vs-usa-donald-trump-erhoeht-mit-seinem-angriff-auf-kuba-den-druck-auf-sich-selbst-kommentar-a-e2d58212-54ba-4b76-a2dc-1c32e763ca74#ref=rss"
     },
     {
-     "t": "Kretschmer kritisiert die Bundesregierung von Merz: Koalitionsbruch von Schwarz-Rot wäre „Harakiri“",
-     "p": "Chiemgau24",
-     "h": 19.1
+     "t": "Angriffe der USA: Was Trump von Kuba verlangt",
+     "p": "tagesschau.de",
+     "h": 1.0,
+     "u": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html"
     },
     {
-     "t": "Kretschmer kritisiert die Bundesregierung von Merz: Koalitionsbruch von Schwarz-Rot wäre „Harakiri“",
-     "p": "HNA",
-     "h": 19.1
+     "t": "Angriffe der USA: Was Trump von Kuba verlangt",
+     "p": "tagesschau.de",
+     "h": 1.0,
+     "u": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html"
     },
     {
-     "t": "Bundesregierung: Kretschmer: Koalitionsbruch im Bund wäre «Harakiri»",
-     "p": "DIE ZEIT",
-     "h": 28.4
+     "t": "Angriff auf Kuba: Teddy Trump",
+     "p": "faz.net",
+     "h": 1.7,
+     "u": "https://www.faz.net/aktuell/feuilleton/debatten/trump-und-kuba-will-er-ruhm-wie-theodore-roosevelt-ernten-201809041.html"
     }
    ],
-   "gross": false,
-   "passt_zur_reihe": true
+   "gross": true,
+   "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Waffenlieferungen: Deutsche Rüstungsexporte erreichen Rekordwert",
-   "kategorie": "Gesellschaft & Kurioses",
-   "score": 10.2,
-   "urgency": "WOCHE",
-   "sources": 4,
-   "trend": [],
-   "heikel": null,
+   "thema": "US-Militärschlag gegen Kuba: Bundesregierung mahnt nach US-Angriff auf Kuba zur Deeskalation",
+   "kategorie": "Politik Deutschland",
+   "score": 18.1,
+   "urgency": "HEUTE",
+   "sources": 7,
+   "trend": [
+    "X-Trend: Kuba"
+   ],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
    "tokens": [
-    "rüstungse",
-    "erreich",
-    "export",
-    "deutsch",
-    "rekordwer",
-    "erung",
-    "waffenlie",
-    "bundespol"
+    "bundesreg",
+    "kuba",
+    "gierung",
+    "us-angrif",
+    "us-militä",
+    "alatio",
+    "deeskalat",
+    "lösung"
    ],
    "stichworte": [
-    "Rüstungsexporte",
-    "erreichen",
-    "Deutsche",
-    "Rekordwert"
+    "Bundesregierung",
+    "Kuba",
+    "US-Angriff",
+    "US-Militärschlag"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "20 Milliarden: Deutsche Rüstungsexporte erreichen Rekordwert",
-     "p": "Aachener Zeitung",
-     "h": 0.3
+     "t": "US-Militärschlag auf Kuba: Bundesregierung ruft zu diplomatischer Lösung auf",
+     "p": "Stuttgarter Nachrichten",
+     "h": 0.1
     },
     {
-     "t": "20 Milliarden: Deutsche Rüstungsexporte erreichen Rekordwert",
-     "p": "Aachener Zeitung",
-     "h": 0.3
+     "t": "US-Angriff auf Kuba: Bundesregierung fordert diplomatische Lösung",
+     "p": "EU-Schwerbehinderung",
+     "h": 0.1
     },
     {
-     "t": "Waffenlieferungen: Deutsche Rüstungsexporte erreichen Rekordwert",
-     "p": "faz.net",
-     "h": 0.6,
-     "u": "https://www.faz.net/aktuell/politik/inland/deutsche-ruestungsexporte-2026-bundesregierung-uebertrifft-rekord-um-55-prozent-accg-201808428.html"
+     "t": "US-Militärschlag gegen Kuba: Bundesregierung mahnt nach US-Angriff auf Kuba zur Deeskalation",
+     "p": "zeit.de",
+     "h": 0.4,
+     "u": "https://www.zeit.de/politik/ausland/2026-12/us-militaerschlag-kuba-donald-trump-bundesregierung-lars-klingbeil-gxe"
     },
     {
-     "t": "Bundespolitik: Deutsche Rüstungsexporte erreichen Rekordwert",
-     "p": "sueddeutsche.de",
-     "h": 1.0,
-     "u": "https://www.sueddeutsche.de/politik/bundesregierung-ruestungsexporte-rekord-ukraine-israel-li.3600890"
+     "t": "US-Militärschlag gegen Kuba: Bundesregierung mahnt nach US-Angriff auf Kuba zur Deeskalation",
+     "p": "DIE ZEIT",
+     "h": 0.4
     },
     {
-     "t": "Rüstungsexporte erreichen 20,71 Milliarden Euro, Ukraine vorn",
-     "p": "AD HOC NEWS",
-     "h": 1.3
+     "t": "US-Angriff auf Kuba im Ticker: +++ 13:48 Bundesregierung ruft zu Deeskalation auf +++",
+     "p": "n-tv.de",
+     "h": 0.5
     }
    ],
-   "gross": false,
+   "gross": true,
    "passt_zur_reihe": false
   }
  ]
