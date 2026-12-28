@@ -32,12 +32,7 @@
   ],
   "land": [
    "DE"
-  ],
-  "foto": {
-   "kind": "photo",
-   "commons": "File:1210-10~082 - Pott Duisburg Stahlwerk Hochofenbetrieb Schwelgern (cropped).jpg",
-   "query": "Hochofen Schwelgern Duisburg"
-  }
+  ]
  },
  "facts": [
   {
@@ -110,18 +105,13 @@
     "text": "In der Industrie sollen weiter *Jobs* *wegfallen*.",
     "bg": {
      "kind": "photo",
-     "commons": "File:1210-10~082 - Pott Duisburg Stahlwerk Hochofenbetrieb Schwelgern (cropped).jpg",
-     "query": "Hochofen Schwelgern Duisburg"
+     "commons": "File:1210-10~082 - Pott Duisburg Stahlwerk Hochofenbetrieb Schwelgern (cropped).jpg"
     },
     "source": "Quellen: DIHK, Reuters",
     "beats": [
      {
       "say": "In der deutschen Industrie sollen weiter Jobs wegfallen.",
       "stage": 0,
-      "foto": {
-       "commons": "File:1210-10~082 - Pott Duisburg Stahlwerk Hochofenbetrieb Schwelgern (cropped).jpg",
-       "query": "Hochofen Schwelgern Duisburg"
-      },
       "film": {
        "vorrat": "berlin-hochhaus",
        "nur": "grund"
@@ -131,10 +121,6 @@
      {
       "say": "Und eine Branche trifft es besonders.",
       "stage": 0,
-      "foto": {
-       "commons": "File:1210-10~082 - Pott Duisburg Stahlwerk Hochofenbetrieb Schwelgern (cropped).jpg",
-       "query": "Hochofen Schwelgern Duisburg"
-      },
       "film": {
        "vorrat": "berlin-strassen",
        "nur": "grund"
@@ -148,19 +134,13 @@
     "label": "Industriebetriebe",
     "value": "28 %",
     "sub": "planen mit weniger Personal",
-    "bg": {
-     "kind": "photo",
-     "commons": "File:Haus der Deutschen Wirtschaft.jpg",
-     "query": "Haus der Deutschen Wirtschaft Berlin"
-    },
     "source": "Quelle: DIHK, Herbst 2026",
     "beats": [
      {
       "say": "Laut Industrie- und Handelskammern planen 28 Prozent der Industriebetriebe mit weniger Personal.",
       "stage": 0,
       "foto": {
-       "commons": "File:Haus der Deutschen Wirtschaft.jpg",
-       "query": "Haus der Deutschen Wirtschaft Berlin"
+       "commons": "File:Haus der Deutschen Wirtschaft.jpg"
       },
       "film": {
        "vorrat": "berlin-mitte",
@@ -173,8 +153,7 @@
       "say": "Mit mehr Leuten planen nur 12 Prozent.",
       "stage": 0,
       "foto": {
-       "commons": "File:Haus der Deutschen Wirtschaft.jpg",
-       "query": "Haus der Deutschen Wirtschaft Berlin"
+       "commons": "File:Haus der Deutschen Wirtschaft.jpg"
       },
       "film": {
        "vorrat": "berlin-museum",
@@ -190,8 +169,7 @@
     "text": "Im Autobau sogar 46 Prozent",
     "media": {
      "kind": "photo",
-     "commons": "File:Wolfsburg, Volkswagenwerk -- 2009 -- 0822.jpg",
-     "query": "Volkswagenwerk Wolfsburg"
+     "commons": "File:Wolfsburg, Volkswagenwerk -- 2009 -- 0822.jpg"
     },
     "source": "Quelle: DIHK, Herbst 2026",
     "beats": [
@@ -199,8 +177,7 @@
       "say": "Im Autobau sind es sogar... 46 Prozent.",
       "stage": 0,
       "foto": {
-       "commons": "File:Wolfsburg, Volkswagenwerk -- 2009 -- 0822.jpg",
-       "query": "Volkswagenwerk Wolfsburg"
+       "commons": "File:Wolfsburg, Volkswagenwerk -- 2009 -- 0822.jpg"
       },
       "film": {
        "vorrat": "berlin-strassen",
@@ -221,8 +198,8 @@
       "color": "amber",
       "stage": 0,
       "photo": {
+       "commons": "File:Helena Melnikov.jpg",
        "wiki": "Helena Melnikov",
-       "query": "Helena Melnikov",
        "person": true
       }
      }
@@ -232,11 +209,6 @@
      {
       "say": "Laut Reuters sagt Kammer-Chefin Helena Melnikov, spürbare Reformen würden immer wieder aufgeschoben.",
       "stage": 0,
-      "foto": {
-       "wiki": "Helena Melnikov",
-       "query": "Helena Melnikov",
-       "person": true
-      },
       "film": {
        "vorrat": "berlin-fernsehturm",
        "nur": "grund"
@@ -254,8 +226,7 @@
     "text": "Jedes sechste Unternehmen mit guten Aussichten baut Personal ab",
     "media": {
      "kind": "photo",
-     "commons": "File:Ig-metall-haus-2010-ffm-028.jpg",
-     "query": "IG Metall Frankfurt"
+     "commons": "File:Ig-metall-haus-2010-ffm-028.jpg"
     },
     "source": "Quelle: IG Metall, September 2026",
     "beats": [
@@ -264,7 +235,6 @@
       "stage": 0,
       "foto": {
        "wiki": "Christiane Benner",
-       "query": "Christiane Benner",
        "person": true
       },
       "wichtig": "metall",
@@ -276,10 +246,6 @@
      {
       "say": "Jedes sechste Unternehmen mit guten Aussichten baut laut ihrer Umfrage trotzdem Personal ab.",
       "stage": 0,
-      "foto": {
-       "commons": "File:Ig-metall-haus-2010-ffm-028.jpg",
-       "query": "IG Metall Frankfurt"
-      },
       "film": {
        "vorrat": "berlin-hochhaus",
        "nur": "grund"
@@ -293,8 +259,7 @@
     "text": "Wem glaubst du mehr?",
     "bg": {
      "kind": "photo",
-     "commons": "File:1210-10~082 - Pott Duisburg Stahlwerk Hochofenbetrieb Schwelgern (cropped).jpg",
-     "query": "Hochofen Schwelgern Duisburg"
+     "commons": "File:1210-10~082 - Pott Duisburg Stahlwerk Hochofenbetrieb Schwelgern (cropped).jpg"
     },
     "lines": [
      "Quellen: DIHK, IG Metall, Reuters",
@@ -305,10 +270,6 @@
      {
       "say": "Wem glaubst du mehr... den Kammern oder der Gewerkschaft?",
       "stage": 0,
-      "foto": {
-       "commons": "File:1210-10~082 - Pott Duisburg Stahlwerk Hochofenbetrieb Schwelgern (cropped).jpg",
-       "query": "Hochofen Schwelgern Duisburg"
-      },
       "film": {
        "vorrat": "berlin-mitte",
        "nur": "grund"
@@ -331,18 +292,12 @@
   "Szene 3: photo -> photo",
   "Szene 5: photo -> photo",
   "Szene 1: photo -> photo",
-  "Szene 2: photo -> photo",
   "Szene 6: photo -> photo",
   "Szene 4: Karte 1 Foto -> ok",
-  "Szene 1: Satz 1 Foto -> ok",
-  "Szene 1: Satz 2 Foto -> ok",
   "Szene 2: Satz 1 Foto -> ok",
   "Szene 2: Satz 2 Foto -> ok",
   "Szene 3: Satz 1 Foto -> ok",
-  "Szene 4: Satz 1 Foto -> ok",
   "Szene 5: Satz 1 Foto -> ok",
-  "Szene 5: Satz 2 Foto -> ok",
-  "Szene 6: Satz 1 Foto -> ok",
   "Szene 1: Satz 1 Film -> ok",
   "Szene 1: Satz 2 Film -> ok",
   "Szene 2: Satz 1 Film -> ok",
@@ -350,16 +305,9 @@
   "Szene 3: Satz 1 Film -> ok",
   "Szene 4: Satz 1 Film -> ok",
   "Szene 5: Satz 2 Film -> ok",
-  "Szene 6: Satz 1 Film -> ok",
-  "  Commons-Download: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
-  "  Commons-Download: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
-  "  Commons-Download: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
-  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons-Download: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
-  "  Commons-Download: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
-  "  Commons-Download: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+  "Szene 6: Satz 1 Film -> ok"
  ],
- "cover_ms": 4180,
+ "cover_ms": 4230,
  "titelbild_tag": "2026-12-28",
  "titelbild_datei": "drafts/2026-12-28-industrie-jobs_titelbild.jpg",
  "story_video": true,
@@ -368,28 +316,20 @@
   "fehler": [],
   "hinweise": [],
   "werte": {
-   "dauer": 29.2,
-   "groesse_mb": 38.0,
+   "dauer": 29.5,
+   "groesse_mb": 38.5,
    "aufloesung": "1080x1920",
    "fps": 30.0,
-   "lautheit_lufs": -15.7,
-   "spitze_dbfs": -4.4,
+   "lautheit_lufs": -15.5,
+   "spitze_dbfs": -4.3,
    "lange_pausen": [],
    "schwarze_stellen": [],
-   "woerter_pro_sekunde": 2.84
+   "woerter_pro_sekunde": 2.81
   }
  },
  "render": {
-  "run_id": "52226022057",
-  "artifact": "reels-55",
-  "ts": "2026-12-28T04:45:50+00:00"
- },
- "sichtkontrolle": {
-  "ok": false,
-  "probleme": [
-   "Szene 4: Gruppenfoto einer Konferenz statt Porträt von Helena Melnikov (Wikimedia-Ersatzfoto)."
-  ],
-  "durch": "claude",
-  "ts": "2026-12-28T04:46:46+00:00"
+  "run_id": "52226649650",
+  "artifact": "reels-56",
+  "ts": "2026-12-28T04:50:26+00:00"
  }
 }
