@@ -533,7 +533,26 @@
    "dauer": 30.1,
    "experiment": null,
    "reihe": "erklaert"
+  },
+  "2026-12-28-industrie-jobs": {
+   "id": "2026-12-28-industrie-jobs",
+   "media_id": "18158515675542256",
+   "permalink": "https://www.instagram.com/reel/Dhe0jPQhJxI/",
+   "gepostet": "2026-12-28T06:07+00:00",
+   "datum": "2026-12-28",
+   "uhrzeit": "07:07",
+   "wochentag": "Mo",
+   "firma": "Stellenabbau in der Industrie",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Kurz erklärt",
+   "hook": "In der Industrie sollen weiter Jobs wegfallen.",
+   "hook_frage": false,
+   "szenen": 6,
+   "dauer": 30.2,
+   "experiment": null,
+   "reihe": "erklaert"
   }
  },
- "stand": "2026-12-27T22:39+00:00"
+ "stand": "2026-12-28T07:23+00:00"
 }
