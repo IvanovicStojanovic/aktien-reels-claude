@@ -200,7 +200,7 @@
   }
  ],
  "spec": {
-  "tag": "Weltlage · Kuba",
+  "tag": "Kuba · Weltlage",
   "hinweis": "",
   "max_seconds": 30,
   "scenes": [
@@ -261,7 +261,8 @@
     "text": "Drohnen und Raketen",
     "media": {
      "kind": "photo",
-     "query": "Havana harbor"
+     "wiki": "Havanna",
+     "query": "Havana skyline"
     },
     "source": "Quellen: dpa, t-online, Al Jazeera",
     "beats": [
@@ -341,7 +342,14 @@
       },
       "wichtig": "bestreitet",
       "foto": {
-       "query": "Havana harbor"
+       "wiki": "Bruno Rodríguez Parrilla",
+       "query": "Bruno Rodríguez Parrilla",
+       "person": true
+      },
+      "schild": {
+       "text": "Bruno Rodríguez",
+       "sub": "Außenminister Kubas",
+       "land": "CU"
       }
      },
      {
@@ -440,7 +448,7 @@
    "Neue Ereignisse nach 22:53 Uhr am 28.12. vor dem Posten erneut prüfen."
   ],
   "agent": "unabhaengig",
-  "nachpruefung": "Derselbe Prüfer in drei Runden: erst 4 Probleme (Skript neu geschrieben), dann 1 Problem ('alle Beziehungen', gestrichen), dann ok für den endgültigen Stand."
+  "nachpruefung": "Derselbe Prüfer in drei Runden: erst 4 Probleme (Skript neu geschrieben), dann 1 Problem ('alle Beziehungen', gestrichen), dann ok für den endgültigen Stand. Danach nur ein Foto (Außenminister Rodríguez statt historischem Hafenbild) und der Titel oben geändert, gesprochene Texte und Fakten gleich."
  },
  "medien": [
   "Szene 2: photo -> photo",
@@ -457,7 +465,7 @@
   "Szene 4: Satz 2 Foto -> ok",
   "Szene 4: Satz 3 Foto -> ok"
  ],
- "cover_ms": 4530,
+ "cover_ms": 4700,
  "titelbild_tag": "2026-12-29",
  "titelbild_datei": "drafts/2026-12-29-trump-kuba_titelbild.jpg",
  "story_video": true,
@@ -465,23 +473,23 @@
   "ok": true,
   "fehler": [],
   "hinweise": [
-   "Sehr schnell gesprochen: 'Und was heißt das für uns?…' (5.1 Wörter/s); 'Das Auswärtige Amt warnt jetzt vor Reise…' (3.9 Wörter/s)"
+   "Sehr schnell gesprochen: 'Und was heißt das für uns?…' (5.1 Wörter/s)"
   ],
   "werte": {
-   "dauer": 25.7,
-   "groesse_mb": 30.6,
+   "dauer": 26.8,
+   "groesse_mb": 31.3,
    "aufloesung": "1080x1920",
    "fps": 30.0,
-   "lautheit_lufs": -15.9,
+   "lautheit_lufs": -16.0,
    "spitze_dbfs": -4.4,
    "lange_pausen": [],
    "schwarze_stellen": [],
-   "woerter_pro_sekunde": 3.12
+   "woerter_pro_sekunde": 2.99
   }
  },
  "render": {
-  "run_id": "52407362844",
-  "artifact": "reels-61",
-  "ts": "2026-12-28T23:25:44+00:00"
+  "run_id": "52408313229",
+  "artifact": "reels-62",
+  "ts": "2026-12-28T23:32:27+00:00"
  }
 }
