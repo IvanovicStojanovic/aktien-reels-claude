@@ -1,0 +1,399 @@
+{
+ "id": "2026-12-29-merz-schnieder",
+ "company": "Merz und Schnieder",
+ "bereich": "news",
+ "reihe": "erklaert",
+ "urgency": "HEUTE",
+ "heikel": null,
+ "themen_tokens": [
+  "unwürdig",
+  "merz",
+  "räglich",
+  "unerträgl",
+  "ex-minist",
+  "schnied",
+  "rechnet",
+  "weiß"
+ ],
+ "intern": "Interessant: Kanzler gegen seinen Ex-Minister, Aussage gegen Aussage. Test des Erfolgsmusters.",
+ "gespraech": "Der von Merz entlassene Verkehrsminister Schnieder nennt den Umgang mit ihm im Stern unwürdig, und viele Redaktionen berichten seit Montag darüber.",
+ "folge": null,
+ "experiment": null,
+ "muster": {
+  "person": "Friedrich Merz",
+  "thema": "Entlassung seines Verkehrsministers per Anruf im Urlaub",
+  "reaktion": "Patrick Schnieder nennt die Situation danach unwürdig"
+ },
+ "caption": "Friedrich Merz rief seinen Verkehrsminister im Juli im Island-Urlaub an, um ihn zu entlassen. Dann sagte der geplante Nachfolger ab, und Patrick Schnieder war formal noch Minister, „aber eigentlich auch nicht mehr“. Diese Situation nennt er im Stern „unwürdig“. Am Ende bat er selbst um seine Entlassung. Merz sagte im Juli, er habe ihm die Gründe persönlich genannt, und bedauerte die entstandene Situation „sehr“. Schnieder sagt, er kenne die Gründe bis heute nicht. Groll hege er aber keinen.\n\nMuss ein Kanzler so etwas öffentlich erklären?\n\nQuellen: Stern, t-online, Berliner Zeitung, Tagesspiegel, ZDFheute, Reuters, dpa\nStand: Montagabend. Mit KI erstellt.\n\n#news #politik #merz #schnieder #cdu #bundesregierung #deutschland",
+ "erster_kommentar": "Kündigung per Anruf im Urlaub: Geht das in der Politik in Ordnung?",
+ "story": {
+  "text": "Merz ruft im *Urlaub* an. Und dann?",
+  "land": "DE"
+ },
+ "titelbild": {
+  "zeilen": [
+   "MERZ RUFT AN:",
+   "*RAUSWURF*"
+  ],
+  "land": [
+   "DE"
+  ],
+  "person": true,
+  "foto": {
+   "kind": "photo",
+   "commons": "File:Friedrich Merz, EPP Political Assembly, 04-05 May, Munich (cropped).jpg",
+   "query": "Friedrich Merz",
+   "wiki": "Friedrich Merz",
+   "person": true
+  }
+ },
+ "facts": [
+  {
+   "kind": "einordnung",
+   "text": "Laut Stern-Interview (berichtet am 28. Dezember 2026) rief Bundeskanzler Friedrich Merz (CDU) seinen Verkehrsminister Patrick Schnieder (CDU) im Juli 2026 an dessen letztem Urlaubstag auf Island an und teilte ihm mit, dass er ihn entlassen wolle.",
+   "sources": [
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101593962/ex-minister-patrick-schnieder-kritisiert-friedrich-merz-scharf-unwuerdig-.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.berliner-zeitung.de/article/patrick-schnieder-kritisiert-merz-umgang-mit-seiner-entlassung-10738475",
+     "tier": "B"
+    },
+    {
+     "url": "https://de.nachrichten.yahoo.com/ex-minister-kritisiert-merz-wegen-180551568.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://lokalo.de/artikel/442322/patrick-schnieder-merz-entlassung-kritik-eifel/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Schnieder sagte dem Stern: „Das Telefonat war relativ kurz, ohne dass mir stichhaltige Gründe für meine Entlassung genannt wurden“.",
+   "sources": [
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101593962/ex-minister-patrick-schnieder-kritisiert-friedrich-merz-scharf-unwuerdig-.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://airliners.de/ex-verkehrsminister-schnieder-kritisiert-merz-entlassung/92501",
+     "tier": "B"
+    },
+    {
+     "url": "https://de.nachrichten.yahoo.com/ex-minister-kritisiert-merz-wegen-180551568.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Schnieder nennt die Situation nach dem Anruf unwürdig: „Unwürdig war die Situation, weil ich formal noch Verkehrsminister war, aber eigentlich auch nicht mehr“. Der Kanzler habe es zunächst bei diesem „unerträglichen Schwebezustand“ belassen.",
+   "sources": [
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101593962/ex-minister-patrick-schnieder-kritisiert-friedrich-merz-scharf-unwuerdig-.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.berliner-zeitung.de/article/patrick-schnieder-kritisiert-merz-umgang-mit-seiner-entlassung-10738475",
+     "tier": "B"
+    },
+    {
+     "url": "https://airliners.de/ex-verkehrsminister-schnieder-kritisiert-merz-entlassung/92501",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Der vorgesehene Nachfolger Fritz Güntzler (CDU) sagte kurzfristig ab. Schnieder blieb zunächst im Amt und bat dann selbst um seine Entlassung. Neuer Verkehrsminister wurde Steffen Bilger (CDU).",
+   "sources": [
+    {
+     "url": "https://www.zdfheute.de/politik/deutschland/schnieder-verkehr-kabinett-merz-nachfolger-haengepartie-100.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.berliner-zeitung.de/article/patrick-schnieder-kritisiert-merz-umgang-mit-seiner-entlassung-10738475",
+     "tier": "B"
+    },
+    {
+     "url": "https://lokalo.de/artikel/442322/patrick-schnieder-merz-entlassung-kritik-eifel/",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-schlaegt-steffen-bilger-fuer-das-amt-des-bundesministers-fuer-verkehr-vor-2448280",
+     "tier": "A"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Merz sagte am 27. Juli 2026, er habe Schnieder die inhaltlichen Gründe persönlich genannt, wolle sie aber nicht öffentlich ausbreiten (ZDFheute). Laut Reuters nannte er ihm die Gründe in einem Telefonat.",
+   "sources": [
+    {
+     "url": "https://www.zdfheute.de/politik/deutschland/merz-cdu-verkehrsminister-schnieder-kritik-100.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.onvista.de/news/2026/07-27-merz-schliesst-personalumbau-in-kabinett-und-cdu-ab-0-20-26536510",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Merz sagte am 27. Juli 2026: „Die Situation, die dadurch entstanden ist, bedauere ich persönlich sehr.“",
+   "sources": [
+    {
+     "url": "https://www.onvista.de/news/2026/07-27-merz-bedauert-haengepartie-um-schnieder-sehr-0-10-26536446",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/politik/merz-nimmt-weitere-personalwechsel-vor-hoppermann-soll-cdu-generalsekretarin-werden--connemann-wechselt-ins-digitalministerium-15884425.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.zdfheute.de/politik/deutschland/merz-cdu-verkehrsminister-schnieder-kritik-100.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Schnieder weiß nach eigenen Angaben bis heute nicht, warum Merz ihn entlassen hat, obwohl beide kurz vor Weihnachten noch einmal gesprochen haben. Groll gegen Merz hege er nicht.",
+   "sources": [
+    {
+     "url": "https://de.nachrichten.yahoo.com/ex-minister-kritisiert-merz-wegen-180551568.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://lokalo.de/artikel/442322/patrick-schnieder-merz-entlassung-kritik-eifel/",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101593962/ex-minister-patrick-schnieder-kritisiert-friedrich-merz-scharf-unwuerdig-.html",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Politik · Merz",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Kurz erklärt",
+    "accent": "red",
+    "text": "Merz wollte seinen Minister im *Urlaub* *entlassen*.",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:Friedrich Merz, EPP Political Assembly, 04-05 May, Munich (cropped).jpg",
+     "query": "Friedrich Merz",
+     "wiki": "Friedrich Merz",
+     "person": true
+    },
+    "source": "Quellen: Stern, t-online, Berliner Zeitung",
+    "beats": [
+     {
+      "say": "Merz wollte seinen Minister im Urlaub entlassen.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Friedrich Merz, EPP Political Assembly, 04-05 May, Munich (cropped).jpg",
+       "query": "Friedrich Merz",
+       "wiki": "Friedrich Merz",
+       "person": true
+      },
+      "film": {
+       "commons": "File:Conversation with Friedrich Merz, Leader of the Opposition, Federal Assembly of Germany - Davos 2025.webm",
+       "ab": 93.6,
+       "person": true
+      },
+      "wichtig": "entlassen",
+      "schild": {
+       "text": "Friedrich Merz",
+       "sub": "Bundeskanzler, CDU"
+      }
+     },
+     {
+      "say": "Was danach kam, nennt der jetzt unwürdig.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Patrick Schnieder",
+       "query": "Patrick Schnieder",
+       "person": true
+      },
+      "wichtig": "unwürdig",
+      "schild": {
+       "text": "Patrick Schnieder",
+       "sub": "Ex-Verkehrsminister, CDU"
+      }
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Letzter Urlaubstag auf Island",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Black sand beach, Iceland.jpg",
+     "query": "Iceland landscape"
+    },
+    "source": "Quellen: Stern, Tagesspiegel",
+    "beats": [
+     {
+      "say": "Patrick Schnieder hatte seinen letzten Urlaubstag auf Island.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Black sand beach, Iceland.jpg",
+       "query": "Iceland landscape"
+      },
+      "film": {
+       "vorrat": "berlin-museum",
+       "nur": "grund"
+      },
+      "wichtig": "island"
+     },
+     {
+      "say": "Stichhaltige Gründe hörte er am Telefon nicht, sagt er.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Patrick Schnieder",
+       "query": "Patrick Schnieder",
+       "person": true
+      },
+      "film": {
+       "vorrat": "zeitungsdruck",
+       "nur": "grund"
+      },
+      "wichtig": "gründe nicht"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Noch Minister, aber eigentlich nicht mehr",
+    "media": {
+     "kind": "photo",
+     "wiki": "Fritz Güntzler",
+     "query": "Fritz Güntzler",
+     "person": true
+    },
+    "source": "Quellen: Stern, ZDFheute",
+    "beats": [
+     {
+      "say": "Dann sagte auch noch der geplante Nachfolger ab.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Fritz Güntzler",
+       "query": "Fritz Güntzler",
+       "person": true
+      },
+      "wichtig": "nachfolger ab",
+      "schild": {
+       "text": "Fritz Güntzler",
+       "sub": "CDU"
+      }
+     },
+     {
+      "say": "Schnieder war noch Minister, aber eigentlich auch nicht mehr.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Patrick Schnieder",
+       "query": "Patrick Schnieder",
+       "person": true
+      },
+      "film": {
+       "vorrat": "berlin-strassen",
+       "nur": "grund"
+      },
+      "wichtig": "nicht mehr"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Merz sagte, er habe die Gründe genannt",
+    "media": {
+     "kind": "photo",
+     "commons": "File:2024-08-21 Event, CDU, Wahlkampf mit Friedrich Merz in Erfurt 2024 STP 3111 by Stepro.jpg",
+     "query": "Friedrich Merz",
+     "person": true
+    },
+    "source": "Quellen: ZDFheute, Reuters (Juli), Stern, Tagesspiegel",
+    "beats": [
+     {
+      "say": "Merz sagte im Juli, er habe ihm die Gründe persönlich genannt.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:2024-08-21 Event, CDU, Wahlkampf mit Friedrich Merz in Erfurt 2024 STP 3111 by Stepro.jpg",
+       "query": "Friedrich Merz",
+       "person": true
+      },
+      "film": {
+       "commons": "File:Conversation with Friedrich Merz, Leader of the Opposition, Federal Assembly of Germany - Davos 2025.webm",
+       "ab": 161,
+       "person": true
+      },
+      "wichtig": "persönlich genannt"
+     },
+     {
+      "say": "Doch Schnieder sagt, er kenne sie bis heute nicht.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Bundeskanzleramt (Berlin)",
+       "query": "Bundeskanzleramt Berlin"
+      },
+      "film": {
+       "vorrat": "berlin-fernsehturm",
+       "nur": "grund"
+      },
+      "wichtig": "bis heute nicht"
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Muss ein Kanzler so etwas öffentlich erklären?",
+    "bg": {
+     "kind": "photo",
+     "wiki": "Bundeskanzleramt (Berlin)",
+     "query": "Bundeskanzleramt Berlin"
+    },
+    "lines": [
+     "Quellen: Stern, t-online, ZDFheute, Reuters",
+     "Stand: Montagabend",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Muss ein Kanzler so etwas öffentlich erklären?",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Bundestag Plenarsaal 24.06.2023 2.jpg",
+       "query": "Bundestag Plenarsaal"
+      },
+      "film": {
+       "vorrat": "berlin-mitte",
+       "nur": "grund"
+      },
+      "wichtig": "öffentlich"
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "probleme": [],
+  "geprueft": 7,
+  "nicht_pruefbar": [
+   "Fakt 5, zweiter Satz (Reuters, Telefonat): vom ersten Prüfer nicht geöffnet, kommt im Sprechtext nicht vor."
+  ],
+  "agent": "unabhaengig",
+  "nachpruefung": "Erster Prüfer (7 Fakten): nicht ok, in Szene 4 fehlten Stern und Tagesspiegel in der Quellenzeile. Ergänzt. Danach Szene 1 gekürzt, weil der Hook nicht ganz ins Bild passte. Zweiter Prüfer: ok für den endgültigen Stand."
+ }
+}
