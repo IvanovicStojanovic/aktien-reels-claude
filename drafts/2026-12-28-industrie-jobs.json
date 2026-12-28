@@ -19,7 +19,7 @@
  "gespraech": "Mehr als jeder vierte Industriebetrieb plant laut DIHK mit weniger Personal, viele Redaktionen berichten seit Sonntag darüber, und Kammern und IG Metall streiten über die Gründe.",
  "folge": null,
  "experiment": null,
- "caption": "Mehr als jeder vierte Industriebetrieb in Deutschland plant für die nächsten zwölf Monate mit weniger Personal. Das zeigt die Herbstumfrage der Deutschen Industrie- und Handelskammer (DIHK). Im Autobau sind es 46 Prozent. DIHK-Chefin Helena Melnikov sieht keine Trendwende, weil Reformen immer wieder aufgeschoben würden. Die IG Metall hielt im September dagegen: Jedes sechste Unternehmen mit guten Aussichten baue trotzdem Personal ab.\n\nWie ist die Stimmung in deinem Betrieb?\n\nQuellen: DIHK, IG Metall, Reuters\nStand: Montagmorgen, Umfrage vom Herbst 2026. Mit KI erstellt.\n\n#news #wirtschaft #industrie #jobs #autoindustrie #igmetall #deutschland",
+ "caption": "Mehr als jeder vierte Industriebetrieb in Deutschland plant für die nächsten zwölf Monate mit weniger Personal. Das zeigt die Herbstumfrage der Deutschen Industrie- und Handelskammer (DIHK). Im Autobau sind es 46 Prozent. DIHK-Chefin Helena Melnikov sieht keine Trendwende, weil Reformen immer wieder aufgeschoben würden. Die IG Metall hielt im September dagegen: Jedes sechste Unternehmen mit guten Aussichten baue trotzdem Personal ab.\n\nWie ist die Stimmung in deinem Betrieb?\n\nQuellen: DIHK, IG Metall, Reuters\nStand: Montagmorgen, Umfrage vom Herbst 2026. Mit KI erstellt.\nTitelbild: Foto von Maschinenjunge · CC BY-SA 3.0 · Wikimedia Commons\n\n#news #wirtschaft #industrie #jobs #autoindustrie #igmetall #deutschland",
  "erster_kommentar": "Würdest du heute noch einen Job in der Industrie anfangen?",
  "story": {
   "text": "In einer Branche planen besonders viele Betriebe *Jobabbau*. Welche?",
@@ -330,5 +330,64 @@
   "nicht_pruefbar": [],
   "agent": "unabhaengig",
   "nachpruefung": "Erster Prüfer (4 Fakten geprüft) meldete 3 Probleme: Reuters-Zuschreibung im Sprechtext, Bezug im Kartentext Szene 5, Story-Text nicht belegt; dpa als Quelle nicht prüfbar (entfernt). Behoben, zweiter Prüfer: ok, keine Probleme."
+ },
+ "medien": [
+  "Szene 3: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 2: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 4: Karte 1 Foto -> ok",
+  "Szene 1: Satz 1 Foto -> ok",
+  "Szene 1: Satz 2 Foto -> ok",
+  "Szene 2: Satz 1 Foto -> ok",
+  "Szene 2: Satz 2 Foto -> ok",
+  "Szene 3: Satz 1 Foto -> ok",
+  "Szene 4: Satz 1 Foto -> ok",
+  "Szene 5: Satz 1 Foto -> ok",
+  "Szene 5: Satz 2 Foto fehlgeschlagen, Bild der Szene bleibt",
+  "Szene 6: Satz 1 Foto -> ok",
+  "Szene 1: Satz 1 Film -> ok",
+  "Szene 1: Satz 2 Film -> ok",
+  "Szene 2: Satz 1 Film -> ok",
+  "Szene 2: Satz 2 Film -> ok",
+  "Szene 3: Satz 1 Film -> ok",
+  "Szene 4: Satz 1 Film -> ok",
+  "Szene 5: Satz 1 Film -> ok",
+  "Szene 5: Satz 2 Film -> ok",
+  "Szene 6: Satz 1 Film -> ok",
+  "  Commons-Download: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 3: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 3: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons: kein freies Foto für File:Ig-metall-haus-2010-ffm-028.jpg (1 Treffer geprüft)"
+ ],
+ "cover_ms": 4230,
+ "titelbild_tag": "2026-12-28",
+ "titelbild_datei": "drafts/2026-12-28-industrie-jobs_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [],
+  "werte": {
+   "dauer": 29.8,
+   "groesse_mb": 38.8,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.7,
+   "spitze_dbfs": -4.3,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.78
+  }
+ },
+ "render": {
+  "run_id": "52224878098",
+  "artifact": "reels-53",
+  "ts": "2026-12-28T04:36:59+00:00"
  }
 }
