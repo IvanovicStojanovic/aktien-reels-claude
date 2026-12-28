@@ -383,5 +383,13 @@
   "run_id": "52226022057",
   "artifact": "reels-55",
   "ts": "2026-12-28T04:45:50+00:00"
+ },
+ "sichtkontrolle": {
+  "ok": false,
+  "probleme": [
+   "Szene 4: Gruppenfoto einer Konferenz statt Porträt von Helena Melnikov (Wikimedia-Ersatzfoto)."
+  ],
+  "durch": "claude",
+  "ts": "2026-12-28T04:46:46+00:00"
  }
 }
