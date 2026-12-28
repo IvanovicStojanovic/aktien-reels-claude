@@ -1,418 +1,405 @@
 {
- "stand": "2026-12-28 13:59 UTC",
+ "stand": "2026-12-28 23:54 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
-  "datum": "2026-12-28",
-  "tag": "Mo",
-  "platz": "nachmittag",
-  "reihe": "marken",
-  "name": "Marken im Wandel",
-  "anleitung": "Ein Name, den jeder kennt, und etwas Konkretes, das sich gerade ändert (Name, Besitzer, Filialen, Preis) oder ein Duell zweier Marken."
+  "datum": "2026-12-29",
+  "tag": "Di",
+  "platz": "morgen",
+  "reihe": "welt",
+  "name": "Was die Welt bewegt",
+  "anleitung": "Geopolitik (Ivan, 22.12.2026): In den ersten Sekunden sagen, was passiert ist, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit 'laut ...', jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Heikle Themen (Krieg, Opfer) nicht für diesen Platz nehmen, sondern nur in der Abschlussmeldung vorschlagen."
  },
  "heute_produziert": 2,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 1969,
+ "meldungen": 2080,
  "trends": {
   "google": [
-   "cathie wood",
-   "lindsey vonn",
-   "meetingpoint brandenburg",
-   "sc dhfk leipzig",
-   "manuel neuer",
-   "mönchengladbach",
-   "fischbach",
-   "bundespolizei",
-   "gift orban",
-   "gianluigi donnarumma"
+   "zoe saldana",
+   "tennis zverev six kings slam",
+   "angelo stiller",
+   "order of merit",
+   "turnierbaum darts wm 2027",
+   "nvidia-aktie",
+   "star city",
+   "celine dion",
+   "tom holland",
+   "ana gabriela"
   ],
   "x": [
    "Kuba",
    "Trump",
-   "Cuba",
    "Völkerrecht",
-   "Regime",
-   "Kommunisten",
-   "Sanktionen",
    "Venezuela",
-   "Diktatur",
-   "Kommunismus"
+   "Sanktionen",
+   "Taiwan",
+   "Kommunismus",
+   "Epstein",
+   "Kommunisten",
+   "Diktatur"
   ]
  },
  "kandidaten": [
   {
    "bereich": "news",
-   "thema": "Rüstungsexporte auf Rekordwert: Regierung genehmigt Exporte von über 20 Milliarden Euro",
-   "kategorie": "Gesellschaft & Kurioses",
-   "score": 18.8,
+   "thema": "Kubanischer Außenminister kündigt Abbruch der diplomatischen Beziehungen zu den USA an",
+   "kategorie": "Geopolitik",
+   "score": 21.0,
    "urgency": "HEUTE",
    "sources": 10,
-   "trend": [],
+   "trend": [
+    "X-Trend: Kuba"
+   ],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "export",
-    "rüstungse",
-    "genehmigt",
-    "rekordwer",
-    "erreich",
-    "deutsch",
-    "bundesreg",
-    "gierung"
+    "diplomati",
+    "inist",
+    "ehung",
+    "beziehung",
+    "usa",
+    "außenmini",
+    "atisch",
+    "kuba"
    ],
    "stichworte": [
-    "Exporte",
-    "Rüstungsexporte",
-    "genehmigt",
-    "Rekordwert",
-    "erreichen",
-    "Deutsche"
+    "diplomatische",
+    "Beziehungen",
+    "USA",
+    "Außenminister"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Rüstungsexporte auf Rekordwert: Regierung genehmigt Exporte von über 20 Milliarden Euro",
-     "p": "ZDFheute",
-     "h": 0.8
-    },
-    {
-     "t": "Rüstungsexporte 2026: Bundesregierung genehmigt 20,71 Milliarden",
-     "p": "AD HOC NEWS",
-     "h": 1.8
-    },
-    {
-     "t": "Bundesregierung genehmigt Rüstungsexporte in Rekordhöhe",
-     "p": "GMX",
-     "h": 3.1
-    },
-    {
-     "t": "20 Milliarden: Deutsche Rüstungsexporte erreichen Rekordwert",
-     "p": "Aachener Zeitung",
-     "h": 3.8
-    },
-    {
-     "t": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
-     "p": "tagesschau.de",
-     "h": 6.1,
-     "u": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html"
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Industrie-Jobs: Mehr als jedes vierte Unternehmen plant Stellenabbau",
-   "kategorie": "Wirtschaft",
-   "score": 17.8,
-   "urgency": "HEUTE",
-   "sources": 6,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "stellenab",
-    "enabbau",
-    "viert",
-    "plant",
-    "industri",
-    "jedes",
-    "rnehm",
-    "industrie"
-   ],
-   "stichworte": [
-    "Stellenabbau",
-    "vierte",
-    "plant",
-    "Industrie",
-    "jedes"
-   ],
-   "keywords": [
-    "stellenabbau"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Stellenabbau Industrie: Jedes vierte Unternehmen streicht Jobs – Was die DIHK-Umfrage für den DAX heißt",
-     "p": "AktienCheck.de",
-     "h": 2.8
-    },
-    {
-     "t": "Industrie plant weiteren Stellenabbau",
-     "p": "Hit Radio FFH",
-     "h": 4.2
-    },
-    {
-     "t": ":newstime – Industrie plant weiteren Stellenabbau",
-     "p": "Joyn",
-     "h": 4.4
-    },
-    {
-     "t": "Industrie-Jobs: Mehr als jedes vierte Unternehmen plant Stellenabbau",
-     "p": "AD HOC NEWS",
-     "h": 15.7
-    },
-    {
-     "t": "Mehr als jeder vierte deutsche Industriebetrieb plant Stellenabbau",
-     "p": "Traders Union",
-     "h": 23.8
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Iranische Armee schießt US-Drohne vom Typ MQM-170 ab/ Drei regelwidrig fahrende Öltanker östlich der Straße vo",
-   "kategorie": "Geopolitik",
-   "score": 14.8,
-   "urgency": "HEUTE",
-   "sources": 6,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "hormu",
-    "straß",
-    "drei",
-    "öltank",
-    "fahrend",
-    "armee",
-    "gerat",
-    "regelwidr"
-   ],
-   "stichworte": [
-    "Hormus",
-    "Straße",
-    "Drei",
-    "Öltanker",
-    "fahrende",
-    "Armee"
-   ],
-   "keywords": [
-    "kurssprung"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Drei Öltanker in der Straße von Hormus auf Seeminen gestoßen",
-     "p": "mallorca-services.es",
-     "h": 1.0
-    },
-    {
-     "t": "Iranische Armee schießt US-Drohne vom Typ MQM-170 ab/ Drei regelwidrig fahrende Öltanker östlich der Straße von Hormus in Brand geraten",
-     "p": "Parstoday English",
-     "h": 1.7
-    },
-    {
-     "t": "Straße von Hormus: Rekordzahl von Angriffen, neue Taktik setzt Handelsschiffe unter Druck",
-     "p": "NDR.de",
-     "h": 4.5
-    },
-    {
-     "t": "Straße von Hormus: Keine Aussicht auf schnelle Besserung",
-     "p": "NDR.de",
-     "h": 4.5
-    },
-    {
-     "t": "Iran: Straße von Hormus und Landesgrenzen stehen unter vollständiger Aufsicht der Streitkräfte",
+     "t": "Kubanischer Außenminister kündigt Abbruch der diplomatischen Beziehungen zu den USA an",
      "p": "وكالة سبأ",
-     "h": 5.8
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Sheikh Hasina: Bangladesch verweigert Ex-Premier die Einreise",
-   "kategorie": "Politik Deutschland",
-   "score": 18.2,
-   "urgency": "HEUTE",
-   "sources": 5,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "hasina",
-    "banglades",
-    "ladesch",
-    "sheikh",
-    "ex-regier",
-    "rückkehr",
-    "einreis",
-    "verweiger"
-   ],
-   "stichworte": [
-    "Hasina",
-    "Bangladesch",
-    "Sheikh",
-    "Ex-Regierungschefin",
-    "Rückkehr"
-   ],
-   "keywords": [
-    "fuehrungswechsel",
-    "rueckkehr"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Bangladesch: Tote bei Ausschreitungen: Hasina an Grenze abgewiesen",
-     "p": "faz.net",
-     "h": 1.8,
-     "u": "https://www.faz.net/video/tote-bei-ausschreitungen-hasina-an-grenze-abgewiesen-201809942.html"
+     "h": 4.3
     },
     {
-     "t": "Bangladesch verhindert Einreise von Ex-Regierungschefin Hasina",
-     "p": "dw.com",
-     "h": 2.9,
-     "u": "https://www.dw.com/de/bangladesch-verhindert-einreise-von-ex-regierungschefin-hasina/a-80305291?maca=de-rss-de-all-1119-rdf"
+     "t": "Der Außenminister Hoxha: Der Abschluss der EU-Verhandlungen im Jahr 2027 ist jetzt ein realistisches Ziel.",
+     "p": "RTSH",
+     "h": 5.7
     },
     {
-     "t": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-     "p": "bbc.co.uk",
-     "h": 3.0,
-     "u": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "t": "Nach Flucht: Bangladesch verweigert früherer Premierministerin Hasina die Rückkehr",
-     "p": "faz.net",
-     "h": 3.9,
-     "u": "https://www.faz.net/aktuell/politik/ausland/sheikh-hasina-scheitert-an-der-grenze-bangladesch-verweigert-rueckkehr-accg-201809200.html"
-    },
-    {
-     "t": "Sheikh Hasina: Bangladesch verweigert Ex-Premier die Einreise",
-     "p": "tagesschau.de",
-     "h": 4.6,
-     "u": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-102.html"
-    }
-   ],
-   "gross": false,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "„Unwürdig und unerträglich“: Ex-Minister rechnet mit Friedrich Merz ab",
-   "kategorie": "Politik Deutschland",
-   "score": 16.5,
-   "urgency": "HEUTE",
-   "sources": 5,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "unwürdig",
-    "merz",
-    "räglich",
-    "unerträgl",
-    "ex-minist",
-    "schnied",
-    "rechnet",
-    "weiß"
-   ],
-   "stichworte": [
-    "Unwürdig",
-    "Merz",
-    "unerträglich",
-    "Ex-Minister",
-    "Schnieder"
-   ],
-   "keywords": [
-    "fuehrungswechsel"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "„Unwürdig und unerträglich“: Ex-Minister rechnet mit Friedrich Merz ab",
-     "p": "DerWesten",
-     "h": 3.9
-    },
-    {
-     "t": "Ex-Minister Schnieder nennt Merz' Umgang mit Rauswurf «unwürdig»",
-     "p": "upday News",
+     "t": "Nahost-Konflikt: Außenminister Lapid will Israels Diplomatie neu ausrichten",
+     "p": "TAG24",
      "h": 6.8
     },
     {
-     "t": "„Unwürdig“, „unerträglich“: Von Merz entlassener Ex-Minister rechnet mit dem Kanzler ab",
-     "p": "Berliner Zeitung",
-     "h": 7.5
+     "t": "Kuba bricht diplomatische Beziehungen zu den USA ab",
+     "p": "amerika21",
+     "h": 6.9
     },
     {
-     "t": "\"Unwürdig\" und \"unerträglich\": Schnieder weiß noch immer nicht, warum Merz ihn entlassen hat",
-     "p": "n-tv.de",
-     "h": 15.0,
-     "u": "https://www.n-tv.de/politik/Schnieder-weiss-noch-immer-nicht-warum-Merz-ihn-entlassen-hat-id31681497.html"
-    },
-    {
-     "t": "\"Unwürdig\" und \"unerträglich\": Schnieder weiß noch immer nicht, warum Merz ihn entlassen hat",
-     "p": "n-tv.de",
-     "h": 15.0
+     "t": "Außenminister Lapid will Israels Diplomatie neu ausrichten",
+     "p": "Der Standard",
+     "h": 7.9
     }
    ],
-   "gross": false,
-   "passt_zur_reihe": false
+   "gross": true,
+   "passt_zur_reihe": true
   },
   {
    "bereich": "news",
-   "thema": "Israels Zentralbankchef kündigt Rücktritt für März an",
+   "thema": "US-Angriff auf Kuba im Ticker: +++ 20:25 Außenminister: Kubas Führung ist zum Tod im Kampf bereit +++",
    "kategorie": "Geopolitik",
-   "score": 15.2,
+   "score": 14.5,
    "urgency": "HEUTE",
-   "sources": 4,
-   "trend": [],
+   "sources": 5,
+   "trend": [
+    "X-Trend: Kuba"
+   ],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "rücktritt",
-    "israel",
-    "kündigt",
-    "zentralba",
-    "ankchef",
-    "märz",
-    "handelsst",
-    "märkt"
+    "inist",
+    "kubas",
+    "außenmini",
+    "kuba",
+    "freund",
+    "us-volk",
+    "führung",
+    "kampf"
    ],
    "stichworte": [
-    "Rücktritt",
-    "Israels",
-    "kündigt",
-    "Zentralbankchef",
-    "März"
+    "Kubas",
+    "Außenminister",
+    "Kuba",
+    "Freund",
+    "US-Volks"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "US-Angriff auf Kuba im Ticker: +++ 20:25 Außenminister: Kubas Führung ist zum Tod im Kampf bereit +++",
+     "p": "n-tv.de",
+     "h": 4.4
+    },
+    {
+     "t": "Kubas Außenminister: Kuba ist Freund des US-Volks",
+     "p": "MV Online",
+     "h": 5.6
+    },
+    {
+     "t": "Krise zwischen USA und Kuba: Kubas Außenminister: Kuba ist Freund des US-Volks",
+     "p": "Der Tagesspiegel",
+     "h": 8.8
+    },
+    {
+     "t": "Kubas Außenminister: Kuba ist Freund des US-Volks",
+     "p": "Der Patriot",
+     "h": 19.2
+    },
+    {
+     "t": "Kubas Außenminister: Kuba ist Freund des US-Volks",
+     "p": "Nord24",
+     "h": 19.3
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Brief aus dem Evin-Gefängnis: Im Iran inhaftierte Europäer bitten um Hilfe - darunter zwei Deutsche",
+   "kategorie": "Geopolitik",
+   "score": 14.2,
+   "urgency": "HEUTE",
+   "sources": 4,
+   "trend": [
+    "X-Trend: Iran"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "iran",
+    "brief",
+    "bitt",
+    "hilfe",
+    "inhaftier",
+    "deutsch",
+    "europä",
+    "ftiert"
+   ],
+   "stichworte": [
+    "Iran",
+    "Brief",
+    "bitten",
+    "Hilfe",
+    "inhaftierte",
+    "Deutscher"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "In Iran inhaftierter Deutscher und drei Mitgefangene bitten um Hilfe",
+     "p": "spiegel.de",
+     "h": 0.6,
+     "u": "https://www.spiegel.de/ausland/in-iran-inhaftierter-deutscher-und-drei-mitgefangene-bitten-um-hilfe-a-b4a124a1-bb97-4535-bc06-369a815a50b3#ref=rss"
+    },
+    {
+     "t": "Iran: Im Iran inhaftierte Europäer bitten in Brief um Hilfe bei Freilassung",
+     "p": "zeit.de",
+     "h": 1.8,
+     "u": "https://www.zeit.de/politik/2026-12/iran-gefaengnis-bastian-bruesecke-serkan-eren-craig-lindsay-foreman"
+    },
+    {
+     "t": "Brief aus dem Evin-Gefängnis: Im Iran inhaftierte Europäer bitten um Hilfe - darunter zwei Deutsche",
+     "p": "n-tv.de",
+     "h": 3.4,
+     "u": "https://www.n-tv.de/politik/Im-Iran-inhaftierte-Europaeer-bitten-um-Hilfe-darunter-zwei-Deutsche-id31684844.html"
+    },
+    {
+     "t": "Brief von Vance und Bessent: Iran lehnt US-Gesprächsangebot ab",
+     "p": "n-tv.de",
+     "h": 9.6,
+     "u": "https://www.n-tv.de/politik/Iran-lehnt-US-Gespraechsangebot-ab-id31683968.html"
+    },
+    {
+     "t": "Es sind Berichte aufgetaucht, wonach die USA einen Brief an den Iran geschickt haben, in dem sie dringende Friedensgespräche vorschlagen.",
+     "p": "Vietnam.vn",
+     "h": 23.6
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Teheran fordert Ende der Seeblockade Iran will erst nach Aufhebung der Sanktionen mit den USA verhandeln",
+   "kategorie": "Geopolitik",
+   "score": 14.2,
+   "urgency": "HEUTE",
+   "sources": 4,
+   "trend": [
+    "X-Trend: Sanktionen",
+    "X-Trend: Iran"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "iran",
+    "usa",
+    "gespräch",
+    "sanktion",
+    "tehera",
+    "aufhebung",
+    "lockad",
+    "seeblocka"
+   ],
+   "stichworte": [
+    "Iran",
+    "USA",
+    "Gespräche",
+    "Sanktionen",
+    "Teheran",
+    "Aufhebung"
    ],
    "keywords": [
-    "fuehrungswechsel"
+    "politik"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Israels Zentralbankchef kündigt Rücktritt für März an",
-     "p": "Investing.com Deutsch",
-     "h": 4.4
+     "t": "Ölpreis und Iran: Teheran knüpft Gespräche mit den USA an sieben Bedingungen – Wird die Hormus-Hoffnung zur Hürde?",
+     "p": "AktienCheck.de",
+     "h": 8.7
     },
     {
-     "t": "Israelische Märkte geben zum Handelsstart nach Rücktritt des Zentralbankchefs nach",
+     "t": "Iran antwortet auf den Vorschlag der USA / Teheran lehnt direkte Verhandlungen ohne Aufhebung der Sanktionen und der Blockade ab",
+     "p": "Informat.ro",
+     "h": 11.0
+    },
+    {
+     "t": "Teheran fordert Ende der Seeblockade Iran will erst nach Aufhebung der Sanktionen mit den USA verhandeln",
+     "p": "Tagesspiegel",
+     "h": 11.3
+    },
+    {
+     "t": "Iran: Keine Gespräche mit USA ohne Ende von Sanktionen und Seeblockade",
      "p": "MarketScreener Schweiz",
-     "h": 5.6
+     "h": 12.8
     },
     {
-     "t": "Der Gouverneur der Zentralbank von Israel kündigt seinen Rücktritt an.",
-     "p": "Vietnam.vn",
-     "h": 13.7
-    },
-    {
-     "t": "Israels Notenbankchef kündigt Rücktritt an",
-     "p": "DiePresse.com",
-     "h": 23.7
+     "t": "Iran: Keine Gespräche mit den USA ohne Aufhebung der Sanktionen und Ende der Seeblockade",
+     "p": "MarketScreener Schweiz",
+     "h": 13.6
     }
    ],
-   "gross": false,
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "„Dritter Weltkrieg“ mit China droht: Trump warnt vor neuem US-Gesetz – doch es tritt im Januar in Kraft",
+   "kategorie": "Geopolitik",
+   "score": 14.6,
+   "urgency": "WOCHE",
+   "sources": 6,
+   "trend": [
+    "X-Trend: China"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "kraft",
+    "trump",
+    "us-gesetz",
+    "tritt",
+    "dritt",
+    "warnt",
+    "neuem",
+    "china"
+   ],
+   "stichworte": [
+    "Kraft",
+    "Trump",
+    "US-Gesetz",
+    "tritt",
+    "Dritter",
+    "warnt"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Donald Trump verzichtet auf Veto und Unterschrift – US-Gesetz zu KI-Chips tritt 2027 in Kraft",
+     "p": "Manager Magazin",
+     "h": 12.3
+    },
+    {
+     "t": "Trump unterschreibt Gesetz zu KI-Chips nicht - Exportbeschränkungen treten trotzdem in Kraft",
+     "p": "DW.com",
+     "h": 12.6
+    },
+    {
+     "t": "„Dritter Weltkrieg“ mit China droht: Trump warnt vor neuem US-Gesetz – doch es tritt im Januar in Kraft",
+     "p": "Frankfurter Rundschau",
+     "h": 16.8
+    },
+    {
+     "t": "„Dritter Weltkrieg“ mit China droht: Trump warnt vor neuem US-Gesetz – doch es tritt im Januar in Kraft",
+     "p": "Frankfurter Rundschau",
+     "h": 16.8
+    },
+    {
+     "t": "„Dritter Weltkrieg“ mit China droht: Trump warnt vor neuem US-Gesetz – doch es tritt im Januar in Kraft",
+     "p": "Frankfurter Rundschau",
+     "h": 16.8
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "company": "Rewe",
+   "score": 24.5,
+   "urgency": "HEUTE",
+   "sources": 20,
+   "keywords": [
+    "marke_im_wandel",
+    "rueckruf_streik_hack",
+    "uebernahme"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Rewe-Markt Laubach wird selbstständig: Kaufmann übernimmt zum 1. Januar",
+     "p": "Gießener Anzeiger",
+     "h": 1.9
+    },
+    {
+     "t": "Edeka und Rewe erwischte es hart: Bäcker-Kette machte 59 Filialen dicht",
+     "p": "DerWesten",
+     "h": 5.4
+    },
+    {
+     "t": "Bremer Hersteller ruft Fischstäbchen der Rewe-Eigenmarke zurück",
+     "p": "buten un binnen",
+     "h": 6.6
+    },
+    {
+     "t": "Rückruf bei Rewe: Fischstäbchen könnten Plastik enthalten",
+     "p": "BILD",
+     "h": 6.8
+    },
+    {
+     "t": "Rückruf bei Rewe: Dieses Produkt sollten Sie nicht mehr essen – auch Kinder lieben es",
+     "p": "Merkur.de",
+     "h": 7.0
+    }
+   ],
+   "bereich": "finanzen",
+   "gross": true,
    "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Bundesregierung verlangt Klarstellung der USA nach Angriff auf Kuba",
-   "kategorie": "Geopolitik",
+   "thema": "Bundesregierung erlässt nach US-Angriff Reisewarnung für Kuba Von dpa-AFX",
+   "kategorie": "Politik Deutschland",
    "score": 19.4,
    "urgency": "HEUTE",
    "sources": 8,
@@ -423,52 +410,48 @@
    "kleinteilig": false,
    "tokens": [
     "kuba",
-    "angriff",
-    "trump",
-    "usa",
-    "verlangt",
+    "gierung",
     "bundesreg",
-    "tellung",
-    "klarstell"
+    "us-angrif",
+    "reisewarn",
+    "warnung",
+    "erlässt",
+    "reis"
    ],
    "stichworte": [
     "Kuba",
-    "Angriff",
-    "Trump",
-    "USA",
-    "verlangt",
-    "Bundesregierung"
+    "Bundesregierung",
+    "US-Angriff",
+    "Reisewarnung"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Bundesregierung verlangt Klarstellung der USA nach Angriff auf Kuba",
-     "p": "Deutschlandfunk",
-     "h": 1.0
+     "t": "Nach US-Angriff auf Havanna: Bundesregierung warnt formell vor Reisen nach Kuba",
+     "p": "upday News",
+     "h": 2.5
     },
     {
-     "t": "Kuba vs. USA: Donald Trump erhöht mit seinem Angriff auf Kuba den Druck – auf sich selbst – Kommentar",
-     "p": "spiegel.de",
-     "h": 1.4,
-     "u": "https://www.spiegel.de/ausland/kuba-vs-usa-donald-trump-erhoeht-mit-seinem-angriff-auf-kuba-den-druck-auf-sich-selbst-kommentar-a-e2d58212-54ba-4b76-a2dc-1c32e763ca74#ref=rss"
+     "t": "Bundesregierung erlässt nach US-Angriff Reisewarnung für Kuba Von dpa-AFX",
+     "p": "Investing.com Deutsch",
+     "h": 2.9
     },
     {
-     "t": "Angriffe der USA: Was Trump von Kuba verlangt",
+     "t": "Reaktionen in Kuba nach US-Angriff auf Ziele in Havanna",
      "p": "tagesschau.de",
-     "h": 1.7,
-     "u": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html"
+     "h": 4.7,
+     "u": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707932.html"
     },
     {
-     "t": "Angriffe der USA: Was Trump von Kuba verlangt",
-     "p": "tagesschau.de",
-     "h": 1.7,
-     "u": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html"
+     "t": "Reisen nach Kuba: Bundesregierung erlässt Reisewarnung für Kuba",
+     "p": "DIE ZEIT",
+     "h": 7.8
     },
     {
-     "t": "Angriff auf Kuba: „Trump bricht erneut das Völkerrecht“ – Merz äußert Zweifel",
-     "p": "Berliner Morgenpost",
-     "h": 2.1
+     "t": "Krisenstab der Bundesregierung beschließt nach US-Luftschlag Reisewarnung für Kuba",
+     "p": "Bad Honnef heute",
+     "h": 8.8
     }
    ],
    "gross": true,
@@ -476,60 +459,61 @@
   },
   {
    "bereich": "news",
-   "thema": "US-Militärschlag gegen Kuba: Bundesregierung mahnt nach US-Angriff auf Kuba zur Deeskalation",
-   "kategorie": "Politik Deutschland",
-   "score": 15.5,
+   "thema": "Angriffe auf Öltanker in der Straße von Hormus halten an: Ölpreis pendelt um 91 Dollar",
+   "kategorie": "Geopolitik",
+   "score": 17.4,
    "urgency": "HEUTE",
-   "sources": 5,
-   "trend": [
-    "X-Trend: Kuba"
-   ],
+   "sources": 8,
+   "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
    "tokens": [
-    "bundesreg",
-    "gierung",
-    "kuba",
-    "us-angrif",
-    "deeskalat",
-    "alatio",
-    "us-militä",
-    "mahnt"
+    "straß",
+    "hormu",
+    "öltank",
+    "angriff",
+    "drei",
+    "ölprei",
+    "iran",
+    "brand"
    ],
    "stichworte": [
-    "Bundesregierung",
-    "Kuba",
-    "US-Angriff",
-    "Deeskalation"
+    "Straße",
+    "Hormus",
+    "Öltanker",
+    "Angriffe",
+    "Drei",
+    "Ölpreis"
    ],
-   "keywords": [],
+   "keywords": [
+    "kurssprung"
+   ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "US-Militärschlag gegen Kuba: Bundesregierung mahnt nach US-Angriff auf Kuba zur Deeskalation",
-     "p": "zeit.de",
-     "h": 0.3,
-     "u": "https://www.zeit.de/politik/ausland/2026-12/us-militaerschlag-kuba-donald-trump-bundesregierung-lars-klingbeil-gxe"
+     "t": "Zwei Tanker während der Durchfahrt durch die Straße von Hormus nahe Oman von Geschossen getroffen, meldet UKMTO",
+     "p": "MarketScreener Schweiz",
+     "h": 2.1
     },
     {
-     "t": "US-Militärschlag gegen Kuba: Bundesregierung mahnt nach US-Angriff auf Kuba zur Deeskalation",
-     "p": "DIE ZEIT",
-     "h": 1.1
+     "t": "Angriffe auf Öltanker in der Straße von Hormus halten an: Ölpreis pendelt um 91 Dollar",
+     "p": "재경일보",
+     "h": 10.0
     },
     {
-     "t": "US-Angriff auf Kuba im Ticker: +++ 13:48 Bundesregierung ruft zu Deeskalation auf +++",
-     "p": "n-tv.de",
-     "h": 1.2
+     "t": "Iran: \"Verhandlungen und Wiedereröffnung der Straße von Hormus bei Erfüllung von 7 Bedingungen\"",
+     "p": "재경일보",
+     "h": 10.6
     },
     {
-     "t": "Bundesregierung zweifelt an Rechtmäßigkeit des US-Angriffs auf Kuba – Kritik von SPD, BSW und Grünen",
-     "p": "WELT",
-     "h": 1.4
+     "t": "Drei Öltanker in der Straße von Hormus auf Seeminen gestoßen",
+     "p": "mallorca-services.es",
+     "h": 10.9
     },
     {
-     "t": "Bundesregierung sieht US-Militärschlag gegen Kuba nicht gerechtfertigt",
-     "p": "Presse Augsburg",
-     "h": 1.5
+     "t": "Iranische Armee schießt US-Drohne vom Typ MQM-170 ab/ Drei regelwidrig fahrende Öltanker östlich der Straße von Hormus in Brand geraten",
+     "p": "Parstoday English",
+     "h": 11.5
     }
    ],
    "gross": true,
