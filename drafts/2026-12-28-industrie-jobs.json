@@ -125,7 +125,10 @@
        "vorrat": "berlin-strassen",
        "nur": "grund"
       },
-      "wichtig": "besonders"
+      "wichtig": "branche",
+      "foto": {
+       "commons": "File:1210-10~082 - Pott Duisburg Stahlwerk Hochofenbetrieb Schwelgern (cropped).jpg"
+      }
      }
     ]
    },
@@ -294,6 +297,7 @@
   "Szene 1: photo -> photo",
   "Szene 6: photo -> photo",
   "Szene 4: Karte 1 Foto -> ok",
+  "Szene 1: Satz 2 Foto -> ok",
   "Szene 2: Satz 1 Foto -> ok",
   "Szene 2: Satz 2 Foto -> ok",
   "Szene 3: Satz 1 Foto -> ok",
@@ -307,7 +311,7 @@
   "Szene 5: Satz 2 Film -> ok",
   "Szene 6: Satz 1 Film -> ok"
  ],
- "cover_ms": 4230,
+ "cover_ms": 4310,
  "titelbild_tag": "2026-12-28",
  "titelbild_datei": "drafts/2026-12-28-industrie-jobs_titelbild.jpg",
  "story_video": true,
@@ -316,28 +320,20 @@
   "fehler": [],
   "hinweise": [],
   "werte": {
-   "dauer": 29.5,
-   "groesse_mb": 38.5,
+   "dauer": 30.2,
+   "groesse_mb": 39.3,
    "aufloesung": "1080x1920",
    "fps": 30.0,
    "lautheit_lufs": -15.5,
    "spitze_dbfs": -4.3,
    "lange_pausen": [],
    "schwarze_stellen": [],
-   "woerter_pro_sekunde": 2.81
+   "woerter_pro_sekunde": 2.75
   }
  },
  "render": {
-  "run_id": "52226649650",
-  "artifact": "reels-56",
-  "ts": "2026-12-28T04:50:26+00:00"
- },
- "sichtkontrolle": {
-  "ok": false,
-  "probleme": [
-   "Szene 1: Untertitel-Streifen 'besonders.' verdeckt die Quellenzeile."
-  ],
-  "durch": "claude",
-  "ts": "2026-12-28T04:51:04+00:00"
+  "run_id": "52227156523",
+  "artifact": "reels-57",
+  "ts": "2026-12-28T04:54:12+00:00"
  }
 }
