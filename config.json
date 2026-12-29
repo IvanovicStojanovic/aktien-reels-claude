@@ -21,7 +21,7 @@
    },
    "welt": {
     "name": "Was die Welt bewegt",
-    "anleitung": "Geopolitik (Ivan, 22.12.2026): In den ersten Sekunden sagen, was passiert ist, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit 'laut ...', jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Heikle Themen (Krieg, Opfer) nicht für diesen Platz nehmen, sondern nur in der Abschlussmeldung vorschlagen.",
+    "anleitung": "Geopolitik (Ivan, 22.12.2026): In den ersten Sekunden sagen, was passiert ist, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit Namen (wer sagt was), Medien nur in der Quellenzeile, jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Heikle Themen (Krieg, Opfer) nicht für diesen Platz nehmen, sondern nur in der Abschlussmeldung vorschlagen.",
     "kategorien": ["Geopolitik"]
    },
    "marken": {
@@ -51,6 +51,10 @@
  "leitlinie": {
   "_hinweis": "Was heute passiert ist und was es für dich bedeutet (Ivan, 22.12.2026). Seit 24.12. zählt zuerst, ob viele darüber reden (Feld gespraech). Die Folge ist freiwillig.",
   "ab": "2026-12-23"
+ },
+ "muster": {
+  "_hinweis": "Erfolgsmuster und keine Quellen im Sprechtext (Ivan, 28.12.2026). Regeln: state/lessons.md, geprüft von engine/check.py ab dem Datum in 'ab'.",
+  "ab": "2026-12-29"
  },
  "laenge": {
   "_hinweis": "Kürzere Reels (Ivan, 22.12.2026). Ziel 25 bis 30 Sekunden. Der Prüfer lehnt längere Aufträge ab (gilt für Aufträge ab dem Datum in 'ab').",
@@ -606,6 +610,7 @@
   "dimensionen": {
    "hook": {
     "name": "Hook-Art",
+    "pausiert": "seit 28.12.2026: Der Hook folgt fest dem Erfolgsmuster",
     "standard": "frage",
     "varianten": {
      "frage": "Hook als Geschichte oder Frage (\"Puma im Minus. Aber warum?\")",
@@ -625,6 +630,7 @@
    },
    "bildmix": {
     "name": "Bildmaterial",
+    "pausiert": "seit 28.12.2026: Das erste Bild ist fest die bekannte Person",
     "standard": "gemischt",
     "varianten": {
      "gemischt": "Screenshot, Foto, Karte oder Kurs gemischt",

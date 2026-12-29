@@ -282,7 +282,9 @@ class Ausgabe:
         def dazu(im, x, y, rot, von, wie, tiefe=1.0):
             im, laufend = im if isinstance(im, tuple) else (im, None)
             o.append({"film": laufend, "im": im, "x": x, "y": y, "rot": rot, "von": von, "wie": wie, "t": tiefe})
-        y0, unten, smax = 1150, 1590, 144
+        # Der Text endet über der Quellenzeile, auch wenn sie mit Bildnachweisen drei und mehr Zeilen hat.
+        tief = 1664 - (s["quelle"].shape[0] if s["quelle"] is not None else 0)
+        y0, unten, smax = 1150, min(1590, tief), 144
         if art == "zahl":
             z = str(q["zahl"])
             gr = 380
@@ -308,11 +310,11 @@ class Ausgabe:
             dazu(anfuehrung(), 190, 600, -4, an + .15, "druck")
             davor = [x for x in w if x[0] < von - .05]
             danach = w[len(davor) + len(text.split()):]
-            s["block"] = bloecke(davor, wichtig, 1310, 1535, 96)
+            s["block"] = bloecke(davor, wichtig, 1310, min(1535, tief), 96)
             if len(danach) > 1:  # nach dem Zitat geht der Satz weiter
                 if s["block"]:
                     s["block"][-1]["bis"] = danach[0][0] - .06
-                s["block"] += bloecke(danach, wichtig, 1310, 1535, 96)
+                s["block"] += bloecke(danach, wichtig, 1310, min(1535, tief), 96)
             if name:
                 dazu(schild(name, unter), 330, 850, 0, an + .3, "wisch", 1.08)
             return
@@ -337,8 +339,12 @@ class Ausgabe:
             im = schild(name, unter)
             dazu(im, 40 + im.shape[1] / 2, 1035, 0, s["von"] + (.25 if n else 0), "wisch", 1.08)
             y0 = 1185
-        # Der erste Satz steht schon im ersten Bild.
-        s["block"] = bloecke([(-1.0, x) for _, x in w] if n == 0 else w, wichtig, y0, unten, smax)
+        s["block"] = bloecke(w, wichtig, y0, unten, smax)
+        if n == 0 and s["block"]:  # Der Anfang des ersten Satzes steht schon im ersten Bild, der Rest kommt mit der Stimme.
+            erster = s["block"][0]
+            erster["von"] = -1.0
+            for wo in erster["w"]:
+                wo["von"] = -1.0
         if n:
             self.sfx.append((s["von"], "plopp"))
 
