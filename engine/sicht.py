@@ -43,7 +43,7 @@ def offen():
             print(f"Eigenes Titelbild (wird gepostet): {os.path.join(ROOT, item['titelbild_datei'])}")
         exp = item.get("experiment") or {}
         if exp:
-            print(f"Experiment: {exp.get('dimension')} = {exp.get('variante')}, gerendert in Stil {item.get('stil')}"
+            print(f"Experiment: {exp.get('dimension')} = {exp.get('variante')}, gerendert in Stil {item.get('stil_benutzt')}"
                   + (" (NICHT umgesetzt, Ersatzstil)" if exp.get("umgesetzt") is False else ""))
         w = item["technik"].get("werte", {})
         print(f"Technik: {w.get('dauer')} s, {w.get('lautheit_lufs')} LUFS, Hinweise: {item['technik'].get('hinweise') or 'keine'}")

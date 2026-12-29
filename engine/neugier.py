@@ -125,7 +125,7 @@ def vorschlag(reel_id):
 def umsetzen(item, stil):
     """(Stil, Seitenwechsel) fürs Rendern. Trägt ein fälliges Experiment nach, wenn es im Auftrag fehlt."""
     c = cfg()
-    if not item.get("experiment") and not item.get("experiment_aus") and item["id"][:10] >= c["ab"] and faellig(c, item["id"]):
+    if not item.get("experiment") and not item.get("experiment_aus") and not item.get("stil") and item["id"][:10] >= c["ab"] and faellig(c, item["id"]):
         exp = waehle(c, item["id"], nur_technik=True)
         if exp:
             item["experiment"] = dict(exp, vom_programm=True)

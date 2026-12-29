@@ -1159,7 +1159,7 @@ def main():
     ap.add_argument("--keep", action="store_true")
     ap.add_argument("--lint", action="store_true")
     ap.add_argument("--no-music", action="store_true")
-    ap.add_argument("--stil", choices=["v2", "v3", "v4", "v5", "geo", "blau", "plakat", "raum"],
+    ap.add_argument("--stil", choices=["v2", "v3", "v4", "v5", "geo", "blau", "plakat", "raum", "pinnwand"],
                     help="v3 = Wisch-Übergänge, Fotos bildfüllend; v4 = Globus als Bühne "
                          "(engine/globus.py); v5 = Regie mit schnellen Schnitten (engine/regie.py)")
     ap.add_argument("--reihe", help="Reihe des Reels, bestimmt in v5 die Farbe")
@@ -1206,11 +1206,14 @@ def main():
     if stil not in ("v2", "v3"):
         import globus
     benutzt = stil
-    for versuch in {"plakat": ("plakat", "blau", "v5", "v4"), "raum": ("raum", "blau", "v5", "v4"), "blau": ("blau", "v5", "v4"), "geo": ("geo", "v5", "v4"), "v5": ("v5", "v4"), "v4": ("v4",)}.get(stil, ()):  # klappt keiner, wird das ganze Reel in v3 gerendert
+    for versuch in {"pinnwand": ("pinnwand", "blau", "v5", "v4"), "plakat": ("plakat", "blau", "v5", "v4"), "raum": ("raum", "blau", "v5", "v4"), "blau": ("blau", "v5", "v4"), "geo": ("geo", "v5", "v4"), "v5": ("v5", "v4"), "v4": ("v4",)}.get(stil, ()):  # klappt keiner, wird das ganze Reel in v3 gerendert
         try:
             if versuch == "geo":
                 import weltlage
                 buehne = weltlage.Weltlage(spec, beats, total, a.audio)
+            elif versuch == "pinnwand":
+                import pinnwand
+                buehne = pinnwand.Pinnwand(spec, beats, total, a.audio)
             elif versuch == "blau":
                 import ausgabe
                 buehne = ausgabe.Ausgabe(spec, beats, total, a.audio)

@@ -182,6 +182,20 @@
      "ig_reels_video_view_total_time"
     ],
     "abgerufen": "2026-12-23T14:19+00:00"
+   },
+   "d7": {
+    "_fehlend": [
+     "views",
+     "reach",
+     "likes",
+     "comments",
+     "saved",
+     "shares",
+     "total_interactions",
+     "ig_reels_avg_watch_time",
+     "ig_reels_video_view_total_time"
+    ],
+    "abgerufen": "2026-12-29T20:28+00:00"
    }
   },
   "2026-12-22-zuzahlung": {
@@ -215,6 +229,20 @@
     "haltequote": 0.247,
     "teilen_speichern_pro_1000": 9.3,
     "abgerufen": "2026-12-23T23:30+00:00"
+   },
+   "d7": {
+    "views": 131,
+    "reach": 110,
+    "likes": 2,
+    "comments": 1,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 6873,
+    "ig_reels_video_view_total_time": 811108,
+    "haltequote": 0.251,
+    "teilen_speichern_pro_1000": 9.1,
+    "abgerufen": "2026-12-29T20:28+00:00"
    }
   },
   "2026-12-23-kindergeld": {
@@ -640,7 +668,21 @@
    "szenen": 6,
    "dauer": 29.9,
    "experiment": null,
-   "reihe": "welt"
+   "reihe": "welt",
+   "h24": {
+    "views": 1650,
+    "reach": 1416,
+    "likes": 8,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 9,
+    "ig_reels_avg_watch_time": 9988,
+    "ig_reels_video_view_total_time": 14183877,
+    "haltequote": 0.334,
+    "teilen_speichern_pro_1000": 0.0,
+    "abgerufen": "2026-12-29T20:28+00:00"
+   }
   },
   "2026-12-29-merz-kanzlerwechsel": {
    "id": "2026-12-29-merz-kanzlerwechsel",
@@ -681,5 +723,5 @@
    "reihe": "welt"
   }
  },
- "stand": "2026-12-29T07:40+00:00"
+ "stand": "2026-12-29T20:28+00:00"
 }
