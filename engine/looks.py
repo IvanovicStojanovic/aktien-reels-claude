@@ -19,7 +19,6 @@ from regie import Bild, nur_wort
 from weltlage import ableiten
 
 UNTEN = 1590          # tiefer steht kein Text, dort liegt die Leiste von Instagram
-AUFRUF = "Schreib es in die Kommentare"
 
 
 # ----------------------------------------------------------------- Bausteine
@@ -137,7 +136,9 @@ class Buehne:
                 w = [(-1.0 if i < 9 else t, x) for i, (t, x) in enumerate(w)]
             self.s.append({"n": n, "von": b["start"], "bis": bis, "w": w, "szene": szene, "bild": bild, "film": film, "hell": hell,
                            "name": sch.get("text", ""), "sub": "" if "„" in (sch.get("sub") or "") else sch.get("sub") or "",
-                           "zahl": str(q["zahl"]) if q.get("zahl") else "", "frage": sc["type"] == "question", "quellen": texte})
+                           "zahl": str(q["zahl"]) if q.get("zahl") else "", "frage": sc["type"] == "question", "quellen": texte,
+                           "aufruf": "+ Jetzt folgen" if any(nur_wort(x) in ("folg", "folgt") for _, x in w)
+                           else "Schreib es in die Kommentare"})
             if n:
                 self.sfx.append((b["start"], "plopp"))
             letztes = bild
@@ -261,7 +262,7 @@ class Plakat(Buehne):
                 im = cv2.resize(s["gross"], None, fx=k, fy=k, interpolation=cv2.INTER_LINEAR)
                 einfuegen(a, im, W / 2 - im.shape[1] / 2, 1000 - im.shape[0] / 2, klemm(e * 4))
         self.woerter(a, s, t)
-        self.aufruf(a, s, t, namensschild(AUFRUF, "", self.TINTE, (255, 255, 255)))
+        self.aufruf(a, s, t, namensschild(s["aufruf"], "", self.TINTE, (255, 255, 255)))
         if s["quelle"] is not None:
             einfuegen(a, s["quelle"], RAND, 1672 - s["quelle"].shape[0])
         return a
@@ -426,7 +427,7 @@ class Raum(Buehne):
                 einfuegen(a, im, W / 2 - im.shape[1] / 2, 1000 - im.shape[0] / 2, klemm(e * 4))
         if q >= .5 or i == 0:
             self.woerter(a, s, t)
-            self.aufruf(a, s, t, namensschild(AUFRUF, "", self.AKZENT, (255, 255, 255)))
+            self.aufruf(a, s, t, namensschild(s["aufruf"], "", self.AKZENT, (255, 255, 255)))
             if s["quelle"] is not None:
                 einfuegen(a, s["quelle"], RAND, 1672 - s["quelle"].shape[0])
         else:                 # Text des letzten Satzes bleibt, bis die Kamera auf halbem Weg ist
