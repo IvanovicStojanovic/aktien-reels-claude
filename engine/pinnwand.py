@@ -432,7 +432,7 @@ class Pinnwand:
         i = max(j for j, s in enumerate(self.b) if j == 0 or s["von"] - .05 <= t)
         s = self.b[i]
         weit = weich((t - next((x["von"] for x in self.b if x["frage"]), 1e9) + .3) / .6)
-        a = cv2.multiply(a, licht(), scale=(1.4 + .2 * weit) / 255)
+        a = cv2.multiply(a, licht(), scale=(1.22 + .2 * weit) / 255)
         ruck = int(min(30, math.hypot(k[6], k[7]) / 38))
         if ruck > 1:       # Bewegungsunschärfe in Flugrichtung
             kern = np.zeros((ruck * 2 + 1,) * 2, np.float32)
