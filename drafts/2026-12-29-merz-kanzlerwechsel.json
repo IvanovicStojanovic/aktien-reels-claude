@@ -23,7 +23,7 @@
   "thema": "möglicher Kanzlerwechsel 2027",
   "reaktion": "Merz sagt, er haue nicht ab"
  },
- "caption": "Fast jeder Zweite rechnet damit, dass Friedrich Merz Ende 2027 nicht mehr Kanzler ist. Das zeigt eine Umfrage von YouGov. Knapp ein Drittel glaubt, dass er bleibt, der Rest macht keine Angabe. Merz selbst sagte vergangene Woche: „Ich haue nicht ab.“ CSU-Landesgruppenchef Alexander Hoffmann hält Markus Söder weiter für einen möglichen Kanzlerkandidaten, warnt aber davor, Merz in dieser Legislaturperiode infrage zu stellen. Und schon im September rechnete fast jeder Zweite damit, dass Merz zum Jahresende nicht mehr Kanzler ist.\n\nWas glaubst du: Wer regiert Ende 2027?\n\nQuellen: YouGov, dpa, t-online, AFP, Podcast „Machtwechsel“, Stuttgarter Zeitung\nStand: Dienstagmorgen. Mit KI erstellt.\n\n#news #politik #merz #söder #bundeskanzler #umfrage #deutschland",
+ "caption": "Fast jeder Zweite rechnet damit, dass Friedrich Merz Ende 2027 nicht mehr Kanzler ist. Das zeigt eine Umfrage von YouGov. Knapp ein Drittel glaubt, dass er bleibt, der Rest macht keine Angabe. Merz selbst sagte vergangene Woche: „Ich haue nicht ab.“ CSU-Landesgruppenchef Alexander Hoffmann hält Markus Söder weiter für einen möglichen Kanzlerkandidaten, warnt aber davor, Merz in dieser Legislaturperiode infrage zu stellen. Und schon im September rechnete fast jeder Zweite damit, dass Merz zum Jahresende nicht mehr Kanzler ist.\n\nWas glaubst du: Wer regiert Ende 2027?\n\nQuellen: YouGov, dpa, t-online, AFP, Podcast „Machtwechsel“, Stuttgarter Zeitung\nStand: Dienstagmorgen. Mit KI erstellt.\nTitelbild: Foto von European People's Party · CC BY 2.0 · Wikimedia Commons\n\n#news #politik #merz #söder #bundeskanzler #umfrage #deutschland",
  "erster_kommentar": "Merz, Söder oder jemand ganz anderes: Wen siehst du Ende 2027 im Kanzleramt?",
  "story": {
   "text": "Wie lange bleibt *Merz* noch Kanzler?",
@@ -352,5 +352,58 @@
   "probleme": [],
   "nicht_pruefbar": [],
   "agent": "unabhaengig"
+ },
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 1: Satz 1 Foto -> ok",
+  "Szene 1: Satz 2 Foto -> ok",
+  "Szene 2: Satz 1 Foto -> ok",
+  "Szene 2: Satz 2 Foto -> ok",
+  "Szene 3: Satz 1 Foto -> ok",
+  "Szene 3: Satz 2 Foto -> ok",
+  "Szene 4: Satz 1 Foto -> ok",
+  "Szene 4: Satz 2 Foto -> ok",
+  "Szene 5: Satz 1 Foto -> ok",
+  "Szene 1: Satz 1 Film -> ok",
+  "Szene 1: Satz 2 Film -> ok",
+  "Szene 2: Satz 1 Film -> ok",
+  "Szene 2: Satz 2 Film -> ok",
+  "Szene 3: Satz 1 Film -> ok",
+  "Szene 3: Satz 2 Film -> ok",
+  "Szene 4: Satz 1 Film -> ok",
+  "Szene 4: Satz 2 Film -> ok",
+  "Szene 5: Satz 1 Film -> ok"
+ ],
+ "stimme": "Google",
+ "cover_ms": 6030,
+ "titelbild_tag": "2026-12-29",
+ "titelbild_datei": "drafts/2026-12-29-merz-kanzlerwechsel_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Sehr schnell gesprochen: 'Knapp ein Drittel der Befragten glaubt, …' (3.9 Wörter/s); 'Unter Wählern der Union ist es etwa die …' (3.8 Wörter/s)"
+  ],
+  "werte": {
+   "dauer": 27.0,
+   "groesse_mb": 33.6,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.8,
+   "spitze_dbfs": -4.2,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 3.04
+  }
+ },
+ "render": {
+  "run_id": "52448745744",
+  "artifact": "reels-65",
+  "ts": "2026-12-29T04:31:26+00:00"
  }
 }

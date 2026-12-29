@@ -426,5 +426,23 @@
    "tellung",
    "klarstell"
   ]
+ },
+ {
+  "company": "Merz und der Kanzlerwechsel",
+  "date": "2026-12-29",
+  "ts": "2026-12-29T04:31:26+00:00",
+  "id": "2026-12-29-merz-kanzlerwechsel",
+  "status": "entwurf",
+  "media_id": null,
+  "bereich": "news",
+  "tokens": [
+   "merz",
+   "kanzlerwe",
+   "umfrag",
+   "yougov",
+   "söder",
+   "hoffmann",
+   "kanzlerka"
+  ]
  }
 ]
