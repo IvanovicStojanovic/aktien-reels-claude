@@ -1,0 +1,356 @@
+{
+ "id": "2026-12-29-merz-kanzlerwechsel",
+ "company": "Merz und der Kanzlerwechsel",
+ "bereich": "news",
+ "reihe": "erklaert",
+ "urgency": "HEUTE",
+ "heikel": null,
+ "themen_tokens": [
+  "merz",
+  "kanzlerwe",
+  "umfrag",
+  "yougov",
+  "söder",
+  "hoffmann",
+  "kanzlerka"
+ ],
+ "intern": "Interessant: Kanzlerfrage, bekannte Namen Merz und Söder, Wendung mit der gleichen Umfrage aus dem September.",
+ "gespraech": "Fast jeder Zweite rechnet in einer neuen Umfrage damit, dass Merz Ende 2027 nicht mehr Kanzler ist, und die CSU hält am selben Tag eine Kandidatur von Söder weiter für möglich.",
+ "folge": null,
+ "experiment": null,
+ "muster": {
+  "person": "Friedrich Merz",
+  "thema": "möglicher Kanzlerwechsel 2027",
+  "reaktion": "Merz sagt, er haue nicht ab"
+ },
+ "caption": "Fast jeder Zweite rechnet damit, dass Friedrich Merz Ende 2027 nicht mehr Kanzler ist. Das zeigt eine Umfrage von YouGov. Knapp ein Drittel glaubt, dass er bleibt, der Rest macht keine Angabe. Merz selbst sagte vergangene Woche: „Ich haue nicht ab.“ CSU-Landesgruppenchef Alexander Hoffmann hält Markus Söder weiter für einen möglichen Kanzlerkandidaten, warnt aber davor, Merz in dieser Legislaturperiode infrage zu stellen. Und schon im September rechnete fast jeder Zweite damit, dass Merz zum Jahresende nicht mehr Kanzler ist.\n\nWas glaubst du: Wer regiert Ende 2027?\n\nQuellen: YouGov, dpa, t-online, AFP, Podcast „Machtwechsel“, Stuttgarter Zeitung\nStand: Dienstagmorgen. Mit KI erstellt.\n\n#news #politik #merz #söder #bundeskanzler #umfrage #deutschland",
+ "erster_kommentar": "Merz, Söder oder jemand ganz anderes: Wen siehst du Ende 2027 im Kanzleramt?",
+ "story": {
+  "text": "Wie lange bleibt *Merz* noch Kanzler?",
+  "land": "DE"
+ },
+ "titelbild": {
+  "zeilen": [
+   "WIE LANGE BLEIBT",
+   "*MERZ* KANZLER?"
+  ],
+  "land": [
+   "DE"
+  ],
+  "person": true,
+  "foto": {
+   "kind": "photo",
+   "commons": "File:Friedrich Merz, EPP Political Assembly, 04-05 May, Munich (cropped).jpg",
+   "query": "Friedrich Merz",
+   "wiki": "Friedrich Merz",
+   "person": true
+  }
+ },
+ "facts": [
+  {
+   "kind": "einordnung",
+   "text": "Laut einer YouGov-Umfrage, über die dpa am 29. Dezember 2026 berichtet, glauben 48 Prozent, also fast jeder Zweite, dass Friedrich Merz Ende 2027 nicht mehr Bundeskanzler ist. 32 Prozent, also knapp ein Drittel, glauben, dass er Kanzler bleibt. Etwa ein Fünftel machte keine Angabe.",
+   "sources": [
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/id_101595570/umfrage-fast-jeder-zweite-rechnet-mit-kanzlerwechsel-2027.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://de.nachrichten.yahoo.com/umfrage-fast-zweite-rechnet-kanzlerwechsel-033007969.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.kurierverlag.de/politik/umfrage-fast-jeder-zweite-rechnet-mit-kanzlerwechsel-2027-zr-94657134.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut derselben YouGov-Umfrage glauben 51 Prozent der Wähler der Union, also etwa die Hälfte, dass Merz Kanzler bleibt.",
+   "sources": [
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/id_101595570/umfrage-fast-jeder-zweite-rechnet-mit-kanzlerwechsel-2027.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://de.nachrichten.yahoo.com/umfrage-fast-zweite-rechnet-kanzlerwechsel-033007969.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.kurierverlag.de/politik/umfrage-fast-jeder-zweite-rechnet-mit-kanzlerwechsel-2027-zr-94657134.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Merz sagte im Podcast „Machtwechsel“ (veröffentlicht am Dienstag, 22. Dezember 2026, also in der Woche vor diesem Reel): „Ich haue nicht ab“.",
+   "sources": [
+    {
+     "url": "https://de.nachrichten.yahoo.com/merz-erwartet-erfolgreiche-reformarbeit-neuer-140754177.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://open.spotify.com/episode/6n3aSwkMQxrwR5FacRsUVq",
+     "tier": "B"
+    },
+    {
+     "url": "https://machtwechsel.podigee.io/314-ich-haue-nicht-ab-der-kanzler-im-interview",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "CSU-Landesgruppenchef Alexander Hoffmann hält CSU-Chef Markus Söder weiter für einen möglichen Kanzlerkandidaten der Union (dpa, 29. Dezember 2026). Zugleich warnt er davor, Merz in der laufenden Legislaturperiode als Kanzler infrage zu stellen: „Wir brauchen eine stabile Regierung, wir brauchen einen handlungsfähigen Kanzler“.",
+   "sources": [
+    {
+     "url": "https://www.nordkurier.de/politik/hoffmann-sieht-soeder-weiter-als-moeglichen-kanzlerkandidaten-5115181",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/id_101595614/hoffmann-sieht-soeder-weiter-als-moeglichen-kanzlerkandidaten.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.klamm.de/news/hoffmann-sieht-soeder-weiter-als-moeglichen-kanzlerkandidaten-11N20090101261229930212007.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Schon in einer YouGov-Umfrage vom 17. September 2026 glaubten 48 Prozent, also fast jeder Zweite, dass Merz am Ende des Jahres 2026 nicht mehr Bundeskanzler sein wird. Am 29. Dezember 2026 ist Merz weiter Bundeskanzler.",
+   "sources": [
+    {
+     "url": "https://www.stuttgarter-zeitung.de/politik/ruecktritt-von-merz-bis-jahresende-48-erwarten-laut-umfrage-einen-kanzlerwechsel-79480549.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://anews.com.tr/world/2026/09/18/nearly-half-of-germans-expect-chancellor-merz-gone-by-years-end",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/id_101595570/umfrage-fast-jeder-zweite-rechnet-mit-kanzlerwechsel-2027.html",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Politik · Merz",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Kurz erklärt",
+    "accent": "red",
+    "text": "Merz Ende 2027 *nicht mehr Kanzler*? Das glaubt fast *jeder Zweite*.",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:Friedrich Merz, EPP Political Assembly, 04-05 May, Munich (cropped).jpg",
+     "query": "Friedrich Merz",
+     "wiki": "Friedrich Merz",
+     "person": true
+    },
+    "source": "Quellen: YouGov, dpa, AFP",
+    "beats": [
+     {
+      "say": "Merz ist Ende 2027 nicht mehr Kanzler, das glaubt fast jeder Zweite.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Friedrich Merz, EPP Political Assembly, 04-05 May, Munich (cropped).jpg",
+       "query": "Friedrich Merz",
+       "wiki": "Friedrich Merz",
+       "person": true
+      },
+      "film": {
+       "commons": "File:Conversation with Friedrich Merz, Leader of the Opposition, Federal Assembly of Germany - Davos 2025.webm",
+       "ab": 93.6,
+       "person": true
+      },
+      "wichtig": "jeder zweite",
+      "schild": {
+       "text": "Friedrich Merz",
+       "sub": "Bundeskanzler, CDU"
+      }
+     },
+     {
+      "say": "Dabei sagte er letzte Woche, er haue nicht ab.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Bundeskanzleramt (Berlin)",
+       "query": "Bundeskanzleramt Berlin"
+      },
+      "film": {
+       "vorrat": "berlin-mitte",
+       "nur": "grund"
+      },
+      "wichtig": "nicht ab"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Knapp ein Drittel glaubt, dass er bleibt",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Bundestag Plenarsaal 24.06.2023 2.jpg",
+     "query": "Bundestag Plenarsaal"
+    },
+    "source": "Quellen: YouGov, dpa",
+    "beats": [
+     {
+      "say": "Knapp ein Drittel der Befragten glaubt, dass er bleibt.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Bundestag Plenarsaal 24.06.2023 2.jpg",
+       "query": "Bundestag Plenarsaal"
+      },
+      "film": {
+       "vorrat": "berlin-strassen",
+       "nur": "grund"
+      },
+      "wichtig": "drittel"
+     },
+     {
+      "say": "Unter Wählern der Union ist es etwa die Hälfte.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Berlin Reichstag BW 1.jpg",
+       "query": "Reichstag Berlin"
+      },
+      "film": {
+       "vorrat": "berlin-hochhaus",
+       "nur": "grund"
+      },
+      "wichtig": "hälfte"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Söder als möglicher Kanzlerkandidat",
+    "media": {
+     "kind": "photo",
+     "wiki": "Markus Söder",
+     "query": "Markus Söder",
+     "person": true
+    },
+    "source": "Quelle: Alexander Hoffmann (CSU) zu dpa",
+    "beats": [
+     {
+      "say": "CSU-Politiker Hoffmann sieht Markus Söder weiter als möglichen Kanzlerkandidaten.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Markus Söder",
+       "query": "Markus Söder",
+       "person": true
+      },
+      "film": {
+       "vorrat": "zeitungsdruck",
+       "nur": "grund"
+      },
+      "wichtig": "söder",
+      "schild": {
+       "text": "Markus Söder",
+       "sub": "CSU-Chef"
+      }
+     },
+     {
+      "say": "An Merz will er aber vorerst nicht rütteln.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:2024-08-21 Event, CDU, Wahlkampf mit Friedrich Merz in Erfurt 2024 STP 3111 by Stepro.jpg",
+       "query": "Friedrich Merz",
+       "person": true
+      },
+      "film": {
+       "commons": "File:Conversation with Friedrich Merz, Leader of the Opposition, Federal Assembly of Germany - Davos 2025.webm",
+       "ab": 161,
+       "person": true
+      },
+      "wichtig": "nicht rütteln"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Schon im September",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Berlin Reichstag BW 1.jpg",
+     "query": "Reichstag Berlin"
+    },
+    "source": "Quellen: YouGov, Stuttgarter Zeitung",
+    "beats": [
+     {
+      "say": "Schon im September glaubte fast jeder Zweite, Merz sei zum Jahresende weg.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Berlin Reichstag BW 1.jpg",
+       "query": "Reichstag Berlin"
+      },
+      "film": {
+       "vorrat": "berlin-museum",
+       "nur": "grund"
+      },
+      "wichtig": "jahresende weg"
+     },
+     {
+      "say": "Doch Kanzler ist noch immer... Merz.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Friedrich Merz",
+       "query": "Friedrich Merz",
+       "person": true
+      },
+      "film": {
+       "vorrat": "berlin-fernsehturm",
+       "nur": "grund"
+      },
+      "wichtig": "merz"
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Wer ist Ende 2027 Kanzler?",
+    "bg": {
+     "kind": "photo",
+     "wiki": "Bundeskanzleramt (Berlin)",
+     "query": "Bundeskanzleramt Berlin"
+    },
+    "lines": [
+     "Quellen: YouGov, dpa, AFP, Stuttgarter Zeitung",
+     "Stand: Dienstagmorgen",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Wer ist Ende 2027 Kanzler?",
+      "stage": 0,
+      "foto": {
+       "wiki": "Bundeskanzleramt (Berlin)",
+       "query": "Bundeskanzleramt Berlin"
+      },
+      "film": {
+       "vorrat": "berlin-mitte",
+       "nur": "grund"
+      },
+      "wichtig": "2027"
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "geprueft": 5,
+  "probleme": [],
+  "nicht_pruefbar": [],
+  "agent": "unabhaengig"
+ }
+}
