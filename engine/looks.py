@@ -419,22 +419,18 @@ class Raum(Buehne):
             a = (a * (1 - al) + o[..., :3] * al * (fern if j != i else fern + (1 - fern) * q)).astype(np.uint8)
         a = cv2.multiply(a, dunkel_unten(), scale=1 / 255)
         s = self.s[i]
+        if q < .5 and i:      # Text und Zahl des letzten Satzes bleiben, bis die Kamera auf halbem Weg ist
+            s = self.s[i - 1]
         if s["zahl"]:
             e = klemm((t - s["zahl_von"] + .05) / .35)
             if e > 0:
                 gr = .5 + .5 * feder(e)
                 im = cv2.resize(s["gross"], None, fx=gr, fy=gr, interpolation=cv2.INTER_LINEAR)
                 einfuegen(a, im, W / 2 - im.shape[1] / 2, 1000 - im.shape[0] / 2, klemm(e * 4))
-        if q >= .5 or i == 0:
-            self.woerter(a, s, t)
-            self.aufruf(a, s, t, namensschild(s["aufruf"], "", self.AKZENT, (255, 255, 255)))
-            if s["quelle"] is not None:
-                einfuegen(a, s["quelle"], RAND, 1672 - s["quelle"].shape[0])
-        else:                 # Text des letzten Satzes bleibt, bis die Kamera auf halbem Weg ist
-            v = self.s[i - 1]
-            self.woerter(a, v, t)
-            if v["quelle"] is not None:
-                einfuegen(a, v["quelle"], RAND, 1672 - v["quelle"].shape[0])
+        self.woerter(a, s, t)
+        self.aufruf(a, s, t, namensschild(s["aufruf"], "", self.AKZENT, (255, 255, 255)))
+        if s["quelle"] is not None:
+            einfuegen(a, s["quelle"], RAND, 1672 - s["quelle"].shape[0])
         einfuegen(a, marke(self.kicker, self.AKZENT, (255, 255, 255)), RAND, 186)
         self.fortschritt(a, t, (40, 54, 100), (255, 255, 255))
         return a

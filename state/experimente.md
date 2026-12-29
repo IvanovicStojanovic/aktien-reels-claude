@@ -1,33 +1,25 @@
 # Experimente (Neugier)
 
-Anteil Experimente gerade: 40 %. Eine Variante gilt erst ab 3 Posts als belegt. Verglichen wird der Median nach 24 Stunden.
+Anteil Experimente gerade: 30 %. Eine Variante gilt erst ab 3 Posts als belegt. Verglichen wird der Median nach 24 Stunden.
 
-Seit 2026-12-30: 0 Reels, davon 0 mit sichtbar anderem Look, anderer Animation oder anderem Format.
+## Hook-Art
 
-## Look
-
-- normal (Standard): noch nicht getestet
-- plakat: noch nicht getestet
-- raum: noch nicht getestet
-- schnitt: noch nicht getestet
-
-## Animation
-
-- normal (Standard): noch nicht getestet
-- zoom: noch nicht getestet
-- stapel: noch nicht getestet
-
-## Format
-
-- bericht (Standard): noch nicht getestet
-- quiz: noch nicht getestet
-- drei_punkte: noch nicht getestet
-- duell: noch nicht getestet
+- frage (Standard): 13 Posts, Median erreicht 119, Haltequote 25 %
+- zahl: 1 Posts, Median erreicht 105, Haltequote 18 %, -12 % gegenüber Standard (noch zu wenig Posts)
+- schockfakt: 1 Posts, Median erreicht 255, Haltequote 17 %, +114 % gegenüber Standard (noch zu wenig Posts)
+- direkt: 1 Posts, Median erreicht 210, Haltequote 18 %, +76 % gegenüber Standard (noch zu wenig Posts)
+- wandel: noch nicht getestet
 
 ## Länge
 
 - normal (Standard): 16 Posts, Median erreicht 138, Haltequote 24 %
 - kurz: noch nicht getestet
+
+## Bildmaterial
+
+- gemischt (Standard): 15 Posts, Median erreicht 119, Haltequote 25 %
+- screenshots: noch nicht getestet
+- fotos: 1 Posts, Median erreicht 160, Haltequote 21 %, +34 % gegenüber Standard (noch zu wenig Posts)
 
 ## Schluss
 
