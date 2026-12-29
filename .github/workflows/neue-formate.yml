@@ -1,0 +1,25 @@
+name: Neue Formate prüfen (vorübergehend)
+on:
+  push:
+    branches: ["claude/project-thread-szah0b"]
+    paths: ["proben/neue-formate/**/reel.mp4", ".github/workflows/neue-formate.yml"]
+permissions:
+  contents: read
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - run: |
+          mkdir -p out
+          for d in proben/neue-formate/*/; do
+            id=$(basename "$d"); mkdir -p "out/$id"; cp "$d/reel.mp4" "out/$id/"
+            python3 engine/selfcheck.py "out/$id/reel.mp4" --max-seconds 30
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: neue-formate-${{ github.run_number }}
+          path: out
+          retention-days: 10

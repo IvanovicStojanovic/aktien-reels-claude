@@ -1,0 +1,99 @@
+{
+ "bereich": "finanzen",
+ "urgency": "WOCHE",
+ "heikel": null,
+ "folge": null,
+ "id": "2026-12-31-kassenbon-10-sekunden",
+ "company": "Geld in 10 Sekunden",
+ "reihe": "geld",
+ "themen_tokens": [
+  "kassenbon",
+  "mindestlohn",
+  "lidl"
+ ],
+ "caption": "So viel Geld fließt, während du dieses Video einmal anschaust: 10 Sekunden, vier Beträge. Beim Mindestlohn sind es 4 Cent brutto.\n\nWelche Zahl überrascht dich am meisten?\n\nQuellen: Schwarz-Gruppe (Geschäftsjahr 2025), Apple (Geschäftsjahr 2026), Bund der Steuerzahler (Plan 2026), Bundesregierung (Mindestlohn 2026: 13,90 Euro, ab 1. Januar 2027: 14,60 Euro). Alles gerundet.\nMit KI erstellt.\n\n#geld #mindestlohn #lidl #apple #schulden",
+ "erster_kommentar": "Welche Zahl überrascht dich am meisten?",
+ "facts": [
+  {
+   "kind": "zahl",
+   "text": "Lidl Filialumsatz 140,2 Mrd. Euro im Geschäftsjahr 2025, je 10 Sekunden rund 44.500 Euro.",
+   "sources": [
+    {
+     "url": "https://gruppe.schwarz/en/who-we-are/fiscal-year-2025",
+     "tier": "A"
+    }
+   ]
+  },
+  {
+   "kind": "zahl",
+   "text": "Apple Gewinn 132,175 Mrd. Dollar im Geschäftsjahr bis 26.9.2026, je 10 Sekunden rund 42.000 Dollar.",
+   "sources": [
+    {
+     "url": "https://www.webull.com/news/15856336821249024",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "zahl",
+   "text": "Geplante neue Schulden von Bund, Ländern und Kommunen 2026: 6.918 Euro pro Sekunde.",
+   "sources": [
+    {
+     "url": "https://steuerzahler.de/aktuelles/detail/darum-steigt-das-schuldenuhr-tempo-2026-so-rasant/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "zahl",
+   "text": "Mindestlohn 2026 13,90 Euro je Stunde, je 10 Sekunden 3,86 Cent.",
+   "sources": [
+    {
+     "url": "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-2391010",
+     "tier": "A"
+    }
+   ]
+  }
+ ],
+ "intern": "Neues Format, Ivans Freigabe vom 29.12.2026: eins pro Tag nachmittags.",
+ "gespraech": "So viel Geld fließt in 10 Sekunden",
+ "experiment": {
+  "dimension": "format",
+  "variante": "kassenbon",
+  "standard": "nachrichten"
+ },
+ "spec": {
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "",
+    "text": "So viel Geld fließt in 10 Sekunden"
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "geprueft": 4,
+  "probleme": [],
+  "nicht_pruefbar": [
+   "Ob die Schuldenuhr seit Januar 2026 angepasst wurde. Im Bild steht deshalb „Plan 2026“."
+  ],
+  "agent": "unabhaengig"
+ },
+ "titelbild_datei": "drafts/2026-12-31-kassenbon-10-sekunden_titelbild.jpg",
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [],
+  "werte": {
+   "dauer": 10.0,
+   "groesse_mb": 2.3,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -14.7,
+   "spitze_dbfs": -5.0,
+   "lange_pausen": [],
+   "schwarze_stellen": []
+  }
+ }
+}

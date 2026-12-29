@@ -1,0 +1,118 @@
+{
+ "bereich": "finanzen",
+ "urgency": "WOCHE",
+ "heikel": null,
+ "folge": null,
+ "id": "2027-01-01-quiz-noch-deutsch",
+ "company": "Deutsche Marken",
+ "reihe": "marken",
+ "themen_tokens": [
+  "quiz",
+  "haribo",
+  "mediamarkt",
+  "nivea"
+ ],
+ "caption": "Fünf Marken, die in Deutschland jeder kennt. Welche gehören noch deutschen Eigentümern?\n\nSchreib deine Punktzahl in die Kommentare.\n\nGemeint ist der Eigentümer, Stand Dezember 2026. Bei MediaMarkt hält JD.com seit November die Mehrheit am Mutterkonzern Ceconomy.\nQuellen: Beiersdorf, Unternehmensmeldungen, Medienberichte\nMit KI erstellt.\n\n#quiz #marken #haribo #mediamarkt #wirtschaft",
+ "erster_kommentar": "Wie viele hattest du richtig?",
+ "facts": [
+  {
+   "kind": "einordnung",
+   "text": "Beck's gehört AB InBev (Belgien).",
+   "sources": [
+    {
+     "url": "https://www.vinetur.com/en/20260921107438/ab-inbev-redirects-its-german-beer-push-to-budweiser-alarming-becks-workers-in-bremen.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Haribo gehört der Familie Riegel und Stiftungen.",
+   "sources": [
+    {
+     "url": "https://www.uamr.de/wem-gehoert-haribo/",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.drweb.de/haribo/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Jack Wolfskin gehört seit 2025 Anta Sports (China).",
+   "sources": [
+    {
+     "url": "https://www.textileworld.com/textile-world/knitting-apparel/2025/06/topgolf-callaway-brands-completes-sale-of-jack-wolfskin-to-anta-sports/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Nivea gehört Beiersdorf (Hamburg).",
+   "sources": [
+    {
+     "url": "https://www.beiersdorf.com/investor-relations/shares/shareholder-structure",
+     "tier": "A"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "JD.com hält seit 12.11.2026 mit 59,8 Prozent die Mehrheit an Ceconomy, der Mutter von MediaMarkt.",
+   "sources": [
+    {
+     "url": "https://www.itreseller.ch/Artikel/106615/JD_com_schliesst_Uebernahme_von_Media_Markt_Saturn_ab.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://ms-aktuell.de/welt/ceconomy-jd-uebernahme-12-11-2026/",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "intern": "Neues Format, Ivans Freigabe vom 29.12.2026: eins pro Tag nachmittags.",
+ "gespraech": "Noch deutsch?",
+ "experiment": {
+  "dimension": "format",
+  "variante": "quiz",
+  "standard": "nachrichten"
+ },
+ "spec": {
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "",
+    "text": "Noch deutsch?"
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "geprueft": 5,
+  "probleme": [],
+  "nicht_pruefbar": [
+   "Aktuelle Gesellschafterliste von Haribo (nur Sekundärquellen)."
+  ],
+  "agent": "unabhaengig"
+ },
+ "titelbild_datei": "drafts/2027-01-01-quiz-noch-deutsch_titelbild.jpg",
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [],
+  "werte": {
+   "dauer": 23.5,
+   "groesse_mb": 5.5,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.3,
+   "spitze_dbfs": -1.9,
+   "lange_pausen": [],
+   "schwarze_stellen": []
+  }
+ }
+}

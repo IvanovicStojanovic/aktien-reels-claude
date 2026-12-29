@@ -1,0 +1,73 @@
+{
+ "bereich": "finanzen",
+ "urgency": "WOCHE",
+ "heikel": null,
+ "folge": null,
+ "id": "2026-12-30-kugeln-apple-dax",
+ "company": "Apple",
+ "reihe": "marken",
+ "themen_tokens": [
+  "apple",
+  "dax",
+  "börsenwert"
+ ],
+ "caption": "Ein Apfel steht hier für 5 Milliarden Euro Börsenwert. Alle 40 DAX-Konzerne zusammen kommen auf 2.114 Milliarden Euro, Apple allein auf 4.499 Milliarden.\n\nHättest du das gedacht?\n\nQuelle: aktiencheck.de, Börsenwerte vom 14. Dezember 2026, gerundet. Keine Anlageberatung.\nMit KI erstellt.\n\n#apple #dax #börse #wirtschaft",
+ "erster_kommentar": "Welche Firma sollen wir als Nächstes in Kugeln umrechnen?",
+ "facts": [
+  {
+   "kind": "zahl",
+   "text": "Börsenwert am 14.12.2026: BMW 35, Volkswagen 33, alle 40 DAX-Konzerne 2.114, Apple 4.499 Mrd. Euro.",
+   "sources": [
+    {
+     "url": "https://aktiencheck.de/artikel/apple-nvidia-microsoft-gegen-dax-boersenwert-vergleich-2026",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.boerse.de/marktkapitalisierung/Dax-Aktien/DE0008469008",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "intern": "Neues Format, Ivans Freigabe vom 29.12.2026: eins pro Tag nachmittags.",
+ "gespraech": "Ist Apple mehr wert als alle 40 DAX-Konzerne?",
+ "experiment": {
+  "dimension": "format",
+  "variante": "kugeln",
+  "standard": "nachrichten"
+ },
+ "spec": {
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "",
+    "text": "Ist Apple mehr wert als alle 40 DAX-Konzerne?"
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "geprueft": 5,
+  "probleme": [],
+  "nicht_pruefbar": [
+   "Genaue Werte vom 14.12. aus einer zweiten Quelle (nur die Größenordnung ist bestätigt)."
+  ],
+  "agent": "unabhaengig"
+ },
+ "titelbild_datei": "drafts/2026-12-30-kugeln-apple-dax_titelbild.jpg",
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [],
+  "werte": {
+   "dauer": 27.5,
+   "groesse_mb": 17.2,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -14.0,
+   "spitze_dbfs": -3.6,
+   "lange_pausen": [],
+   "schwarze_stellen": []
+  }
+ }
+}
