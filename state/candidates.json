@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-28 23:54 UTC",
+ "stand": "2026-12-29 04:21 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2026-12-29",
@@ -12,228 +12,41 @@
  "heute_produziert": 2,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 2080,
+ "meldungen": 2078,
  "trends": {
   "google": [
-   "zoe saldana",
-   "tennis zverev six kings slam",
-   "angelo stiller",
-   "order of merit",
-   "turnierbaum darts wm 2027",
-   "nvidia-aktie",
-   "star city",
-   "celine dion",
-   "tom holland",
-   "ana gabriela"
+   "hundewelpen ausgesetzt",
+   "gary anderson",
+   "peter kurth",
+   "suns – warriors",
+   "celtics – cavaliers",
+   "zoe saldaña",
+   "lions – giants",
+   "capitals – oilers",
+   "rockstar games gta vi",
+   "tennis zverev six kings slam"
   ],
   "x": [
    "Kuba",
    "Trump",
    "Völkerrecht",
    "Venezuela",
-   "Sanktionen",
-   "Taiwan",
    "Kommunismus",
+   "Taiwan",
+   "Sanktionen",
    "Epstein",
    "Kommunisten",
-   "Diktatur"
+   "wochenstart"
   ]
  },
  "kandidaten": [
   {
    "bereich": "news",
-   "thema": "Kubanischer Außenminister kündigt Abbruch der diplomatischen Beziehungen zu den USA an",
+   "thema": "Iran antwortet auf den Vorschlag der USA / Teheran lehnt direkte Verhandlungen ohne Aufhebung der Sanktionen u",
    "kategorie": "Geopolitik",
-   "score": 21.0,
+   "score": 19.6,
    "urgency": "HEUTE",
-   "sources": 10,
-   "trend": [
-    "X-Trend: Kuba"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "diplomati",
-    "inist",
-    "ehung",
-    "beziehung",
-    "usa",
-    "außenmini",
-    "atisch",
-    "kuba"
-   ],
-   "stichworte": [
-    "diplomatische",
-    "Beziehungen",
-    "USA",
-    "Außenminister"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Kubanischer Außenminister kündigt Abbruch der diplomatischen Beziehungen zu den USA an",
-     "p": "وكالة سبأ",
-     "h": 4.3
-    },
-    {
-     "t": "Der Außenminister Hoxha: Der Abschluss der EU-Verhandlungen im Jahr 2027 ist jetzt ein realistisches Ziel.",
-     "p": "RTSH",
-     "h": 5.7
-    },
-    {
-     "t": "Nahost-Konflikt: Außenminister Lapid will Israels Diplomatie neu ausrichten",
-     "p": "TAG24",
-     "h": 6.8
-    },
-    {
-     "t": "Kuba bricht diplomatische Beziehungen zu den USA ab",
-     "p": "amerika21",
-     "h": 6.9
-    },
-    {
-     "t": "Außenminister Lapid will Israels Diplomatie neu ausrichten",
-     "p": "Der Standard",
-     "h": 7.9
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "US-Angriff auf Kuba im Ticker: +++ 20:25 Außenminister: Kubas Führung ist zum Tod im Kampf bereit +++",
-   "kategorie": "Geopolitik",
-   "score": 14.5,
-   "urgency": "HEUTE",
-   "sources": 5,
-   "trend": [
-    "X-Trend: Kuba"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "inist",
-    "kubas",
-    "außenmini",
-    "kuba",
-    "freund",
-    "us-volk",
-    "führung",
-    "kampf"
-   ],
-   "stichworte": [
-    "Kubas",
-    "Außenminister",
-    "Kuba",
-    "Freund",
-    "US-Volks"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "US-Angriff auf Kuba im Ticker: +++ 20:25 Außenminister: Kubas Führung ist zum Tod im Kampf bereit +++",
-     "p": "n-tv.de",
-     "h": 4.4
-    },
-    {
-     "t": "Kubas Außenminister: Kuba ist Freund des US-Volks",
-     "p": "MV Online",
-     "h": 5.6
-    },
-    {
-     "t": "Krise zwischen USA und Kuba: Kubas Außenminister: Kuba ist Freund des US-Volks",
-     "p": "Der Tagesspiegel",
-     "h": 8.8
-    },
-    {
-     "t": "Kubas Außenminister: Kuba ist Freund des US-Volks",
-     "p": "Der Patriot",
-     "h": 19.2
-    },
-    {
-     "t": "Kubas Außenminister: Kuba ist Freund des US-Volks",
-     "p": "Nord24",
-     "h": 19.3
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Brief aus dem Evin-Gefängnis: Im Iran inhaftierte Europäer bitten um Hilfe - darunter zwei Deutsche",
-   "kategorie": "Geopolitik",
-   "score": 14.2,
-   "urgency": "HEUTE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Iran"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "iran",
-    "brief",
-    "bitt",
-    "hilfe",
-    "inhaftier",
-    "deutsch",
-    "europä",
-    "ftiert"
-   ],
-   "stichworte": [
-    "Iran",
-    "Brief",
-    "bitten",
-    "Hilfe",
-    "inhaftierte",
-    "Deutscher"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "In Iran inhaftierter Deutscher und drei Mitgefangene bitten um Hilfe",
-     "p": "spiegel.de",
-     "h": 0.6,
-     "u": "https://www.spiegel.de/ausland/in-iran-inhaftierter-deutscher-und-drei-mitgefangene-bitten-um-hilfe-a-b4a124a1-bb97-4535-bc06-369a815a50b3#ref=rss"
-    },
-    {
-     "t": "Iran: Im Iran inhaftierte Europäer bitten in Brief um Hilfe bei Freilassung",
-     "p": "zeit.de",
-     "h": 1.8,
-     "u": "https://www.zeit.de/politik/2026-12/iran-gefaengnis-bastian-bruesecke-serkan-eren-craig-lindsay-foreman"
-    },
-    {
-     "t": "Brief aus dem Evin-Gefängnis: Im Iran inhaftierte Europäer bitten um Hilfe - darunter zwei Deutsche",
-     "p": "n-tv.de",
-     "h": 3.4,
-     "u": "https://www.n-tv.de/politik/Im-Iran-inhaftierte-Europaeer-bitten-um-Hilfe-darunter-zwei-Deutsche-id31684844.html"
-    },
-    {
-     "t": "Brief von Vance und Bessent: Iran lehnt US-Gesprächsangebot ab",
-     "p": "n-tv.de",
-     "h": 9.6,
-     "u": "https://www.n-tv.de/politik/Iran-lehnt-US-Gespraechsangebot-ab-id31683968.html"
-    },
-    {
-     "t": "Es sind Berichte aufgetaucht, wonach die USA einen Brief an den Iran geschickt haben, in dem sie dringende Friedensgespräche vorschlagen.",
-     "p": "Vietnam.vn",
-     "h": 23.6
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Teheran fordert Ende der Seeblockade Iran will erst nach Aufhebung der Sanktionen mit den USA verhandeln",
-   "kategorie": "Geopolitik",
-   "score": 14.2,
-   "urgency": "HEUTE",
-   "sources": 4,
+   "sources": 6,
    "trend": [
     "X-Trend: Sanktionen",
     "X-Trend: Iran"
@@ -242,21 +55,21 @@
    "kleinteilig": false,
    "tokens": [
     "iran",
-    "usa",
-    "gespräch",
     "sanktion",
-    "tehera",
+    "usa",
     "aufhebung",
-    "lockad",
+    "direkt",
+    "lehnt",
+    "tehera",
     "seeblocka"
    ],
    "stichworte": [
     "Iran",
-    "USA",
-    "Gespräche",
     "Sanktionen",
-    "Teheran",
-    "Aufhebung"
+    "USA",
+    "Aufhebung",
+    "direkten",
+    "lehnt"
    ],
    "keywords": [
     "politik"
@@ -264,29 +77,29 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Ölpreis und Iran: Teheran knüpft Gespräche mit den USA an sieben Bedingungen – Wird die Hormus-Hoffnung zur Hürde?",
-     "p": "AktienCheck.de",
-     "h": 8.7
+     "t": "Iran lehnt das US-Angebot zum direkten Dialog ab und fordert die Aufhebung der Sanktionen.",
+     "p": "Vietnam.vn",
+     "h": 1.7
+    },
+    {
+     "t": "Kampfdrohnen aus dem Modellbau: Iran umgeht Sanktionen",
+     "p": "ESUT - Europäische Sicherheit & Technik",
+     "h": 12.5
+    },
+    {
+     "t": "Die USA haben in einem Brief nach direkten Verhandlungen mit Iran gefragt – Teheran lehnt ab",
+     "p": "NZZ",
+     "h": 14.8
     },
     {
      "t": "Iran antwortet auf den Vorschlag der USA / Teheran lehnt direkte Verhandlungen ohne Aufhebung der Sanktionen und der Blockade ab",
      "p": "Informat.ro",
-     "h": 11.0
+     "h": 15.4
     },
     {
      "t": "Teheran fordert Ende der Seeblockade Iran will erst nach Aufhebung der Sanktionen mit den USA verhandeln",
-     "p": "Tagesspiegel",
-     "h": 11.3
-    },
-    {
-     "t": "Iran: Keine Gespräche mit USA ohne Ende von Sanktionen und Seeblockade",
-     "p": "MarketScreener Schweiz",
-     "h": 12.8
-    },
-    {
-     "t": "Iran: Keine Gespräche mit den USA ohne Aufhebung der Sanktionen und Ende der Seeblockade",
-     "p": "MarketScreener Schweiz",
-     "h": 13.6
+     "p": "Der Tagesspiegel",
+     "h": 15.8
     }
    ],
    "gross": true,
@@ -296,59 +109,59 @@
    "bereich": "news",
    "thema": "„Dritter Weltkrieg“ mit China droht: Trump warnt vor neuem US-Gesetz – doch es tritt im Januar in Kraft",
    "kategorie": "Geopolitik",
-   "score": 14.6,
+   "score": 11.9,
    "urgency": "WOCHE",
-   "sources": 6,
+   "sources": 4,
    "trend": [
     "X-Trend: China"
    ],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "kraft",
-    "trump",
+    "januar",
+    "droht",
     "us-gesetz",
-    "tritt",
-    "dritt",
-    "warnt",
+    "china",
+    "trump",
     "neuem",
-    "china"
+    "kraft",
+    "dritt"
    ],
    "stichworte": [
-    "Kraft",
-    "Trump",
+    "Januar",
+    "droht",
     "US-Gesetz",
-    "tritt",
-    "Dritter",
-    "warnt"
+    "China",
+    "Trump",
+    "neuem"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Donald Trump verzichtet auf Veto und Unterschrift – US-Gesetz zu KI-Chips tritt 2027 in Kraft",
-     "p": "Manager Magazin",
-     "h": 12.3
-    },
-    {
-     "t": "Trump unterschreibt Gesetz zu KI-Chips nicht - Exportbeschränkungen treten trotzdem in Kraft",
-     "p": "DW.com",
-     "h": 12.6
+     "t": "Rekord-El-Niño: Klima-Alarm! Im Januar droht der Höhepunkt",
+     "p": "BILD",
+     "h": 13.2
     },
     {
      "t": "„Dritter Weltkrieg“ mit China droht: Trump warnt vor neuem US-Gesetz – doch es tritt im Januar in Kraft",
      "p": "Frankfurter Rundschau",
-     "h": 16.8
+     "h": 21.2
     },
     {
      "t": "„Dritter Weltkrieg“ mit China droht: Trump warnt vor neuem US-Gesetz – doch es tritt im Januar in Kraft",
      "p": "Frankfurter Rundschau",
-     "h": 16.8
+     "h": 21.2
     },
     {
      "t": "„Dritter Weltkrieg“ mit China droht: Trump warnt vor neuem US-Gesetz – doch es tritt im Januar in Kraft",
      "p": "Frankfurter Rundschau",
-     "h": 16.8
+     "h": 21.2
+    },
+    {
+     "t": "„Dritter Weltkrieg“ mit China droht: Trump warnt vor neuem US-Gesetz – doch es tritt im Januar in Kraft",
+     "p": "Merkur.de",
+     "h": 21.2
     }
    ],
    "gross": true,
@@ -358,7 +171,7 @@
    "company": "Rewe",
    "score": 24.5,
    "urgency": "HEUTE",
-   "sources": 20,
+   "sources": 21,
    "keywords": [
     "marke_im_wandel",
     "rueckruf_streik_hack",
@@ -367,29 +180,70 @@
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Rauenberg: Kühlpanne sorgte für leere Regale bei Rewe",
+     "p": "Rhein-Neckar-Zeitung",
+     "h": 1.4
+    },
+    {
      "t": "Rewe-Markt Laubach wird selbstständig: Kaufmann übernimmt zum 1. Januar",
      "p": "Gießener Anzeiger",
-     "h": 1.9
+     "h": 6.4
     },
     {
      "t": "Edeka und Rewe erwischte es hart: Bäcker-Kette machte 59 Filialen dicht",
      "p": "DerWesten",
-     "h": 5.4
+     "h": 9.8
     },
     {
      "t": "Bremer Hersteller ruft Fischstäbchen der Rewe-Eigenmarke zurück",
      "p": "buten un binnen",
-     "h": 6.6
+     "h": 11.1
     },
     {
      "t": "Rückruf bei Rewe: Fischstäbchen könnten Plastik enthalten",
      "p": "BILD",
-     "h": 6.8
+     "h": 11.3
+    }
+   ],
+   "bereich": "finanzen",
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "company": "Edeka",
+   "score": 23.0,
+   "urgency": "HEUTE",
+   "sources": 16,
+   "keywords": [
+    "marke_im_wandel",
+    "uebernahme"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Bautzener Oberland: Edeka, Aldi, Penny und Netto – so ist der Stand beim Handelsstreit",
+     "p": "Sächsische Zeitung",
+     "h": 0.8
     },
     {
-     "t": "Rückruf bei Rewe: Dieses Produkt sollten Sie nicht mehr essen – auch Kinder lieben es",
-     "p": "Merkur.de",
-     "h": 7.0
+     "t": "US-Amerikaner sieht Eier bei Edeka – er kann darüber nur laut lachen",
+     "p": "DerWesten",
+     "h": 1.1
+    },
+    {
+     "t": "Sauberkeit zum Preis von einem Euro: Warum Edeka Baur Geld für den Toilettengang verlangt",
+     "p": "Südkurier",
+     "h": 1.5
+    },
+    {
+     "t": "Kein Chef, kein Konzern, keine Kette: Die bestgehüteten Geheimnisse von Edeka",
+     "p": "DerWesten",
+     "h": 3.3
+    },
+    {
+     "t": "Edeka und Rewe erwischte es hart: Bäcker-Kette machte 59 Filialen dicht",
+     "p": "DerWesten",
+     "h": 9.8
     }
    ],
    "bereich": "finanzen",
@@ -398,11 +252,187 @@
   },
   {
    "bereich": "news",
+   "thema": "Bundestag: SPD schlägt Abschaffung der geheimen Kanzlerwahl vor",
+   "kategorie": "Politik Deutschland",
+   "score": 17.2,
+   "urgency": "HEUTE",
+   "sources": 5,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "geheim",
+    "lerwahl",
+    "kanzlerwa",
+    "abschaff",
+    "bundestag",
+    "spd",
+    "spd-polit",
+    "abschaffu"
+   ],
+   "stichworte": [
+    "geheime",
+    "Kanzlerwahl",
+    "abschaffen",
+    "Bundestag",
+    "SPD"
+   ],
+   "keywords": [
+    "marke_im_wandel"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Deutschland Liveblog: SPD-Politiker will geheime Kanzlerwahl abschaffen",
+     "p": "faz.net",
+     "h": 0.4,
+     "u": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-spd-politiker-wiese-will-geheime-kanzlerwahl-abschaffen-faz-110093143.html"
+    },
+    {
+     "t": "SPD-Politiker Dirk Wiese will geheime Kanzlerwahl abschaffen",
+     "p": "spiegel.de",
+     "h": 2.1,
+     "u": "https://www.spiegel.de/politik/spd-politiker-dirk-wiese-will-geheime-kanzlerwahl-abschaffen-a-4f812307-258e-4e0d-87fe-99bd37af9816#ref=rss"
+    },
+    {
+     "t": "Bundestag: SPD schlägt Abschaffung der geheimen Kanzlerwahl vor",
+     "p": "DIE ZEIT",
+     "h": 4.4
+    },
+    {
+     "t": "Bundestag: SPD schlägt Abschaffung der geheimen Kanzlerwahl vor",
+     "p": "DIE ZEIT",
+     "h": 4.4
+    },
+    {
+     "t": "Bundestag: SPD-Fraktionsmanager will geheime Kanzlerwahl abschaffen",
+     "p": "Express",
+     "h": 5.3
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Trauerkränze vor der BNK Kyongnam Bank: Gewerkschaft fordert Rücktritt des Bankchefs",
+   "kategorie": "Politik Deutschland",
+   "score": 14.9,
+   "urgency": "HEUTE",
+   "sources": 3,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "rücktritt",
+    "fordert",
+    "bank",
+    "trauerkrä",
+    "rkränz",
+    "bnk",
+    "kyongnam",
+    "kschaft"
+   ],
+   "stichworte": [
+    "Rücktritt",
+    "fordert",
+    "Bank",
+    "Trauerkränze",
+    "BNK"
+   ],
+   "keywords": [
+    "fuehrungswechsel"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Trauerkränze vor der BNK Kyongnam Bank: Gewerkschaft fordert Rücktritt des Bankchefs",
+     "p": "재경일보",
+     "h": 2.4
+    },
+    {
+     "t": "Ries fordert Rücktritt der Bundesregierung nach Stocker",
+     "p": "austria.com",
+     "h": 16.2
+    },
+    {
+     "t": "Union Bank of the Philippines gibt den Rücktritt von Atty. Cyril F. De Leon als Senior Legal Counsel, Assistant Corporate Secretary und Assi",
+     "p": "MarketScreener Schweiz",
+     "h": 20.0
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "WTI steigt angesichts von Angriffen auf die Straße von Hormus und ins Stocken geratener US-Iran-Gespräche auf ",
+   "kategorie": "Geopolitik",
+   "score": 18.7,
+   "urgency": "HEUTE",
+   "sources": 9,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "kleinteilig": false,
+   "tokens": [
+    "hormu",
+    "straß",
+    "angriff",
+    "öltank",
+    "ölpreis",
+    "drei",
+    "angesicht",
+    "geraten"
+   ],
+   "stichworte": [
+    "Hormus",
+    "Straße",
+    "Angriffe",
+    "Öltanker",
+    "Ölpreise",
+    "Drei"
+   ],
+   "keywords": [
+    "kurssprung"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Indische Aktien starten verhalten, da Angriffe in der Straße von Hormus die Ölpreise treiben",
+     "p": "MarketScreener Schweiz",
+     "h": 0.5
+    },
+    {
+     "t": "WTI steigt angesichts von Angriffen auf die Straße von Hormus und ins Stocken geratener US-Iran-Gespräche auf fast 80,50 USD",
+     "p": "DE.COM",
+     "h": 1.6
+    },
+    {
+     "t": "WTI steigt angesichts von Angriffen auf die Straße von Hormus und ins Stocken geratener US-Iran-Gespräche auf fast 80,50 USD",
+     "p": "TradingView",
+     "h": 1.6
+    },
+    {
+     "t": "Ölpreise legen zu, da Angriffe in der Straße von Hormus Versorgungssorgen schüren",
+     "p": "MarketScreener Schweiz",
+     "h": 2.7
+    },
+    {
+     "t": "Ölpreise stabilisiert: Schifffahrtsrisiken bei Hormus und festgefahrene Iran-Gespräche stützen Notierungen",
+     "p": "Investing.com Deutsch",
+     "h": 3.4
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
    "thema": "Bundesregierung erlässt nach US-Angriff Reisewarnung für Kuba Von dpa-AFX",
    "kategorie": "Politik Deutschland",
-   "score": 19.4,
+   "score": 16.1,
    "urgency": "HEUTE",
-   "sources": 8,
+   "sources": 7,
    "trend": [
     "X-Trend: Kuba"
    ],
@@ -410,13 +440,13 @@
    "kleinteilig": false,
    "tokens": [
     "kuba",
-    "gierung",
     "bundesreg",
+    "gierung",
     "us-angrif",
-    "reisewarn",
     "warnung",
+    "reisewarn",
     "erlässt",
-    "reis"
+    "havanna"
    ],
    "stichworte": [
     "Kuba",
@@ -430,90 +460,28 @@
     {
      "t": "Nach US-Angriff auf Havanna: Bundesregierung warnt formell vor Reisen nach Kuba",
      "p": "upday News",
-     "h": 2.5
+     "h": 7.0
     },
     {
      "t": "Bundesregierung erlässt nach US-Angriff Reisewarnung für Kuba Von dpa-AFX",
      "p": "Investing.com Deutsch",
-     "h": 2.9
+     "h": 7.3
     },
     {
      "t": "Reaktionen in Kuba nach US-Angriff auf Ziele in Havanna",
      "p": "tagesschau.de",
-     "h": 4.7,
+     "h": 9.2,
      "u": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707932.html"
     },
     {
      "t": "Reisen nach Kuba: Bundesregierung erlässt Reisewarnung für Kuba",
      "p": "DIE ZEIT",
-     "h": 7.8
+     "h": 12.2
     },
     {
      "t": "Krisenstab der Bundesregierung beschließt nach US-Luftschlag Reisewarnung für Kuba",
      "p": "Bad Honnef heute",
-     "h": 8.8
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Angriffe auf Öltanker in der Straße von Hormus halten an: Ölpreis pendelt um 91 Dollar",
-   "kategorie": "Geopolitik",
-   "score": 17.4,
-   "urgency": "HEUTE",
-   "sources": 8,
-   "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "kleinteilig": false,
-   "tokens": [
-    "straß",
-    "hormu",
-    "öltank",
-    "angriff",
-    "drei",
-    "ölprei",
-    "iran",
-    "brand"
-   ],
-   "stichworte": [
-    "Straße",
-    "Hormus",
-    "Öltanker",
-    "Angriffe",
-    "Drei",
-    "Ölpreis"
-   ],
-   "keywords": [
-    "kurssprung"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Zwei Tanker während der Durchfahrt durch die Straße von Hormus nahe Oman von Geschossen getroffen, meldet UKMTO",
-     "p": "MarketScreener Schweiz",
-     "h": 2.1
-    },
-    {
-     "t": "Angriffe auf Öltanker in der Straße von Hormus halten an: Ölpreis pendelt um 91 Dollar",
-     "p": "재경일보",
-     "h": 10.0
-    },
-    {
-     "t": "Iran: \"Verhandlungen und Wiedereröffnung der Straße von Hormus bei Erfüllung von 7 Bedingungen\"",
-     "p": "재경일보",
-     "h": 10.6
-    },
-    {
-     "t": "Drei Öltanker in der Straße von Hormus auf Seeminen gestoßen",
-     "p": "mallorca-services.es",
-     "h": 10.9
-    },
-    {
-     "t": "Iranische Armee schießt US-Drohne vom Typ MQM-170 ab/ Drei regelwidrig fahrende Öltanker östlich der Straße von Hormus in Brand geraten",
-     "p": "Parstoday English",
-     "h": 11.5
+     "h": 13.3
     }
    ],
    "gross": true,
