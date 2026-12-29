@@ -1,280 +1,72 @@
 {
- "stand": "2026-12-29 04:21 UTC",
- "aufgabe": "HEUTE",
+ "stand": "2026-12-29 13:21 UTC",
+ "aufgabe": "EIL",
  "sendeplatz": {
   "datum": "2026-12-29",
   "tag": "Di",
-  "platz": "morgen",
-  "reihe": "welt",
-  "name": "Was die Welt bewegt",
-  "anleitung": "Geopolitik (Ivan, 22.12.2026): In den ersten Sekunden sagen, was passiert ist, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit 'laut ...', jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Heikle Themen (Krieg, Opfer) nicht für diesen Platz nehmen, sondern nur in der Abschlussmeldung vorschlagen."
+  "platz": "nachmittag",
+  "reihe": "geld",
+  "name": "Dein Geld",
+  "anleitung": "Geldthemen, über die das ganze Land redet oder streitet (Rente, Preise, Steuern, Jobs). Kein Service-Kleinkram wie Zuzahlungen oder Freibeträge. Keine Anlagetipps."
  },
- "heute_produziert": 2,
+ "heute_produziert": 3,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 2078,
+ "meldungen": 2103,
  "trends": {
   "google": [
-   "hundewelpen ausgesetzt",
-   "gary anderson",
-   "peter kurth",
-   "suns – warriors",
-   "celtics – cavaliers",
-   "zoe saldaña",
-   "lions – giants",
-   "capitals – oilers",
-   "rockstar games gta vi",
-   "tennis zverev six kings slam"
+   "paris saint-germain",
+   "radioaktiver stoff",
+   "hongkong",
+   "mikaela shiffrin",
+   "festnahme",
+   "samantha morton",
+   "slalom damen heute",
+   "georgina sperling",
+   "2024",
+   "rettungswagen"
   ],
   "x": [
-   "Kuba",
-   "Trump",
+   "kuba",
    "Völkerrecht",
-   "Venezuela",
    "Kommunismus",
-   "Taiwan",
+   "Feuerwerk",
    "Sanktionen",
-   "Epstein",
+   "Diktatur",
+   "Böller",
    "Kommunisten",
-   "wochenstart"
+   "Venezuela",
+   "Sozialismus"
   ]
  },
  "kandidaten": [
   {
    "bereich": "news",
-   "thema": "Iran antwortet auf den Vorschlag der USA / Teheran lehnt direkte Verhandlungen ohne Aufhebung der Sanktionen u",
-   "kategorie": "Geopolitik",
-   "score": 19.6,
-   "urgency": "HEUTE",
-   "sources": 6,
-   "trend": [
-    "X-Trend: Sanktionen",
-    "X-Trend: Iran"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "iran",
-    "sanktion",
-    "usa",
-    "aufhebung",
-    "direkt",
-    "lehnt",
-    "tehera",
-    "seeblocka"
-   ],
-   "stichworte": [
-    "Iran",
-    "Sanktionen",
-    "USA",
-    "Aufhebung",
-    "direkten",
-    "lehnt"
-   ],
-   "keywords": [
-    "politik"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Iran lehnt das US-Angebot zum direkten Dialog ab und fordert die Aufhebung der Sanktionen.",
-     "p": "Vietnam.vn",
-     "h": 1.7
-    },
-    {
-     "t": "Kampfdrohnen aus dem Modellbau: Iran umgeht Sanktionen",
-     "p": "ESUT - Europäische Sicherheit & Technik",
-     "h": 12.5
-    },
-    {
-     "t": "Die USA haben in einem Brief nach direkten Verhandlungen mit Iran gefragt – Teheran lehnt ab",
-     "p": "NZZ",
-     "h": 14.8
-    },
-    {
-     "t": "Iran antwortet auf den Vorschlag der USA / Teheran lehnt direkte Verhandlungen ohne Aufhebung der Sanktionen und der Blockade ab",
-     "p": "Informat.ro",
-     "h": 15.4
-    },
-    {
-     "t": "Teheran fordert Ende der Seeblockade Iran will erst nach Aufhebung der Sanktionen mit den USA verhandeln",
-     "p": "Der Tagesspiegel",
-     "h": 15.8
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "„Dritter Weltkrieg“ mit China droht: Trump warnt vor neuem US-Gesetz – doch es tritt im Januar in Kraft",
-   "kategorie": "Geopolitik",
-   "score": 11.9,
-   "urgency": "WOCHE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: China"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "januar",
-    "droht",
-    "us-gesetz",
-    "china",
-    "trump",
-    "neuem",
-    "kraft",
-    "dritt"
-   ],
-   "stichworte": [
-    "Januar",
-    "droht",
-    "US-Gesetz",
-    "China",
-    "Trump",
-    "neuem"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Rekord-El-Niño: Klima-Alarm! Im Januar droht der Höhepunkt",
-     "p": "BILD",
-     "h": 13.2
-    },
-    {
-     "t": "„Dritter Weltkrieg“ mit China droht: Trump warnt vor neuem US-Gesetz – doch es tritt im Januar in Kraft",
-     "p": "Frankfurter Rundschau",
-     "h": 21.2
-    },
-    {
-     "t": "„Dritter Weltkrieg“ mit China droht: Trump warnt vor neuem US-Gesetz – doch es tritt im Januar in Kraft",
-     "p": "Frankfurter Rundschau",
-     "h": 21.2
-    },
-    {
-     "t": "„Dritter Weltkrieg“ mit China droht: Trump warnt vor neuem US-Gesetz – doch es tritt im Januar in Kraft",
-     "p": "Frankfurter Rundschau",
-     "h": 21.2
-    },
-    {
-     "t": "„Dritter Weltkrieg“ mit China droht: Trump warnt vor neuem US-Gesetz – doch es tritt im Januar in Kraft",
-     "p": "Merkur.de",
-     "h": 21.2
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "company": "Rewe",
-   "score": 24.5,
-   "urgency": "HEUTE",
-   "sources": 21,
-   "keywords": [
-    "marke_im_wandel",
-    "rueckruf_streik_hack",
-    "uebernahme"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Rauenberg: Kühlpanne sorgte für leere Regale bei Rewe",
-     "p": "Rhein-Neckar-Zeitung",
-     "h": 1.4
-    },
-    {
-     "t": "Rewe-Markt Laubach wird selbstständig: Kaufmann übernimmt zum 1. Januar",
-     "p": "Gießener Anzeiger",
-     "h": 6.4
-    },
-    {
-     "t": "Edeka und Rewe erwischte es hart: Bäcker-Kette machte 59 Filialen dicht",
-     "p": "DerWesten",
-     "h": 9.8
-    },
-    {
-     "t": "Bremer Hersteller ruft Fischstäbchen der Rewe-Eigenmarke zurück",
-     "p": "buten un binnen",
-     "h": 11.1
-    },
-    {
-     "t": "Rückruf bei Rewe: Fischstäbchen könnten Plastik enthalten",
-     "p": "BILD",
-     "h": 11.3
-    }
-   ],
-   "bereich": "finanzen",
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "company": "Edeka",
-   "score": 23.0,
-   "urgency": "HEUTE",
-   "sources": 16,
-   "keywords": [
-    "marke_im_wandel",
-    "uebernahme"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Bautzener Oberland: Edeka, Aldi, Penny und Netto – so ist der Stand beim Handelsstreit",
-     "p": "Sächsische Zeitung",
-     "h": 0.8
-    },
-    {
-     "t": "US-Amerikaner sieht Eier bei Edeka – er kann darüber nur laut lachen",
-     "p": "DerWesten",
-     "h": 1.1
-    },
-    {
-     "t": "Sauberkeit zum Preis von einem Euro: Warum Edeka Baur Geld für den Toilettengang verlangt",
-     "p": "Südkurier",
-     "h": 1.5
-    },
-    {
-     "t": "Kein Chef, kein Konzern, keine Kette: Die bestgehüteten Geheimnisse von Edeka",
-     "p": "DerWesten",
-     "h": 3.3
-    },
-    {
-     "t": "Edeka und Rewe erwischte es hart: Bäcker-Kette machte 59 Filialen dicht",
-     "p": "DerWesten",
-     "h": 9.8
-    }
-   ],
-   "bereich": "finanzen",
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Bundestag: SPD schlägt Abschaffung der geheimen Kanzlerwahl vor",
+   "thema": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
    "kategorie": "Politik Deutschland",
-   "score": 17.2,
-   "urgency": "HEUTE",
-   "sources": 5,
-   "trend": [],
+   "score": 22.9,
+   "urgency": "EIL",
+   "sources": 7,
+   "trend": [
+    "X-Trend: Kanzlerwahl"
+   ],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "geheim",
-    "lerwahl",
     "kanzlerwa",
+    "lerwahl",
+    "geheim",
     "abschaff",
-    "bundestag",
-    "spd",
     "spd-polit",
-    "abschaffu"
+    "spd",
+    "wiese",
+    "merz"
    ],
    "stichworte": [
-    "geheime",
     "Kanzlerwahl",
+    "geheime",
     "abschaffen",
-    "Bundestag",
+    "SPD-Politiker",
     "SPD"
    ],
    "keywords": [
@@ -283,31 +75,264 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Deutschland Liveblog: SPD-Politiker will geheime Kanzlerwahl abschaffen",
-     "p": "faz.net",
-     "h": 0.4,
-     "u": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-spd-politiker-wiese-will-geheime-kanzlerwahl-abschaffen-faz-110093143.html"
+     "t": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
+     "p": "tagesschau.de",
+     "h": 1.3,
+     "u": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html"
     },
     {
-     "t": "SPD-Politiker Dirk Wiese will geheime Kanzlerwahl abschaffen",
+     "t": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
+     "p": "tagesschau.de",
+     "h": 1.3
+    },
+    {
+     "t": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
+     "p": "tagesschau.de",
+     "h": 1.3
+    },
+    {
+     "t": "Geheime Hinterzimmer-Deals: Die SPD will bei Kanzlerwahl jetzt jeden Namen sehen",
+     "p": "Frankfurter Rundschau",
+     "h": 3.1
+    },
+    {
+     "t": "Geheime Kanzlerwahl: Merkel fehlten 51 Stimmen, Merz 18",
+     "p": "AktienCheck.de",
+     "h": 3.7
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Britischer Außenminister: Großbritannien unterstützt die US-Angriffe auf Kuba nicht",
+   "kategorie": "Geopolitik",
+   "score": 20.7,
+   "urgency": "EIL",
+   "sources": 9,
+   "trend": [
+    "X-Trend: kuba"
+   ],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "kleinteilig": false,
+   "tokens": [
+    "außenmini",
+    "inist",
+    "kuba",
+    "us-angrif",
+    "britisch",
+    "china",
+    "unterstüt",
+    "kritisier"
+   ],
+   "stichworte": [
+    "Außenminister",
+    "Kuba",
+    "US-Angriffe",
+    "Britischer",
+    "Chinas"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Britischer Außenminister: Großbritannien unterstützt die US-Angriffe auf Kuba nicht",
+     "p": "Informat.ro",
+     "h": 0.5
+    },
+    {
+     "t": "Britischer Außenminister zweifelt an US-Begründung für Kuba-Angriff",
+     "p": "Presse Augsburg",
+     "h": 3.1
+    },
+    {
+     "t": "Britischer Außenminister: London kann US-Angriff auf Kuba \"nicht unterstützen\"",
+     "p": "Yahoo Nachrichten",
+     "h": 3.4
+    },
+    {
+     "t": "Kuba-News: Bedrohung durch Kuba? Britischer Außenminister Ed Miliband hält US-Belege für ungenügend",
      "p": "spiegel.de",
-     "h": 2.1,
-     "u": "https://www.spiegel.de/politik/spd-politiker-dirk-wiese-will-geheime-kanzlerwahl-abschaffen-a-4f812307-258e-4e0d-87fe-99bd37af9816#ref=rss"
+     "h": 4.0,
+     "u": "https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss"
     },
     {
-     "t": "Bundestag: SPD schlägt Abschaffung der geheimen Kanzlerwahl vor",
-     "p": "DIE ZEIT",
-     "h": 4.4
+     "t": "Chinas Außenminister kritisiert US-Angriffe auf Kuba",
+     "p": "stol.it",
+     "h": 5.6
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Grüne kritisieren Reaktion der Bundesregierung auf den US-Angriff auf Kuba",
+   "kategorie": "Politik Deutschland",
+   "score": 20.7,
+   "urgency": "EIL",
+   "sources": 9,
+   "trend": [
+    "X-Trend: kuba"
+   ],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "kleinteilig": false,
+   "tokens": [
+    "us-angrif",
+    "grüne",
+    "kuba",
+    "gierung",
+    "bundesreg",
+    "reaktio",
+    "kritisier",
+    "isier"
+   ],
+   "stichworte": [
+    "US-Angriff",
+    "Grüne",
+    "Kuba",
+    "Bundesregierung",
+    "Reaktion"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Grüne kritisieren Reaktion der Bundesregierung auf den US-Angriff auf Kuba",
+     "p": "1&1",
+     "h": 1.0
     },
     {
-     "t": "Bundestag: SPD schlägt Abschaffung der geheimen Kanzlerwahl vor",
-     "p": "DIE ZEIT",
-     "h": 4.4
+     "t": "Grüne kritisieren Reaktion der Bundesregierung auf den US-Angriff auf Kuba",
+     "p": "WEB.DE",
+     "h": 1.0
     },
     {
-     "t": "Bundestag: SPD-Fraktionsmanager will geheime Kanzlerwahl abschaffen",
-     "p": "Express",
-     "h": 5.3
+     "t": "Grüne kritisieren Reaktion der Bundesregierung auf den US-Angriff auf Kuba",
+     "p": "GMX",
+     "h": 1.0
+    },
+    {
+     "t": "EU-Länder fordern Deeskalation – Nouripour kritisiert Reaktion der Bundesregierung",
+     "p": "Deutschlandfunk",
+     "h": 1.5
+    },
+    {
+     "t": "\"Herumeiern\": Grüne kritisieren Reaktion der Bundesregierung",
+     "p": "WEB.DE",
+     "h": 1.6
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Koalition vor schwierigem Jahr Umfrage: Fast jeder Zweite rechnet mit Kanzlerwechsel 2027",
+   "kategorie": "Politik Deutschland",
+   "score": 16.4,
+   "urgency": "HEUTE",
+   "sources": 8,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "jeder",
+    "zweit",
+    "rechnet",
+    "umfrag",
+    "wechsel",
+    "kanzlerwe",
+    "ierigem",
+    "schwierig"
+   ],
+   "stichworte": [
+    "jeder",
+    "Zweite",
+    "rechnet",
+    "Umfrage",
+    "Kanzlerwechsel"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Friedrich Merz: Umfrage-Knall für Merz - fast jeder Zweite erwartet das Kanzler-Aus 2027",
+     "p": "News.de",
+     "h": 0.0
+    },
+    {
+     "t": "Koalition vor schwierigem Jahr Umfrage: Fast jeder Zweite rechnet mit Kanzlerwechsel 2027",
+     "p": "Tagesspiegel",
+     "h": 1.9
+    },
+    {
+     "t": "Koalition vor schwierigem Jahr: Umfrage: Fast jeder Zweite rechnet mit Kanzlerwechsel 2027",
+     "p": "Saarbrücker Zeitung",
+     "h": 1.9
+    },
+    {
+     "t": "Koalition vor schwierigem Jahr: Umfrage: Fast jeder Zweite rechnet mit Kanzlerwechsel 2027",
+     "p": "General-Anzeiger Bonn",
+     "h": 1.9
+    },
+    {
+     "t": "Koalition vor schwierigem Jahr: Umfrage: Fast jeder Zweite rechnet mit Kanzlerwechsel 2027",
+     "p": "Westdeutsche Zeitung",
+     "h": 1.9
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Ausverkauf bei Anleihen der Eurozone setzt sich fort, Ölpreis über 90 USD",
+   "kategorie": "Wirtschaft",
+   "score": 14.9,
+   "urgency": "HEUTE",
+   "sources": 3,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "fort",
+    "ölprei",
+    "usd",
+    "setzt",
+    "ausverkau",
+    "anleih",
+    "eurozon",
+    "leicht"
+   ],
+   "stichworte": [
+    "fort",
+    "Ölpreis",
+    "USD",
+    "setzt",
+    "Ausverkauf",
+    "Anleihen"
+   ],
+   "keywords": [
+    "arbeitskampf"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Ausverkauf bei Anleihen der Eurozone setzt sich fort, Ölpreis über 90 USD",
+     "p": "MarketScreener Schweiz",
+     "h": 0.6
+    },
+    {
+     "t": "Ölpreis steigt leicht – Brent jetzt bei 88,60 USD",
+     "p": "wallstreetONLINE",
+     "h": 6.4
+    },
+    {
+     "t": "Saarbahn-Streik geht weiter: Nach dem Weihnachtsfrieden setzt die GDL den Arbeitskampf fort",
+     "p": "myheimat.de",
+     "h": 15.5
     }
    ],
    "gross": false,
@@ -315,7 +340,7 @@
   },
   {
    "bereich": "news",
-   "thema": "Trauerkränze vor der BNK Kyongnam Bank: Gewerkschaft fordert Rücktritt des Bankchefs",
+   "thema": "Umfrage: Fast die Hälfte der Deutschen erwartet das Ende von Merz’ Kanzlerschaft im kommenden Jahr - Video",
    "kategorie": "Politik Deutschland",
    "score": 14.9,
    "urgency": "HEUTE",
@@ -324,21 +349,22 @@
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "rücktritt",
-    "fordert",
-    "bank",
-    "trauerkrä",
-    "rkränz",
-    "bnk",
-    "kyongnam",
-    "kschaft"
+    "merz",
+    "hälft",
+    "erwartet",
+    "deutsch",
+    "umfrag",
+    "ende",
+    "rschaft",
+    "kanzlersc"
    ],
    "stichworte": [
-    "Rücktritt",
-    "fordert",
-    "Bank",
-    "Trauerkränze",
-    "BNK"
+    "Merz",
+    "Hälfte",
+    "erwartet",
+    "Deutschen",
+    "Umfrage",
+    "Ende"
    ],
    "keywords": [
     "fuehrungswechsel"
@@ -346,19 +372,24 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Trauerkränze vor der BNK Kyongnam Bank: Gewerkschaft fordert Rücktritt des Bankchefs",
-     "p": "재경일보",
-     "h": 2.4
+     "t": "Fast die Hälfte der Deutschen erwartet baldigen Rücktritt von Merz",
+     "p": "Tichys Einblick",
+     "h": 1.4
     },
     {
-     "t": "Ries fordert Rücktritt der Bundesregierung nach Stocker",
-     "p": "austria.com",
-     "h": 16.2
+     "t": "Umfrage: Fast die Hälfte der Deutschen erwartet das Ende von Merz’ Kanzlerschaft im kommenden Jahr - Video",
+     "p": "WELT",
+     "h": 4.0
     },
     {
-     "t": "Union Bank of the Philippines gibt den Rücktritt von Atty. Cyril F. De Leon als Senior Legal Counsel, Assistant Corporate Secretary und Assi",
-     "p": "MarketScreener Schweiz",
-     "h": 20.0
+     "t": "Umfrage: Fast die Hälfte der Deutschen erwartet das Ende von Merz’ Kanzlerschaft im kommenden Jahr",
+     "p": "WELT",
+     "h": 9.6
+    },
+    {
+     "t": "Umfrage: Fast die Hälfte erwartet Merz' Abgang bis Ende 2027",
+     "p": "upday News",
+     "h": 9.8
     }
    ],
    "gross": false,
@@ -366,9 +397,68 @@
   },
   {
    "bereich": "news",
-   "thema": "WTI steigt angesichts von Angriffen auf die Straße von Hormus und ins Stocken geratener US-Iran-Gespräche auf ",
+   "thema": "Gespräch zwischen Putin und slowakischem Premier im Kreml – Fico kritisiert EU-Sanktionen",
    "kategorie": "Geopolitik",
-   "score": 18.7,
+   "score": 14.7,
+   "urgency": "HEUTE",
+   "sources": 3,
+   "trend": [
+    "X-Trend: Russland"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "fico",
+    "russland",
+    "eu-sankti",
+    "moskau",
+    "kritisier",
+    "premi",
+    "kreml",
+    "putin"
+   ],
+   "stichworte": [
+    "Fico",
+    "Russland",
+    "EU-Sanktionen",
+    "Moskau",
+    "kritisiert",
+    "Premier"
+   ],
+   "keywords": [
+    "politik"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Fico lehnt in Moskau EU-Sanktionen gegen Russland ab",
+     "p": "nachrichten.jetzt",
+     "h": 4.4
+    },
+    {
+     "t": "Gespräch zwischen Putin und slowakischem Premier im Kreml – Fico kritisiert EU-Sanktionen",
+     "p": "Deutschlandfunk",
+     "h": 13.2
+    },
+    {
+     "t": "Fico kritisiert in Moskau EU-Sanktionen gegen Russland",
+     "p": "Yahoo Nachrichten",
+     "h": 19.9
+    },
+    {
+     "t": "Unangekündigtes Treffen - Russlands Staatschef Putin empfängt slowakischen Premier Fico im Kreml",
+     "p": "Deutschlandfunk",
+     "h": 24.5
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Indische Aktien starten verhalten, da Angriffe in der Straße von Hormus die Ölpreise treiben",
+   "kategorie": "Geopolitik",
+   "score": 16.7,
    "urgency": "HEUTE",
    "sources": 9,
    "trend": [],
@@ -377,111 +467,48 @@
    "tokens": [
     "hormu",
     "straß",
+    "ölpreis",
     "angriff",
     "öltank",
-    "ölpreis",
-    "drei",
-    "angesicht",
-    "geraten"
+    "treib",
+    "ölprei",
+    "drei"
    ],
    "stichworte": [
     "Hormus",
     "Straße",
+    "Ölpreise",
     "Angriffe",
     "Öltanker",
-    "Ölpreise",
-    "Drei"
-   ],
-   "keywords": [
-    "kurssprung"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Indische Aktien starten verhalten, da Angriffe in der Straße von Hormus die Ölpreise treiben",
-     "p": "MarketScreener Schweiz",
-     "h": 0.5
-    },
-    {
-     "t": "WTI steigt angesichts von Angriffen auf die Straße von Hormus und ins Stocken geratener US-Iran-Gespräche auf fast 80,50 USD",
-     "p": "DE.COM",
-     "h": 1.6
-    },
-    {
-     "t": "WTI steigt angesichts von Angriffen auf die Straße von Hormus und ins Stocken geratener US-Iran-Gespräche auf fast 80,50 USD",
-     "p": "TradingView",
-     "h": 1.6
-    },
-    {
-     "t": "Ölpreise legen zu, da Angriffe in der Straße von Hormus Versorgungssorgen schüren",
-     "p": "MarketScreener Schweiz",
-     "h": 2.7
-    },
-    {
-     "t": "Ölpreise stabilisiert: Schifffahrtsrisiken bei Hormus und festgefahrene Iran-Gespräche stützen Notierungen",
-     "p": "Investing.com Deutsch",
-     "h": 3.4
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Bundesregierung erlässt nach US-Angriff Reisewarnung für Kuba Von dpa-AFX",
-   "kategorie": "Politik Deutschland",
-   "score": 16.1,
-   "urgency": "HEUTE",
-   "sources": 7,
-   "trend": [
-    "X-Trend: Kuba"
-   ],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "kleinteilig": false,
-   "tokens": [
-    "kuba",
-    "bundesreg",
-    "gierung",
-    "us-angrif",
-    "warnung",
-    "reisewarn",
-    "erlässt",
-    "havanna"
-   ],
-   "stichworte": [
-    "Kuba",
-    "Bundesregierung",
-    "US-Angriff",
-    "Reisewarnung"
+    "treiben"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Nach US-Angriff auf Havanna: Bundesregierung warnt formell vor Reisen nach Kuba",
-     "p": "upday News",
-     "h": 7.0
+     "t": "Irak weitet Ölexporte über Syrien aus, um die Straße von Hormus zu umgehen",
+     "p": "Traders Union",
+     "h": 4.2
     },
     {
-     "t": "Bundesregierung erlässt nach US-Angriff Reisewarnung für Kuba Von dpa-AFX",
-     "p": "Investing.com Deutsch",
-     "h": 7.3
+     "t": "Drei Öltanker nach Minentreffern in der Straße von Hormus explodiert/ Neue Behauptung des CENTCOM",
+     "p": "Parstoday English",
+     "h": 4.3
     },
     {
-     "t": "Reaktionen in Kuba nach US-Angriff auf Ziele in Havanna",
-     "p": "tagesschau.de",
-     "h": 9.2,
-     "u": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707932.html"
+     "t": "Straße von Hormus: Wie die Blockade die globalen Machtverhältnisse verändert",
+     "p": "Spiegel",
+     "h": 4.6
     },
     {
-     "t": "Reisen nach Kuba: Bundesregierung erlässt Reisewarnung für Kuba",
-     "p": "DIE ZEIT",
-     "h": 12.2
+     "t": "Iranische Revolutionsgarden melden Explosionen auf drei Öltankern in der Straße von Hormus und im Umfeld des Hafens von Khasab",
+     "p": "وكالة سبأ",
+     "h": 4.7
     },
     {
-     "t": "Krisenstab der Bundesregierung beschließt nach US-Luftschlag Reisewarnung für Kuba",
-     "p": "Bad Honnef heute",
-     "h": 13.3
+     "t": "Ölpreise steigen: Spannungen in der Straße von Hormus treiben Notierungen an",
+     "p": "aktien.news",
+     "h": 5.4
     }
    ],
    "gross": true,
