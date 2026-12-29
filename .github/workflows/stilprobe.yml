@@ -59,4 +59,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add proben/stil
           git commit -q -m "Stilprobe gerendert" || exit 0
+          git checkout -q -- .  # die Vorschau räumt alte Dateien in drafts/ weg, das gehört nicht in den Zweig
           git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME"
