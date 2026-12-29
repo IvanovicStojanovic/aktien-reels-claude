@@ -50,9 +50,10 @@ jobs:
       - name: Ergebnis in denselben Zweig legen
         run: |
           mkdir -p proben/stil
-          for d in out/UNGEPRUEFT-stil-*; do
+          for d in out/UNGEPRUEFT-*; do
             n=$(basename "$d" | sed 's/^UNGEPRUEFT-//')
             ffmpeg -y -loglevel error -i "$d/reel.mp4" -c:v libx264 -preset slow -crf 24 -c:a copy -movflags +faststart "proben/stil/$n.mp4"
+            for b in reel_bogen reel_titelbild; do cp "$d/$b.jpg" "proben/stil/${n}_$b.jpg" 2>/dev/null || true; done
           done
           git config user.name "aktien-reels-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
