@@ -1,42 +1,42 @@
 {
- "stand": "2026-12-29 13:24 UTC",
+ "stand": "2026-12-29 20:56 UTC",
  "aufgabe": "EIL",
  "sendeplatz": {
-  "datum": "2026-12-29",
-  "tag": "Di",
-  "platz": "nachmittag",
-  "reihe": "geld",
-  "name": "Dein Geld",
-  "anleitung": "Geldthemen, über die das ganze Land redet oder streitet (Rente, Preise, Steuern, Jobs). Kein Service-Kleinkram wie Zuzahlungen oder Freibeträge. Keine Anlagetipps."
+  "datum": "2026-12-30",
+  "tag": "Mi",
+  "platz": "morgen",
+  "reihe": "erklaert",
+  "name": "Kurz erklärt",
+  "anleitung": "Die wichtigste Nachricht des Tages, verständlich erklärt, immer mit der Folge für den Zuschauer."
  },
- "heute_produziert": 3,
+ "heute_produziert": 4,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 2097,
+ "meldungen": 2115,
  "trends": {
   "google": [
-   "paris saint-germain",
-   "radioaktiver stoff",
-   "hongkong",
-   "mikaela shiffrin",
-   "festnahme",
-   "samantha morton",
-   "slalom damen heute",
-   "georgina sperling",
-   "2024",
-   "rettungswagen"
+   "target",
+   "gerónimo rulli",
+   "эвертон – манчестер сити",
+   "fc southampton – west ham",
+   "justin trudeau",
+   "benfica – sporting",
+   "die falsche tochter besetzung",
+   "tabaksteuer",
+   "joyce",
+   "jobe bellingham"
   ],
   "x": [
-   "kuba",
-   "Völkerrecht",
-   "Kommunismus",
+   "Kuba",
+   "Cuba",
    "Feuerwerk",
-   "Sanktionen",
-   "Diktatur",
+   "Trump",
+   "Völkerrecht",
    "Böller",
-   "Kommunisten",
-   "Venezuela",
-   "Sozialismus"
+   "Kommunismus",
+   "Silvester",
+   "Sozialismus",
+   "Diktatur"
   ]
  },
  "kandidaten": [
@@ -44,30 +44,30 @@
    "bereich": "news",
    "thema": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
    "kategorie": "Politik Deutschland",
-   "score": 22.9,
+   "score": 25.5,
    "urgency": "EIL",
-   "sources": 7,
+   "sources": 9,
    "trend": [
     "X-Trend: Kanzlerwahl"
    ],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
+    "geheim",
     "lerwahl",
     "kanzlerwa",
-    "geheim",
+    "spd",
     "spd-polit",
     "abschaff",
-    "spd",
     "wiese",
-    "merz"
+    "bundeskan"
    ],
    "stichworte": [
-    "Kanzlerwahl",
     "geheime",
+    "Kanzlerwahl",
+    "SPD",
     "SPD-Politiker",
-    "abschaffen",
-    "SPD"
+    "abschaffen"
    ],
    "keywords": [
     "marke_im_wandel"
@@ -75,309 +75,67 @@
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Bundeskanzlerwahl: Geheim ist besser",
+     "p": "faz.net",
+     "h": 1.6,
+     "u": "https://www.faz.net/aktuell/politik/inland/wahl-des-bundeskanzlers-geheim-ist-besser-201812860.html"
+    },
+    {
+     "t": "Wahl des Bundeskanzlers: Geheim ist besser",
+     "p": "FAZ",
+     "h": 1.6
+    },
+    {
+     "t": "SPD will mehr Transparenz: Union lehnt Abschaffung geheimer Kanzlerwahl ab",
+     "p": "n-tv.de",
+     "h": 4.6,
+     "u": "https://www.n-tv.de/politik/Union-lehnt-Abschaffung-geheimer-Kanzlerwahl-ab-id31687322.html"
+    },
+    {
+     "t": "Bundespolitik: SPD stellt geheime Kanzlerwahl infrage, CDU widerspricht",
+     "p": "sueddeutsche.de",
+     "h": 5.0,
+     "u": "https://www.sueddeutsche.de/politik/bundesregierung-spd-cdu-kanzlerwahl-geheime-abstimmung-li.3600890"
+    },
+    {
      "t": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
      "p": "tagesschau.de",
-     "h": 1.3,
+     "h": 8.9,
      "u": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html"
-    },
-    {
-     "t": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
-     "p": "tagesschau.de",
-     "h": 1.4
-    },
-    {
-     "t": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
-     "p": "tagesschau.de",
-     "h": 1.4
-    },
-    {
-     "t": "Geheime Hinterzimmer-Deals: Die SPD will bei Kanzlerwahl jetzt jeden Namen sehen",
-     "p": "Frankfurter Rundschau",
-     "h": 3.1
-    },
-    {
-     "t": "Geheime Kanzlerwahl: Merkel fehlten 51 Stimmen, Merz 18",
-     "p": "AktienCheck.de",
-     "h": 3.8
     }
    ],
    "gross": true,
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
   },
   {
    "bereich": "news",
    "thema": "Grüne kritisieren Reaktion der Bundesregierung auf den US-Angriff auf Kuba",
    "kategorie": "Politik Deutschland",
-   "score": 20.7,
+   "score": 27.0,
    "urgency": "EIL",
-   "sources": 9,
+   "sources": 11,
    "trend": [
-    "X-Trend: kuba"
+    "X-Trend: Kuba"
    ],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
    "tokens": [
-    "grüne",
-    "kuba",
+    "kritisier",
     "us-angrif",
+    "kuba",
     "reaktio",
+    "grüne",
     "bundesreg",
     "gierung",
-    "kritisier",
     "isier"
    ],
    "stichworte": [
-    "Grüne",
-    "Kuba",
+    "kritisieren",
     "US-Angriff",
-    "Reaktion",
-    "Bundesregierung"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Grüne kritisieren Reaktion der Bundesregierung auf den US-Angriff auf Kuba",
-     "p": "1&1",
-     "h": 1.1
-    },
-    {
-     "t": "Grüne kritisieren Reaktion der Bundesregierung auf den US-Angriff auf Kuba",
-     "p": "WEB.DE",
-     "h": 1.1
-    },
-    {
-     "t": "Grüne kritisieren Reaktion der Bundesregierung auf den US-Angriff auf Kuba",
-     "p": "GMX",
-     "h": 1.1
-    },
-    {
-     "t": "EU-Länder fordern Deeskalation – Nouripour kritisiert Reaktion der Bundesregierung",
-     "p": "Deutschlandfunk",
-     "h": 1.5
-    },
-    {
-     "t": "\"Herumeiern\": Grüne kritisieren Reaktion der Bundesregierung",
-     "p": "WEB.DE",
-     "h": 1.7
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Britischer Außenminister: Großbritannien unterstützt die US-Angriffe auf Kuba nicht",
-   "kategorie": "Geopolitik",
-   "score": 19.4,
-   "urgency": "EIL",
-   "sources": 8,
-   "trend": [
-    "X-Trend: kuba"
-   ],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "kleinteilig": false,
-   "tokens": [
-    "inist",
-    "außenmini",
-    "kuba",
-    "us-angrif",
-    "britisch",
-    "china",
-    "unterstüt",
-    "kritisier"
-   ],
-   "stichworte": [
-    "Außenminister",
     "Kuba",
-    "US-Angriffe",
-    "Britischer",
-    "Chinas"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Britischer Außenminister: Großbritannien unterstützt die US-Angriffe auf Kuba nicht",
-     "p": "Informat.ro",
-     "h": 0.5
-    },
-    {
-     "t": "Britischer Außenminister zweifelt an US-Begründung für Kuba-Angriff",
-     "p": "Presse Augsburg",
-     "h": 3.2
-    },
-    {
-     "t": "Britischer Außenminister: London kann US-Angriff auf Kuba \"nicht unterstützen\"",
-     "p": "Yahoo Nachrichten",
-     "h": 3.4
-    },
-    {
-     "t": "Kuba-News: Bedrohung durch Kuba? Britischer Außenminister Ed Miliband hält US-Belege für ungenügend",
-     "p": "spiegel.de",
-     "h": 4.0,
-     "u": "https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss"
-    },
-    {
-     "t": "Chinas Außenminister kritisiert US-Angriffe auf Kuba",
-     "p": "stol.it",
-     "h": 5.7
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Gespräch zwischen Putin und slowakischem Premier im Kreml – Fico kritisiert EU-Sanktionen",
-   "kategorie": "Geopolitik",
-   "score": 15.9,
-   "urgency": "HEUTE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Russland"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "fico",
-    "russland",
-    "eu-sankti",
-    "moskau",
-    "slowakisc",
-    "putin",
-    "kritisier",
-    "kreml"
-   ],
-   "stichworte": [
-    "Fico",
-    "Russland",
-    "EU-Sanktionen",
-    "Moskau",
-    "slowakischem",
-    "Putin"
-   ],
-   "keywords": [
-    "politik"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Fico lehnt in Moskau EU-Sanktionen gegen Russland ab",
-     "p": "nachrichten.jetzt",
-     "h": 4.4
-    },
-    {
-     "t": "Gespräch zwischen Putin und slowakischem Premier im Kreml – Fico kritisiert EU-Sanktionen",
-     "p": "Deutschlandfunk",
-     "h": 13.3
-    },
-    {
-     "t": "Fico kritisiert in Moskau EU-Sanktionen gegen Russland",
-     "p": "Yahoo Nachrichten",
-     "h": 20.0
-    },
-    {
-     "t": "Slowakischer Regierungschef Fico trifft Putin in Moskau",
-     "p": "tagesschau.de",
-     "h": 23.1,
-     "u": "https://www.tagesschau.de/ausland/asien/russland-putin-fico-100.html"
-    },
-    {
-     "t": "Unangekündigtes Treffen - Russlands Staatschef Putin empfängt slowakischen Premier Fico im Kreml",
-     "p": "Deutschlandfunk",
-     "h": 24.6
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Koalition vor schwierigem Jahr Umfrage: Fast jeder Zweite rechnet mit Kanzlerwechsel 2027",
-   "kategorie": "Politik Deutschland",
-   "score": 15.1,
-   "urgency": "HEUTE",
-   "sources": 7,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "zweit",
-    "jeder",
-    "rechnet",
-    "kanzlerwe",
-    "umfrag",
-    "wechsel",
-    "ierigem",
-    "koalitio"
-   ],
-   "stichworte": [
-    "Zweite",
-    "jeder",
-    "rechnet",
-    "Kanzlerwechsel",
-    "Umfrage"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Friedrich Merz: Umfrage-Knall für Merz - fast jeder Zweite erwartet das Kanzler-Aus 2027",
-     "p": "News.de",
-     "h": 0.1
-    },
-    {
-     "t": "Koalition vor schwierigem Jahr Umfrage: Fast jeder Zweite rechnet mit Kanzlerwechsel 2027",
-     "p": "Tagesspiegel",
-     "h": 1.9
-    },
-    {
-     "t": "Koalition vor schwierigem Jahr: Umfrage: Fast jeder Zweite rechnet mit Kanzlerwechsel 2027",
-     "p": "Saarbrücker Zeitung",
-     "h": 1.9
-    },
-    {
-     "t": "Koalition vor schwierigem Jahr: Umfrage: Fast jeder Zweite rechnet mit Kanzlerwechsel 2027",
-     "p": "Westdeutsche Zeitung",
-     "h": 1.9
-    },
-    {
-     "t": "Koalition vor schwierigem Jahr: Umfrage: Fast jeder Zweite rechnet mit Kanzlerwechsel 2027",
-     "p": "Saarbrücker Zeitung",
-     "h": 1.9
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Ausverkauf bei Anleihen der Eurozone setzt sich fort, Ölpreis über 90 USD",
-   "kategorie": "Wirtschaft",
-   "score": 16.2,
-   "urgency": "HEUTE",
-   "sources": 4,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "ölprei",
-    "brent",
-    "fort",
-    "usd",
-    "setzt",
-    "ausverkau",
-    "eurozon",
-    "anleih"
-   ],
-   "stichworte": [
-    "Ölpreis",
-    "Brent",
-    "fort",
-    "USD",
-    "setzt",
-    "Ausverkauf"
+    "Reaktion",
+    "Grüne",
+    "Bundesregierung"
    ],
    "keywords": [
     "arbeitskampf"
@@ -385,147 +143,29 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Ausverkauf bei Anleihen der Eurozone setzt sich fort, Ölpreis über 90 USD",
-     "p": "MarketScreener Schweiz",
-     "h": 0.6
+     "t": "EU-Länder fordern Deeskalation – Nouripour kritisiert Reaktion der Bundesregierung",
+     "p": "Deutschlandfunk",
+     "h": 1.1
     },
     {
-     "t": "Ölpreis steigt leicht – Brent jetzt bei 88,60 USD",
-     "p": "wallstreetONLINE",
+     "t": "US-Angriff auf Kuba – Linke und Grüne fordern klare Reaktion von Merz",
+     "p": "nd-aktuell.de",
+     "h": 4.1
+    },
+    {
+     "t": "Streik in belgischen Gefängnissen: Gewerkschaft kritisiert ausbleibende Reaktion",
+     "p": "GrenzEcho",
      "h": 6.4
     },
     {
-     "t": "Ölpreis: Brent bei 90,56 Dollar, US-Reserve knapp über der Untergrenze – wer puffert den nächsten Hormus-Schlag?",
-     "p": "AktienCheck.de",
-     "h": 8.2
+     "t": "Grüne kritisieren Reaktion der Bundesregierung auf den US-Angriff auf Kuba",
+     "p": "1&1",
+     "h": 8.6
     },
     {
-     "t": "Saarbahn-Streik geht weiter: Nach dem Weihnachtsfrieden setzt die GDL den Arbeitskampf fort",
-     "p": "myheimat.de",
-     "h": 15.6
-    },
-    {
-     "t": "Ölpreis: Brent kostet je nach Kontrakt 88 oder 91 Dollar – was verrät die Lücke?",
-     "p": "AktienCheck.de",
-     "h": 20.2
-    }
-   ],
-   "gross": false,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Umfrage: Fast die Hälfte der Deutschen erwartet das Ende von Merz’ Kanzlerschaft im kommenden Jahr - Video",
-   "kategorie": "Politik Deutschland",
-   "score": 14.9,
-   "urgency": "HEUTE",
-   "sources": 3,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "erwartet",
-    "hälft",
-    "merz",
-    "deutsch",
-    "ende",
-    "umfrag",
-    "kommend",
-    "kanzlersc"
-   ],
-   "stichworte": [
-    "erwartet",
-    "Hälfte",
-    "Merz",
-    "Deutschen",
-    "Ende",
-    "Umfrage"
-   ],
-   "keywords": [
-    "fuehrungswechsel"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Fast die Hälfte der Deutschen erwartet baldigen Rücktritt von Merz",
-     "p": "Tichys Einblick",
-     "h": 1.4
-    },
-    {
-     "t": "Umfrage: Fast die Hälfte der Deutschen erwartet das Ende von Merz’ Kanzlerschaft im kommenden Jahr - Video",
-     "p": "WELT",
-     "h": 4.0
-    },
-    {
-     "t": "Umfrage: Fast die Hälfte der Deutschen erwartet das Ende von Merz’ Kanzlerschaft im kommenden Jahr",
-     "p": "WELT",
-     "h": 9.6
-    },
-    {
-     "t": "Umfrage: Fast die Hälfte erwartet Merz' Abgang bis Ende 2027",
-     "p": "upday News",
-     "h": 9.8
-    }
-   ],
-   "gross": false,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Krieg in der Ukraine: Polen: Ermittler identifizieren abgestürzte Drohne als russisch",
-   "kategorie": "Geopolitik",
-   "score": 17.1,
-   "urgency": "HEUTE",
-   "sources": 8,
-   "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "kleinteilig": false,
-   "tokens": [
-    "russisch",
-    "ukrain",
-    "polen",
-    "drohn",
-    "abgestürz",
-    "stürzt",
-    "identifiz",
-    "ermittl"
-   ],
-   "stichworte": [
-    "russische",
-    "Ukraine",
-    "Polen",
-    "Drohne",
-    "abgestürzte"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Ukraine-Ticker: Polen - abgestürzte Drohne ist russisch",
-     "p": "BR",
-     "h": 0.5
-    },
-    {
-     "t": "Krieg in der Ukraine: Polen: Ermittler identifizieren abgestürzte Drohne als russisch",
-     "p": "sueddeutsche.de",
-     "h": 1.0,
-     "u": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-polen-drohne-russland-putin-tusk-li.3597521"
-    },
-    {
-     "t": "Ukraine: Drei Tote bei russischer Attacke auf Saporischschja",
-     "p": "dw.com",
-     "h": 1.6,
-     "u": "https://www.dw.com/de/ukraine-drei-tote-bei-russischer-attacke-auf-saporischschja/a-80312894?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "t": "Ukraine News: Polen: Ermittler identifizieren abgestürzte Drohne als russisch - Politik - SZ.de",
-     "p": "SZ.de",
-     "h": 1.7
-    },
-    {
-     "t": "Der russische Geheimdienst warnt vor dem Risiko einer Eskalation der Spannungen mit der NATO und sendet damit eine Botschaft an Polen und Ru",
-     "p": "Vietnam.vn",
-     "h": 4.5
+     "t": "Grüne kritisieren Reaktion der Bundesregierung auf den US-Angriff auf Kuba",
+     "p": "WEB.DE",
+     "h": 8.6
     }
    ],
    "gross": true,
