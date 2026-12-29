@@ -225,6 +225,8 @@ class Grund:
 
 # ----------------------------------------------------------------- Seiten
 class Ausgabe:
+    wechsel = ""    # "" = Kamera fährt zur nächsten Seite, "zoom" und "stapel" sind Varianten zum Ausprobieren
+
     def __init__(self, spec, beats, total, audio=None):
         self.total, self.sfx = total, [(0.0, "tief")]
         self.sz = []
@@ -355,6 +357,8 @@ class Ausgabe:
         q = weich((t - s["von"] + FAHRT * .5) / FAHRT) if i else 1.0
         if q >= 1:
             a = self._seite_zeichnen(s, t, 0, 0)
+        elif self.wechsel:
+            a = getattr(self, "_" + self.wechsel)(self._seite_zeichnen(self.s[i - 1], t, 0, 0), self._seite_zeichnen(s, t, 0, 0), q, i)
         else:  # Kamera fährt: alte Seite hinaus, neue herein
             v = self.s[i - 1]
             dx, dy = s["x"] - v["x"], s["y"] - v["y"]
@@ -377,6 +381,41 @@ class Ausgabe:
                 a = cv2.blur(a, (n, 1) if dx else (1, n))
         self._kopf(a, s, t)
         return a
+
+    @staticmethod
+    def _zoom(alt, neu, q, i):
+        """Die Kamera stürzt in die alte Seite hinein, dahinter öffnet sich die neue."""
+        def nah(im, k, dreh):
+            M = cv2.getRotationMatrix2D((W / 2, 645), dreh, k)
+            return cv2.warpAffine(im, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+        r = 1 if i % 2 else -1
+        a = nah(alt, 1 + 3.2 * q * q, 9 * q * r)
+        b = nah(neu, .55 + .45 * q, -7 * (1 - q) * r)
+        al = weich((q - .3) / .4)
+        a = cv2.addWeighted(a, 1 - al, b, al, 0)
+        blitz = int(70 * math.exp(-((q - .5) / .12) ** 2))
+        return cv2.add(a, np.full_like(a, 1) * np.array([blitz // 3, blitz // 2, blitz], np.uint8)) if blitz else a
+
+    @staticmethod
+    def _stapel(alt, neu, q, i):
+        """Die neue Seite fällt wie ein Blatt auf den Stapel, die alte rutscht nach hinten."""
+        r = 1 if i % 2 else -1
+        M = cv2.getRotationMatrix2D((W / 2, H / 2), -5 * q * r, 1 - .16 * q)
+        a = cv2.warpAffine(alt, M, (W, H), flags=cv2.INTER_LINEAR, borderValue=TIEF)
+        a = cv2.convertScaleAbs(a, alpha=1 - .6 * q)
+        M = cv2.getRotationMatrix2D((W / 2, H / 2), 16 * (1 - q) * r, 1 + .25 * (1 - q))
+        M[0, 2] += (1 - q) * 500 * r
+        M[1, 2] -= (1 - q) * H * 1.15
+        blatt = neu.copy()
+        rand = int(26 * min(1, (1 - q) * 6))     # Papierrand, der beim Aufliegen verschwindet
+        if rand:
+            cv2.rectangle(blatt, (0, 0), (W - 1, H - 1), PAPIER, rand * 2)
+        maske = cv2.warpAffine(np.full((H, W), 255, np.uint8), M, (W, H), flags=cv2.INTER_LINEAR)
+        dunkel = cv2.GaussianBlur(cv2.warpAffine(maske, np.float32([[1, 0, 0], [0, 1, 40]]), (W, H)), (0, 0), 30)
+        a = cv2.multiply(a, cv2.cvtColor(255 - (dunkel * .6).astype(np.uint8), cv2.COLOR_GRAY2RGB), scale=1 / 255)
+        b = cv2.warpAffine(blatt, M, (W, H), flags=cv2.INTER_LINEAR)
+        m = cv2.cvtColor(maske, cv2.COLOR_GRAY2RGB)
+        return cv2.add(cv2.multiply(a, 255 - m, scale=1 / 255), cv2.multiply(b, m, scale=1 / 255))
 
     def _seite_zeichnen(self, s, t, ox, oy):
         u = t - s["von"]
