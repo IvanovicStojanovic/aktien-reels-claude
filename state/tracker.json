@@ -135,6 +135,20 @@
     "haltequote": 0.207,
     "teilen_speichern_pro_1000": 6.2,
     "abgerufen": "2026-12-23T06:32+00:00"
+   },
+   "d7": {
+    "_fehlend": [
+     "views",
+     "reach",
+     "likes",
+     "comments",
+     "saved",
+     "shares",
+     "total_interactions",
+     "ig_reels_avg_watch_time",
+     "ig_reels_video_view_total_time"
+    ],
+    "abgerufen": "2026-12-29T07:40+00:00"
    }
   },
   "2026-12-22-commerzbank": {
@@ -593,7 +607,21 @@
    "szenen": 6,
    "dauer": 30.2,
    "experiment": null,
-   "reihe": "erklaert"
+   "reihe": "erklaert",
+   "h24": {
+    "views": 120,
+    "reach": 107,
+    "likes": 2,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 6161,
+    "ig_reels_video_view_total_time": 696275,
+    "haltequote": 0.204,
+    "teilen_speichern_pro_1000": 0.0,
+    "abgerufen": "2026-12-29T07:40+00:00"
+   }
   },
   "2026-12-28-trump-taiwan": {
    "id": "2026-12-28-trump-taiwan",
@@ -613,7 +641,45 @@
    "dauer": 29.9,
    "experiment": null,
    "reihe": "welt"
+  },
+  "2026-12-29-merz-kanzlerwechsel": {
+   "id": "2026-12-29-merz-kanzlerwechsel",
+   "media_id": "17962133562346127",
+   "permalink": "https://www.instagram.com/reel/DhhZd_dPSAa/",
+   "gepostet": "2026-12-29T06:08+00:00",
+   "datum": "2026-12-29",
+   "uhrzeit": "07:08",
+   "wochentag": "Di",
+   "firma": "Merz und der Kanzlerwechsel",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Kurz erklärt",
+   "hook": "Merz Ende 2027 nicht mehr Kanzler? Das glaubt fast jeder Zweite.",
+   "hook_frage": true,
+   "szenen": 5,
+   "dauer": 27.0,
+   "experiment": null,
+   "reihe": "erklaert"
+  },
+  "2026-12-29-trump-kuba": {
+   "id": "2026-12-29-trump-kuba",
+   "media_id": "18068598287796898",
+   "permalink": "https://www.instagram.com/reel/Dhgul2JAhq2/",
+   "gepostet": "2026-12-28T23:53+00:00",
+   "datum": "2026-12-29",
+   "uhrzeit": "00:53",
+   "wochentag": "Di",
+   "firma": "Trump und Kuba",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Was die Welt bewegt",
+   "hook": "Trump lässt in Kuba Militärziele bombardieren.",
+   "hook_frage": false,
+   "szenen": 5,
+   "dauer": 26.7,
+   "experiment": null,
+   "reihe": "welt"
   }
  },
- "stand": "2026-12-28T22:58+00:00"
+ "stand": "2026-12-29T07:40+00:00"
 }

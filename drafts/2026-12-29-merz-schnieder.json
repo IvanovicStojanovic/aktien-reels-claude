@@ -188,7 +188,7 @@
     "type": "hook",
     "kicker": "Kurz erklärt",
     "accent": "red",
-    "text": "Merz rief Minister im *Urlaub* an und wollte ihn *entlassen*.",
+    "text": "Merz wollte seinen Minister im *Urlaub* *entlassen*.",
     "bg": {
      "kind": "photo",
      "commons": "File:Friedrich Merz, EPP Political Assembly, 04-05 May, Munich (cropped).jpg",
@@ -199,7 +199,7 @@
     "source": "Quellen: Stern, t-online, Berliner Zeitung",
     "beats": [
      {
-      "say": "Merz rief seinen Minister im Urlaub an und wollte ihn entlassen.",
+      "say": "Merz wollte seinen Minister im Urlaub entlassen.",
       "stage": 0,
       "foto": {
        "commons": "File:Friedrich Merz, EPP Political Assembly, 04-05 May, Munich (cropped).jpg",
@@ -225,10 +225,6 @@
        "wiki": "Patrick Schnieder",
        "query": "Patrick Schnieder",
        "person": true
-      },
-      "film": {
-       "vorrat": "berlin-mitte",
-       "nur": "grund"
       },
       "wichtig": "unwürdig",
       "schild": {
@@ -295,10 +291,6 @@
        "wiki": "Fritz Güntzler",
        "query": "Fritz Güntzler",
        "person": true
-      },
-      "film": {
-       "vorrat": "berlin-hochhaus",
-       "nur": "grund"
       },
       "wichtig": "nachfolger ab",
       "schild": {
@@ -402,7 +394,7 @@
    "Fakt 5, zweiter Satz (Reuters, Telefonat): vom ersten Prüfer nicht geöffnet, kommt im Sprechtext nicht vor."
   ],
   "agent": "unabhaengig",
-  "nachpruefung": "Erster Prüfer (7 Fakten): nicht ok, in Szene 4 fehlten Stern und Tagesspiegel in der Quellenzeile. Ergänzt. Danach Szene 1 'Verkehrsminister' zu 'Minister' geändert. Zweiter Prüfer: ok für den endgültigen Stand."
+  "nachpruefung": "Erster Prüfer (7 Fakten): nicht ok, in Szene 4 fehlten Stern und Tagesspiegel in der Quellenzeile. Ergänzt. Danach Szene 1 gekürzt, weil der Hook nicht ganz ins Bild passte. Zweiter Prüfer: ok für den endgültigen Stand."
  },
  "medien": [
   "Szene 2: photo -> photo",
@@ -420,40 +412,44 @@
   "Szene 4: Satz 2 Foto -> ok",
   "Szene 5: Satz 1 Foto -> ok",
   "Szene 1: Satz 1 Film -> ok",
-  "Szene 1: Satz 2 Film -> ok",
   "Szene 2: Satz 1 Film -> ok",
   "Szene 2: Satz 2 Film -> ok",
-  "Szene 3: Satz 1 Film -> ok",
   "Szene 3: Satz 2 Film -> ok",
   "Szene 4: Satz 1 Film -> ok",
   "Szene 4: Satz 2 Film -> ok",
   "Szene 5: Satz 1 Film -> ok"
  ],
- "cover_ms": 4650,
- "titelbild_tag": "2026-12-28",
+ "cover_ms": 4890,
+ "titelbild_tag": "2026-12-29",
  "titelbild_datei": "drafts/2026-12-29-merz-schnieder_titelbild.jpg",
  "story_video": true,
  "technik": {
   "ok": true,
   "fehler": [],
-  "hinweise": [
-   "Sehr schnell gesprochen: 'Merz rief seinen Minister im Urlaub an u…' (4.0 Wörter/s); 'Dann sagte auch noch der geplante Nachfo…' (3.8 Wörter/s); 'Doch Schnieder sagt, er kenne sie bis he…' (4.0 Wörter/s)"
-  ],
+  "hinweise": [],
   "werte": {
-   "dauer": 24.0,
-   "groesse_mb": 30.5,
+   "dauer": 24.6,
+   "groesse_mb": 31.2,
    "aufloesung": "1080x1920",
    "fps": 30.0,
    "lautheit_lufs": -15.7,
    "spitze_dbfs": -4.3,
    "lange_pausen": [],
    "schwarze_stellen": [],
-   "woerter_pro_sekunde": 3.4
+   "woerter_pro_sekunde": 3.13
   }
  },
  "render": {
-  "run_id": "52402784328",
-  "artifact": "reels-59",
-  "ts": "2026-12-28T22:55:10+00:00"
+  "run_id": "52405074377",
+  "artifact": "reels-60",
+  "ts": "2026-12-28T23:10:20+00:00"
+ },
+ "sichtkontrolle": {
+  "ok": false,
+  "probleme": [
+   "Verworfen: Ivan will das Reel nicht (29.12.). Nicht posten."
+  ],
+  "durch": "claude",
+  "ts": "2026-12-28T23:20:31+00:00"
  }
 }

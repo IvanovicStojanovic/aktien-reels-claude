@@ -1,0 +1,27 @@
+name: ElevenLabs-Probe (nur anhoeren)
+on:
+  workflow_dispatch:
+    inputs:
+      datei:
+        description: "Reel-Auftrag (z. B. done/2026-12-28-kuba.json)"
+        required: true
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      ELEVEN_VOICE: ${{ vars.ELEVEN_VOICE || 'Jessica' }}
+      ELEVEN_MODEL: ${{ vars.ELEVEN_MODEL || 'eleven_v4' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q num2words numpy
+      - run: python engine/eleven_probe.py "${{ inputs.datei }}"
+      - run: bash engine/commit_state.sh "ElevenLabs-Probe"
