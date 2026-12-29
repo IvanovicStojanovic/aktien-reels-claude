@@ -191,6 +191,27 @@
       ]
      },
      "wichtig": "abhängig china"
+    },
+    {
+     "say": "Folg uns, dann erfährst du, wie es weitergeht.",
+     "ort": {
+      "land": "EU",
+      "lon": 4.38,
+      "lat": 50.84
+     },
+     "objekt": {
+      "commons": "File:Belgique - Bruxelles - Schuman - Berlaymont - 01.jpg",
+      "lon": 4.38,
+      "lat": 50.84,
+      "himmel": true,
+      "ausschnitt": [
+       0.04,
+       0.03,
+       0.96,
+       0.84
+      ]
+     },
+     "wichtig": "folg"
     }
    ],
    "lines": [

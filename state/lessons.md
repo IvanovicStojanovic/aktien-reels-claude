@@ -21,7 +21,8 @@ Geht vor allen anderen Regeln zu Themenwahl, Hook und Zuschreibung, hier, im Ski
 7. **Ohne Quelle im Ton bleibt es genau:** Was nur ein Medium meldet oder nicht bestätigt ist, bekommt "soll" oder "offenbar". Vorwürfe bleiben Vorwürfe mit Namen dahinter. Beide Seiten kommen vor.
 8. **Personen und Parteien abwechseln**, damit der Kanal nicht einseitig wirkt.
 9. Auftrag bekommt `"muster": {"person": "Donald Trump", "thema": "Taiwan", "reaktion": "Taiwan widerspricht sofort"}`.
-10. **Faktencheck:** immer den Text aus `anleitungen/faktencheck.md` nehmen, nicht den aus dem Skill. Der alte verlangt "laut ..." im Sprechtext.
+10. **Schluss mit Folgen-Hinweis (Ivan, 29.12.):** Die letzte Szene hat zwei Beats: erst die Frage an die Zuschauer, dann ein kurzer Satz, der zum Folgen einlädt. Er passt zum Thema und klingt jedes Mal etwas anders: "Folg uns, dann erfährst du, wie es weitergeht." Höchstens 9 Wörter, zählt zu den 80. Nichts versprechen, was nicht kommt. Gilt auch bei Schluss-Experimenten.
+11. **Faktencheck:** immer den Text aus `anleitungen/faktencheck.md` nehmen, nicht den aus dem Skill. Der alte verlangt "laut ..." im Sprechtext.
 
 ## Feedback vom Nutzer (gilt immer)
 - Hook als Geschichte oder Frage, nicht als Zahl: "Puma operativ im Minus. Aber warum?"

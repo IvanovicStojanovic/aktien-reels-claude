@@ -264,6 +264,7 @@ class Ausgabe:
         name = (q.get("schild") or {}).get("text", "")
         art = "frage" if sc["type"] == "question" else "zahl" if q.get("zahl") else "zitat" if zitat(sc, w) else "foto"
         s["art"] = art
+        s["folgen"] = art == "frage" and any(nur_wort(x) in ("folg", "folgt") for _, x in w)
         gross = [k for k, (_, x) in enumerate(w) if k and x[:1].isupper() and len(nur_wort(x)) > 3]
         k = max(gross or range(len(w)), key=lambda k: len(w[k][1]))
         haupt = w[k][1]
@@ -425,7 +426,7 @@ class Ausgabe:
             ende = min(max(x["von"] for b in s["block"] for x in b["w"]) + .4, self.total - 1.5)
             v = t - ende
             if v > 0:
-                text = "Schreib es in die Kommentare"
+                text = "+ Jetzt folgen" if s["folgen"] else "Schreib es in die Kommentare"
                 im = eingabe(text[:int(len(text) * klemm((v - .15) / .7))] + ("|" if int(t * 3) % 2 else ""))
                 hoch = s["quelle"].shape[0] if s["quelle"] is not None else 0
                 self._setzen(a, im, W / 2 + ox, 1590 - hoch + oy, 0, .7 + .3 * feder(v / .3), klemm(v / .1))

@@ -19,7 +19,7 @@ Die Stimme liest wie ein Vorleser: Jedes Satzende fällt ab, und das letzte Inha
     - Hook: Konflikt oder Folge in einem Satz, dann sofort eine offene Frage ("Und das hat Folgen.").
     - Mitte: jede Szene bringt eine neue Stufe. Überleitungen, die steigern: "Doch dann...", "Und es wird noch heikler.", "Jetzt kommt der eigentliche Knall."
     - Vor der Auflösung werden die Sätze kürzer (4 bis 7 Wörter), dann folgt die Pause mit "..." und die Pointe.
-    - Danach nur noch ein ruhiger Satz und die Frage an die Zuschauer. Nach der Pointe nichts Neues mehr nachschieben.
+    - Danach nur noch ein ruhiger Satz, die Frage an die Zuschauer und der Folgen-Hinweis. Nach der Pointe nichts Neues mehr nachschieben.
 12. **Keine Sätze gleicher Länge hintereinander.** Lang, kurz, mittel abwechseln. Drei gleich gebaute Sätze klingen wie eine Liste.
 
 Beispiel (Ricarda-Lang-Reel, vorher → nachher):
