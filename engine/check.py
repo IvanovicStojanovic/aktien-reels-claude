@@ -247,6 +247,16 @@ def muster_lint(item):
     return errs
 
 
+def folgen_lint(item):
+    """Letzter gesprochener Satz lädt zum Folgen ein, davor steht die Schlussfrage (Ivan, 29.12.2026)."""
+    beats = [b.get("say", "") for sc in item["spec"].get("scenes", [])[-1:] for b in sc.get("beats") or []]
+    if not beats or not re.search(r"\bfolgt? uns\b", beats[-1], re.I):
+        return ["Schluss: Der letzte Beat muss zum Folgen einladen, zum Beispiel 'Folg uns, dann erfährst du, wie es weitergeht.'"]
+    if "?" not in " ".join(beats[:-1]):
+        return ["Schluss: Vor dem Folgen-Hinweis fehlt die Schlussfrage als eigener Beat"]
+    return []
+
+
 def run(item):
     errors, warns = [], []
     for f in ("id", "company", "caption", "facts", "spec"):
@@ -351,6 +361,8 @@ def run(item):
         warns += sprech_lint(item["spec"])
     if item["id"][:10] >= (cfg.get("muster") or {}).get("ab", "9999"):
         errors += quellen_lint(item) + muster_lint(item)
+    if item["id"][:10] >= (cfg.get("muster") or {}).get("folgen_ab", "9999"):
+        errors += folgen_lint(item)
     beats = [b for sc in scenes for b in sc.get("beats", [])]
     est = sum(len(b.get("say", "").split()) for b in beats) / WPS + 0.25 * len(beats)
     limit = item["spec"].get("max_seconds", 70)

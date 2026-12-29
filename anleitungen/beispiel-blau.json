@@ -195,6 +195,15 @@
        "vorrat": "berlin-strassen",
        "nur": "grund"
       }
+     },
+     {
+      "say": "Folg uns, dann verpasst du den nächsten Streit nicht.",
+      "stage": 0,
+      "film": {
+       "vorrat": "berlin-strassen",
+       "nur": "grund"
+      },
+      "wichtig": "folg"
      }
     ]
    }

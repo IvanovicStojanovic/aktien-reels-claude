@@ -54,7 +54,8 @@
  },
  "muster": {
   "_hinweis": "Erfolgsmuster und keine Quellen im Sprechtext (Ivan, 28.12.2026). Regeln: state/lessons.md, geprüft von engine/check.py ab dem Datum in 'ab'.",
-  "ab": "2026-12-29"
+  "ab": "2026-12-29",
+  "folgen_ab": "2026-12-30"
  },
  "laenge": {
   "_hinweis": "Kürzere Reels (Ivan, 22.12.2026). Ziel 25 bis 30 Sekunden. Der Prüfer lehnt längere Aufträge ab (gilt für Aufträge ab dem Datum in 'ab').",
