@@ -97,7 +97,7 @@ def build(item, engine):
         note(f"🎙️ {item['id']}: Ersatzstimme {tts.STIMME} statt {type(engine).__name__}")
     mp4 = os.path.join(out, "reel.mp4")
     cfg = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
-    stil = (cfg.get("stil_je_reihe") or {}).get(item.get("reihe")) or cfg.get("stil", "v2")
+    stil = item.get("stil") or (cfg.get("stil_je_reihe") or {}).get(item.get("reihe")) or cfg.get("stil", "v2")
     subprocess.check_call([sys.executable, os.path.join(HERE, "render.py"), spec_path, mp4,
                            "--audio", voice, "--durations", durs, "--workdir", os.path.join(out, "_work"),
                            "--stil", os.environ.get("REEL_STIL") or stil, "--reihe", item.get("reihe") or ""])
