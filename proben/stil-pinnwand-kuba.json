@@ -1,0 +1,344 @@
+{
+ "id": "2026-12-29-trump-kuba-druck",
+ "company": "Trump und Kuba",
+ "bereich": "news",
+ "reihe": "welt",
+ "urgency": "HEUTE",
+ "heikel": "Krieg: nur per Freigabe. Ivan hat am 29.12. um 20:49 Uhr ein weiteres Kuba-Reel bestellt.",
+ "themen_tokens": [
+  "kuba",
+  "angriff",
+  "trump",
+  "usa",
+  "senatoren",
+  "beweise",
+  "sicherheitsrat",
+  "klingbeil"
+ ],
+ "intern": "Interessant: neue Entwicklung zum größten Thema der Woche.",
+ "gespraech": "Einen Tag nach dem Angriff verlangen US-Senatoren Beweise, und im UN-Sicherheitsrat unterstützen selbst Großbritannien und Frankreich die USA nicht.",
+ "folge": null,
+ "experiment": {
+  "dimension": "look",
+  "variante": "pinnwand",
+  "standard": "blau"
+ },
+ "muster": {
+  "person": "Donald Trump",
+  "thema": "Angriff auf Kuba",
+  "reaktion": "18 demokratische Senatoren fordern Beweise"
+ },
+ "caption": "Einen Tag nach dem US-Angriff auf Kuba wächst der Druck auf Donald Trump. 18 demokratische Senatoren fordern Belege und schreiben, von Kuba gehe keine unmittelbare Bedrohung aus. Trump spricht von einer direkten Bedrohung durch Drohnen und Raketen.\n\nIm UN-Sicherheitsrat unterstützen auch Großbritannien und Frankreich den Angriff nicht. US-Botschafter Mike Waltz verteidigt ihn: Es gehe um den Schutz der USA.\n\nVizekanzler Lars Klingbeil sagt, Trump zeige erneut, „wie wenig das Völkerrecht für ihn zählt“.\n\nWar der Angriff aus deiner Sicht gerechtfertigt? Schreib es in die Kommentare und folge uns für das nächste Update.\n\nQuellen: US-Senat, Reuters, dpa, Handelsblatt\nStand: Dienstagabend. Mit KI erstellt.\n\n#news #trump #kuba #usa #uno #politik #geopolitik",
+ "erster_kommentar": "Welche Beweise müsste Trump jetzt vorlegen?",
+ "story": {
+  "text": "Trump und *Kuba*: Jetzt gibt es Gegenwind.",
+  "land": "CU"
+ },
+ "titelbild": {
+  "zeilen": [
+   "TRUMP UNTER",
+   "*DRUCK*"
+  ],
+  "land": [
+   "US",
+   "CU"
+  ],
+  "person": true,
+  "foto": {
+   "kind": "photo",
+   "wiki": "Donald Trump",
+   "query": "Donald Trump",
+   "person": true
+  }
+ },
+ "facts": [
+  {
+   "text": "18 US-Senatoren, alle Demokraten, fordern in einem Brief vom 29. Dezember 2026 von Trump Auskunft und Belege zum Angriff auf Kuba. Sie schreiben: „Cuba poses no imminent threat to the United States“ (Kuba stellt keine unmittelbare Bedrohung für die USA dar). Frist: 4. Januar 2027.",
+   "sources": [
+    {
+     "url": "https://www.hickenlooper.senate.gov/press_releases/hickenlooper-schumer-kaine-schiff-and-colleagues-demand-answers-from-trump-on-u-s-military-action-in-cuba/",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.handelsblatt.com/politik/international/usa-russland-und-china-verurteilen-angriff-auf-kuba-im-un-sicherheitsrat/29669594.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://lessentiel.lu/de/story/us-militaerschlag-auf-kuba-moskau-will-zusammenarbeit-mit-havanna-weiter-vertiefen-103692540",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Trump begründet den Angriff mit Kubas Drohnen- und Raketenprogramm und nennt es eine „direkte Bedrohung“ für die USA. Kuba weist das zurück.",
+   "sources": [
+    {
+     "url": "https://wifc.com/2026/12/29/un-chief-calls-for-restraint-at-security-council-meeting-on-cuba-strikes/",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.zdfheute.de/politik/ausland/kuba-usa-angriffe-havanna-trump-rubio-100.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Im UN-Sicherheitsrat haben Großbritannien und Frankreich am 29. Dezember 2026 den US-Angriff auf Kuba nicht unterstützt. Die britische Botschafterin Sarah MacIntosh sagte: „We have not seen the evidence that would justify, in international law, the military action“ (Wir haben keine Beweise gesehen, die den Militäreinsatz völkerrechtlich rechtfertigen würden).",
+   "sources": [
+    {
+     "url": "https://www.timeslive.co.za/news/world/2026-12-29-watch-uk-and-france-break-with-us-at-security-council-over-cuba-strikes/",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.byteseu.com/2614645/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "US-Botschafter Mike Waltz verteidigte den Angriff im Sicherheitsrat: Trump habe gehandelt, „to protect the American homeland from a growing offensive military threat“ (um die amerikanische Heimat vor einer wachsenden militärischen Bedrohung zu schützen).",
+   "sources": [
+    {
+     "url": "https://www.timeslive.co.za/news/world/2026-12-29-watch-uk-and-france-break-with-us-at-security-council-over-cuba-strikes/",
+     "tier": "B"
+    },
+    {
+     "url": "https://wifc.com/2026/12/29/un-chief-calls-for-restraint-at-security-council-meeting-on-cuba-strikes/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Vizekanzler Lars Klingbeil (SPD) sagt: „Der US-Präsident zeigt erneut, wie wenig das Völkerrecht für ihn zählt.“",
+   "sources": [
+    {
+     "url": "https://www.focusplus.de/politik/vizekanzler-klingbeil-kritisiert-angriff-21396",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tt.com/artikel/30950099/trump-nach-angriff-auf-kuba-in-erklaerungsnot-auch-in-den-usa",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Kuba · Weltlage",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "titel": "Kuba",
+    "kicker": "Was die Welt bewegt",
+    "accent": "red",
+    "text": "Trump gerät wegen *Kuba* unter *Druck*.",
+    "bg": {
+     "kind": "photo",
+     "wiki": "Donald Trump",
+     "query": "Donald Trump",
+     "person": true
+    },
+    "source": "Quellen: US-Senat, Handelsblatt",
+    "beats": [
+     {
+      "say": "Trump gerät wegen Kuba unter Druck.",
+      "stage": 0,
+      "ort": {
+       "land": "CU"
+      },
+      "wichtig": "druck",
+      "foto": {
+       "wiki": "Donald Trump",
+       "query": "Donald Trump",
+       "person": true
+      },
+      "schild": {
+       "text": "Donald Trump",
+       "sub": "US-Präsident",
+       "land": "US"
+      }
+     },
+     {
+      "say": "Jetzt fordern 18 demokratische Senatoren Beweise.",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "wichtig": "beweise",
+      "stempel": "Beweise",
+      "foto": {
+       "wiki": "Kapitol (Washington)",
+       "query": "United States Capitol"
+      }
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Direkte Bedrohung",
+    "media": {
+     "kind": "photo",
+     "wiki": "Havanna",
+     "query": "Havana Malecon"
+    },
+    "source": "Quellen: Reuters, US-Senat",
+    "beats": [
+     {
+      "say": "Trump nennt Kubas Drohnen eine direkte Bedrohung.",
+      "stage": 0,
+      "ort": {
+       "land": "CU"
+      },
+      "wichtig": "direkte bedrohung",
+      "foto": {
+       "wiki": "Havanna",
+       "query": "Havana Malecon"
+      }
+     },
+     {
+      "say": "Die Senatoren sehen keine unmittelbare Gefahr.",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "wichtig": "keine",
+      "foto": {
+       "commons": "File:United States Capitol west front edit2.jpg",
+       "query": "United States Capitol west front"
+      }
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "UN-Sicherheitsrat",
+    "media": {
+     "kind": "photo",
+     "commons": "File:United Nations Headquarters - Security Council chamber, straight-on view.jpg",
+     "query": "United Nations Security Council chamber"
+    },
+    "source": "Quellen: Reuters, PBS",
+    "beats": [
+     {
+      "say": "Im UN-Sicherheitsrat unterstützen auch Großbritannien und Frankreich den Angriff nicht.",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "wichtig": "großbritannien frankreich",
+      "foto": {
+       "commons": "File:United Nations Headquarters - Security Council chamber, straight-on view.jpg",
+       "query": "United Nations Security Council chamber"
+      }
+     },
+     {
+      "say": "Die Briten sagen, sie hätten keine Beweise gesehen, die ihn rechtfertigen.",
+      "stage": 0,
+      "ort": {
+       "land": "GB"
+      },
+      "wichtig": "keine beweise",
+      "foto": {
+       "wiki": "Palace of Westminster",
+       "query": "Palace of Westminster"
+      }
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Das Völkerrecht",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Berlin Reichstag BW 1.jpg",
+     "query": "Reichstag Berlin"
+    },
+    "source": "Quellen: Reuters, dpa",
+    "beats": [
+     {
+      "say": "Trumps Botschafter hält dagegen, es gehe um den Schutz Amerikas.",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "wichtig": "schutz amerikas",
+      "foto": {
+       "commons": "File:Official Portrait of UN Ambassador Mike Waltz (cropped).jpg",
+       "query": "Mike Waltz",
+       "person": true
+      },
+      "schild": {
+       "text": "Mike Waltz",
+       "sub": "US-Botschafter bei der UN",
+       "land": "US"
+      }
+     },
+     {
+      "say": "Und Vizekanzler Klingbeil sagt, das Völkerrecht zähle für Trump wenig.",
+      "stage": 0,
+      "ort": {
+       "land": "DE"
+      },
+      "wichtig": "völkerrecht wenig",
+      "foto": {
+       "wiki": "Lars Klingbeil",
+       "query": "Lars Klingbeil",
+       "person": true
+      },
+      "schild": {
+       "text": "Lars Klingbeil",
+       "sub": "Vizekanzler, SPD",
+       "land": "DE"
+      }
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "War der Angriff gerechtfertigt?",
+    "lines": [
+     "Quellen: US-Senat, Reuters, PBS, dpa, Handelsblatt",
+     "Stand: Dienstagabend",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "War der Angriff gerechtfertigt?",
+      "stage": 0,
+      "ort": {
+       "land": "CU"
+      },
+      "wichtig": "gerechtfertigt"
+     },
+     {
+      "say": "Folg uns, damit du nichts verpasst.",
+      "stage": 0,
+      "ort": {
+       "land": "CU"
+      },
+      "wichtig": "folg"
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "geprueft": 5,
+  "probleme": [],
+  "nicht_pruefbar": [
+   "Fakt 2: Der Zusatz „Kuba weist das zurück“ steht nicht in der geöffneten Reuters-Quelle (wifc.com). Die zweite Quelle (ZDFheute) wurde wegen des Budgets nicht geöffnet. Der Zusatz kommt weder im Sprechtext noch in der Caption vor und ist kein Zahlen-Fakt."
+  ],
+  "agent": "unabhaengig"
+ },
+ "stil": "pinnwand"
+}
