@@ -422,5 +422,13 @@
   "run_id": "52760684847",
   "artifact": "reels-68",
   "ts": "2026-12-30T13:37:31+00:00"
+ },
+ "sichtkontrolle": {
+  "ok": false,
+  "probleme": [
+   "Kein Bildfehler mehr (neu gerendert, Bild geprüft und in Ordnung). Zurückgehalten: wartet auf Ivans Freigabe im Projekt, erst danach auf ok setzen"
+  ],
+  "durch": "claude",
+  "ts": "2026-12-30T13:38:20+00:00"
  }
 }
