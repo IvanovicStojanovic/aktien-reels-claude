@@ -1,168 +1,143 @@
 {
- "stand": "2026-12-30 04:20 UTC",
- "aufgabe": "EIL",
+ "stand": "2026-12-30 12:39 UTC",
+ "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2026-12-30",
   "tag": "Mi",
-  "platz": "morgen",
-  "reihe": "erklaert",
-  "name": "Kurz erklärt",
-  "anleitung": "Die wichtigste Nachricht des Tages, verständlich erklärt, immer mit der Folge für den Zuschauer."
+  "platz": "nachmittag",
+  "reihe": "marken",
+  "name": "Marken im Wandel",
+  "anleitung": "Ein Name, den jeder kennt, und etwas Konkretes, das sich gerade ändert (Name, Besitzer, Filialen, Preis) oder ein Duell zweier Marken."
  },
  "heute_produziert": 0,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 2124,
+ "meldungen": 2162,
  "trends": {
   "google": [
-   "lakers – rockets",
-   "darts-wm 2027",
-   "lotto eurojackpot ziehung",
-   "grizzlies – spurs",
-   "mavericks – heat",
-   "cathie wood",
-   "f",
-   "hornets – magic",
-   "australia vs new zealand",
-   "al pacino"
+   "tobias grøndahl",
+   "martin vitik",
+   "biontech",
+   "general dynamics f-16 fighting falcon",
+   "broadcom",
+   "isabelle reichenbach",
+   "alexandr wang",
+   "hakan çalhanoğlu",
+   "a92",
+   "max moerstedt"
   ],
   "x": [
    "Kuba",
    "Cuba",
-   "Böller",
    "Feuerwerk",
-   "Trump",
-   "Völkerrecht",
+   "Böller",
    "Silvester",
-   "Kommunismus",
+   "Trump",
    "#Lattengabi",
-   "Sozialismus"
+   "Völkerrecht",
+   "Sozialismus",
+   "Kommunismus"
   ]
  },
  "kandidaten": [
   {
-   "bereich": "news",
-   "thema": "Nach dem Wahl-Debakel von Merz: SPD-Politiker will geheime Kanzlerwahl abschaffen",
-   "kategorie": "Politik Deutschland",
-   "score": 18.9,
-   "urgency": "EIL",
-   "sources": 7,
-   "trend": [
-    "X-Trend: Kanzlerwahl"
+   "company": "Ferrari",
+   "score": 26.2,
+   "urgency": "HEUTE",
+   "sources": 20,
+   "keywords": [
+    "fuehrungswechsel",
+    "kurssturz",
+    "rueckkehr",
+    "zahlen"
    ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "geheim",
-    "lerwahl",
-    "kanzlerwa",
-    "spd",
-    "merz",
-    "abschaff",
-    "spd-polit",
-    "union"
-   ],
-   "stichworte": [
-    "geheime",
-    "Kanzlerwahl",
-    "SPD",
-    "Merz",
-    "abschaffen"
-   ],
-   "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Alabali Radovan: SPD bleibt in Koalition mit Union",
-     "p": "Oldenburger Online Zeitung",
+     "t": "Ferrari: Hohe Erwartungshaltung",
+     "p": "Der Aktionär",
+     "h": 0.0
+    },
+    {
+     "t": "Weihnachtsgeld für Lego ausgeben? Hier gibt’s 15 Prozent Extra-Rabatt, Ferrari landet bei –43 Prozent",
+     "p": "inside digital",
      "h": 0.3
     },
     {
-     "t": "SPD will mehr Transparenz: Union lehnt Abschaffung geheimer Kanzlerwahl ab",
-     "p": "n-tv.de",
-     "h": 12.0,
-     "u": "https://www.n-tv.de/politik/Union-lehnt-Abschaffung-geheimer-Kanzlerwahl-ab-id31687322.html"
+     "t": "Ferrari-Aktie: Knappheit und Preissetzungsmacht sollen das Gewinnwachstum tragen",
+     "p": "aktien.news",
+     "h": 0.5
     },
     {
-     "t": "Bundespolitik: SPD stellt geheime Kanzlerwahl infrage, CDU widerspricht",
-     "p": "sueddeutsche.de",
-     "h": 12.4,
-     "u": "https://www.sueddeutsche.de/politik/bundesregierung-spd-cdu-kanzlerwahl-geheime-abstimmung-li.3600890"
+     "t": "Ferrari Aktie: 2026 steht ein Plus von rund 22%",
+     "p": "AktienCheck.de",
+     "h": 0.7
     },
     {
-     "t": "„Kein Verständnis“: SPD geht wegen Trumps Kuba-Angriff auf die Union los – Merz schweigt",
-     "p": "Berliner Zeitung",
-     "h": 14.8
-    },
-    {
-     "t": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
-     "p": "tagesschau.de",
-     "h": 16.3,
-     "u": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html"
+     "t": "Lewis Hamilton in New York: Coffee-Run im Ferrari Amalfi",
+     "p": "Formel1.de",
+     "h": 0.9
     }
    ],
+   "bereich": "finanzen",
    "gross": true,
    "passt_zur_reihe": true
   },
   {
    "bereich": "news",
-   "thema": "Grüne kritisieren Reaktion der Bundesregierung auf den US-Angriff auf Kuba",
-   "kategorie": "Politik Deutschland",
-   "score": 26.0,
-   "urgency": "EIL",
-   "sources": 13,
-   "trend": [
-    "X-Trend: Kuba"
-   ],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "thema": "Wettrüsten im Orbit: Nato rüstet sich gegen mögliche russische Atomwaffen im All",
+   "kategorie": "Geopolitik",
+   "score": 18.0,
+   "urgency": "HEUTE",
+   "sources": 12,
+   "trend": [],
+   "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "kuba",
-    "us-angrif",
-    "kritisier",
-    "grüne",
-    "ford",
-    "reaktio",
-    "gierung",
-    "bundesreg"
+    "russisch",
+    "nato",
+    "atomwaff",
+    "rüstet",
+    "möglich",
+    "orbit",
+    "wettrüst",
+    "ukraine-k"
    ],
    "stichworte": [
-    "Kuba",
-    "US-Angriff",
-    "kritisiert",
-    "Grüne",
-    "fordern",
-    "Reaktion"
+    "russische",
+    "Nato",
+    "Atomwaffen",
+    "rüstet",
+    "mögliche",
+    "Orbit"
    ],
-   "keywords": [
-    "arbeitskampf"
-   ],
+   "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "EU-Länder fordern Deeskalation – Nouripour kritisiert Reaktion der Bundesregierung",
-     "p": "Deutschlandfunk",
-     "h": 5.8
+     "t": "Russische Atomwaffe im All: Nato bereitet sich auf Bedrohung vor",
+     "p": "Around Prague",
+     "h": 3.3
     },
     {
-     "t": "US-Angriff auf Kuba – Linke und Grüne fordern klare Reaktion von Merz",
-     "p": "nd-aktuell.de",
-     "h": 11.5
+     "t": "Atomwaffen im All: Nato rüstet gegen russische Pläne – was heißt das für Rüstungsaktien?",
+     "p": "AktienCheck.de",
+     "h": 5.4
     },
     {
-     "t": "Streik in belgischen Gefängnissen: Gewerkschaft kritisiert ausbleibende Reaktion",
-     "p": "GrenzEcho",
-     "h": 13.8
+     "t": "Nato rüstet sich gegen mögliche russische Atomwaffen im All",
+     "p": "Watson",
+     "h": 6.5
     },
     {
-     "t": "Grüne kritisieren Reaktion der Bundesregierung auf den US-Angriff auf Kuba",
-     "p": "1&1",
-     "h": 16.0
+     "t": "Nato rüstet sich gegen mögliche russische Atomwaffen im All I Ukraine-Krieg",
+     "p": "T-Online",
+     "h": 8.9
     },
     {
-     "t": "Bundesregierung erlässt nach US-Angriff Reisewarnung für Kuba",
-     "p": "busplaner.de",
-     "h": 16.0
+     "t": "Nato rüstet sich für mögliche russische Atomwaffen im All",
+     "p": "upday News",
+     "h": 9.4
     }
    ],
    "gross": true,
@@ -170,31 +145,205 @@
   },
   {
    "bereich": "news",
-   "thema": "Was fordert Lawrow von der Nato? Diese 16 Länder wären von Russlands 1997-Forderung betroffen",
-   "kategorie": "Geopolitik",
-   "score": 16.8,
+   "thema": "»Dinosaurier des Jahres«: Nabu verleiht Bundesregierung Negativpreis für Energiepolitik",
+   "kategorie": "Politik Deutschland",
+   "score": 17.1,
    "urgency": "HEUTE",
-   "sources": 6,
+   "sources": 8,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "gierung",
+    "bundesreg",
+    "energiepo",
+    "politik",
+    "ivprei",
+    "negativpr",
+    "dinosauri",
+    "sauri"
+   ],
+   "stichworte": [
+    "Bundesregierung",
+    "Energiepolitik",
+    "Negativpreis"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Bundesregierung bekommt wegen Energiepolitik Dinosaurier des Jahres 2026",
+     "p": "top agrar",
+     "h": 1.8
+    },
+    {
+     "t": "»Dinosaurier des Jahres«: Nabu verleiht Bundesregierung Negativpreis für Energiepolitik",
+     "p": "DIE ZEIT",
+     "h": 4.5
+    },
+    {
+     "t": "Negativpreis für Bundesregierung: Nabu kritisiert Energiepolitik mit „Dinosaurier des Jahres“",
+     "p": "WELT",
+     "h": 4.6
+    },
+    {
+     "t": "„Dinosaurier des Jahres“: NABU kürt Bundesregierung mit Negativpreis",
+     "p": "Südkurier",
+     "h": 5.2
+    },
+    {
+     "t": "„Dinosaurier des Jahres“: NABU kürt Bundesregierung mit Negativpreis",
+     "p": "Allgäuer Zeitung",
+     "h": 5.2
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "„Nicht geliefert“: 90 Prozent der Unternehmer sind unzufrieden mit Merz-Regierung",
+   "kategorie": "Politik Deutschland",
+   "score": 16.4,
+   "urgency": "HEUTE",
+   "sources": 8,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "unternehm",
+    "fried",
+    "rnehm",
+    "unzufried",
+    "geliefert",
+    "regierung",
+    "merz-regi",
+    "gierung"
+   ],
+   "stichworte": [
+    "Unternehmer",
+    "unzufrieden",
+    "geliefert",
+    "Regierung"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "„Nicht geliefert“: 90 Prozent der Unternehmer sind unzufrieden mit Merz-Regierung",
+     "p": "Tagesspiegel",
+     "h": 2.3
+    },
+    {
+     "t": "„Nicht geliefert“: Unternehmer unzufrieden mit Regierung",
+     "p": "www.agrarzeitung.de",
+     "h": 3.7
+    },
+    {
+     "t": "„Enttäuschend“: Deutsche Unternehmer rechnen mit Merz-Regierung ab",
+     "p": "Frankfurter Rundschau",
+     "h": 3.8
+    },
+    {
+     "t": "Neun von zehn Unternehmern sind mit der Merz-Regierung unzufrieden",
+     "p": "upday News",
+     "h": 6.5
+    },
+    {
+     "t": "90 Prozent der Unternehmen sind mit der Bundesregierung unzufrieden",
+     "p": "STERN.de",
+     "h": 6.6
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Steuererhöhungen: Wirtschaftsweise Achim Truger hält höhere Steuern bei Haushaltslöchern für kaum vermeidbar",
+   "kategorie": "Politik Deutschland",
+   "score": 14.9,
+   "urgency": "HEUTE",
+   "sources": 4,
+   "trend": [
+    "X-Trend: Wirtschaftsweisen",
+    "X-Trend: Steuererhöhungen"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "wirtschaf",
+    "höher",
+    "sweis",
+    "hält",
+    "steu",
+    "steuererh",
+    "trug",
+    "vermeidba"
+   ],
+   "stichworte": [
+    "Wirtschaftsweiser",
+    "höhere",
+    "hält",
+    "Steuern",
+    "Steuererhöhung"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Bald höhere Mehrwertsteuer?: Wirtschaftsweiser hält Steuererhöhung für nahezu unumgänglich",
+     "p": "n-tv.de",
+     "h": 2.6,
+     "u": "https://www.n-tv.de/politik/Wirtschaftsweiser-haelt-Steuererhoehung-fuer-nahezu-unumgaenglich-id31689141.html"
+    },
+    {
+     "t": "Steuererhöhungen: Wirtschaftsweise Achim Truger hält höhere Steuern bei Haushaltslöchern für kaum vermeidbar",
+     "p": "Manager Magazin",
+     "h": 5.0
+    },
+    {
+     "t": "Wirtschaftsweiser Truger erwartet höhere Steuern",
+     "p": "tagesschau.de",
+     "h": 5.6,
+     "u": "https://www.tagesschau.de/wirtschaft/konjunktur/truger-steuererhoehungen-100.html"
+    },
+    {
+     "t": "Steuern: Wirtschaftsweiser hält höhere Abgaben für kaum vermeidbar",
+     "p": "Spiegel",
+     "h": 6.7
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Nato-Rückzug auf Stand von 1997: Lawrow bekräftigt Maximalforderungen – Kiew reagiert spöttisch",
+   "kategorie": "Geopolitik",
+   "score": 15.5,
+   "urgency": "HEUTE",
+   "sources": 5,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
     "lawrow",
     "nato",
-    "fordert",
-    "rückkehr",
-    "wären",
-    "forderung",
-    "betroff",
-    "stand"
+    "kiew",
+    "reagiert",
+    "stand",
+    "halbier",
+    "spöttisch",
+    "maximalfo"
    ],
    "stichworte": [
     "Lawrow",
     "NATO",
-    "fordert",
-    "Rückkehr",
-    "wären",
-    "Forderung"
+    "Kiew",
+    "reagiert",
+    "Stand",
+    "halbieren"
    ],
    "keywords": [
     "rueckkehr"
@@ -202,343 +351,155 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Was fordert Lawrow von der Nato? Diese 16 Länder wären von Russlands 1997-Forderung betroffen",
-     "p": "Nacionale",
-     "h": 5.9
+     "t": "Nato-Rückzug auf Stand von 1997: Lawrow bekräftigt Maximalforderungen – Kiew reagiert spöttisch",
+     "p": "op-online.de",
+     "h": 3.2
     },
     {
      "t": "Lawrow fordert für die NATO den militärischen Stand von 1997",
      "p": "Netz Trends",
-     "h": 6.9
+     "h": 15.2
+    },
+    {
+     "t": "Für Kriegsende – Russland will NATO halbieren – Kiew reagiert mit Spott",
+     "p": "Heute",
+     "h": 16.4
     },
     {
      "t": "Sergej Lawrow drängt auf Rückkehr der NATO zu ihrem Stand von 1997; 16 Mitglieder wären betroffen",
      "p": "www.dukagjini.com",
-     "h": 11.3
+     "h": 19.6
     },
     {
-     "t": "Lawrow fordert Nato-Rückkehr zu 1997 – Kiew kontert",
-     "p": "Audimax.de",
-     "h": 11.5
-    },
-    {
-     "t": "Sergej Lawrow fordert erneut den Rückzug der NATO aus Osteuropa und die Rückkehr des Bündnisses zur Konfiguration von 1997",
-     "p": "Informat.ro",
-     "h": 13.0
+     "t": "Kiew reagiert schlagfertig: Lawrow will die Nato halbieren - 16 Staaten müssten raus",
+     "p": "n-tv.de",
+     "h": 20.5
     }
    ],
-   "gross": true,
-   "passt_zur_reihe": true
+   "gross": false,
+   "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Putin entschuldigt sich bei Finnland – und ISW hört darin eine „kaum verhüllte Drohung“ mit Atomwaffen",
+   "thema": "Nahost-Konflikt: Angriff auf Autotransporter nahe der Straße von Hormus",
    "kategorie": "Geopolitik",
-   "score": 14.6,
+   "score": 17.7,
    "urgency": "HEUTE",
-   "sources": 6,
+   "sources": 9,
    "trend": [],
-   "heikel": null,
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
    "tokens": [
-    "putin",
-    "finnland",
-    "entschuld",
-    "huldigt",
-    "marschflu",
-    "gkörp",
-    "drohung",
-    "russisch"
+    "hormu",
+    "straß",
+    "tank",
+    "ukmto",
+    "meldet",
+    "angriff",
+    "nahe",
+    "autotrans"
    ],
    "stichworte": [
-    "Putin",
-    "Finnland",
-    "entschuldigt",
-    "Marschflugkörper"
+    "Hormus",
+    "Straße",
+    "Tanker",
+    "UKMTO",
+    "meldet",
+    "Angriff"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Putin entschuldigt sich bei Finnland – und ISW hört darin eine „kaum verhüllte Drohung“ mit Atomwaffen",
-     "p": "Frankfurter Rundschau",
-     "h": 0.3
+     "t": "Nahost-Konflikt: Angriff auf Autotransporter nahe der Straße von Hormus",
+     "p": "TAG24",
+     "h": 1.5
     },
     {
-     "t": "Finnland nach Vorfall mit russischer Rakete: Was bedeutet Wladimir Putins Anruf bei Alexander Stubb",
-     "p": "spiegel.de",
-     "h": 9.7,
-     "u": "https://www.spiegel.de/ausland/finnland-nach-vorfall-mit-russischer-rakete-was-bedeutet-wladimir-putins-anruf-bei-alexander-stubb-a-ad9ea93e-510a-42ad-9757-ac7495dd759b#ref=rss"
+     "t": "Behörde: Angriff auf Autotransporter nahe der Straße von Hormus Von dpa-AFX",
+     "p": "Investing.com Deutsch",
+     "h": 2.4
     },
     {
-     "t": "Marschflugkörper: „Putin hat sich nicht entschuldigt, er hat eine Drohung ausgesprochen“",
-     "p": "faz.net",
-     "h": 16.3,
-     "u": "https://www.faz.net/aktuell/politik/ausland/russischer-marschflugkoerper-in-finnland-war-es-ein-technischer-fehler-accg-201811873.html"
+     "t": "Iranische Revolutionsgarden: Zwei regelwidrige Öltanker östlich und westlich der Straße von Hormus explodiert",
+     "p": "وكالة سبأ",
+     "h": 6.0
     },
     {
-     "t": "„Lage ist gefährlicher denn je!“ Sicherheitsexperte Ischinger warnt nach Vorfall mit Putins Marschflugkörper in Finnland",
-     "p": "Tagesspiegel",
-     "h": 17.3
+     "t": "UKMTO meldet, dass ein Tanker in der Straße von Hormus von einem unbekannten Geschoss getroffen wurde",
+     "p": "TradingView",
+     "h": 12.9
     },
     {
-     "t": "Finnland: Wladimir Putin räumt gegenüber Präsident Stubb Luftraumverletzung ein",
-     "p": "Spiegel",
-     "h": 19.7
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Marco Rubio verhandelt – und will Kuba wählen lassen",
-   "kategorie": "Geopolitik",
-   "score": 14.2,
-   "urgency": "HEUTE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Kuba"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "rubio",
-    "marco",
-    "kuba",
-    "lass",
-    "verhandel",
-    "wähl",
-    "trump-erk",
-    "us-außenm"
-   ],
-   "stichworte": [
-    "Rubio",
-    "Marco",
-    "Kuba",
-    "lassen",
-    "verhandelt",
-    "wählen"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Marco Rubio verhandelt – und will Kuba wählen lassen",
-     "p": "spiegel.de",
-     "h": 1.6,
-     "u": "https://www.spiegel.de/ausland/marco-rubio-verhandelt-und-will-kuba-waehlen-lassen-a-ee768e34-3b82-4db3-b412-79b39de933e7#ref=rss"
-    },
-    {
-     "t": "Marco Rubio verhandelt – und will Kuba wählen lassen",
-     "p": "Spiegel",
-     "h": 1.6
-    },
-    {
-     "t": "Marco Rubio: Der US-Außenminister ist auch Trump-Erklärer",
-     "p": "Der Standard",
-     "h": 9.3
-    },
-    {
-     "t": "Kuba-Krise rückt Marco Rubio ins Rampenlicht: Läuft er sich als Trump-Nachfolger warm?",
-     "p": "Frankfurter Rundschau",
-     "h": 12.6
-    },
-    {
-     "t": "Nach dem US-Angriff auf Kuba: Für Marco Rubio geht es jetzt um den ultimativen Erfolg",
-     "p": "Der Tagesspiegel",
+     "t": "Straße von Hormus aktuell: UKMTO meldet Treffer auf Tanker",
+     "p": "DE.COM",
      "h": 12.9
     }
    ],
    "gross": true,
-   "passt_zur_reihe": true
+   "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Harald Kujat: BSW nominiert früheren Generalinspekteur für Bundespräsidentenamt",
-   "kategorie": "Politik Deutschland",
-   "score": 11.9,
-   "urgency": "WOCHE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Kujat"
-   ],
-   "heikel": null,
+   "thema": "Ukraine-Krieg: Mehr als 220 Bergleute nach russischem Angriff eingeschlossen",
+   "kategorie": "Geopolitik",
+   "score": 17.1,
+   "urgency": "HEUTE",
+   "sources": 8,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
    "tokens": [
-    "kujat",
-    "bsw",
-    "bundesprä",
-    "ex-genera",
-    "ident",
-    "harald",
-    "generalin",
-    "pekteur"
+    "bergleut",
+    "angriff",
+    "eingeschl",
+    "hloss",
+    "waffenruh",
+    "russische",
+    "ukraine-k",
+    "tage"
    ],
    "stichworte": [
-    "Kujat",
-    "BSW",
-    "Bundespräsidentenamt",
-    "Ex-General",
-    "Harald"
+    "Bergleute",
+    "Angriff",
+    "eingeschlossen",
+    "Waffenruhe",
+    "russischem"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Das BSW will einen «Friedenspräsidenten». Was für einen Frieden will Ex-General Kujat?",
-     "p": "NZZ",
-     "h": 15.3
+     "t": "Russen fliegen massive Angriffe: Mehr als 200 ukrainische Bergleute unter Tage eingeschlossen",
+     "p": "n-tv.de",
+     "h": 0.4,
+     "u": "https://www.n-tv.de/politik/Mehr-als-200-ukrainische-Bergleute-unter-Tage-eingeschlossen-id31689195.html"
     },
     {
-     "t": "Harald Kujat: BSW nominiert früheren Generalinspekteur für Bundespräsidentenamt",
-     "p": "DIE ZEIT",
-     "h": 18.8
+     "t": "Ukraine: Bergleute nach russischen Angriffen eingeschlossen",
+     "p": "dw.com",
+     "h": 1.1,
+     "u": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "t": "Harald Kujat: BSW nominiert früheren Generalinspekteur für Bundespräsidentenamt",
-     "p": "DIE ZEIT",
-     "h": 18.8
+     "t": "Angriff vor Waffenruhe: Mehr als 200 Bergleute sitzen unter Tage fest",
+     "p": "Newsflash24",
+     "h": 2.4
     },
     {
-     "t": "Wahl des Bundespräsidenten: BSW schickt Ex-General Kujat ins Rennen",
-     "p": "tagesschau.de",
-     "h": 20.4,
-     "u": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html"
+     "t": "Selenskyj-Geburtsort im Visier – Drama vor Waffenruhe: Über 220 Bergleute eingeschlossen",
+     "p": "Heute",
+     "h": 5.3
     },
     {
-     "t": "Bundesversammlung – BSW will Ex-General Harald Kujat als Bundespräsidenten",
-     "p": "nd-aktuell.de",
-     "h": 21.3
+     "t": "Ukraine-Krieg: Mehr als 220 Bergleute nach russischem Angriff eingeschlossen",
+     "p": "spiegel.de",
+     "h": 5.7,
+     "u": "https://www.spiegel.de/ausland/ukrainekrieg-mehr-als-220-eingeschlossene-bergleute-nach-russischem-angriff-gemeldet-a-84b1ff46-d807-41a2-b373-df8789e0b94b#ref=rss"
     }
    ],
    "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "USA und Kuba: Rubio streitet Führungsanspruch der USA über Kuba ab",
-   "kategorie": "Geopolitik",
-   "score": 12.9,
-   "urgency": "WOCHE",
-   "sources": 3,
-   "trend": [
-    "X-Trend: Kuba"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "rubio",
-    "usa",
-    "kuba",
-    "gespräch",
-    "streitet",
-    "nspruch",
-    "führungsa",
-    "äußerst"
-   ],
-   "stichworte": [
-    "Rubio",
-    "USA",
-    "Kuba",
-    "Gespräche",
-    "streitet"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "USA und Kuba: Rubio streitet Führungsanspruch der USA über Kuba ab",
-     "p": "zeit.de",
-     "h": 1.3,
-     "u": "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-militaer-uebung-us-regierung-eskalation"
-    },
-    {
-     "t": "USA unter Trump: Trump: Rubio führt „äußerst gute Gespräche“ mit Kuba",
-     "p": "faz.net",
-     "h": 1.3,
-     "u": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-rubio-fuehrt-aeusserst-gute-gespraeche-mit-kuba-faz-19444916.html"
-    },
-    {
-     "t": "Richtungswechsel in Washington: Rubio: USA wollen keine Herrschaft über Kuba",
-     "p": "n-tv.de",
-     "h": 2.0,
-     "u": "https://www.n-tv.de/politik/Rubio-USA-wollen-keine-Herrschaft-ueber-Kuba-id31688112.html"
-    },
-    {
-     "t": "Gespräche mit Havanna: Rubios Chance, sich seinen Lebenstraum zu erfüllen",
-     "p": "faz.net",
-     "h": 33.3,
-     "u": "https://www.faz.net/aktuell/politik/usa-unter-trump/kann-sich-marco-rubio-mit-kuba-seinen-lebenstraum-erfuellen-201810349.html"
-    }
-   ],
-   "gross": false,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Vierschanzentournee in Oberstdorf: Marius Lindvik siegt vor Domen Prevc, DSV-Adler historisch schlecht",
-   "kategorie": "Wirtschaft",
-   "score": 12.2,
-   "urgency": "WOCHE",
-   "sources": 5,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "tourne",
-    "vierschan",
-    "lindvik",
-    "dsv-adl",
-    "oberstdor",
-    "siegt",
-    "historisc",
-    "mariu"
-   ],
-   "stichworte": [
-    "Tournee",
-    "Vierschanzentournee",
-    "Lindvik",
-    "DSV-Adler",
-    "Oberstdorf",
-    "siegt"
-   ],
-   "keywords": [
-    "zahlen"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Vierschanzentournee in Oberstdorf: Marius Lindvik siegt vor Domen Prevc, DSV-Adler historisch schlecht",
-     "p": "spiegel.de",
-     "h": 9.5,
-     "u": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-marius-lindvik-siegt-vor-domen-prevc-dsv-adler-historisch-schlecht-a-4c0bf4e5-ec57-434c-a7b0-23a6e4250fba#ref=rss"
-    },
-    {
-     "t": "Vierschanzentournee in Oberstdorf: Lindvik reißt Lücke zum Rest der Skisprungwelt – DSV-Adler so schlecht wie nie",
-     "p": "Spiegel",
-     "h": 9.5
-    },
-    {
-     "t": "Vierschanzentournee: Lindvik siegt, DSV-Adler ganz schwach",
-     "p": "sportschau.de",
-     "h": 9.6,
-     "u": "https://www.sportschau.de/wintersport/skispringen/vierschanzentournee-oberstdorf-maenner-bericht-karl-geiger-philipp-raimund-marius-lindvik,vierschanzentournee-weltcup-oberstdorf-auftakt-philipp-raimund-karl-geiger-100.html"
-    },
-    {
-     "t": "Start der Vierschanzentournee: Lindvik gewinnt in Oberstdorf - Deutsche historisch schwach",
-     "p": "n-tv.de",
-     "h": 10.2,
-     "u": "https://www.n-tv.de/sport/Lindvik-gewinnt-in-Oberstdorf-Deutsche-historisch-schwach-id31687739.html"
-    },
-    {
-     "t": "Zwischenfall in Oberstdorf: Norweger bei Vierschanzentournee mit Schlitten abtransportiert",
-     "p": "Merkur.de",
-     "h": 11.7
-    }
-   ],
-   "gross": false,
-   "passt_zur_reihe": true
+   "passt_zur_reihe": false
   }
  ]
 }
