@@ -233,10 +233,6 @@
        "commons": "File:Euro coins in hand.jpg",
        "query": "Euro coins hand"
       },
-      "film": {
-       "vorrat": "berlin-strassen",
-       "nur": "grund"
-      },
       "wichtig": "19 prozent",
       "zahl": "19 %"
      }
@@ -278,11 +274,7 @@
        "vorrat": "zeitungsdruck",
        "nur": "grund"
       },
-      "wichtig": "nicht sein weg",
-      "schild": {
-       "text": "Lars Klingbeil",
-       "sub": "Finanzminister, SPD"
-      }
+      "wichtig": "nicht sein weg"
      }
     ]
    },
@@ -396,7 +388,6 @@
   "Szene 1: Satz 1 Film -> ok",
   "Szene 1: Satz 2 Film -> ok",
   "Szene 2: Satz 1 Film -> ok",
-  "Szene 2: Satz 2 Film -> ok",
   "Szene 3: Satz 1 Film -> ok",
   "Szene 3: Satz 2 Film -> ok",
   "Szene 4: Satz 1 Film -> ok",
@@ -405,7 +396,7 @@
   "Szene 5: Satz 2 Film -> ok"
  ],
  "stimme": "Google",
- "cover_ms": 4290,
+ "cover_ms": 3890,
  "titelbild_tag": "2026-12-30",
  "titelbild_datei": "drafts/2026-12-30-merz-mehrwertsteuer_titelbild.jpg",
  "story_video": true,
@@ -413,31 +404,23 @@
   "ok": true,
   "fehler": [],
   "hinweise": [
-   "Sehr schnell gesprochen: 'Er wisse nicht, was noch auf uns zukommt…' (4.1 Wörter/s); 'Wäre das für dich okay?…' (4.3 Wörter/s)"
+   "Sehr schnell gesprochen: 'Er wisse nicht, was noch auf uns zukommt…' (4.3 Wörter/s)"
   ],
   "werte": {
-   "dauer": 26.8,
-   "groesse_mb": 34.2,
+   "dauer": 26.2,
+   "groesse_mb": 33.4,
    "aufloesung": "1080x1920",
    "fps": 30.0,
    "lautheit_lufs": -15.8,
-   "spitze_dbfs": -4.2,
+   "spitze_dbfs": -4.3,
    "lange_pausen": [],
    "schwarze_stellen": [],
-   "woerter_pro_sekunde": 3.0
+   "woerter_pro_sekunde": 3.06
   }
  },
  "render": {
-  "run_id": "52759758909",
-  "artifact": "reels-67",
-  "ts": "2026-12-30T13:31:36+00:00"
- },
- "sichtkontrolle": {
-  "ok": false,
-  "probleme": [
-   "Szene 3: Im Klingbeil-Satz liegt 'im März,' etwa eine halbe Sekunde über der Quellenzeile (Bildnachweis hat vier Zeilen)"
-  ],
-  "durch": "claude",
-  "ts": "2026-12-30T13:32:23+00:00"
+  "run_id": "52760684847",
+  "artifact": "reels-68",
+  "ts": "2026-12-30T13:37:31+00:00"
  }
 }
