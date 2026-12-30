@@ -431,5 +431,13 @@
   "run_id": "52759758909",
   "artifact": "reels-67",
   "ts": "2026-12-30T13:31:36+00:00"
+ },
+ "sichtkontrolle": {
+  "ok": false,
+  "probleme": [
+   "Szene 3: Im Klingbeil-Satz liegt 'im März,' etwa eine halbe Sekunde über der Quellenzeile (Bildnachweis hat vier Zeilen)"
+  ],
+  "durch": "claude",
+  "ts": "2026-12-30T13:32:23+00:00"
  }
 }
