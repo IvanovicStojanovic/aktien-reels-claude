@@ -1,50 +1,50 @@
 {
- "stand": "2026-12-29 13:24 UTC",
+ "stand": "2026-12-30 04:20 UTC",
  "aufgabe": "EIL",
  "sendeplatz": {
-  "datum": "2026-12-29",
-  "tag": "Di",
-  "platz": "nachmittag",
-  "reihe": "geld",
-  "name": "Dein Geld",
-  "anleitung": "Geldthemen, über die das ganze Land redet oder streitet (Rente, Preise, Steuern, Jobs). Kein Service-Kleinkram wie Zuzahlungen oder Freibeträge. Keine Anlagetipps."
+  "datum": "2026-12-30",
+  "tag": "Mi",
+  "platz": "morgen",
+  "reihe": "erklaert",
+  "name": "Kurz erklärt",
+  "anleitung": "Die wichtigste Nachricht des Tages, verständlich erklärt, immer mit der Folge für den Zuschauer."
  },
- "heute_produziert": 3,
+ "heute_produziert": 0,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 2097,
+ "meldungen": 2124,
  "trends": {
   "google": [
-   "paris saint-germain",
-   "radioaktiver stoff",
-   "hongkong",
-   "mikaela shiffrin",
-   "festnahme",
-   "samantha morton",
-   "slalom damen heute",
-   "georgina sperling",
-   "2024",
-   "rettungswagen"
+   "lakers – rockets",
+   "darts-wm 2027",
+   "lotto eurojackpot ziehung",
+   "grizzlies – spurs",
+   "mavericks – heat",
+   "cathie wood",
+   "f",
+   "hornets – magic",
+   "australia vs new zealand",
+   "al pacino"
   ],
   "x": [
-   "kuba",
-   "Völkerrecht",
-   "Kommunismus",
-   "Feuerwerk",
-   "Sanktionen",
-   "Diktatur",
+   "Kuba",
+   "Cuba",
    "Böller",
-   "Kommunisten",
-   "Venezuela",
+   "Feuerwerk",
+   "Trump",
+   "Völkerrecht",
+   "Silvester",
+   "Kommunismus",
+   "#Lattengabi",
    "Sozialismus"
   ]
  },
  "kandidaten": [
   {
    "bereich": "news",
-   "thema": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
+   "thema": "Nach dem Wahl-Debakel von Merz: SPD-Politiker will geheime Kanzlerwahl abschaffen",
    "kategorie": "Politik Deutschland",
-   "score": 22.9,
+   "score": 18.9,
    "urgency": "EIL",
    "sources": 7,
    "trend": [
@@ -53,331 +53,86 @@
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
+    "geheim",
     "lerwahl",
     "kanzlerwa",
-    "geheim",
-    "spd-polit",
-    "abschaff",
     "spd",
-    "wiese",
-    "merz"
+    "merz",
+    "abschaff",
+    "spd-polit",
+    "union"
    ],
    "stichworte": [
-    "Kanzlerwahl",
     "geheime",
-    "SPD-Politiker",
-    "abschaffen",
-    "SPD"
+    "Kanzlerwahl",
+    "SPD",
+    "Merz",
+    "abschaffen"
    ],
-   "keywords": [
-    "marke_im_wandel"
-   ],
+   "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Alabali Radovan: SPD bleibt in Koalition mit Union",
+     "p": "Oldenburger Online Zeitung",
+     "h": 0.3
+    },
+    {
+     "t": "SPD will mehr Transparenz: Union lehnt Abschaffung geheimer Kanzlerwahl ab",
+     "p": "n-tv.de",
+     "h": 12.0,
+     "u": "https://www.n-tv.de/politik/Union-lehnt-Abschaffung-geheimer-Kanzlerwahl-ab-id31687322.html"
+    },
+    {
+     "t": "Bundespolitik: SPD stellt geheime Kanzlerwahl infrage, CDU widerspricht",
+     "p": "sueddeutsche.de",
+     "h": 12.4,
+     "u": "https://www.sueddeutsche.de/politik/bundesregierung-spd-cdu-kanzlerwahl-geheime-abstimmung-li.3600890"
+    },
+    {
+     "t": "„Kein Verständnis“: SPD geht wegen Trumps Kuba-Angriff auf die Union los – Merz schweigt",
+     "p": "Berliner Zeitung",
+     "h": 14.8
+    },
+    {
      "t": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
      "p": "tagesschau.de",
-     "h": 1.3,
+     "h": 16.3,
      "u": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html"
-    },
-    {
-     "t": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
-     "p": "tagesschau.de",
-     "h": 1.4
-    },
-    {
-     "t": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
-     "p": "tagesschau.de",
-     "h": 1.4
-    },
-    {
-     "t": "Geheime Hinterzimmer-Deals: Die SPD will bei Kanzlerwahl jetzt jeden Namen sehen",
-     "p": "Frankfurter Rundschau",
-     "h": 3.1
-    },
-    {
-     "t": "Geheime Kanzlerwahl: Merkel fehlten 51 Stimmen, Merz 18",
-     "p": "AktienCheck.de",
-     "h": 3.8
     }
    ],
    "gross": true,
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
   },
   {
    "bereich": "news",
    "thema": "Grüne kritisieren Reaktion der Bundesregierung auf den US-Angriff auf Kuba",
    "kategorie": "Politik Deutschland",
-   "score": 20.7,
+   "score": 26.0,
    "urgency": "EIL",
-   "sources": 9,
+   "sources": 13,
    "trend": [
-    "X-Trend: kuba"
+    "X-Trend: Kuba"
    ],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
    "tokens": [
-    "grüne",
     "kuba",
     "us-angrif",
-    "reaktio",
-    "bundesreg",
-    "gierung",
     "kritisier",
-    "isier"
+    "grüne",
+    "ford",
+    "reaktio",
+    "gierung",
+    "bundesreg"
    ],
    "stichworte": [
-    "Grüne",
     "Kuba",
     "US-Angriff",
-    "Reaktion",
-    "Bundesregierung"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Grüne kritisieren Reaktion der Bundesregierung auf den US-Angriff auf Kuba",
-     "p": "1&1",
-     "h": 1.1
-    },
-    {
-     "t": "Grüne kritisieren Reaktion der Bundesregierung auf den US-Angriff auf Kuba",
-     "p": "WEB.DE",
-     "h": 1.1
-    },
-    {
-     "t": "Grüne kritisieren Reaktion der Bundesregierung auf den US-Angriff auf Kuba",
-     "p": "GMX",
-     "h": 1.1
-    },
-    {
-     "t": "EU-Länder fordern Deeskalation – Nouripour kritisiert Reaktion der Bundesregierung",
-     "p": "Deutschlandfunk",
-     "h": 1.5
-    },
-    {
-     "t": "\"Herumeiern\": Grüne kritisieren Reaktion der Bundesregierung",
-     "p": "WEB.DE",
-     "h": 1.7
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Britischer Außenminister: Großbritannien unterstützt die US-Angriffe auf Kuba nicht",
-   "kategorie": "Geopolitik",
-   "score": 19.4,
-   "urgency": "EIL",
-   "sources": 8,
-   "trend": [
-    "X-Trend: kuba"
-   ],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "kleinteilig": false,
-   "tokens": [
-    "inist",
-    "außenmini",
-    "kuba",
-    "us-angrif",
-    "britisch",
-    "china",
-    "unterstüt",
-    "kritisier"
-   ],
-   "stichworte": [
-    "Außenminister",
-    "Kuba",
-    "US-Angriffe",
-    "Britischer",
-    "Chinas"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Britischer Außenminister: Großbritannien unterstützt die US-Angriffe auf Kuba nicht",
-     "p": "Informat.ro",
-     "h": 0.5
-    },
-    {
-     "t": "Britischer Außenminister zweifelt an US-Begründung für Kuba-Angriff",
-     "p": "Presse Augsburg",
-     "h": 3.2
-    },
-    {
-     "t": "Britischer Außenminister: London kann US-Angriff auf Kuba \"nicht unterstützen\"",
-     "p": "Yahoo Nachrichten",
-     "h": 3.4
-    },
-    {
-     "t": "Kuba-News: Bedrohung durch Kuba? Britischer Außenminister Ed Miliband hält US-Belege für ungenügend",
-     "p": "spiegel.de",
-     "h": 4.0,
-     "u": "https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss"
-    },
-    {
-     "t": "Chinas Außenminister kritisiert US-Angriffe auf Kuba",
-     "p": "stol.it",
-     "h": 5.7
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Gespräch zwischen Putin und slowakischem Premier im Kreml – Fico kritisiert EU-Sanktionen",
-   "kategorie": "Geopolitik",
-   "score": 15.9,
-   "urgency": "HEUTE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Russland"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "fico",
-    "russland",
-    "eu-sankti",
-    "moskau",
-    "slowakisc",
-    "putin",
-    "kritisier",
-    "kreml"
-   ],
-   "stichworte": [
-    "Fico",
-    "Russland",
-    "EU-Sanktionen",
-    "Moskau",
-    "slowakischem",
-    "Putin"
-   ],
-   "keywords": [
-    "politik"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Fico lehnt in Moskau EU-Sanktionen gegen Russland ab",
-     "p": "nachrichten.jetzt",
-     "h": 4.4
-    },
-    {
-     "t": "Gespräch zwischen Putin und slowakischem Premier im Kreml – Fico kritisiert EU-Sanktionen",
-     "p": "Deutschlandfunk",
-     "h": 13.3
-    },
-    {
-     "t": "Fico kritisiert in Moskau EU-Sanktionen gegen Russland",
-     "p": "Yahoo Nachrichten",
-     "h": 20.0
-    },
-    {
-     "t": "Slowakischer Regierungschef Fico trifft Putin in Moskau",
-     "p": "tagesschau.de",
-     "h": 23.1,
-     "u": "https://www.tagesschau.de/ausland/asien/russland-putin-fico-100.html"
-    },
-    {
-     "t": "Unangekündigtes Treffen - Russlands Staatschef Putin empfängt slowakischen Premier Fico im Kreml",
-     "p": "Deutschlandfunk",
-     "h": 24.6
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Koalition vor schwierigem Jahr Umfrage: Fast jeder Zweite rechnet mit Kanzlerwechsel 2027",
-   "kategorie": "Politik Deutschland",
-   "score": 15.1,
-   "urgency": "HEUTE",
-   "sources": 7,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "zweit",
-    "jeder",
-    "rechnet",
-    "kanzlerwe",
-    "umfrag",
-    "wechsel",
-    "ierigem",
-    "koalitio"
-   ],
-   "stichworte": [
-    "Zweite",
-    "jeder",
-    "rechnet",
-    "Kanzlerwechsel",
-    "Umfrage"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Friedrich Merz: Umfrage-Knall für Merz - fast jeder Zweite erwartet das Kanzler-Aus 2027",
-     "p": "News.de",
-     "h": 0.1
-    },
-    {
-     "t": "Koalition vor schwierigem Jahr Umfrage: Fast jeder Zweite rechnet mit Kanzlerwechsel 2027",
-     "p": "Tagesspiegel",
-     "h": 1.9
-    },
-    {
-     "t": "Koalition vor schwierigem Jahr: Umfrage: Fast jeder Zweite rechnet mit Kanzlerwechsel 2027",
-     "p": "Saarbrücker Zeitung",
-     "h": 1.9
-    },
-    {
-     "t": "Koalition vor schwierigem Jahr: Umfrage: Fast jeder Zweite rechnet mit Kanzlerwechsel 2027",
-     "p": "Westdeutsche Zeitung",
-     "h": 1.9
-    },
-    {
-     "t": "Koalition vor schwierigem Jahr: Umfrage: Fast jeder Zweite rechnet mit Kanzlerwechsel 2027",
-     "p": "Saarbrücker Zeitung",
-     "h": 1.9
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Ausverkauf bei Anleihen der Eurozone setzt sich fort, Ölpreis über 90 USD",
-   "kategorie": "Wirtschaft",
-   "score": 16.2,
-   "urgency": "HEUTE",
-   "sources": 4,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "ölprei",
-    "brent",
-    "fort",
-    "usd",
-    "setzt",
-    "ausverkau",
-    "eurozon",
-    "anleih"
-   ],
-   "stichworte": [
-    "Ölpreis",
-    "Brent",
-    "fort",
-    "USD",
-    "setzt",
-    "Ausverkauf"
+    "kritisiert",
+    "Grüne",
+    "fordern",
+    "Reaktion"
    ],
    "keywords": [
     "arbeitskampf"
@@ -385,151 +140,405 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Ausverkauf bei Anleihen der Eurozone setzt sich fort, Ölpreis über 90 USD",
-     "p": "MarketScreener Schweiz",
-     "h": 0.6
+     "t": "EU-Länder fordern Deeskalation – Nouripour kritisiert Reaktion der Bundesregierung",
+     "p": "Deutschlandfunk",
+     "h": 5.8
     },
     {
-     "t": "Ölpreis steigt leicht – Brent jetzt bei 88,60 USD",
-     "p": "wallstreetONLINE",
-     "h": 6.4
+     "t": "US-Angriff auf Kuba – Linke und Grüne fordern klare Reaktion von Merz",
+     "p": "nd-aktuell.de",
+     "h": 11.5
     },
     {
-     "t": "Ölpreis: Brent bei 90,56 Dollar, US-Reserve knapp über der Untergrenze – wer puffert den nächsten Hormus-Schlag?",
-     "p": "AktienCheck.de",
-     "h": 8.2
+     "t": "Streik in belgischen Gefängnissen: Gewerkschaft kritisiert ausbleibende Reaktion",
+     "p": "GrenzEcho",
+     "h": 13.8
     },
     {
-     "t": "Saarbahn-Streik geht weiter: Nach dem Weihnachtsfrieden setzt die GDL den Arbeitskampf fort",
-     "p": "myheimat.de",
-     "h": 15.6
+     "t": "Grüne kritisieren Reaktion der Bundesregierung auf den US-Angriff auf Kuba",
+     "p": "1&1",
+     "h": 16.0
     },
     {
-     "t": "Ölpreis: Brent kostet je nach Kontrakt 88 oder 91 Dollar – was verrät die Lücke?",
-     "p": "AktienCheck.de",
-     "h": 20.2
+     "t": "Bundesregierung erlässt nach US-Angriff Reisewarnung für Kuba",
+     "p": "busplaner.de",
+     "h": 16.0
     }
    ],
-   "gross": false,
+   "gross": true,
    "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Umfrage: Fast die Hälfte der Deutschen erwartet das Ende von Merz’ Kanzlerschaft im kommenden Jahr - Video",
-   "kategorie": "Politik Deutschland",
-   "score": 14.9,
+   "thema": "Was fordert Lawrow von der Nato? Diese 16 Länder wären von Russlands 1997-Forderung betroffen",
+   "kategorie": "Geopolitik",
+   "score": 16.8,
    "urgency": "HEUTE",
-   "sources": 3,
+   "sources": 6,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "erwartet",
-    "hälft",
-    "merz",
-    "deutsch",
-    "ende",
-    "umfrag",
-    "kommend",
-    "kanzlersc"
+    "lawrow",
+    "nato",
+    "fordert",
+    "rückkehr",
+    "wären",
+    "forderung",
+    "betroff",
+    "stand"
    ],
    "stichworte": [
-    "erwartet",
-    "Hälfte",
-    "Merz",
-    "Deutschen",
-    "Ende",
-    "Umfrage"
+    "Lawrow",
+    "NATO",
+    "fordert",
+    "Rückkehr",
+    "wären",
+    "Forderung"
    ],
    "keywords": [
-    "fuehrungswechsel"
+    "rueckkehr"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Fast die Hälfte der Deutschen erwartet baldigen Rücktritt von Merz",
-     "p": "Tichys Einblick",
-     "h": 1.4
+     "t": "Was fordert Lawrow von der Nato? Diese 16 Länder wären von Russlands 1997-Forderung betroffen",
+     "p": "Nacionale",
+     "h": 5.9
     },
     {
-     "t": "Umfrage: Fast die Hälfte der Deutschen erwartet das Ende von Merz’ Kanzlerschaft im kommenden Jahr - Video",
-     "p": "WELT",
-     "h": 4.0
+     "t": "Lawrow fordert für die NATO den militärischen Stand von 1997",
+     "p": "Netz Trends",
+     "h": 6.9
     },
     {
-     "t": "Umfrage: Fast die Hälfte der Deutschen erwartet das Ende von Merz’ Kanzlerschaft im kommenden Jahr",
-     "p": "WELT",
-     "h": 9.6
+     "t": "Sergej Lawrow drängt auf Rückkehr der NATO zu ihrem Stand von 1997; 16 Mitglieder wären betroffen",
+     "p": "www.dukagjini.com",
+     "h": 11.3
     },
     {
-     "t": "Umfrage: Fast die Hälfte erwartet Merz' Abgang bis Ende 2027",
-     "p": "upday News",
-     "h": 9.8
+     "t": "Lawrow fordert Nato-Rückkehr zu 1997 – Kiew kontert",
+     "p": "Audimax.de",
+     "h": 11.5
+    },
+    {
+     "t": "Sergej Lawrow fordert erneut den Rückzug der NATO aus Osteuropa und die Rückkehr des Bündnisses zur Konfiguration von 1997",
+     "p": "Informat.ro",
+     "h": 13.0
     }
    ],
-   "gross": false,
-   "passt_zur_reihe": false
+   "gross": true,
+   "passt_zur_reihe": true
   },
   {
    "bereich": "news",
-   "thema": "Krieg in der Ukraine: Polen: Ermittler identifizieren abgestürzte Drohne als russisch",
+   "thema": "Putin entschuldigt sich bei Finnland – und ISW hört darin eine „kaum verhüllte Drohung“ mit Atomwaffen",
    "kategorie": "Geopolitik",
-   "score": 17.1,
+   "score": 14.6,
    "urgency": "HEUTE",
-   "sources": 8,
+   "sources": 6,
    "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "russisch",
-    "ukrain",
-    "polen",
-    "drohn",
-    "abgestürz",
-    "stürzt",
-    "identifiz",
-    "ermittl"
+    "putin",
+    "finnland",
+    "entschuld",
+    "huldigt",
+    "marschflu",
+    "gkörp",
+    "drohung",
+    "russisch"
    ],
    "stichworte": [
-    "russische",
-    "Ukraine",
-    "Polen",
-    "Drohne",
-    "abgestürzte"
+    "Putin",
+    "Finnland",
+    "entschuldigt",
+    "Marschflugkörper"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Ukraine-Ticker: Polen - abgestürzte Drohne ist russisch",
-     "p": "BR",
-     "h": 0.5
+     "t": "Putin entschuldigt sich bei Finnland – und ISW hört darin eine „kaum verhüllte Drohung“ mit Atomwaffen",
+     "p": "Frankfurter Rundschau",
+     "h": 0.3
     },
     {
-     "t": "Krieg in der Ukraine: Polen: Ermittler identifizieren abgestürzte Drohne als russisch",
-     "p": "sueddeutsche.de",
-     "h": 1.0,
-     "u": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-polen-drohne-russland-putin-tusk-li.3597521"
+     "t": "Finnland nach Vorfall mit russischer Rakete: Was bedeutet Wladimir Putins Anruf bei Alexander Stubb",
+     "p": "spiegel.de",
+     "h": 9.7,
+     "u": "https://www.spiegel.de/ausland/finnland-nach-vorfall-mit-russischer-rakete-was-bedeutet-wladimir-putins-anruf-bei-alexander-stubb-a-ad9ea93e-510a-42ad-9757-ac7495dd759b#ref=rss"
     },
     {
-     "t": "Ukraine: Drei Tote bei russischer Attacke auf Saporischschja",
-     "p": "dw.com",
-     "h": 1.6,
-     "u": "https://www.dw.com/de/ukraine-drei-tote-bei-russischer-attacke-auf-saporischschja/a-80312894?maca=de-rss-de-all-1119-rdf"
+     "t": "Marschflugkörper: „Putin hat sich nicht entschuldigt, er hat eine Drohung ausgesprochen“",
+     "p": "faz.net",
+     "h": 16.3,
+     "u": "https://www.faz.net/aktuell/politik/ausland/russischer-marschflugkoerper-in-finnland-war-es-ein-technischer-fehler-accg-201811873.html"
     },
     {
-     "t": "Ukraine News: Polen: Ermittler identifizieren abgestürzte Drohne als russisch - Politik - SZ.de",
-     "p": "SZ.de",
-     "h": 1.7
+     "t": "„Lage ist gefährlicher denn je!“ Sicherheitsexperte Ischinger warnt nach Vorfall mit Putins Marschflugkörper in Finnland",
+     "p": "Tagesspiegel",
+     "h": 17.3
     },
     {
-     "t": "Der russische Geheimdienst warnt vor dem Risiko einer Eskalation der Spannungen mit der NATO und sendet damit eine Botschaft an Polen und Ru",
-     "p": "Vietnam.vn",
-     "h": 4.5
+     "t": "Finnland: Wladimir Putin räumt gegenüber Präsident Stubb Luftraumverletzung ein",
+     "p": "Spiegel",
+     "h": 19.7
     }
    ],
    "gross": true,
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Marco Rubio verhandelt – und will Kuba wählen lassen",
+   "kategorie": "Geopolitik",
+   "score": 14.2,
+   "urgency": "HEUTE",
+   "sources": 4,
+   "trend": [
+    "X-Trend: Kuba"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "rubio",
+    "marco",
+    "kuba",
+    "lass",
+    "verhandel",
+    "wähl",
+    "trump-erk",
+    "us-außenm"
+   ],
+   "stichworte": [
+    "Rubio",
+    "Marco",
+    "Kuba",
+    "lassen",
+    "verhandelt",
+    "wählen"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Marco Rubio verhandelt – und will Kuba wählen lassen",
+     "p": "spiegel.de",
+     "h": 1.6,
+     "u": "https://www.spiegel.de/ausland/marco-rubio-verhandelt-und-will-kuba-waehlen-lassen-a-ee768e34-3b82-4db3-b412-79b39de933e7#ref=rss"
+    },
+    {
+     "t": "Marco Rubio verhandelt – und will Kuba wählen lassen",
+     "p": "Spiegel",
+     "h": 1.6
+    },
+    {
+     "t": "Marco Rubio: Der US-Außenminister ist auch Trump-Erklärer",
+     "p": "Der Standard",
+     "h": 9.3
+    },
+    {
+     "t": "Kuba-Krise rückt Marco Rubio ins Rampenlicht: Läuft er sich als Trump-Nachfolger warm?",
+     "p": "Frankfurter Rundschau",
+     "h": 12.6
+    },
+    {
+     "t": "Nach dem US-Angriff auf Kuba: Für Marco Rubio geht es jetzt um den ultimativen Erfolg",
+     "p": "Der Tagesspiegel",
+     "h": 12.9
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Harald Kujat: BSW nominiert früheren Generalinspekteur für Bundespräsidentenamt",
+   "kategorie": "Politik Deutschland",
+   "score": 11.9,
+   "urgency": "WOCHE",
+   "sources": 4,
+   "trend": [
+    "X-Trend: Kujat"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "kujat",
+    "bsw",
+    "bundesprä",
+    "ex-genera",
+    "ident",
+    "harald",
+    "generalin",
+    "pekteur"
+   ],
+   "stichworte": [
+    "Kujat",
+    "BSW",
+    "Bundespräsidentenamt",
+    "Ex-General",
+    "Harald"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Das BSW will einen «Friedenspräsidenten». Was für einen Frieden will Ex-General Kujat?",
+     "p": "NZZ",
+     "h": 15.3
+    },
+    {
+     "t": "Harald Kujat: BSW nominiert früheren Generalinspekteur für Bundespräsidentenamt",
+     "p": "DIE ZEIT",
+     "h": 18.8
+    },
+    {
+     "t": "Harald Kujat: BSW nominiert früheren Generalinspekteur für Bundespräsidentenamt",
+     "p": "DIE ZEIT",
+     "h": 18.8
+    },
+    {
+     "t": "Wahl des Bundespräsidenten: BSW schickt Ex-General Kujat ins Rennen",
+     "p": "tagesschau.de",
+     "h": 20.4,
+     "u": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html"
+    },
+    {
+     "t": "Bundesversammlung – BSW will Ex-General Harald Kujat als Bundespräsidenten",
+     "p": "nd-aktuell.de",
+     "h": 21.3
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "USA und Kuba: Rubio streitet Führungsanspruch der USA über Kuba ab",
+   "kategorie": "Geopolitik",
+   "score": 12.9,
+   "urgency": "WOCHE",
+   "sources": 3,
+   "trend": [
+    "X-Trend: Kuba"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "rubio",
+    "usa",
+    "kuba",
+    "gespräch",
+    "streitet",
+    "nspruch",
+    "führungsa",
+    "äußerst"
+   ],
+   "stichworte": [
+    "Rubio",
+    "USA",
+    "Kuba",
+    "Gespräche",
+    "streitet"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "USA und Kuba: Rubio streitet Führungsanspruch der USA über Kuba ab",
+     "p": "zeit.de",
+     "h": 1.3,
+     "u": "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-militaer-uebung-us-regierung-eskalation"
+    },
+    {
+     "t": "USA unter Trump: Trump: Rubio führt „äußerst gute Gespräche“ mit Kuba",
+     "p": "faz.net",
+     "h": 1.3,
+     "u": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-rubio-fuehrt-aeusserst-gute-gespraeche-mit-kuba-faz-19444916.html"
+    },
+    {
+     "t": "Richtungswechsel in Washington: Rubio: USA wollen keine Herrschaft über Kuba",
+     "p": "n-tv.de",
+     "h": 2.0,
+     "u": "https://www.n-tv.de/politik/Rubio-USA-wollen-keine-Herrschaft-ueber-Kuba-id31688112.html"
+    },
+    {
+     "t": "Gespräche mit Havanna: Rubios Chance, sich seinen Lebenstraum zu erfüllen",
+     "p": "faz.net",
+     "h": 33.3,
+     "u": "https://www.faz.net/aktuell/politik/usa-unter-trump/kann-sich-marco-rubio-mit-kuba-seinen-lebenstraum-erfuellen-201810349.html"
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Vierschanzentournee in Oberstdorf: Marius Lindvik siegt vor Domen Prevc, DSV-Adler historisch schlecht",
+   "kategorie": "Wirtschaft",
+   "score": 12.2,
+   "urgency": "WOCHE",
+   "sources": 5,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "tourne",
+    "vierschan",
+    "lindvik",
+    "dsv-adl",
+    "oberstdor",
+    "siegt",
+    "historisc",
+    "mariu"
+   ],
+   "stichworte": [
+    "Tournee",
+    "Vierschanzentournee",
+    "Lindvik",
+    "DSV-Adler",
+    "Oberstdorf",
+    "siegt"
+   ],
+   "keywords": [
+    "zahlen"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Vierschanzentournee in Oberstdorf: Marius Lindvik siegt vor Domen Prevc, DSV-Adler historisch schlecht",
+     "p": "spiegel.de",
+     "h": 9.5,
+     "u": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-marius-lindvik-siegt-vor-domen-prevc-dsv-adler-historisch-schlecht-a-4c0bf4e5-ec57-434c-a7b0-23a6e4250fba#ref=rss"
+    },
+    {
+     "t": "Vierschanzentournee in Oberstdorf: Lindvik reißt Lücke zum Rest der Skisprungwelt – DSV-Adler so schlecht wie nie",
+     "p": "Spiegel",
+     "h": 9.5
+    },
+    {
+     "t": "Vierschanzentournee: Lindvik siegt, DSV-Adler ganz schwach",
+     "p": "sportschau.de",
+     "h": 9.6,
+     "u": "https://www.sportschau.de/wintersport/skispringen/vierschanzentournee-oberstdorf-maenner-bericht-karl-geiger-philipp-raimund-marius-lindvik,vierschanzentournee-weltcup-oberstdorf-auftakt-philipp-raimund-karl-geiger-100.html"
+    },
+    {
+     "t": "Start der Vierschanzentournee: Lindvik gewinnt in Oberstdorf - Deutsche historisch schwach",
+     "p": "n-tv.de",
+     "h": 10.2,
+     "u": "https://www.n-tv.de/sport/Lindvik-gewinnt-in-Oberstdorf-Deutsche-historisch-schwach-id31687739.html"
+    },
+    {
+     "t": "Zwischenfall in Oberstdorf: Norweger bei Vierschanzentournee mit Schlitten abtransportiert",
+     "p": "Merkur.de",
+     "h": 11.7
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": true
   }
  ]
 }

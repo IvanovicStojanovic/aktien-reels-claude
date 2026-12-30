@@ -276,6 +276,20 @@
     "haltequote": 0.237,
     "teilen_speichern_pro_1000": 26.5,
     "abgerufen": "2026-12-24T06:42+00:00"
+   },
+   "d7": {
+    "views": 134,
+    "reach": 116,
+    "likes": 2,
+    "comments": 1,
+    "saved": 2,
+    "shares": 1,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 6732,
+    "ig_reels_video_view_total_time": 848349,
+    "haltequote": 0.232,
+    "teilen_speichern_pro_1000": 25.9,
+    "abgerufen": "2026-12-30T07:15+00:00"
    }
   },
   "2026-12-23-galeria": {
@@ -701,7 +715,21 @@
    "szenen": 5,
    "dauer": 27.0,
    "experiment": null,
-   "reihe": "erklaert"
+   "reihe": "erklaert",
+   "h24": {
+    "views": 131,
+    "reach": 115,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 7246,
+    "ig_reels_video_view_total_time": 869551,
+    "haltequote": 0.268,
+    "teilen_speichern_pro_1000": 0.0,
+    "abgerufen": "2026-12-30T07:15+00:00"
+   }
   },
   "2026-12-29-trump-kuba": {
    "id": "2026-12-29-trump-kuba",
@@ -720,8 +748,45 @@
    "szenen": 5,
    "dauer": 26.7,
    "experiment": null,
+   "reihe": "welt",
+   "h24": {
+    "views": 1620,
+    "reach": 1314,
+    "likes": 8,
+    "comments": 2,
+    "saved": 0,
+    "shares": 2,
+    "total_interactions": 12,
+    "ig_reels_avg_watch_time": 13638,
+    "ig_reels_video_view_total_time": 17948648,
+    "haltequote": 0.511,
+    "teilen_speichern_pro_1000": 1.5,
+    "abgerufen": "2026-12-30T07:15+00:00"
+   }
+  },
+  "2026-12-29-trump-kuba-druck": {
+   "id": "2026-12-29-trump-kuba-druck",
+   "media_id": "18034564118872588",
+   "permalink": "https://www.instagram.com/reel/Dhi82FfI6EW/",
+   "gepostet": "2026-12-29T20:37+00:00",
+   "datum": "2026-12-29",
+   "uhrzeit": "21:37",
+   "wochentag": "Di",
+   "firma": "Trump und Kuba",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Was die Welt bewegt",
+   "hook": "Trump gerät wegen Kuba unter Druck.",
+   "hook_frage": false,
+   "szenen": 5,
+   "dauer": 28.1,
+   "experiment": {
+    "dimension": "look",
+    "variante": "pinnwand",
+    "standard": "blau"
+   },
    "reihe": "welt"
   }
  },
- "stand": "2026-12-29T20:28+00:00"
+ "stand": "2026-12-30T07:15+00:00"
 }
