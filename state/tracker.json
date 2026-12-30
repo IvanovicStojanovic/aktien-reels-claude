@@ -328,6 +328,20 @@
     "haltequote": 0.18,
     "teilen_speichern_pro_1000": 0.0,
     "abgerufen": "2026-12-24T19:14+00:00"
+   },
+   "d7": {
+    "views": 121,
+    "reach": 107,
+    "likes": 2,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 5348,
+    "ig_reels_video_view_total_time": 620372,
+    "haltequote": 0.174,
+    "teilen_speichern_pro_1000": 0.0,
+    "abgerufen": "2026-12-30T19:53+00:00"
    }
   },
   "2026-12-24-handelspause": {
@@ -788,5 +802,5 @@
    "reihe": "welt"
   }
  },
- "stand": "2026-12-30T07:15+00:00"
+ "stand": "2026-12-30T19:53+00:00"
 }
