@@ -380,5 +380,54 @@
    "Nicht geöffnet (Budget 5 WebFetch ausgeschöpft): LaPresse, The Journal, AOL/AP, Südtirol News. Die Zahlen sind über TASS, CBS News, Tagesspiegel und onvista belegt. Die Nennung von The Journal und AP in den source-Feldern wurde daher nicht direkt geprüft."
   ],
   "agent": "unabhaengig"
+ },
+ "medien": [
+  "Szene 2: photo fehlgeschlagen, ohne Bild",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 1: Satz 1 Foto -> ok",
+  "Szene 1: Satz 2 Foto -> ok",
+  "Szene 2: Satz 1 Foto -> ok",
+  "Szene 2: Satz 2 Foto -> ok",
+  "Szene 3: Satz 1 Foto -> ok",
+  "Szene 3: Satz 2 Foto -> ok",
+  "Szene 4: Satz 1 Foto -> ok",
+  "Szene 4: Satz 2 Foto -> ok",
+  "Szene 5: Satz 1 Foto -> ok",
+  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 3: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 3: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons: kein freies Foto für File:Владимир Путин (17-04-2024).jpg (1 Treffer geprüft)"
+ ],
+ "stimme": "Google",
+ "cover_ms": 3320,
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Sehr schnell gesprochen: 'Glaubst du, dass Putin Frieden will?…' (4.1 Wörter/s)"
+  ],
+  "werte": {
+   "dauer": 29.2,
+   "groesse_mb": 32.5,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.5,
+   "spitze_dbfs": -4.2,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.81
+  }
+ },
+ "render": {
+  "run_id": "52807943425",
+  "artifact": "reels-70",
+  "ts": "2026-12-30T18:03:26+00:00"
  }
 }
