@@ -1,145 +1,268 @@
 {
- "stand": "2026-12-30 12:39 UTC",
- "aufgabe": "HEUTE",
+ "stand": "2026-12-30 20:08 UTC",
+ "aufgabe": "EIL",
  "sendeplatz": {
-  "datum": "2026-12-30",
-  "tag": "Mi",
-  "platz": "nachmittag",
-  "reihe": "marken",
-  "name": "Marken im Wandel",
-  "anleitung": "Ein Name, den jeder kennt, und etwas Konkretes, das sich gerade ändert (Name, Besitzer, Filialen, Preis) oder ein Duell zweier Marken."
+  "datum": "2026-12-31",
+  "tag": "Do",
+  "platz": "morgen",
+  "reihe": "welt",
+  "name": "Was die Welt bewegt",
+  "anleitung": "Geopolitik (Ivan, 22.12.2026): In den ersten Sekunden sagen, was passiert ist, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit 'laut ...', jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Heikle Themen (Krieg, Opfer) nicht für diesen Platz nehmen, sondern nur in der Abschlussmeldung vorschlagen."
  },
- "heute_produziert": 0,
+ "heute_produziert": 2,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 2162,
+ "meldungen": 2193,
  "trends": {
   "google": [
-   "tobias grøndahl",
-   "martin vitik",
-   "biontech",
-   "general dynamics f-16 fighting falcon",
-   "broadcom",
-   "isabelle reichenbach",
-   "alexandr wang",
-   "hakan çalhanoğlu",
-   "a92",
-   "max moerstedt"
+   "meteo di domani",
+   "premier league spiele",
+   "kevin james",
+   "emma thompson",
+   "wetter morgen",
+   "barbara schöneberger",
+   "weather tomorrow",
+   "jauch",
+   "liefers",
+   "phil taylor"
   ],
   "x": [
-   "Kuba",
-   "Cuba",
    "Feuerwerk",
    "Böller",
+   "Kuba",
    "Silvester",
-   "Trump",
+   "Cuba",
    "#Lattengabi",
-   "Völkerrecht",
-   "Sozialismus",
-   "Kommunismus"
+   "#2026DasQuiz",
+   "Rutsch",
+   "#dasperfektedinner",
+   "Tiere"
   ]
  },
  "kandidaten": [
   {
-   "company": "Ferrari",
-   "score": 26.2,
-   "urgency": "HEUTE",
-   "sources": 20,
-   "keywords": [
-    "fuehrungswechsel",
-    "kurssturz",
-    "rueckkehr",
-    "zahlen"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Ferrari: Hohe Erwartungshaltung",
-     "p": "Der Aktionär",
-     "h": 0.0
-    },
-    {
-     "t": "Weihnachtsgeld für Lego ausgeben? Hier gibt’s 15 Prozent Extra-Rabatt, Ferrari landet bei –43 Prozent",
-     "p": "inside digital",
-     "h": 0.3
-    },
-    {
-     "t": "Ferrari-Aktie: Knappheit und Preissetzungsmacht sollen das Gewinnwachstum tragen",
-     "p": "aktien.news",
-     "h": 0.5
-    },
-    {
-     "t": "Ferrari Aktie: 2026 steht ein Plus von rund 22%",
-     "p": "AktienCheck.de",
-     "h": 0.7
-    },
-    {
-     "t": "Lewis Hamilton in New York: Coffee-Run im Ferrari Amalfi",
-     "p": "Formel1.de",
-     "h": 0.9
-    }
-   ],
-   "bereich": "finanzen",
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
    "bereich": "news",
-   "thema": "Wettrüsten im Orbit: Nato rüstet sich gegen mögliche russische Atomwaffen im All",
-   "kategorie": "Geopolitik",
-   "score": 18.0,
-   "urgency": "HEUTE",
-   "sources": 12,
-   "trend": [],
+   "thema": "Wirtschaft gegen Merz: „Nicht geliefert“: Unternehmer unzufrieden mit Regierung",
+   "kategorie": "Politik Deutschland",
+   "score": 17.6,
+   "urgency": "EIL",
+   "sources": 6,
+   "trend": [
+    "X-Trend: Wirtschaftsweisen"
+   ],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "russisch",
-    "nato",
-    "atomwaff",
-    "rüstet",
-    "möglich",
-    "orbit",
-    "wettrüst",
-    "ukraine-k"
+    "geliefert",
+    "unternehm",
+    "rnehm",
+    "wirtschaf",
+    "fried",
+    "unzufried",
+    "regierung",
+    "merz"
    ],
    "stichworte": [
-    "russische",
-    "Nato",
-    "Atomwaffen",
-    "rüstet",
-    "mögliche",
-    "Orbit"
+    "geliefert",
+    "Unternehmer",
+    "Wirtschaft",
+    "unzufrieden"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Russische Atomwaffe im All: Nato bereitet sich auf Bedrohung vor",
-     "p": "Around Prague",
-     "h": 3.3
+     "t": "„Nicht geliefert“: Unternehmer rechnen mit Merz und SPD ab – Wirtschaft wendet sich zunehmend ab",
+     "p": "Merkur.de",
+     "h": 2.1
     },
     {
-     "t": "Atomwaffen im All: Nato rüstet gegen russische Pläne – was heißt das für Rüstungsaktien?",
-     "p": "AktienCheck.de",
-     "h": 5.4
+     "t": "„Nicht geliefert“: 90 Prozent der Unternehmer sind unzufrieden mit Merz-Regierung",
+     "p": "Der Tagesspiegel",
+     "h": 9.8
+    },
+    {
+     "t": "Wirtschaft gegen Merz: „Nicht geliefert“: Unternehmer unzufrieden mit Regierung",
+     "p": "www.agrarzeitung.de",
+     "h": 11.1
+    },
+    {
+     "t": "«Nicht geliefert»: Unternehmer unzufrieden mit Regierung",
+     "p": "WELT",
+     "h": 11.5
+    },
+    {
+     "t": "Wirtschaft rechnet mit der Regierung Merz ab",
+     "p": "GMX",
+     "h": 12.1
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Nach bisherigen Erkenntnissen: Bundesregierung hält US-Angriff auf Kuba für völkerrechtswidrig",
+   "kategorie": "Politik Deutschland",
+   "score": 17.6,
+   "urgency": "EIL",
+   "sources": 6,
+   "trend": [
+    "X-Trend: Kuba",
+    "X-Trend: Völkerrecht"
+   ],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
+   "kleinteilig": false,
+   "tokens": [
+    "kuba",
+    "bundesreg",
+    "us-angrif",
+    "gierung",
+    "völkerrec",
+    "hält",
+    "swidrig",
+    "anziert"
+   ],
+   "stichworte": [
+    "Kuba",
+    "Bundesregierung",
+    "US-Angriff",
+    "völkerrechtswidrig",
+    "hält"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Nach bisherigen Erkenntnissen: Bundesregierung hält US-Angriff auf Kuba für völkerrechtswidrig",
+     "p": "n-tv.de",
+     "h": 0.5,
+     "u": "https://www.n-tv.de/politik/Bundesregierung-haelt-US-Angriff-auf-Kuba-fuer-voelkerrechtswidrig-id31689959.html"
+    },
+    {
+     "t": "Berlin - Bundesregierung bekräftigt Zweifel an Völkerrechts-Konformität von US-Angriff auf Kuba",
+     "p": "Deutschlandfunk",
+     "h": 3.0
+    },
+    {
+     "t": "Bundesregierung distanziert sich deutlich vom US-Angriff auf Kuba",
+     "p": "tagesschau.de",
+     "h": 4.5,
+     "u": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html"
+    },
+    {
+     "t": "Bundesregierung kritisiert US-Angriff auf Kuba: Keine völkerrechtliche Grundlage",
+     "p": "DIE ZEIT",
+     "h": 6.0
+    },
+    {
+     "t": "Bundesregierung kritisiert US-Angriff auf Kuba: Keine völkerrechtliche Grundlage - Panorama - SZ.de",
+     "p": "SZ.de",
+     "h": 6.0
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "NATO rechnet mit russischen Atomwaffen im All – Rutte will Moskau „immer einen Schritt voraus“ bleiben",
+   "kategorie": "Geopolitik",
+   "score": 18.0,
+   "urgency": "HEUTE",
+   "sources": 13,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "nato",
+    "russisch",
+    "atomwaff",
+    "rüstet",
+    "möglich",
+    "rutte",
+    "schritt",
+    "bereitet"
+   ],
+   "stichworte": [
+    "Nato",
+    "russische",
+    "Atomwaffen",
+    "rüstet",
+    "mögliche",
+    "Rutte"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "NATO rechnet mit russischen Atomwaffen im All – Rutte will Moskau „immer einen Schritt voraus“ bleiben",
+     "p": "op-online.de",
+     "h": 4.2
+    },
+    {
+     "t": "Angst vor russischer Atomwaffe im All: Die Nato bereitet sich auf den Ernstfall vor",
+     "p": "Tages-Anzeiger",
+     "h": 5.7
+    },
+    {
+     "t": "Wettrüsten im Orbit: Nato rüstet sich gegen mögliche russische Atomwaffen im All",
+     "p": "Der Tagesspiegel",
+     "h": 6.4
     },
     {
      "t": "Nato rüstet sich gegen mögliche russische Atomwaffen im All",
-     "p": "Watson",
+     "p": "Der Patriot",
      "h": 6.5
     },
     {
-     "t": "Nato rüstet sich gegen mögliche russische Atomwaffen im All I Ukraine-Krieg",
-     "p": "T-Online",
-     "h": 8.9
-    },
-    {
-     "t": "Nato rüstet sich für mögliche russische Atomwaffen im All",
-     "p": "upday News",
-     "h": 9.4
+     "t": "Nato rüstet sich gegen mögliche russische Atomwaffen im All",
+     "p": "Badische Zeitung",
+     "h": 6.5
     }
    ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "company": "Microsoft",
+   "score": 24.8,
+   "urgency": "HEUTE",
+   "sources": 34,
+   "keywords": [
+    "justiz",
+    "marke_im_wandel",
+    "uebernahme"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Microsoft Aktie News: Microsoft tendiert am Mittwochabend auf rotem Terrain",
+     "p": "finanzen.ch",
+     "h": 0.7
+    },
+    {
+     "t": "SpaceX zieht es zum Mond, NHTSA erhöht den Druck auf Tesla, Moderna siegt vor Gericht und Microsoft zweifelt am Nutzen von KI für die Mensch",
+     "p": "NTG24",
+     "h": 0.8
+    },
+    {
+     "t": "Milliardenkampf um KI: Warum Anthropic für Microsoft und OpenAI zur Gefahr werden könnte",
+     "p": "Business Insider Deutschland",
+     "h": 1.1
+    },
+    {
+     "t": "Oracle gegen Microsoft: Welche KI-Aktie bietet das bessere Risiko-Rendite-Verhältnis?",
+     "p": "aktien.news",
+     "h": 1.5
+    },
+    {
+     "t": "KI überholt uns 2027: Microsoft-Chef warnt vor Horror-Zukunft",
+     "p": "oe24",
+     "h": 1.5
+    }
+   ],
+   "bereich": "finanzen",
    "gross": true,
    "passt_zur_reihe": false
   },
@@ -147,54 +270,54 @@
    "bereich": "news",
    "thema": "»Dinosaurier des Jahres«: Nabu verleiht Bundesregierung Negativpreis für Energiepolitik",
    "kategorie": "Politik Deutschland",
-   "score": 17.1,
+   "score": 18.8,
    "urgency": "HEUTE",
-   "sources": 8,
+   "sources": 10,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
+    "politik",
+    "dinosauri",
+    "sauri",
+    "energiepo",
     "gierung",
     "bundesreg",
-    "energiepo",
-    "politik",
     "ivprei",
-    "negativpr",
-    "dinosauri",
-    "sauri"
+    "negativpr"
    ],
    "stichworte": [
-    "Bundesregierung",
+    "Dinosaurier",
     "Energiepolitik",
-    "Negativpreis"
+    "Bundesregierung"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Auszeichnung für Regierung Merz als Dinosaurier der Energiepolitik",
+     "p": "Frankfurter Rundschau",
+     "h": 5.2
+    },
+    {
+     "t": "Dinosaurier des Jahres – Ohne gute Vorsätze in der Umweltpolitik",
+     "p": "nd-aktuell.de",
+     "h": 5.8
+    },
+    {
      "t": "Bundesregierung bekommt wegen Energiepolitik Dinosaurier des Jahres 2026",
      "p": "top agrar",
-     "h": 1.8
+     "h": 9.3
     },
     {
      "t": "»Dinosaurier des Jahres«: Nabu verleiht Bundesregierung Negativpreis für Energiepolitik",
      "p": "DIE ZEIT",
-     "h": 4.5
+     "h": 12.0
     },
     {
      "t": "Negativpreis für Bundesregierung: Nabu kritisiert Energiepolitik mit „Dinosaurier des Jahres“",
      "p": "WELT",
-     "h": 4.6
-    },
-    {
-     "t": "„Dinosaurier des Jahres“: NABU kürt Bundesregierung mit Negativpreis",
-     "p": "Südkurier",
-     "h": 5.2
-    },
-    {
-     "t": "„Dinosaurier des Jahres“: NABU kürt Bundesregierung mit Negativpreis",
-     "p": "Allgäuer Zeitung",
-     "h": 5.2
+     "h": 12.1
     }
    ],
    "gross": true,
@@ -202,115 +325,60 @@
   },
   {
    "bereich": "news",
-   "thema": "„Nicht geliefert“: 90 Prozent der Unternehmer sind unzufrieden mit Merz-Regierung",
-   "kategorie": "Politik Deutschland",
-   "score": 16.4,
-   "urgency": "HEUTE",
-   "sources": 8,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "unternehm",
-    "fried",
-    "rnehm",
-    "unzufried",
-    "geliefert",
-    "regierung",
-    "merz-regi",
-    "gierung"
-   ],
-   "stichworte": [
-    "Unternehmer",
-    "unzufrieden",
-    "geliefert",
-    "Regierung"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "„Nicht geliefert“: 90 Prozent der Unternehmer sind unzufrieden mit Merz-Regierung",
-     "p": "Tagesspiegel",
-     "h": 2.3
-    },
-    {
-     "t": "„Nicht geliefert“: Unternehmer unzufrieden mit Regierung",
-     "p": "www.agrarzeitung.de",
-     "h": 3.7
-    },
-    {
-     "t": "„Enttäuschend“: Deutsche Unternehmer rechnen mit Merz-Regierung ab",
-     "p": "Frankfurter Rundschau",
-     "h": 3.8
-    },
-    {
-     "t": "Neun von zehn Unternehmern sind mit der Merz-Regierung unzufrieden",
-     "p": "upday News",
-     "h": 6.5
-    },
-    {
-     "t": "90 Prozent der Unternehmen sind mit der Bundesregierung unzufrieden",
-     "p": "STERN.de",
-     "h": 6.6
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Steuererhöhungen: Wirtschaftsweise Achim Truger hält höhere Steuern bei Haushaltslöchern für kaum vermeidbar",
-   "kategorie": "Politik Deutschland",
-   "score": 14.9,
-   "urgency": "HEUTE",
+   "thema": "Böllerverkauf im Kinderzimmer: Polizei entdeckt 81.000 Feuerwerkskörper in Dortmunder Einfamilienhaus",
+   "kategorie": "Wissenschaft & Raumfahrt",
+   "score": 13.4,
+   "urgency": "WOCHE",
    "sources": 4,
    "trend": [
-    "X-Trend: Wirtschaftsweisen",
-    "X-Trend: Steuererhöhungen"
+    "X-Trend: Feuerwerk"
    ],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "wirtschaf",
-    "höher",
-    "sweis",
-    "hält",
-    "steu",
-    "steuererh",
-    "trug",
-    "vermeidba"
+    "feuerwerk",
+    "illegal",
+    "skörp",
+    "polizei",
+    "kinderzim",
+    "rzimm",
+    "einfamili",
+    "ienhau"
    ],
    "stichworte": [
-    "Wirtschaftsweiser",
-    "höhere",
-    "hält",
-    "Steuern",
-    "Steuererhöhung"
+    "Feuerwerkskörper",
+    "Illegales",
+    "Polizei",
+    "Kinderzimmer"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Bald höhere Mehrwertsteuer?: Wirtschaftsweiser hält Steuererhöhung für nahezu unumgänglich",
+     "t": "Über 81.000 illegale Feuerwerkskörper! 18-Jähriger soll aus Kinderzimmer damit gehandelt haben",
+     "p": "RTL.de",
+     "h": 3.3
+    },
+    {
+     "t": "Illegaler Handel: 81.000 Feuerwerkskörper in Keller von Einfamilienhaus entdeckt",
+     "p": "faz.net",
+     "h": 4.2,
+     "u": "https://www.faz.net/aktuell/gesellschaft/ungluecke/illegale-feuerwerkskoerper-18-jaehriger-lagerte-81-000-boeller-im-keller-201816537.html"
+    },
+    {
+     "t": "Böllerverkauf im Kinderzimmer: Polizei entdeckt 81.000 Feuerwerkskörper in Dortmunder Einfamilienhaus",
      "p": "n-tv.de",
-     "h": 2.6,
-     "u": "https://www.n-tv.de/politik/Wirtschaftsweiser-haelt-Steuererhoehung-fuer-nahezu-unumgaenglich-id31689141.html"
+     "h": 4.2,
+     "u": "https://www.n-tv.de/panorama/Polizei-entdeckt-81-000-Feuerwerkskoerper-in-Dortmunder-Einfamilienhaus-id31690366.html"
     },
     {
-     "t": "Steuererhöhungen: Wirtschaftsweise Achim Truger hält höhere Steuern bei Haushaltslöchern für kaum vermeidbar",
-     "p": "Manager Magazin",
-     "h": 5.0
+     "t": "Illegales Feuerwerk in Italien: Polizei vernichtet tonnenweise Schmuggelböller",
+     "p": "BILD",
+     "h": 6.7
     },
     {
-     "t": "Wirtschaftsweiser Truger erwartet höhere Steuern",
-     "p": "tagesschau.de",
-     "h": 5.6,
-     "u": "https://www.tagesschau.de/wirtschaft/konjunktur/truger-steuererhoehungen-100.html"
-    },
-    {
-     "t": "Steuern: Wirtschaftsweiser hält höhere Abgaben für kaum vermeidbar",
-     "p": "Spiegel",
+     "t": "Illegales Feuerwerk in Italien: Polizei vernichtet tonnenweise Schmuggelböller",
+     "p": "BILD",
      "h": 6.7
     }
    ],
@@ -319,183 +387,112 @@
   },
   {
    "bereich": "news",
-   "thema": "Nato-Rückzug auf Stand von 1997: Lawrow bekräftigt Maximalforderungen – Kiew reagiert spöttisch",
+   "thema": "„Weitere Fortschritte“: Pentagon sieht China für Taiwan-Invasion rüsten",
    "kategorie": "Geopolitik",
-   "score": 15.5,
-   "urgency": "HEUTE",
-   "sources": 5,
-   "trend": [],
+   "score": 12.9,
+   "urgency": "WOCHE",
+   "sources": 3,
+   "trend": [
+    "X-Trend: China"
+   ],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "lawrow",
-    "nato",
-    "kiew",
-    "reagiert",
-    "stand",
-    "halbier",
-    "spöttisch",
-    "maximalfo"
+    "china",
+    "pentago",
+    "taiwan-in",
+    "sieht",
+    "fortschri",
+    "weiter",
+    "chritt",
+    "zunehmend"
    ],
    "stichworte": [
-    "Lawrow",
-    "NATO",
-    "Kiew",
-    "reagiert",
-    "Stand",
-    "halbieren"
+    "China",
+    "Pentagon",
+    "Taiwan-Invasion",
+    "sieht",
+    "Fortschritte",
+    "Weitere"
    ],
-   "keywords": [
-    "rueckkehr"
-   ],
+   "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Nato-Rückzug auf Stand von 1997: Lawrow bekräftigt Maximalforderungen – Kiew reagiert spöttisch",
-     "p": "op-online.de",
-     "h": 3.2
+     "t": "Pentagon sieht China für Taiwan-Invasion zunehmend gerüstet",
+     "p": "spiegel.de",
+     "h": 0.2,
+     "u": "https://www.spiegel.de/ausland/pentagon-sieht-china-fuer-taiwan-invasion-zunehmend-geruestet-a-1e01a92f-ab0b-4fc7-bb49-b8db2b609f0a#ref=rss"
     },
     {
-     "t": "Lawrow fordert für die NATO den militärischen Stand von 1997",
-     "p": "Netz Trends",
-     "h": 15.2
+     "t": "„Weitere Fortschritte“: Pentagon sieht China für Taiwan-Invasion rüsten",
+     "p": "Audimax.de",
+     "h": 11.6
     },
     {
-     "t": "Für Kriegsende – Russland will NATO halbieren – Kiew reagiert mit Spott",
-     "p": "Heute",
-     "h": 16.4
-    },
-    {
-     "t": "Sergej Lawrow drängt auf Rückkehr der NATO zu ihrem Stand von 1997; 16 Mitglieder wären betroffen",
-     "p": "www.dukagjini.com",
-     "h": 19.6
-    },
-    {
-     "t": "Kiew reagiert schlagfertig: Lawrow will die Nato halbieren - 16 Staaten müssten raus",
+     "t": "\"Weitere Fortschritte\": Pentagon: China rüstet für mögliche Taiwan-Invasion auf",
      "p": "n-tv.de",
-     "h": 20.5
+     "h": 11.8
     }
    ],
    "gross": false,
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
   },
   {
    "bereich": "news",
-   "thema": "Nahost-Konflikt: Angriff auf Autotransporter nahe der Straße von Hormus",
+   "thema": "Ukraine-Krieg: Toter und Verletzte bei Angriffen kurz vor nächster Waffenruhe",
    "kategorie": "Geopolitik",
-   "score": 17.7,
+   "score": 19.8,
    "urgency": "HEUTE",
-   "sources": 9,
+   "sources": 14,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
    "kleinteilig": false,
    "tokens": [
-    "hormu",
-    "straß",
-    "tank",
-    "ukmto",
-    "meldet",
-    "angriff",
-    "nahe",
-    "autotrans"
-   ],
-   "stichworte": [
-    "Hormus",
-    "Straße",
-    "Tanker",
-    "UKMTO",
-    "meldet",
-    "Angriff"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Nahost-Konflikt: Angriff auf Autotransporter nahe der Straße von Hormus",
-     "p": "TAG24",
-     "h": 1.5
-    },
-    {
-     "t": "Behörde: Angriff auf Autotransporter nahe der Straße von Hormus Von dpa-AFX",
-     "p": "Investing.com Deutsch",
-     "h": 2.4
-    },
-    {
-     "t": "Iranische Revolutionsgarden: Zwei regelwidrige Öltanker östlich und westlich der Straße von Hormus explodiert",
-     "p": "وكالة سبأ",
-     "h": 6.0
-    },
-    {
-     "t": "UKMTO meldet, dass ein Tanker in der Straße von Hormus von einem unbekannten Geschoss getroffen wurde",
-     "p": "TradingView",
-     "h": 12.9
-    },
-    {
-     "t": "Straße von Hormus aktuell: UKMTO meldet Treffer auf Tanker",
-     "p": "DE.COM",
-     "h": 12.9
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Ukraine-Krieg: Mehr als 220 Bergleute nach russischem Angriff eingeschlossen",
-   "kategorie": "Geopolitik",
-   "score": 17.1,
-   "urgency": "HEUTE",
-   "sources": 8,
-   "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "kleinteilig": false,
-   "tokens": [
-    "bergleut",
-    "angriff",
-    "eingeschl",
-    "hloss",
     "waffenruh",
-    "russische",
+    "ukrain",
+    "angriff",
+    "kurz",
+    "russland",
+    "verletzt",
     "ukraine-k",
-    "tage"
+    "toter"
    ],
    "stichworte": [
-    "Bergleute",
-    "Angriff",
-    "eingeschlossen",
     "Waffenruhe",
-    "russischem"
+    "Ukraine",
+    "Angriffen",
+    "kurz",
+    "Russland",
+    "Verletzte"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Russen fliegen massive Angriffe: Mehr als 200 ukrainische Bergleute unter Tage eingeschlossen",
-     "p": "n-tv.de",
-     "h": 0.4,
-     "u": "https://www.n-tv.de/politik/Mehr-als-200-ukrainische-Bergleute-unter-Tage-eingeschlossen-id31689195.html"
+     "t": "Kurz vor Waffenruhe: Russland schlägt zu I Ukraine-Krieg",
+     "p": "T-Online",
+     "h": 0.4
     },
     {
-     "t": "Ukraine: Bergleute nach russischen Angriffen eingeschlossen",
-     "p": "dw.com",
-     "h": 1.1,
-     "u": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-rdf"
+     "t": "Kurz vor Waffenruhe: Russland schlägt zu I Ukraine-Krieg",
+     "p": "T-Online",
+     "h": 0.4
     },
     {
-     "t": "Angriff vor Waffenruhe: Mehr als 200 Bergleute sitzen unter Tage fest",
-     "p": "Newsflash24",
-     "h": 2.4
+     "t": "Tödliche Angriffe in Ukraine und Russland kurz vor geplanter Waffenruhe",
+     "p": "Yahoo Nachrichten",
+     "h": 3.2
     },
     {
-     "t": "Selenskyj-Geburtsort im Visier – Drama vor Waffenruhe: Über 220 Bergleute eingeschlossen",
-     "p": "Heute",
-     "h": 5.3
+     "t": "Kurz vor Waffenruhe: Ukraine und Russland melden Angriffe",
+     "p": "ORF",
+     "h": 3.7
     },
     {
-     "t": "Ukraine-Krieg: Mehr als 220 Bergleute nach russischem Angriff eingeschlossen",
-     "p": "spiegel.de",
-     "h": 5.7,
-     "u": "https://www.spiegel.de/ausland/ukrainekrieg-mehr-als-220-eingeschlossene-bergleute-nach-russischem-angriff-gemeldet-a-84b1ff46-d807-41a2-b373-df8789e0b94b#ref=rss"
+     "t": "Ukraine und Russland tauschen 1.400 Gefangene vor Waffenruhe",
+     "p": "AD HOC NEWS",
+     "h": 3.8
     }
    ],
    "gross": true,
