@@ -405,7 +405,7 @@
   "  Commons: kein freies Foto für File:Владимир Путин (17-04-2024).jpg (1 Treffer geprüft)"
  ],
  "stimme": "Google",
- "cover_ms": 3320,
+ "cover_ms": 1300,
  "story_video": true,
  "technik": {
   "ok": true,
@@ -429,5 +429,11 @@
   "run_id": "52807943425",
   "artifact": "reels-70",
   "ts": "2026-12-30T18:03:26+00:00"
+ },
+ "sichtkontrolle": {
+  "ok": true,
+  "probleme": [],
+  "durch": "claude",
+  "ts": "2026-12-30T18:04:23+00:00"
  }
 }
