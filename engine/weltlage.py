@@ -20,7 +20,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
 import globus as g
-from globus import H, W, WEISS, ease, einfuegen, feder, klemm, lage, lonlat, schatten, schrift, v3, weich, zwischen
+from globus import EFFEKT, H, W, WEISS, ease, einfuegen, feder, klemm, lage, lonlat, schatten, schrift, v3, weich, zwischen
 from regie import Bild, kleintext, nachweis, setze, wort
 
 FARBE = (255, 98, 84)     # Akzent der Reihe Geopolitik
@@ -54,7 +54,7 @@ class Weltlage:
             e["nachweis"] = next((x.nachweis for x in (e["foto"], e["objekt"]) if x), "")
             e["lines"] = sc.get("lines") if e["frage"] else None
             self.b.append(e)
-            if i:
+            if i and (EFFEKT > .5 or sc is not quellen[i - 1][0]):
                 self.sfx.append((e["von"] + .25, "plopp"))
         self.sz = [{"_ort": e["ort"]} for e in self.b]  # für globus.bilder: Flaggen vorab laden
         self._kamera()
@@ -82,9 +82,9 @@ class Weltlage:
                     lon, lat, d = (lon + 2 * o["punkt"][0]) / 3, (lat + 2 * o["punkt"][1]) / 3, d * .8
                 z = (lon, lat, d, 42 - 18 * min(1, d), 1190 if e["objekt"] else 640 if e["foto"] else 960)
             s = 1 if i % 2 else -1
-            weg = s * (2 if e["objekt"] else 5) * z[2]
+            weg = s * (2 if e["objekt"] else 5) * EFFEKT * z[2]
             self.k.append((e["von"] - (FLUG * .45 if i else 0), (z[0] - weg / 2, *z[1:]),
-                           (z[0] + weg / 2, z[1] + 1.5 * z[2], z[2] * .86, z[3] + 5, z[4])))
+                           (z[0] + weg / 2, z[1] + 1.5 * EFFEKT * z[2], z[2] * (1 - .14 * EFFEKT), z[3] + 5 * EFFEKT, z[4])))
 
     def kamera(self, t):
         i = max(j for j, k in enumerate(self.k) if j == 0 or k[0] <= t)
@@ -97,7 +97,7 @@ class Weltlage:
         z = ruhe(i, t)
         if i == 0:  # Anflug aus dem All
             s = weich(t / 1.9)
-            start = (z[0] - 38, z[1] - 14, 1.9, 4, 1420)
+            start = (z[0] - 38 * EFFEKT, z[1] - 14 * EFFEKT, 1.9, 4, 1420)
             z = [start[0] + (z[0] - start[0]) * s, start[1] + (z[1] - start[1]) * s,
                  math.exp(math.log(start[2]) * (1 - s) + math.log(z[2]) * s), start[3] + (z[3] - start[3]) * s,
                  start[4] + (z[4] - start[4]) * s]
@@ -107,7 +107,7 @@ class Weltlage:
             w = math.acos(max(-1.0, min(1.0, float(A @ B))))
             lon, lat = lonlat(zwischen(A, B, s))
             hoch = math.sin(math.pi * s)
-            z = [lon, lat, math.exp(math.log(v[2]) * (1 - s) + math.log(z[2]) * s) * (1 + min(1.6, w) * .6 * hoch),
+            z = [lon, lat, math.exp(math.log(v[2]) * (1 - s) + math.log(z[2]) * s) * (1 + min(1.6, w) * .6 * EFFEKT * hoch),
                  (v[3] * (1 - s) + z[3] * s) * (1 - .4 * min(1, w) * hoch), v[4] * (1 - s) + z[4] * s]
         return g.Kamera(z[0], z[1], min(z[2], 3.2), z[3], z[4])
 
@@ -167,7 +167,7 @@ class Weltlage:
             p = (t - von) / .2
             if p > 0:
                 f = schrift(z, 850, 95)
-                setze(a, wort(e["zahl"], z, WEISS, None, 8), (W - f.getlength(e["zahl"])) / 2, 1130, z, 1.5 - .5 * ease(p), klemm(p * 3) * klemm(rest / .2))
+                setze(a, wort(e["zahl"], z, WEISS, None, 8), (W - f.getlength(e["zahl"])) / 2, 1130, z, 1 + .5 * EFFEKT * (1 - ease(p)), klemm(p * 3) * klemm(rest / .2))
 
     def _linien(self, a, K):
         """Feine Ländergrenzen auf der sichtbaren Halbkugel."""
@@ -225,7 +225,7 @@ class Weltlage:
                     p = (t - tw + .06) / .16 if t > .9 or gr[-1] is not self.b[0]["sub"][0] or n else 1
                     hell = w.strip(".,;:!?").lower() in e["wichtig"]
                     if p > 0:
-                        setze(a, wort(w, z, FARBE if hell else WEISS, None, 4), x, TEXT_Y + n * z * 1.12 + (1 - ease(p)) * 16, z, 1, ease(p))
+                        setze(a, wort(w, z, FARBE if hell else WEISS, None, 4), x, TEXT_Y + n * z * 1.12 + (1 - ease(p)) * 16 * EFFEKT, z, 1, ease(p))
                     x += f.getlength(w) + sp
         q = list(e["lines"] or ([e["quelle"]] if e["quelle"] else [])) + ([e["nachweis"]] if e["nachweis"] else [])
         if q:
@@ -313,7 +313,7 @@ def ring(a, K, ort, u, groesse):
     r = np.cross(M, q)
     w = np.linspace(0, 2 * math.pi, 73)
     lay = np.zeros((H // 2, W // 2), np.uint8)
-    for n in range(2):
+    for n in range(2 if EFFEKT > .5 else 1):   # abgeschwächt: ein Ring statt zwei
         p = (u - n * .35) / 1.5
         if not 0 < p < 1:
             continue
@@ -324,7 +324,7 @@ def ring(a, K, ort, u, groesse):
         if z.min() <= .01 or (X @ K.P < 1.0).any():
             continue
         x = np.stack([W / 2 + K.f * (d @ K.x) / z, K.cy - K.f * (d @ K.y) / z], 1)
-        cv2.polylines(lay, [np.clip(x * 4, -20000, 20000).astype(np.int32)], True, int(255 * (1 - p)), 4 if n == 0 else 2, cv2.LINE_AA, 3)
+        cv2.polylines(lay, [np.clip(x * 4, -20000, 20000).astype(np.int32)], True, int(255 * (.4 + .6 * EFFEKT) * (1 - p)), 4 if n == 0 else 2, cv2.LINE_AA, 3)
     return leuchten(a, lay, LICHT)
 
 

@@ -39,6 +39,18 @@ def ease(p):
     return 1 - (1 - klemm(p)) ** 3
 
 
+def _effekte():
+    """Stärke der Effekte: REEL_EFFEKTE oder config.json -> effekte.staerke (1 = voll, 0 = fast ruhig)."""
+    wert = os.environ.get("REEL_EFFEKTE")
+    if wert is None:
+        with open(os.path.join(HERE, "..", "config.json"), encoding="utf-8") as f:
+            wert = (json.load(f).get("effekte") or {}).get("staerke", 1.0)
+    return klemm(float(wert))
+
+
+EFFEKT = _effekte()
+
+
 def weich(p):
     p = klemm(p)
     return p * p * p * (p * (6 * p - 15) + 10)

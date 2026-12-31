@@ -20,7 +20,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 import globus as g
 from ausgabe import Film, filmbild, serif, zitat
-from globus import ASSETS, H, W, ease, einfuegen, feder, klemm, schatten, schrift, umbruch, weich
+from globus import ASSETS, EFFEKT, H, W, ease, einfuegen, feder, klemm, schatten, schrift, umbruch, weich
 from regie import Bild, nur_wort
 from weltlage import ableiten
 
@@ -307,7 +307,7 @@ class Pinnwand:
             tief = 1660 - (s["quelle"].shape[0] if s["quelle"] is not None else 0)
             s["block"] = untertitel([(-1.0, x) for _, x in w] if n == 0 else w, wichtig, 1200, min(1560, tief - 10))
             self.b.append(s)
-            if n:
+            if n and (EFFEKT > .5 or sc is not quellen[n - 1][0]):
                 self.sfx.append((b["start"], "plopp"))
         self.plaetze = platz
         # Mitte: Papierkarte oder Titelblatt
@@ -379,7 +379,8 @@ class Pinnwand:
                 e = ((x0 + x1) / 2, (y0 + y1) / 2 - 60, ganz, .8)
             else:
                 x, y = s["mitte"]
-                a, e = (x - 26 * v, y + 14, .98, -1.4 * v), (x + 26 * v, y - 10, 1.10, .8 * v)
+                a, e = (x - 26 * EFFEKT * v, y + 14 * EFFEKT, 1.04 - .06 * EFFEKT, -1.4 * EFFEKT * v), \
+                    (x + 26 * EFFEKT * v, y - 10 * EFFEKT, 1.04 + .06 * EFFEKT, .8 * EFFEKT * v)
             self.k.append((a, e))
 
     def kamera(self, t):
@@ -392,15 +393,15 @@ class Pinnwand:
         z = ruhe(i, t)
         if i == 0:
             q = ease(klemm(t / .9))
-            return (*z[:2], z[2] * (1.16 - .16 * q), z[3] - 2 * (1 - q), 0, 0, 0, 0)
+            return (*z[:2], z[2] * (1 + .16 * EFFEKT * (1 - q)), z[3] - 2 * EFFEKT * (1 - q), 0, 0, 0, 0)
         q = klemm((t - self.b[i]["von"] + FLUG * .55) / FLUG)
         if q >= 1 or self.k[i] == self.k[i - 1]:
             return (*z, 0, 0, 0, 0)
         v, s = ruhe(i - 1, t), weich(q)
         dx, dy, hoch = z[0] - v[0], z[1] - v[1], math.sin(math.pi * s)
-        zoom = math.exp(math.log(v[2]) * (1 - s) + math.log(z[2]) * s) * (1 - (.26 if not self.b[i]["frage"] else 0) * hoch)
+        zoom = math.exp(math.log(v[2]) * (1 - s) + math.log(z[2]) * s) * (1 - (.26 if not self.b[i]["frage"] else 0) * EFFEKT * hoch)
         return (v[0] + dx * s, v[1] + dy * s, zoom, v[3] + (z[3] - v[3]) * s,
-                hoch * max(-1, min(1, dx / DX)) * .20, hoch * max(-1, min(1, dy / DY)) * .20, dx * hoch, dy * hoch)
+                hoch * max(-1, min(1, dx / DX)) * .20 * EFFEKT, hoch * max(-1, min(1, dy / DY)) * .20 * EFFEKT, dx * hoch, dy * hoch)
 
     @staticmethod
     def matrix(k):
@@ -433,7 +434,7 @@ class Pinnwand:
         s = self.b[i]
         weit = weich((t - next((x["von"] for x in self.b if x["frage"]), 1e9) + .3) / .6)
         a = cv2.multiply(a, licht(), scale=(1.22 + .2 * weit) / 255)
-        ruck = int(min(30, math.hypot(k[6], k[7]) / 38))
+        ruck = int(min(30, math.hypot(k[6], k[7]) / 38 * EFFEKT))
         if ruck > 1:       # Bewegungsunschärfe in Flugrichtung
             kern = np.zeros((ruck * 2 + 1,) * 2, np.float32)
             wk = math.atan2(k[7], k[6])
@@ -447,7 +448,7 @@ class Pinnwand:
                 v = t - wo["von"] + .05
                 if v > 0:
                     e = ease(v / .16)
-                    einfuegen(a, wo["im"], wo["x"], wo["y"] + (1 - e) * (40 if wo["ist"] else 26), e)
+                    einfuegen(a, wo["im"], wo["x"], wo["y"] + (1 - e) * (40 if wo["ist"] else 26) * EFFEKT, e)
         if s["folgen"]:
             v = t - s["von"] - .15
             if v > 0:
@@ -473,10 +474,10 @@ class Pinnwand:
         im, gr, al, rot, y = o["im"], 1.0, 1.0, o["rot"], o["y"]
         if o["wie"] == "fall":
             e = ease(v / .4)
-            gr, al, rot = 1.35 - .35 * e, klemm(v / .12), rot + 9 * (1 - e)
+            gr, al, rot = 1 + .35 * EFFEKT * (1 - e), klemm(v / .12), rot + 9 * EFFEKT * (1 - e)
         elif o["wie"] == "schlag":
             e = ease(v / .18)
-            gr, al = 1.7 - .7 * e, klemm(v / .06)
+            gr, al = 1 + .7 * EFFEKT * (1 - e), klemm(v / .06)
         h, w = im.shape[:2]
         c, s = math.cos(math.radians(rot)) * gr, math.sin(math.radians(rot)) * gr
         L = np.array([[c, -s, o["x"]], [s, c, y], [0, 0, 1.0]]) @ np.array([[1, 0, -w / 2], [0, 1, -h / 2], [0, 0, 1.0]])
