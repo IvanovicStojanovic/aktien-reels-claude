@@ -1,0 +1,225 @@
+{
+ "id": "stil-blau-ruhig",
+ "stil": "blau",
+ "company": "Merz und die Neujahrsansprache",
+ "bereich": "news",
+ "reihe": "erklaert",
+ "caption": "„Seien wir geduldig, wenn die Demokratie Zeit braucht“: Das sagt Friedrich Merz in seiner Neujahrsansprache, die heute Abend im Fernsehen läuft. Der Text ist vorab bekannt.\n\nDie Arbeitgeber hatten schon am Mittwoch ein anderes Bild gezeichnet. In einer Forsa-Umfrage für ihren Verband BDA sind neun von zehn Unternehmen weniger oder gar nicht zufrieden mit der Bundesregierung. Arbeitgeberpräsident Rainer Dulger sagt, die Koalition habe einmal mehr nicht geliefert.\n\nVize-Regierungssprecher Sebastian Hille hält dagegen: Die Koalition sei produktiv, entscheidungswillig und entscheidungsfähig.\n\nReicht dir das Tempo der Regierung?\n\nQuellen: ZDFheute, dpa, t-online, Handelsblatt, Forsa-Umfrage für die BDA\nStand: Donnerstagmorgen. Mit KI erstellt.\nTitelbild: Foto von European People's Party · CC BY 2.0 · Wikimedia Commons\n\n#news #politik #merz #neujahrsansprache #wirtschaft #bundesregierung #deutschland",
+ "spec": {
+  "tag": "Politik · Regierung",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Kurz erklärt",
+    "accent": "amber",
+    "text": "Merz bittet um *Geduld*. Die Wirtschaft ist *unzufrieden*.",
+    "bg": {
+     "wiki": "Friedrich Merz",
+     "query": "Friedrich Merz",
+     "person": true,
+     "commons": "File:Friedrich Merz, EPP Political Assembly, 04-05 May, Munich (cropped).jpg",
+     "kind": "photo"
+    },
+    "source": "Quellen: ZDFheute, dpa",
+    "beats": [
+     {
+      "say": "Merz bittet die Deutschen um Geduld.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Friedrich Merz",
+       "query": "Friedrich Merz",
+       "person": true,
+       "commons": "File:Friedrich Merz, EPP Political Assembly, 04-05 May, Munich (cropped).jpg"
+      },
+      "film": {
+       "commons": "File:Conversation with Friedrich Merz, Leader of the Opposition, Federal Assembly of Germany - Davos 2025.webm",
+       "ab": 93.6,
+       "person": true
+      },
+      "wichtig": "geduld",
+      "schild": {
+       "text": "Friedrich Merz",
+       "sub": "Bundeskanzler, CDU"
+      }
+     },
+     {
+      "say": "Doch große Teile der Wirtschaft sind unzufrieden.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:1210-10~082 - Pott Duisburg Stahlwerk Hochofenbetrieb Schwelgern (cropped).jpg",
+       "query": "Stahlwerk Duisburg"
+      },
+      "film": {
+       "vorrat": "berlin-hochhaus",
+       "nur": "grund"
+      },
+      "wichtig": "unzufrieden"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "In vielen kleinen Schritten",
+    "media": {
+     "commons": "File:2024-08-21 Event, CDU, Wahlkampf mit Friedrich Merz in Erfurt 2024 STP 3111 by Stepro.jpg",
+     "query": "Friedrich Merz",
+     "person": true,
+     "kind": "photo"
+    },
+    "source": "Quellen: ZDFheute, t-online",
+    "beats": [
+     {
+      "say": "Die Demokratie brauche Zeit, sagt er in seiner Neujahrsansprache.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:2024-08-21 Event, CDU, Wahlkampf mit Friedrich Merz in Erfurt 2024 STP 3111 by Stepro.jpg",
+       "query": "Friedrich Merz",
+       "person": true
+      },
+      "film": {
+       "commons": "File:Conversation with Friedrich Merz, Leader of the Opposition, Federal Assembly of Germany - Davos 2025.webm",
+       "ab": 161,
+       "person": true
+      },
+      "wichtig": "zeit"
+     },
+     {
+      "say": "Die Ziele erreiche man in vielen kleinen Schritten.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Brandenburger Tor abends.jpg",
+       "query": "Brandenburger Tor"
+      },
+      "film": {
+       "vorrat": "berlin-mitte",
+       "nur": "grund"
+      },
+      "wichtig": "kleinen schritten"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Neun von zehn Unternehmen",
+    "media": {
+     "commons": "File:Wolfsburg, Volkswagenwerk -- 2009 -- 0822.jpg",
+     "query": "Volkswagenwerk Wolfsburg",
+     "kind": "photo"
+    },
+    "source": "Quelle: Forsa-Umfrage für die BDA",
+    "beats": [
+     {
+      "say": "Wie zufrieden sind die Unternehmen?",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Wolfsburg, Volkswagenwerk -- 2009 -- 0822.jpg",
+       "query": "Volkswagenwerk Wolfsburg"
+      },
+      "film": {
+       "vorrat": "berlin-strassen",
+       "nur": "grund"
+      },
+      "wichtig": "unternehmen"
+     },
+     {
+      "say": "Neun von zehn sind mit der Regierung weniger oder gar nicht zufrieden.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Bundeskanzleramt (Berlin)",
+       "query": "Bundeskanzleramt Berlin"
+      },
+      "film": {
+       "vorrat": "berlin-museum",
+       "nur": "grund"
+      },
+      "wichtig": "neun von zehn"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "„nicht geliefert“",
+    "media": {
+     "commons": "File:Haus der Deutschen Wirtschaft.jpg",
+     "query": "Haus der Deutschen Wirtschaft Berlin",
+     "kind": "photo"
+    },
+    "source": "Quellen: dpa, t-online",
+    "beats": [
+     {
+      "say": "Arbeitgeberpräsident Dulger sagt, die Koalition habe einmal mehr nicht geliefert.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Haus der Deutschen Wirtschaft.jpg",
+       "query": "Haus der Deutschen Wirtschaft Berlin"
+      },
+      "film": {
+       "vorrat": "zeitungsdruck",
+       "nur": "grund"
+      },
+      "wichtig": "nicht geliefert"
+     },
+     {
+      "say": "Ein Regierungssprecher hält dagegen... die Koalition sei produktiv.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Bundestag Plenarsaal 24.06.2023 2.jpg",
+       "query": "Bundestag Plenarsaal"
+      },
+      "film": {
+       "vorrat": "berlin-fernsehturm",
+       "nur": "grund"
+      },
+      "wichtig": "produktiv"
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Hast du noch Geduld mit der Regierung?",
+    "bg": {
+     "commons": "File:Berlin Reichstag BW 1.jpg",
+     "query": "Reichstag Berlin",
+     "kind": "photo"
+    },
+    "lines": [
+     "Quellen: ZDFheute, dpa, t-online, Handelsblatt, Forsa/BDA",
+     "Stand: Donnerstagmorgen",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Hast du noch Geduld mit der Regierung?",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Berlin Reichstag BW 1.jpg",
+       "query": "Reichstag Berlin"
+      },
+      "film": {
+       "vorrat": "berlin-mitte",
+       "nur": "grund"
+      },
+      "wichtig": "geduld"
+     },
+     {
+      "say": "Folg uns, dann verpasst du den Reformstreit nicht.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Friedrich Merz",
+       "query": "Friedrich Merz",
+       "person": true,
+       "commons": "File:Friedrich Merz, EPP Political Assembly, 04-05 May, Munich (cropped).jpg"
+      },
+      "film": {
+       "vorrat": "berlin-strassen",
+       "nur": "grund"
+      },
+      "wichtig": "folg"
+     }
+    ]
+   }
+  ]
+ }
+}
