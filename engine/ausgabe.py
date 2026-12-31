@@ -28,6 +28,7 @@ NACHT, TIEF = (7, 12, 32), (12, 24, 66)
 BLAU, HELL = (44, 104, 255), (126, 174, 255)
 PAPIER, TINTE = (246, 242, 233), (14, 18, 34)
 FAHRT = .62
+STRICH = round(7 * EFFEKT)    # halbe Breite der blauen Kante bei der Kamerafahrt
 RICHTUNG = ((1, 0), (0, 1), (1, 0), (0, -1))
 RAND = 60
 
@@ -256,12 +257,14 @@ class Ausgabe:
             self._seite(s, sc, q, bild, vorn, film, vorn is letztes and n > 0, n)
             letztes = vorn if vorn is bild else letztes or bild
             self.s.append(s)
+        if EFFEKT <= .5:  # abgeschwächt: Ton nur, wenn eine neue Szene beginnt
+            weg = {b["von"] for a, b in zip(self.s, self.s[1:]) if a["szene"] == b["szene"]}
+            self.sfx = [x for x in self.sfx if x[0] not in weg]
 
     # ---- Seite aufbauen
     def _seite(self, s, sc, q, foto, bild, film, gleich, n):
         """bild steht im Rahmen (Foto oder Film), film läuft im Hintergrund, ohne Film fährt dort das Foto."""
         an, w = (s["von"] - .28 if n else -9), s["w"]
-        szene_neu = not self.s or self.s[-1]["szene"] != s["szene"]
         name = (q.get("schild") or {}).get("text", "")
         art = "frage" if sc["type"] == "question" else "zahl" if q.get("zahl") else "zitat" if zitat(sc, w) else "foto"
         s["art"] = art
@@ -340,22 +343,26 @@ class Ausgabe:
             y0 = 1185
         # Der erste Satz steht schon im ersten Bild.
         s["block"] = bloecke([(-1.0, x) for _, x in w] if n == 0 else w, wichtig, y0, unten, smax)
-        if n and (EFFEKT > .5 or szene_neu):  # abgeschwächt: Ton nur, wenn eine neue Szene beginnt
+        if n:
             self.sfx.append((s["von"], "plopp"))
 
     # ---- Bild
     def bild(self, t):
         i = max(j for j, s in enumerate(self.s) if j == 0 or s["von"] - FAHRT * .5 <= t)
         s = self.s[i]
+        if i and EFFEKT <= .5 and self.s[i - 1]["szene"] == s["szene"] and not getattr(self, "wechsel", ""):
+            # abgeschwächt: in einer Szene nur weich überblenden, fertig vor dem ersten neuen Wort
+            q = weich((t - s["von"] + FAHRT * .5) / .28)
+            a = self._seite_zeichnen(s, t, 0, 0)
+            if q < 1:
+                a = cv2.addWeighted(self._seite_zeichnen(self.s[i - 1], t, 0, 0), 1 - q, a, q, 0)
+            self._kopf(a, s, t)
+            return a
         q = weich((t - s["von"] + FAHRT * .5) / FAHRT) if i else 1.0
         if q >= 1:
             a = self._seite_zeichnen(s, t, 0, 0)
-        elif EFFEKT <= .5 and self.s[i - 1]["szene"] == s["szene"]:  # abgeschwächt: in einer Szene nur weich überblenden
-            # fertig, bevor das erste neue Wort kommt, sonst liegen alter und neuer Text übereinander
-            q = weich((t - s["von"] + FAHRT * .5) / .28)
-            a = cv2.addWeighted(self._seite_zeichnen(self.s[i - 1], t, 0, 0), 1 - q, self._seite_zeichnen(s, t, 0, 0), q, 0)
         else:  # Kamera fährt: alte Seite hinaus, neue herein
-            v, strich = self.s[i - 1], round(7 * EFFEKT)
+            v = self.s[i - 1]
             dx, dy = s["x"] - v["x"], s["y"] - v["y"]
             dx, dy = (W if dx else 0), (H if dy > 0 else -H if dy < 0 else 0)
             a = self._seite_zeichnen(v, t, -dx * q, -dy * q)
@@ -363,14 +370,14 @@ class Ausgabe:
             if dx:
                 x = int(W * (1 - q))
                 a[:, x:] = b[:, x:]
-                cv2.rectangle(a, (x - strich, 0), (x + strich, H), BLAU, -1)
+                cv2.rectangle(a, (x - STRICH, 0), (x + STRICH, H), BLAU, -1)
             else:
                 y = int(H * (1 - q)) if dy > 0 else int(H * q)
                 if dy > 0:
                     a[y:] = b[y:]
                 else:
                     a[:y] = b[:y]
-                cv2.rectangle(a, (0, y - strich), (W, y + strich), BLAU, -1)
+                cv2.rectangle(a, (0, y - STRICH), (W, y + STRICH), BLAU, -1)
             n = 1 + 2 * int(17 * EFFEKT * math.sin(math.pi * q))
             if n > 1:
                 a = cv2.blur(a, (n, 1) if dx else (1, n))
