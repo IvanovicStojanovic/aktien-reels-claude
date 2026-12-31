@@ -27,7 +27,7 @@
   "thema": "Zoll auf Kupfer",
   "reaktion": "Der Kupferpreis springt sofort"
  },
- "caption": "Donald Trump verhängt einen Zoll auf raffiniertes Kupfer: 15 Prozent ab dem 1. Januar 2027, ein Jahr später 30 Prozent. Das Weiße Haus begründet das mit der nationalen Sicherheit.\n\nDer Kupferpreis reagierte sofort: Er sprang am Donnerstag nach oben, in New York stärker als in London. In London gab er danach einen Teil wieder ab. Kupfer steckt in Stromleitungen, Haushaltsgeräten und Autos. Auch außerhalb der USA könnten deshalb Kosten steigen.\n\nFindest du den Zoll richtig? Schreib es in die Kommentare und folge uns.\n\nQuellen: Weißes Haus, Reuters, Handelsblatt, Euronews\nStand: Donnerstagnachmittag. Mit KI erstellt.\n\n#news #trump #kupfer #zoll #preise #wirtschaft #usa",
+ "caption": "Donald Trump verhängt einen Zoll auf raffiniertes Kupfer: 15 Prozent ab dem 1. Januar 2027, ein Jahr später 30 Prozent. Das Weiße Haus begründet das mit der nationalen Sicherheit.\n\nDer Kupferpreis reagierte sofort: Er sprang am Donnerstag nach oben, in New York stärker als in London. In London gab er danach einen Teil wieder ab. Kupfer steckt in Stromleitungen, Haushaltsgeräten und Autos. Auch außerhalb der USA könnten deshalb Kosten steigen.\n\nFindest du den Zoll richtig? Schreib es in die Kommentare und folge uns.\n\nQuellen: Weißes Haus, Reuters, Handelsblatt, Euronews\nStand: Donnerstagnachmittag. Mit KI erstellt.\nTitelbild: Foto von Daniel Torok · Public domain · Wikimedia Commons\n\n#news #trump #kupfer #zoll #preise #wirtschaft #usa",
  "erster_kommentar": "Wie sollte Europa auf den Kupferzoll antworten?",
  "story": {
   "text": "Trump verhängt einen Zoll. Trifft er auch *dich*?",
@@ -353,5 +353,61 @@
   "probleme": [],
   "agent": "unabhaengig"
  },
- "faktencheck_erste_runde": "nicht ok (Rückgang des Kupferpreises nur für London belegt), behoben, danach Nachprüfung"
+ "faktencheck_erste_runde": "nicht ok (Rückgang des Kupferpreises nur für London belegt), behoben, danach Nachprüfung",
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 1: Satz 1 Foto -> ok",
+  "Szene 1: Satz 2 Foto -> ok",
+  "Szene 2: Satz 1 Foto -> ok",
+  "Szene 2: Satz 2 Foto -> ok",
+  "Szene 3: Satz 1 Foto -> ok",
+  "Szene 4: Satz 1 Foto -> ok",
+  "Szene 4: Satz 2 Foto -> ok",
+  "Szene 5: Satz 1 Foto -> ok",
+  "Szene 5: Satz 2 Foto -> ok",
+  "Szene 6: Satz 1 Foto -> ok",
+  "Szene 6: Satz 2 Foto -> ok",
+  "Szene 1: Satz 1 Film -> ok",
+  "Szene 1: Satz 2 Film -> ok",
+  "Szene 2: Satz 2 Film -> ok",
+  "Szene 3: Satz 1 Film -> ok",
+  "Szene 4: Satz 1 Film -> ok",
+  "Szene 5: Satz 1 Film -> ok",
+  "Szene 5: Satz 2 Film -> ok",
+  "Szene 6: Satz 1 Film -> ok",
+  "Szene 6: Satz 2 Film -> ok"
+ ],
+ "stimme": "Google",
+ "cover_ms": 3470,
+ "titelbild_tag": "2026-12-31",
+ "titelbild_datei": "drafts/2026-12-31-trump-kupfer_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Sehr schnell gesprochen: 'Und der könnte auch bei uns Preise treib…' (4.0 Wörter/s); 'In New York steigt er stärker als in Lon…' (3.9 Wörter/s)"
+  ],
+  "werte": {
+   "dauer": 25.8,
+   "groesse_mb": 33.8,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -16.1,
+   "spitze_dbfs": -4.3,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 3.18
+  }
+ },
+ "render": {
+  "run_id": "52973199402",
+  "artifact": "reels-73",
+  "ts": "2026-12-31T13:31:22+00:00"
+ }
 }
