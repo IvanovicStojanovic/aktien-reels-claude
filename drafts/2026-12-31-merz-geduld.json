@@ -362,5 +362,60 @@
    "Die Artikel nennen weder Befragtenzahl noch genauen Erhebungszeitraum der Forsa-Umfrage; das Skript behauptet dazu auch nichts."
   ],
   "agent": "unabhaengig"
+ },
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 1: Satz 1 Foto -> ok",
+  "Szene 1: Satz 2 Foto -> ok",
+  "Szene 2: Satz 1 Foto -> ok",
+  "Szene 2: Satz 2 Foto -> ok",
+  "Szene 3: Satz 1 Foto -> ok",
+  "Szene 3: Satz 2 Foto -> ok",
+  "Szene 4: Satz 1 Foto -> ok",
+  "Szene 4: Satz 2 Foto -> ok",
+  "Szene 5: Satz 1 Foto -> ok",
+  "Szene 5: Satz 2 Foto -> ok",
+  "Szene 1: Satz 1 Film -> ok",
+  "Szene 1: Satz 2 Film -> ok",
+  "Szene 2: Satz 1 Film -> ok",
+  "Szene 2: Satz 2 Film -> ok",
+  "Szene 3: Satz 1 Film -> ok",
+  "Szene 3: Satz 2 Film -> ok",
+  "Szene 4: Satz 1 Film -> ok",
+  "Szene 4: Satz 2 Film -> ok",
+  "Szene 5: Satz 1 Film -> ok",
+  "Szene 5: Satz 2 Film -> ok"
+ ],
+ "stimme": "Google",
+ "cover_ms": 4080,
+ "titelbild_tag": "2026-12-31",
+ "titelbild_datei": "drafts/2026-12-31-merz-geduld_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Sehr schnell gesprochen: 'Hast du noch Geduld mit der Regierung?…' (4.3 Wörter/s)"
+  ],
+  "werte": {
+   "dauer": 28.0,
+   "groesse_mb": 35.8,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.5,
+   "spitze_dbfs": -4.3,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.94
+  }
+ },
+ "render": {
+  "run_id": "52901226762",
+  "artifact": "reels-71",
+  "ts": "2026-12-31T04:30:31+00:00"
  }
 }

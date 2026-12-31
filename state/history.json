@@ -502,5 +502,26 @@
    "waffenruhe",
    "ukraine-k"
   ]
+ },
+ {
+  "company": "Merz und die Neujahrsansprache",
+  "date": "2026-12-31",
+  "ts": "2026-12-31T04:30:31+00:00",
+  "id": "2026-12-31-merz-geduld",
+  "status": "entwurf",
+  "media_id": null,
+  "bereich": "news",
+  "tokens": [
+   "merz",
+   "sprach",
+   "neujahrsa",
+   "zuversich",
+   "geduld",
+   "wirbt",
+   "friedrich",
+   "ruft",
+   "unternehm",
+   "geliefert"
+  ]
  }
 ]
