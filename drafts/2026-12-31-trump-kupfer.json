@@ -409,5 +409,13 @@
   "run_id": "52973199402",
   "artifact": "reels-73",
   "ts": "2026-12-31T13:31:22+00:00"
+ },
+ "sichtkontrolle": {
+  "ok": false,
+  "probleme": [
+   "Szene 1: Das Wort Kupfer verdeckt die Quellenzeile (drei Nachweiszeilen statt zwei)"
+  ],
+  "durch": "claude",
+  "ts": "2026-12-31T13:32:30+00:00"
  }
 }
