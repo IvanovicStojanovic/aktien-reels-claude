@@ -49,6 +49,7 @@ jobs:
           done
       - name: Ergebnis in denselben Zweig legen
         run: |
+          ls -d out/UNGEPRUEFT-* > /dev/null 2>&1 || { echo "Keine neuen Proben."; exit 0; }  # zum Beispiel, wenn Proben nur gelöscht wurden
           mkdir -p proben/stil
           for d in out/UNGEPRUEFT-*; do
             n=$(basename "$d" | sed 's/^UNGEPRUEFT-//')
