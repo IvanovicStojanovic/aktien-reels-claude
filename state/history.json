@@ -463,5 +463,102 @@
    "sicherheitsrat",
    "klingbeil"
   ]
+ },
+ {
+  "company": "Merz und die Mehrwertsteuer",
+  "date": "2026-12-30",
+  "ts": "2026-12-30T13:37:31+00:00",
+  "id": "2026-12-30-merz-mehrwertsteuer",
+  "status": "entwurf",
+  "media_id": null,
+  "bereich": "news",
+  "tokens": [
+   "wirtschaf",
+   "höher",
+   "sweis",
+   "hält",
+   "steu",
+   "steuererh",
+   "trug",
+   "vermeidba",
+   "mehrwerts",
+   "merz"
+  ]
+ },
+ {
+  "company": "Trump und Putin",
+  "date": "2026-12-30",
+  "ts": "2026-12-30T18:03:26+00:00",
+  "id": "2026-12-30-trump-putin",
+  "status": "entwurf",
+  "media_id": null,
+  "bereich": "news",
+  "tokens": [
+   "trump",
+   "putin",
+   "selenskyj",
+   "frieden",
+   "telefonat",
+   "waffenruhe",
+   "ukraine-k"
+  ]
+ },
+ {
+  "company": "Merz und die Neujahrsansprache",
+  "date": "2026-12-31",
+  "ts": "2026-12-31T06:08:40+00:00",
+  "id": "2026-12-31-merz-geduld",
+  "status": "gepostet",
+  "media_id": "18348937426278419",
+  "bereich": "news",
+  "tokens": [
+   "merz",
+   "sprach",
+   "neujahrsa",
+   "zuversich",
+   "geduld",
+   "wirbt",
+   "friedrich",
+   "ruft",
+   "unternehm",
+   "geliefert"
+  ]
+ },
+ {
+  "company": "Trump und Putin",
+  "date": "2026-12-31",
+  "ts": "2026-12-31T11:15:41+00:00",
+  "id": "2026-12-31-trump-putin",
+  "status": "gepostet",
+  "media_id": "18105066365082429",
+  "bereich": "news",
+  "tokens": [
+   "trump",
+   "putin",
+   "selenskyj",
+   "frieden",
+   "telefonat",
+   "waffenruhe",
+   "ukraine-k"
+  ]
+ },
+ {
+  "company": "Trump und der Kupferzoll",
+  "date": "2026-12-31",
+  "ts": "2026-12-31T13:35:07+00:00",
+  "id": "2026-12-31-trump-kupfer",
+  "status": "entwurf",
+  "media_id": null,
+  "bereich": "news",
+  "tokens": [
+   "trump",
+   "kupf",
+   "verhängt",
+   "steig",
+   "zoll",
+   "preis",
+   "angemess",
+   "notwendig"
+  ]
  }
 ]

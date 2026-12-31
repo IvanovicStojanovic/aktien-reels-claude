@@ -325,13 +325,14 @@ def main():
                 merged += a_[k:k + 1] + b_[k:k + 1]
         cands = merged
     # Große Nachrichten zuerst, dann was zur Reihe des nächsten Platzes passt, dann nach Dringlichkeit.
-    # Heikle Themen stehen hinten, weil sie nur mit Freigabe gepostet werden.
+    # Heikle Themen stehen nur hinten, wenn sie eine Freigabe brauchen (posten.heikel_automatisch aus).
+    freigabe = not plan.heikel_automatisch(cfg)
     platz = plan.platz(cfg, now)
     rang = {"EIL": 0, "HEUTE": 1, "WOCHE": 2}
     for c in cands:
         c["gross"] = plan.gross(cfg, c)
         c["passt_zur_reihe"] = bool(platz) and plan.passt(cfg, platz["reihe"], c)
-    cands.sort(key=lambda c: (c["urgency"] != "EIL", bool(c.get("heikel")), not c["gross"],
+    cands.sort(key=lambda c: (c["urgency"] != "EIL", freigabe and bool(c.get("heikel")), not c["gross"],
                               not c["passt_zur_reihe"], rang[c["urgency"]]))
     n = cfg.get("top_n_gesamt", 8)
     if len(cands) > n:  # bis zu 2 große heikle Themen bleiben sichtbar, damit Ivan sie freigeben kann

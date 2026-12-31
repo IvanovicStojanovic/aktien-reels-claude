@@ -40,11 +40,16 @@ def platz(cfg, now):
             "name": r["name"], "anleitung": r["anleitung"]}
 
 
+def heikel_automatisch(cfg):
+    """Heikle Themen (Krieg, Gewalt, Justiz) ohne Freigabe posten? config.json posten.heikel_automatisch."""
+    return (cfg.get("posten") or {}).get("heikel_automatisch") is True
+
+
 def passt(cfg, reihe, kandidat):
     """Passt ein Scout-Kandidat zur Reihe? Finanzkandidaten nach Firma, News nach Kategorie."""
     r = ((cfg.get("plan") or {}).get("reihen") or {}).get(reihe, {})
-    if kandidat.get("heikel"):
-        return False  # wird nie automatisch gepostet, der Platz bliebe leer
+    if kandidat.get("heikel") and not heikel_automatisch(cfg):
+        return False  # wird nicht automatisch gepostet, der Platz bliebe leer
     if kandidat.get("bereich") == "news":
         return kandidat.get("kategorie") in r.get("kategorien", [])
     if r.get("alltagsmarken"):

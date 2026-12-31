@@ -1,168 +1,245 @@
 {
- "stand": "2026-12-30 04:20 UTC",
- "aufgabe": "EIL",
+ "stand": "2026-12-31 12:56 UTC",
+ "aufgabe": "HEUTE",
  "sendeplatz": {
-  "datum": "2026-12-30",
-  "tag": "Mi",
-  "platz": "morgen",
-  "reihe": "erklaert",
-  "name": "Kurz erklärt",
-  "anleitung": "Die wichtigste Nachricht des Tages, verständlich erklärt, immer mit der Folge für den Zuschauer."
+  "datum": "2026-12-31",
+  "tag": "Do",
+  "platz": "nachmittag",
+  "reihe": "geld",
+  "name": "Dein Geld",
+  "anleitung": "Geldthemen, über die das ganze Land redet oder streitet (Rente, Preise, Steuern, Jobs). Kein Service-Kleinkram wie Zuzahlungen oder Freibeträge. Keine Anlagetipps."
  },
- "heute_produziert": 0,
+ "heute_produziert": 2,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 2124,
+ "meldungen": 2237,
  "trends": {
   "google": [
-   "lakers – rockets",
-   "darts-wm 2027",
-   "lotto eurojackpot ziehung",
-   "grizzlies – spurs",
-   "mavericks – heat",
-   "cathie wood",
-   "f",
-   "hornets – magic",
-   "australia vs new zealand",
-   "al pacino"
+   "sat.1-frühstücksfernsehen",
+   "sauerlach",
+   "alba berlin – rostock",
+   "skigebiet",
+   "solingen",
+   "evelyn palla",
+   "ernest poku",
+   "bild",
+   "johann lafer",
+   "jörg pilawa"
   ],
   "x": [
-   "Kuba",
-   "Cuba",
-   "Böller",
-   "Feuerwerk",
-   "Trump",
-   "Völkerrecht",
+   "Rutsch",
+   "Happy New Year",
    "Silvester",
-   "Kommunismus",
-   "#Lattengabi",
-   "Sozialismus"
+   "Böller",
+   "Tag des Jahres",
+   "Jahreswechsel",
+   "Vertrauen",
+   "#JASPERxPHUWINxOneBangkok",
+   "Neujahrsansprache",
+   "#Lattengabi"
   ]
  },
  "kandidaten": [
   {
-   "bereich": "news",
-   "thema": "Nach dem Wahl-Debakel von Merz: SPD-Politiker will geheime Kanzlerwahl abschaffen",
-   "kategorie": "Politik Deutschland",
-   "score": 18.9,
-   "urgency": "EIL",
-   "sources": 7,
-   "trend": [
-    "X-Trend: Kanzlerwahl"
+   "company": "Microsoft",
+   "score": 26.2,
+   "urgency": "HEUTE",
+   "sources": 28,
+   "keywords": [
+    "fuehrungswechsel",
+    "politik",
+    "uebernahme"
    ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Microsoft-Aktie: KI-Chef warnt vor Kontrollverlust im Jahr 2027",
+     "p": "AD HOC NEWS",
+     "h": 0.9
+    },
+    {
+     "t": "Windows 11: Microsoft fragt Insider nach der wichtigsten Verbesserung",
+     "p": "AD HOC NEWS",
+     "h": 1.2
+    },
+    {
+     "t": "Microsoft als „Burganlage“: Warum der Software-Gigant trotz hoher Bewertung ein Anker im Depot bleiben kann",
+     "p": "Ariva",
+     "h": 1.3
+    },
+    {
+     "t": "PowerToys v0.104.3631.0: Microsoft veröffentlicht neue Dev Preview",
+     "p": "BornCity",
+     "h": 1.4
+    },
+    {
+     "t": "Microsoft Teams: Gefälschter Videoanruf führt zu Mac-Malware und Passwortdiebstahl",
+     "p": "AD HOC NEWS",
+     "h": 1.9
+    }
+   ],
+   "bereich": "finanzen",
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "\"Notwendig und angemessen\": Trump verhängt Zoll auf Kupfer - Preise steigen deutlich",
+   "kategorie": "Geopolitik",
+   "score": 20.5,
+   "urgency": "HEUTE",
+   "sources": 9,
+   "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "geheim",
-    "lerwahl",
-    "kanzlerwa",
-    "spd",
-    "merz",
-    "abschaff",
-    "spd-polit",
-    "union"
+    "trump",
+    "kupf",
+    "verhängt",
+    "steig",
+    "zoll",
+    "preis",
+    "angemess",
+    "notwendig"
    ],
    "stichworte": [
-    "geheime",
-    "Kanzlerwahl",
-    "SPD",
-    "Merz",
-    "abschaffen"
+    "Trump",
+    "Kupfer",
+    "verhängt",
+    "steigen",
+    "Zoll",
+    "Preise"
+   ],
+   "keywords": [
+    "politik"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Öl und Kupfer steigen stark, nachdem Trump neue Zölle verhängt und Spekulationen über Iran zunehmen",
+     "p": "MarketScreener Schweiz",
+     "h": 1.5
+    },
+    {
+     "t": "\"Notwendig und angemessen\": Trump verhängt Zoll auf Kupfer - Preise steigen deutlich",
+     "p": "n-tv.de",
+     "h": 2.1,
+     "u": "https://www.n-tv.de/wirtschaft/Trump-verhaengt-Zoll-auf-Kupfer-Preise-steigen-deutlich-id31691756.html"
+    },
+    {
+     "t": "\"Notwendig und angemessen\": Trump verhängt Zoll auf Kupfer - Preise steigen deutlich",
+     "p": "n-tv.de",
+     "h": 2.1
+    },
+    {
+     "t": "\"Notwendig und angemessen\": Trump verhängt Zoll auf Kupfer - Preise steigen deutlich",
+     "p": "n-tv.de",
+     "h": 2.1
+    },
+    {
+     "t": "Trump verhängt 15 Prozent Zoll auf raffiniertes Kupfer, später soll er steigen",
+     "p": "KOSMO | Eine starke Verbindung!",
+     "h": 2.3
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "company": "Ferrari",
+   "score": 22.6,
+   "urgency": "HEUTE",
+   "sources": 12,
+   "keywords": [
+    "fuehrungswechsel"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Leclerc soll Aston Martin für Ferrari einen Korb gegeben haben",
+     "p": "Formula Live Pulse",
+     "h": 0.9
+    },
+    {
+     "t": "Michael Schumacher wechselt 1996 von Benetton zu Ferrari – und das Risiko zahlt sich aus",
+     "p": "Motorcycle Sports",
+     "h": 1.5
+    },
+    {
+     "t": "Wirte-Aus: Gasthaus im Wolf-Ferrari-Haus bleibt vorerst geschlossen",
+     "p": "Merkur.de",
+     "h": 1.9
+    },
+    {
+     "t": "Elkann entscheidet über Horner: Ferrari wägt Nachfolge für Vasseur als Teamchef ab",
+     "p": "Motorcycle Sports",
+     "h": 2.0
+    },
+    {
+     "t": "Elkann entscheidet über Christian Horner, während Ferrari die Wahl des Teamchefs abwägt",
+     "p": "Motorcycle Sports",
+     "h": 2.0
+    }
+   ],
+   "bereich": "finanzen",
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Zweite Waffenruhe: Russland meldet Verstöße",
+   "kategorie": "Geopolitik",
+   "score": 19.0,
+   "urgency": "HEUTE",
+   "sources": 10,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "waffenruh",
+    "russland",
+    "ukrain",
+    "verstöß",
+    "meldet",
+    "zweit",
+    "wirft",
+    "verstöss"
+   ],
+   "stichworte": [
+    "Waffenruhe",
+    "Russland",
+    "Ukraine",
+    "Verstöße",
+    "meldet",
+    "Zweite"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Alabali Radovan: SPD bleibt in Koalition mit Union",
-     "p": "Oldenburger Online Zeitung",
-     "h": 0.3
+     "t": "Russland meldet einzelne Verstösse gegen Waffenruhe",
+     "p": "Nau.ch",
+     "h": 0.0
     },
     {
-     "t": "SPD will mehr Transparenz: Union lehnt Abschaffung geheimer Kanzlerwahl ab",
-     "p": "n-tv.de",
-     "h": 12.0,
-     "u": "https://www.n-tv.de/politik/Union-lehnt-Abschaffung-geheimer-Kanzlerwahl-ab-id31687322.html"
+     "t": "Zweite Waffenruhe: Russland meldet Verstöße",
+     "p": "ORF",
+     "h": 0.7
     },
     {
-     "t": "Bundespolitik: SPD stellt geheime Kanzlerwahl infrage, CDU widerspricht",
-     "p": "sueddeutsche.de",
-     "h": 12.4,
-     "u": "https://www.sueddeutsche.de/politik/bundesregierung-spd-cdu-kanzlerwahl-geheime-abstimmung-li.3600890"
+     "t": "Krieg: Russland wirft Ukraine 420 Verstöße gegen Waffenruhe vor",
+     "p": "WELT",
+     "h": 1.1
     },
     {
-     "t": "„Kein Verständnis“: SPD geht wegen Trumps Kuba-Angriff auf die Union los – Merz schweigt",
-     "p": "Berliner Zeitung",
-     "h": 14.8
+     "t": "Russland meldet 420 Verstöße gegen Neujahrs-Waffenruhe - Gefangenenaustausch abgeschlossen",
+     "p": "upday News",
+     "h": 1.3
     },
     {
-     "t": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
-     "p": "tagesschau.de",
-     "h": 16.3,
-     "u": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html"
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Grüne kritisieren Reaktion der Bundesregierung auf den US-Angriff auf Kuba",
-   "kategorie": "Politik Deutschland",
-   "score": 26.0,
-   "urgency": "EIL",
-   "sources": 13,
-   "trend": [
-    "X-Trend: Kuba"
-   ],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "kleinteilig": false,
-   "tokens": [
-    "kuba",
-    "us-angrif",
-    "kritisier",
-    "grüne",
-    "ford",
-    "reaktio",
-    "gierung",
-    "bundesreg"
-   ],
-   "stichworte": [
-    "Kuba",
-    "US-Angriff",
-    "kritisiert",
-    "Grüne",
-    "fordern",
-    "Reaktion"
-   ],
-   "keywords": [
-    "arbeitskampf"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "EU-Länder fordern Deeskalation – Nouripour kritisiert Reaktion der Bundesregierung",
-     "p": "Deutschlandfunk",
-     "h": 5.8
-    },
-    {
-     "t": "US-Angriff auf Kuba – Linke und Grüne fordern klare Reaktion von Merz",
-     "p": "nd-aktuell.de",
-     "h": 11.5
-    },
-    {
-     "t": "Streik in belgischen Gefängnissen: Gewerkschaft kritisiert ausbleibende Reaktion",
-     "p": "GrenzEcho",
-     "h": 13.8
-    },
-    {
-     "t": "Grüne kritisieren Reaktion der Bundesregierung auf den US-Angriff auf Kuba",
-     "p": "1&1",
-     "h": 16.0
-    },
-    {
-     "t": "Bundesregierung erlässt nach US-Angriff Reisewarnung für Kuba",
-     "p": "busplaner.de",
-     "h": 16.0
+     "t": "Russland wirft Ukraine Verstöße gegen Waffenruhe vor - Kriegsgefangene ausgetauscht",
+     "p": "Yahoo Nachrichten",
+     "h": 2.2
     }
    ],
    "gross": true,
@@ -170,375 +247,246 @@
   },
   {
    "bereich": "news",
-   "thema": "Was fordert Lawrow von der Nato? Diese 16 Länder wären von Russlands 1997-Forderung betroffen",
+   "thema": "Unmut über Angriffe in Straße von Hormus: Medienberichte: Trump erwägt neue Angriffe gegen den Iran",
    "kategorie": "Geopolitik",
-   "score": 16.8,
+   "score": 19.0,
    "urgency": "HEUTE",
-   "sources": 6,
+   "sources": 11,
    "trend": [],
-   "heikel": null,
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
    "kleinteilig": false,
    "tokens": [
-    "lawrow",
-    "nato",
-    "fordert",
-    "rückkehr",
-    "wären",
-    "forderung",
-    "betroff",
-    "stand"
+    "hormu",
+    "straß",
+    "iran",
+    "angriff",
+    "nahe",
+    "trump",
+    "brand",
+    "sport"
    ],
    "stichworte": [
-    "Lawrow",
-    "NATO",
-    "fordert",
-    "Rückkehr",
-    "wären",
-    "Forderung"
+    "Hormus",
+    "Straße",
+    "Iran",
+    "Angriffe",
+    "nahe",
+    "Trump"
    ],
-   "keywords": [
-    "rueckkehr"
-   ],
+   "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Was fordert Lawrow von der Nato? Diese 16 Länder wären von Russlands 1997-Forderung betroffen",
-     "p": "Nacionale",
-     "h": 5.9
+     "t": "Irans Armee: 13 Schiffe nahe Straße von Hormus auf Minen gelaufen, sieben brennen",
+     "p": "upday News",
+     "h": 1.7
     },
     {
-     "t": "Lawrow fordert für die NATO den militärischen Stand von 1997",
-     "p": "Netz Trends",
-     "h": 6.9
+     "t": "Iran meldet 13 Schiffe nach Minentreffern bei Hormus",
+     "p": "imTicker",
+     "h": 3.9
     },
     {
-     "t": "Sergej Lawrow drängt auf Rückkehr der NATO zu ihrem Stand von 1997; 16 Mitglieder wären betroffen",
-     "p": "www.dukagjini.com",
-     "h": 11.3
+     "t": "Unmut über Angriffe in Straße von Hormus: Medienberichte: Trump erwägt neue Angriffe gegen den Iran",
+     "p": "Schwarzwälder Bote",
+     "h": 4.8
     },
     {
-     "t": "Lawrow fordert Nato-Rückkehr zu 1997 – Kiew kontert",
-     "p": "Audimax.de",
-     "h": 11.5
+     "t": "Iran zufolge gerieten sieben Tanker in Brand, nachdem sie in der Straße von Hormus auf Seeminen gelaufen waren",
+     "p": "DE.COM",
+     "h": 5.8
     },
     {
-     "t": "Sergej Lawrow fordert erneut den Rückzug der NATO aus Osteuropa und die Rückkehr des Bündnisses zur Konfiguration von 1997",
-     "p": "Informat.ro",
-     "h": 13.0
+     "t": "Generalmajor Abdollahi: Rache an den Mördern des Märtyrerführers ist gewiss/ Sechster Tanker östlich der Straße von Hormus in Brand geraten",
+     "p": "Parstoday English",
+     "h": 6.4
     }
    ],
    "gross": true,
-   "passt_zur_reihe": true
+   "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Putin entschuldigt sich bei Finnland – und ISW hört darin eine „kaum verhüllte Drohung“ mit Atomwaffen",
+   "thema": "Auf Weg zu Silvesterfeier: 23 Menschen sterben bei Busunglück in der Türkei",
    "kategorie": "Geopolitik",
-   "score": 14.6,
+   "score": 15.8,
    "urgency": "HEUTE",
-   "sources": 6,
+   "sources": 7,
    "trend": [],
-   "heikel": null,
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
    "kleinteilig": false,
    "tokens": [
-    "putin",
-    "finnland",
-    "entschuld",
-    "huldigt",
-    "marschflu",
-    "gkörp",
-    "drohung",
-    "russisch"
+    "türkei",
+    "busunglüc",
+    "silvester",
+    "opfer",
+    "tote",
+    "osten",
+    "mensch",
+    "sterb"
    ],
    "stichworte": [
-    "Putin",
-    "Finnland",
-    "entschuldigt",
-    "Marschflugkörper"
+    "Türkei",
+    "Busunglück",
+    "Silvester-Reise",
+    "Opfer",
+    "Tote",
+    "Osten"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Putin entschuldigt sich bei Finnland – und ISW hört darin eine „kaum verhüllte Drohung“ mit Atomwaffen",
-     "p": "Frankfurter Rundschau",
-     "h": 0.3
-    },
-    {
-     "t": "Finnland nach Vorfall mit russischer Rakete: Was bedeutet Wladimir Putins Anruf bei Alexander Stubb",
-     "p": "spiegel.de",
-     "h": 9.7,
-     "u": "https://www.spiegel.de/ausland/finnland-nach-vorfall-mit-russischer-rakete-was-bedeutet-wladimir-putins-anruf-bei-alexander-stubb-a-ad9ea93e-510a-42ad-9757-ac7495dd759b#ref=rss"
-    },
-    {
-     "t": "Marschflugkörper: „Putin hat sich nicht entschuldigt, er hat eine Drohung ausgesprochen“",
-     "p": "faz.net",
-     "h": 16.3,
-     "u": "https://www.faz.net/aktuell/politik/ausland/russischer-marschflugkoerper-in-finnland-war-es-ein-technischer-fehler-accg-201811873.html"
-    },
-    {
-     "t": "„Lage ist gefährlicher denn je!“ Sicherheitsexperte Ischinger warnt nach Vorfall mit Putins Marschflugkörper in Finnland",
-     "p": "Tagesspiegel",
-     "h": 17.3
-    },
-    {
-     "t": "Finnland: Wladimir Putin räumt gegenüber Präsident Stubb Luftraumverletzung ein",
-     "p": "Spiegel",
-     "h": 19.7
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Marco Rubio verhandelt – und will Kuba wählen lassen",
-   "kategorie": "Geopolitik",
-   "score": 14.2,
-   "urgency": "HEUTE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Kuba"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "rubio",
-    "marco",
-    "kuba",
-    "lass",
-    "verhandel",
-    "wähl",
-    "trump-erk",
-    "us-außenm"
-   ],
-   "stichworte": [
-    "Rubio",
-    "Marco",
-    "Kuba",
-    "lassen",
-    "verhandelt",
-    "wählen"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Marco Rubio verhandelt – und will Kuba wählen lassen",
-     "p": "spiegel.de",
-     "h": 1.6,
-     "u": "https://www.spiegel.de/ausland/marco-rubio-verhandelt-und-will-kuba-waehlen-lassen-a-ee768e34-3b82-4db3-b412-79b39de933e7#ref=rss"
-    },
-    {
-     "t": "Marco Rubio verhandelt – und will Kuba wählen lassen",
-     "p": "Spiegel",
-     "h": 1.6
-    },
-    {
-     "t": "Marco Rubio: Der US-Außenminister ist auch Trump-Erklärer",
-     "p": "Der Standard",
-     "h": 9.3
-    },
-    {
-     "t": "Kuba-Krise rückt Marco Rubio ins Rampenlicht: Läuft er sich als Trump-Nachfolger warm?",
-     "p": "Frankfurter Rundschau",
-     "h": 12.6
-    },
-    {
-     "t": "Nach dem US-Angriff auf Kuba: Für Marco Rubio geht es jetzt um den ultimativen Erfolg",
-     "p": "Der Tagesspiegel",
-     "h": 12.9
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Harald Kujat: BSW nominiert früheren Generalinspekteur für Bundespräsidentenamt",
-   "kategorie": "Politik Deutschland",
-   "score": 11.9,
-   "urgency": "WOCHE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Kujat"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "kujat",
-    "bsw",
-    "bundesprä",
-    "ex-genera",
-    "ident",
-    "harald",
-    "generalin",
-    "pekteur"
-   ],
-   "stichworte": [
-    "Kujat",
-    "BSW",
-    "Bundespräsidentenamt",
-    "Ex-General",
-    "Harald"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Das BSW will einen «Friedenspräsidenten». Was für einen Frieden will Ex-General Kujat?",
-     "p": "NZZ",
-     "h": 15.3
-    },
-    {
-     "t": "Harald Kujat: BSW nominiert früheren Generalinspekteur für Bundespräsidentenamt",
-     "p": "DIE ZEIT",
-     "h": 18.8
-    },
-    {
-     "t": "Harald Kujat: BSW nominiert früheren Generalinspekteur für Bundespräsidentenamt",
-     "p": "DIE ZEIT",
-     "h": 18.8
-    },
-    {
-     "t": "Wahl des Bundespräsidenten: BSW schickt Ex-General Kujat ins Rennen",
+     "t": "Silvester-Reise: Viele Opfer bei Busunglück in der Türkei",
      "p": "tagesschau.de",
-     "h": 20.4,
-     "u": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html"
+     "h": 0.2,
+     "u": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html"
     },
     {
-     "t": "Bundesversammlung – BSW will Ex-General Harald Kujat als Bundespräsidenten",
-     "p": "nd-aktuell.de",
-     "h": 21.3
+     "t": "Silvester-Reise: Viele Opfer bei Busunglück in der Türkei",
+     "p": "tagesschau.de",
+     "h": 4.8
+    },
+    {
+     "t": "Türkei: Mindestens 23 Menschen sterben bei Busunglück im Bezirk Tortum",
+     "p": "spiegel.de",
+     "h": 5.0,
+     "u": "https://www.spiegel.de/panorama/bezirk-tortum-mindestens-23-menschen-sterben-bei-busunglueck-im-osten-der-tuerkei-a-f7c3c7c4-839a-4a06-a714-894b093a22b5#ref=rss"
+    },
+    {
+     "t": "Auf Weg zu Silvesterfeier: 23 Menschen sterben bei Busunglück in der Türkei",
+     "p": "n-tv.de",
+     "h": 5.5,
+     "u": "https://www.n-tv.de/panorama/23-Menschen-sterben-bei-Busunglueck-in-der-Tuerkei-id31691438.html"
+    },
+    {
+     "t": "50 Meter Abgestürzt: 23 Tote bei Busunglück im Osten der Türkei",
+     "p": "faz.net",
+     "h": 5.7,
+     "u": "https://www.faz.net/aktuell/gesellschaft/ungluecke/busunglueck-in-der-tuerkei-mindestens-23-tote-nach-absturz-in-erzurum-accg-201817329.html"
     }
    ],
    "gross": true,
-   "passt_zur_reihe": true
+   "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "USA und Kuba: Rubio streitet Führungsanspruch der USA über Kuba ab",
+   "thema": "Russland und Ukraine halten Waffenruhe bis zum 1. Januar ein",
    "kategorie": "Geopolitik",
-   "score": 12.9,
-   "urgency": "WOCHE",
-   "sources": 3,
-   "trend": [
-    "X-Trend: Kuba"
-   ],
+   "score": 15.8,
+   "urgency": "HEUTE",
+   "sources": 7,
+   "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "rubio",
-    "usa",
-    "kuba",
-    "gespräch",
-    "streitet",
-    "nspruch",
-    "führungsa",
-    "äußerst"
+    "waffenruh",
+    "ukrain",
+    "russland",
+    "kraft",
+    "stündig",
+    "halt",
+    "januar",
+    "wechsel"
    ],
    "stichworte": [
-    "Rubio",
-    "USA",
-    "Kuba",
-    "Gespräche",
-    "streitet"
+    "Waffenruhe",
+    "Ukraine",
+    "Russland",
+    "Kraft",
+    "stündige",
+    "halten"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "USA und Kuba: Rubio streitet Führungsanspruch der USA über Kuba ab",
-     "p": "zeit.de",
-     "h": 1.3,
-     "u": "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-militaer-uebung-us-regierung-eskalation"
+     "t": "Waffenruhe zwischen Russland und Ukraine hält vorerst",
+     "p": "Presse Augsburg",
+     "h": 0.5
     },
     {
-     "t": "USA unter Trump: Trump: Rubio führt „äußerst gute Gespräche“ mit Kuba",
-     "p": "faz.net",
-     "h": 1.3,
-     "u": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-rubio-fuehrt-aeusserst-gute-gespraeche-mit-kuba-faz-19444916.html"
+     "t": "Russland und Ukraine halten Waffenruhe bis zum 1. Januar ein",
+     "p": "AD HOC NEWS",
+     "h": 0.5
     },
     {
-     "t": "Richtungswechsel in Washington: Rubio: USA wollen keine Herrschaft über Kuba",
-     "p": "n-tv.de",
-     "h": 2.0,
-     "u": "https://www.n-tv.de/politik/Rubio-USA-wollen-keine-Herrschaft-ueber-Kuba-id31688112.html"
+     "t": "Ukraine-News: Waffenruhe zwischen Russland und der Ukraine in Kraft",
+     "p": "MDR.de",
+     "h": 1.1
     },
     {
-     "t": "Gespräche mit Havanna: Rubios Chance, sich seinen Lebenstraum zu erfüllen",
-     "p": "faz.net",
-     "h": 33.3,
-     "u": "https://www.faz.net/aktuell/politik/usa-unter-trump/kann-sich-marco-rubio-mit-kuba-seinen-lebenstraum-erfuellen-201810349.html"
+     "t": "Neue Richtlinien zu Löhnen und Steuern treten am 1. Januar 2027 in Kraft.",
+     "p": "Vietnam.vn",
+     "h": 1.2
+    },
+    {
+     "t": "Russland und die Ukraine halten eine 48-stündige Waffenruhe zum Jahreswechsel ein.",
+     "p": "Vietnam.vn",
+     "h": 2.6
     }
    ],
-   "gross": false,
-   "passt_zur_reihe": true
+   "gross": true,
+   "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Vierschanzentournee in Oberstdorf: Marius Lindvik siegt vor Domen Prevc, DSV-Adler historisch schlecht",
-   "kategorie": "Wirtschaft",
-   "score": 12.2,
-   "urgency": "WOCHE",
-   "sources": 5,
+   "thema": "NATO-General: Russland könnte zusätzlich 4.000 Soldaten zur Kaliningrader „Lebensader“ entsenden.",
+   "kategorie": "Geopolitik",
+   "score": 14.8,
+   "urgency": "HEUTE",
+   "sources": 7,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "tourne",
-    "vierschan",
-    "lindvik",
-    "dsv-adl",
-    "oberstdor",
-    "siegt",
-    "historisc",
-    "mariu"
+    "kaliningr",
+    "soldat",
+    "nato-gene",
+    "ningrad",
+    "russland",
+    "zusätzlic",
+    "entsend",
+    "tzlich"
    ],
    "stichworte": [
-    "Tournee",
-    "Vierschanzentournee",
-    "Lindvik",
-    "DSV-Adler",
-    "Oberstdorf",
-    "siegt"
+    "Kaliningrad",
+    "Soldaten",
+    "Nato-General",
+    "Russland",
+    "zusätzlich"
    ],
-   "keywords": [
-    "zahlen"
-   ],
+   "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Vierschanzentournee in Oberstdorf: Marius Lindvik siegt vor Domen Prevc, DSV-Adler historisch schlecht",
-     "p": "spiegel.de",
-     "h": 9.5,
-     "u": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-marius-lindvik-siegt-vor-domen-prevc-dsv-adler-historisch-schlecht-a-4c0bf4e5-ec57-434c-a7b0-23a6e4250fba#ref=rss"
+     "t": "NATO-General: Russland könnte zusätzlich 4.000 Soldaten zur Kaliningrader „Lebensader“ entsenden.",
+     "p": "Vietnam.vn",
+     "h": 5.5
     },
     {
-     "t": "Vierschanzentournee in Oberstdorf: Lindvik reißt Lücke zum Rest der Skisprungwelt – DSV-Adler so schlecht wie nie",
-     "p": "Spiegel",
-     "h": 9.5
+     "t": "Die Reaktion der NATO auf Russlands geplante Stationierung von zusätzlich 4.000 Soldaten in Kaliningrad.",
+     "p": "Vietnam.vn",
+     "h": 9.9
     },
     {
-     "t": "Vierschanzentournee: Lindvik siegt, DSV-Adler ganz schwach",
-     "p": "sportschau.de",
-     "h": 9.6,
-     "u": "https://www.sportschau.de/wintersport/skispringen/vierschanzentournee-oberstdorf-maenner-bericht-karl-geiger-philipp-raimund-marius-lindvik,vierschanzentournee-weltcup-oberstdorf-auftakt-philipp-raimund-karl-geiger-100.html"
+     "t": "Schickt Russland mehr Soldaten nach Kaliningrad? Laut Nato-General 3000 bis 4000 zusätzlich",
+     "p": "Nacionale",
+     "h": 11.4
     },
     {
-     "t": "Start der Vierschanzentournee: Lindvik gewinnt in Oberstdorf - Deutsche historisch schwach",
-     "p": "n-tv.de",
-     "h": 10.2,
-     "u": "https://www.n-tv.de/sport/Lindvik-gewinnt-in-Oberstdorf-Deutsche-historisch-schwach-id31687739.html"
+     "t": "Kaliningrad: NATO-General hält bis zu 4.000 weitere Soldaten für möglich",
+     "p": "Netz Trends",
+     "h": 14.4
     },
     {
-     "t": "Zwischenfall in Oberstdorf: Norweger bei Vierschanzentournee mit Schlitten abtransportiert",
-     "p": "Merkur.de",
-     "h": 11.7
+     "t": "Russland wird nach Angaben eines NATO-Generals bis zu 4.000 zusätzliche Soldaten in Kaliningrad stationieren",
+     "p": "Informat.ro",
+     "h": 17.0
     }
    ],
-   "gross": false,
-   "passt_zur_reihe": true
+   "gross": true,
+   "passt_zur_reihe": false
   }
  ]
 }

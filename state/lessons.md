@@ -72,9 +72,9 @@ Geht vor allen anderen Regeln zu Themenwahl, Hook und Zuschreibung, hier, im Ski
 ## Sendeplan (Ivan, 22.12.2026)
 - Vor der Themenwahl `python3 engine/plan.py` ausführen. Reihenfolge: Erfolgsmuster (Abschnitt oben), dann `gross`, dann `passt_zur_reihe`, dann der Rest. Ein großes Thema bekommt die Reihe, die am besten passt, meist `erklaert` oder `welt`.
 - Auftrag bekommt `"reihe": "<Schlüssel>"`, der Hook-`kicker` ist der Name der Reihe (nur bei EIL "Eilmeldung").
-- Geopolitik (Ivan, 22.12.): eigene Reihe `welt` morgens Di, Do, Sa, an anderen Tagen auch in `erklaert`. Erst was passiert ist, dann was es hier bedeutet (nur, wenn ein Fakt es trägt). Neutral, beide Seiten mit Namen, Globus mit Flaggen. Heikles (Krieg, Opfer) nur mit Ivans Ok: nicht für den festen Platz nehmen, sondern in der Abschlussmeldung vorschlagen.
+- Geopolitik (Ivan, 22.12.): eigene Reihe `welt` morgens Di, Do, Sa, an anderen Tagen auch in `erklaert`. Erst was passiert ist, dann was es hier bedeutet (nur, wenn ein Fakt es trägt). Neutral, beide Seiten mit Namen, Globus mit Flaggen. Kriegsthemen (Ivan, 31.12.: beliebteste Videos) sind normale Kandidaten für jeden Platz und gehen ohne Rückfrage online. Feld `heikel` trotzdem setzen: nur bestätigte Angaben, keine Opfer oder Privatpersonen zeigen oder nennen, keine drastischen Details.
 - EIL nur, wenn es viele Menschen in Deutschland direkt betrifft oder alle darüber reden, zwei verlässliche Redaktionen es bestätigen und `eilmeldung_moeglich` true ist. Sonst HEUTE.
-- Sonntagnachmittag: Reihe `woche` auch ohne passenden Kandidaten (Test, viermal). Sie beginnt mit der Nachricht, die eine bekannte Person hat. Heikle Themen darin weglassen.
+- Sonntagnachmittag: Reihe `woche` auch ohne passenden Kandidaten (Test, viermal). Sie beginnt mit der Nachricht, die eine bekannte Person hat.
 - Nach vier Wochen (Wochenbericht, Abschnitt "Reihe") Ivan die Reihen im Vergleich vorlegen.
 
 ## Aus viralen Videos der Nische (Annahmen, noch nicht mit eigenen Zahlen belegt)
