@@ -427,6 +427,20 @@
     "haltequote": 0.341,
     "teilen_speichern_pro_1000": 2.5,
     "abgerufen": "2026-12-25T18:59+00:00"
+   },
+   "d7": {
+    "views": 960,
+    "reach": 811,
+    "likes": 3,
+    "comments": 1,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 10494,
+    "ig_reels_video_view_total_time": 8752173,
+    "haltequote": 0.342,
+    "teilen_speichern_pro_1000": 1.2,
+    "abgerufen": "2026-12-31T20:12+00:00"
    }
   },
   "2026-12-25-pflege-haus": {
@@ -847,7 +861,30 @@
    "dauer": 28.0,
    "experiment": null,
    "reihe": "erklaert"
+  },
+  "2026-12-31-trump-putin": {
+   "id": "2026-12-31-trump-putin",
+   "media_id": "18105066365082429",
+   "permalink": "https://www.instagram.com/reel/DhnGMXlsgzR/",
+   "gepostet": "2026-12-31T11:15+00:00",
+   "datum": "2026-12-31",
+   "uhrzeit": "12:15",
+   "wochentag": "Do",
+   "firma": "Trump und Putin",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Was die Welt bewegt",
+   "hook": "Trump glaubt, dass Putin Frieden will.",
+   "hook_frage": false,
+   "szenen": 6,
+   "dauer": 28.7,
+   "experiment": {
+    "dimension": "look",
+    "variante": "pinnwand",
+    "standard": "blau"
+   },
+   "reihe": "welt"
   }
  },
- "stand": "2026-12-31T07:19+00:00"
+ "stand": "2026-12-31T20:12+00:00"
 }
