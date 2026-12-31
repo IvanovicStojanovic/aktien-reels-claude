@@ -380,6 +380,20 @@
     "haltequote": 0.167,
     "teilen_speichern_pro_1000": 0.0,
     "abgerufen": "2026-12-25T06:56+00:00"
+   },
+   "d7": {
+    "views": 276,
+    "reach": 257,
+    "likes": 4,
+    "comments": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 5478,
+    "ig_reels_video_view_total_time": 1451880,
+    "haltequote": 0.17,
+    "teilen_speichern_pro_1000": 0.0,
+    "abgerufen": "2026-12-31T07:19+00:00"
    }
   },
   "2026-12-24-ricarda-lang": {
@@ -799,8 +813,41 @@
     "variante": "pinnwand",
     "standard": "blau"
    },
-   "reihe": "welt"
+   "reihe": "welt",
+   "h24": {
+    "views": 1532,
+    "reach": 1347,
+    "likes": 17,
+    "comments": 4,
+    "saved": 3,
+    "shares": 0,
+    "total_interactions": 26,
+    "ig_reels_avg_watch_time": 11386,
+    "ig_reels_video_view_total_time": 15462498,
+    "haltequote": 0.405,
+    "teilen_speichern_pro_1000": 2.2,
+    "abgerufen": "2026-12-31T07:19+00:00"
+   }
+  },
+  "2026-12-31-merz-geduld": {
+   "id": "2026-12-31-merz-geduld",
+   "media_id": "18348937426278419",
+   "permalink": "https://www.instagram.com/reel/DhmjC8RqcFi/",
+   "gepostet": "2026-12-31T06:08+00:00",
+   "datum": "2026-12-31",
+   "uhrzeit": "07:08",
+   "wochentag": "Do",
+   "firma": "Merz und die Neujahrsansprache",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Kurz erklärt",
+   "hook": "Merz bittet um Geduld. Die Wirtschaft ist unzufrieden.",
+   "hook_frage": false,
+   "szenen": 5,
+   "dauer": 28.0,
+   "experiment": null,
+   "reihe": "erklaert"
   }
  },
- "stand": "2026-12-30T19:53+00:00"
+ "stand": "2026-12-31T07:19+00:00"
 }
