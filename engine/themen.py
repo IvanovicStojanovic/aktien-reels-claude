@@ -245,7 +245,7 @@ def score_clusters(items, cfg, now, history, kws, trends_g, trends_x, company_rx
         if heikel_rx:
             hits = [t for t in titles if heikel_rx.search(t)]
             if len(hits) >= max(1, math.ceil(len(titles) / 3)):
-                heikel = "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe"
+                heikel = "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben"
         eil = (len(pubs) >= nc.get("eil_min_quellen", 6) and age < 6
                and (gt or xt or len(eil_pubs) >= 2) and kw_w >= 0 and not klein)
         min_score = nc.get("min_score", 14)

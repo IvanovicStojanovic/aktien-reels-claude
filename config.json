@@ -21,7 +21,7 @@
    },
    "welt": {
     "name": "Was die Welt bewegt",
-    "anleitung": "Geopolitik (Ivan, 22.12.2026): In den ersten Sekunden sagen, was passiert ist, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit 'laut ...', jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Heikle Themen (Krieg, Opfer) nicht für diesen Platz nehmen, sondern nur in der Abschlussmeldung vorschlagen.",
+    "anleitung": "Geopolitik (Ivan, 22.12.2026): In den ersten Sekunden sagen, was passiert ist, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit 'laut ...', jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Kriegsthemen sind erlaubt (Ivan, 31.12.2026): nur bestätigte Angaben, keine Opfer zeigen, keine drastischen Details.",
     "kategorien": ["Geopolitik"]
    },
    "marken": {
@@ -476,7 +476,9 @@
  },
  "posten": {
   "automatisch": true,
-  "_automatisch": "Reels mit bestandener Technik, Faktencheck und Sichtkontrolle automatisch posten (heikle Themen nie). Zum Ausschalten auf false setzen.",
+  "_automatisch": "Reels mit bestandener Technik, Faktencheck und Sichtkontrolle automatisch posten. Zum Ausschalten auf false setzen.",
+  "heikel_automatisch": true,
+  "_heikel_automatisch": "Auch heikle Themen (Krieg, Gewalt, Justiz) ohne Rückfrage posten (Ivan, 31.12.2026). false = wieder nur per Freigabe.",
   "max_pro_tag": 2,
   "min_abstand_stunden": 4,
   "ruhe_von": 22,
