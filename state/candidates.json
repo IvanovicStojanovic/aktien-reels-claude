@@ -1,50 +1,179 @@
 {
- "stand": "2026-12-31 12:56 UTC",
- "aufgabe": "HEUTE",
+ "stand": "2026-12-31 20:28 UTC",
+ "aufgabe": "EIL",
  "sendeplatz": {
-  "datum": "2026-12-31",
-  "tag": "Do",
-  "platz": "nachmittag",
-  "reihe": "geld",
-  "name": "Dein Geld",
-  "anleitung": "Geldthemen, über die das ganze Land redet oder streitet (Rente, Preise, Steuern, Jobs). Kein Service-Kleinkram wie Zuzahlungen oder Freibeträge. Keine Anlagetipps."
+  "datum": "2027-01-01",
+  "tag": "Fr",
+  "platz": "morgen",
+  "reihe": "erklaert",
+  "name": "Kurz erklärt",
+  "anleitung": "Die wichtigste Nachricht des Tages, verständlich erklärt, immer mit der Folge für den Zuschauer."
  },
- "heute_produziert": 2,
+ "heute_produziert": 3,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 2237,
+ "meldungen": 2185,
  "trends": {
   "google": [
-   "sat.1-frühstücksfernsehen",
-   "sauerlach",
-   "alba berlin – rostock",
-   "skigebiet",
-   "solingen",
-   "evelyn palla",
-   "ernest poku",
-   "bild",
-   "johann lafer",
-   "jörg pilawa"
+   "george lucas",
+   "acun ilıcalı",
+   "zalaszentbalázs",
+   "red wings – hurricanes",
+   "andy borg",
+   "sean penn",
+   "pacers – magic",
+   "taylor swift",
+   "john wayne",
+   "basketball"
   ],
   "x": [
    "Rutsch",
    "Happy New Year",
    "Silvester",
+   "Feuerwerk",
    "Böller",
-   "Tag des Jahres",
+   "#Schlagerbooom",
    "Jahreswechsel",
-   "Vertrauen",
-   "#JASPERxPHUWINxOneBangkok",
+   "Gute für 2027",
    "Neujahrsansprache",
-   "#Lattengabi"
+   "Tag des Jahres"
   ]
  },
  "kandidaten": [
   {
+   "bereich": "news",
+   "thema": "Nach US-Angriff: Kubas mögliches Verhandlungskalkül mit dem Kapital",
+   "kategorie": "Politik Deutschland",
+   "score": 21.5,
+   "urgency": "EIL",
+   "sources": 9,
+   "trend": [
+    "X-Trend: Kuba"
+   ],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "kleinteilig": false,
+   "tokens": [
+    "us-angrif",
+    "kuba",
+    "kubas",
+    "verhandlu",
+    "gierung",
+    "bundesreg",
+    "skalkül",
+    "möglich"
+   ],
+   "stichworte": [
+    "US-Angriff",
+    "Kuba",
+    "Kubas",
+    "Verhandlungskalkül",
+    "Bundesregierung"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "US-Angriff auf Kuba: Kubas Militär zeigt nach US-Angriff Präsenz in Havanna",
+     "p": "zeit.de",
+     "h": 1.1,
+     "u": "https://www.zeit.de/politik/ausland/2026-12/us-angriffe-kuba-havanna-militaer-miguel-diaz-canel"
+    },
+    {
+     "t": "Nach dem US-Angriff: Kuba zwischen Angst und Ungewissheit",
+     "p": "dw.com",
+     "h": 8.5,
+     "u": "https://www.dw.com/de/nach-dem-us-angriff-kuba-zwischen-angst-und-ungewissheit/a-80324120?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "t": "Berlin - Bundesregierung bekräftigt Zweifel an Völkerrechts-Konformität von US-Angriff auf Kuba",
+     "p": "Deutschlandfunk",
+     "h": 9.5
+    },
+    {
+     "t": "US-Angriff: Warum ein freies Kuba für Außenminister Marco Rubio so wichtig ist",
+     "p": "Spiegel",
+     "h": 15.2
+    },
+    {
+     "t": "Nach US-Angriff: Kubas mögliches Verhandlungskalkül mit dem Kapital",
+     "p": "tagesschau.de",
+     "h": 16.3,
+     "u": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html"
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Silvester: Sprit-Probleme bei Berliner Feuerwehr, Männer beim Böllern schwer verletzt – News",
+   "kategorie": "Allgemein",
+   "score": 15.8,
+   "urgency": "EIL",
+   "sources": 7,
+   "trend": [
+    "X-Trend: Böller"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "verletzt",
+    "beim",
+    "böll",
+    "silvest",
+    "schw",
+    "berlin",
+    "sprit-pro",
+    "männ"
+   ],
+   "stichworte": [
+    "verletzt",
+    "beim",
+    "Böllern",
+    "Silvester",
+    "schwer",
+    "Berliner"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Silvester: Sprit-Probleme bei Berliner Feuerwehr, Männer beim Böllern schwer verletzt – News",
+     "p": "spiegel.de",
+     "h": 0.5,
+     "u": "https://www.spiegel.de/panorama/silvester-sprit-probleme-bei-berliner-feuerwehr-maenner-beim-boellern-schwer-verletzt-news-a-959f5b54-958f-4312-8381-45b538106996#ref=rss"
+    },
+    {
+     "t": "Silvester: Sprit-Probleme bei Berliner Feuerwehr, Männer beim Böllern schwer verletzt – News",
+     "p": "Spiegel",
+     "h": 0.5
+    },
+    {
+     "t": "Silvester-Unfall: Mann verletzt sich beim Böllern die Hand",
+     "p": "zeit.de",
+     "h": 0.8,
+     "u": "https://www.zeit.de/news/2026-12/31/mann-verletzt-sich-beim-boellern-die-hand"
+    },
+    {
+     "t": "Etliche Verletzte durch Böller: Silvester startet mit Pyro-Angriffen auf die Polizei",
+     "p": "n-tv.de",
+     "h": 5.8,
+     "u": "https://www.n-tv.de/panorama/Silvester-startet-mit-Pyro-Angriffen-auf-die-Polizei-id31692103.html"
+    },
+    {
+     "t": "Mann in Dresden-Blasewitz durch Schüsse verletzt | Auseinandersetzung – vier Verletzte",
+     "p": "Medienservice Sachsen",
+     "h": 10.6
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
    "company": "Microsoft",
    "score": 26.2,
    "urgency": "HEUTE",
-   "sources": 28,
+   "sources": 27,
    "keywords": [
     "fuehrungswechsel",
     "politik",
@@ -53,97 +182,95 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Microsoft-Aktie: KI-Chef warnt vor Kontrollverlust im Jahr 2027",
+     "t": "Windows 11 und WESP: Microsoft verlagert Antivirus-Schutz aus dem Kernel",
      "p": "AD HOC NEWS",
-     "h": 0.9
+     "h": 0.4
     },
     {
-     "t": "Windows 11: Microsoft fragt Insider nach der wichtigsten Verbesserung",
-     "p": "AD HOC NEWS",
-     "h": 1.2
-    },
-    {
-     "t": "Microsoft als „Burganlage“: Warum der Software-Gigant trotz hoher Bewertung ein Anker im Depot bleiben kann",
-     "p": "Ariva",
-     "h": 1.3
-    },
-    {
-     "t": "PowerToys v0.104.3631.0: Microsoft veröffentlicht neue Dev Preview",
+     "t": "Microsoft Entra ID Free: Ivanti-Angriff ist nach 7 Tagen aus den Logs",
      "p": "BornCity",
-     "h": 1.4
+     "h": 0.7
     },
     {
-     "t": "Microsoft Teams: Gefälschter Videoanruf führt zu Mac-Malware und Passwortdiebstahl",
-     "p": "AD HOC NEWS",
-     "h": 1.9
+     "t": "Microsoft Aktie News: Microsoft am Abend im Minusbereich",
+     "p": "finanzen.ch",
+     "h": 1.0
+    },
+    {
+     "t": "Anthropic wird für Microsoft zum echten KI-Rivalen – Claude bei Großkunden immer beliebter",
+     "p": "Business Insider Deutschland",
+     "h": 1.5
+    },
+    {
+     "t": "Microsoft-Support soll Windows 11 mit Piraterie-Werkzeug aktiviert haben",
+     "p": "Apfeltalk Magazin",
+     "h": 2.5
     }
    ],
    "bereich": "finanzen",
    "gross": true,
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
   },
   {
    "bereich": "news",
-   "thema": "\"Notwendig und angemessen\": Trump verhängt Zoll auf Kupfer - Preise steigen deutlich",
+   "thema": "Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
    "kategorie": "Geopolitik",
-   "score": 20.5,
+   "score": 19.0,
    "urgency": "HEUTE",
-   "sources": 9,
+   "sources": 11,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "trump",
-    "kupf",
-    "verhängt",
-    "steig",
-    "zoll",
-    "preis",
-    "angemess",
-    "notwendig"
+    "russland",
+    "ukrain",
+    "waffenruh",
+    "verstöß",
+    "wirft",
+    "fenruh",
+    "neujahrsw",
+    "massiv"
    ],
    "stichworte": [
-    "Trump",
-    "Kupfer",
-    "verhängt",
-    "steigen",
-    "Zoll",
-    "Preise"
+    "Russland",
+    "Ukraine",
+    "Waffenruhe",
+    "Verstöße",
+    "wirft"
    ],
-   "keywords": [
-    "politik"
-   ],
+   "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Öl und Kupfer steigen stark, nachdem Trump neue Zölle verhängt und Spekulationen über Iran zunehmen",
-     "p": "MarketScreener Schweiz",
-     "h": 1.5
+     "t": "Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
+     "p": "spiegel.de",
+     "h": 0.2,
+     "u": "https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss"
     },
     {
-     "t": "\"Notwendig und angemessen\": Trump verhängt Zoll auf Kupfer - Preise steigen deutlich",
-     "p": "n-tv.de",
-     "h": 2.1,
-     "u": "https://www.n-tv.de/wirtschaft/Trump-verhaengt-Zoll-auf-Kupfer-Preise-steigen-deutlich-id31691756.html"
+     "t": "Drei Tote, mehrere Verletzte: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
+     "p": "Spiegel",
+     "h": 0.2
     },
     {
-     "t": "\"Notwendig und angemessen\": Trump verhängt Zoll auf Kupfer - Preise steigen deutlich",
-     "p": "n-tv.de",
-     "h": 2.1
+     "t": "Verstöße gegen die Waffenruhe und Gefangenenaustausch zwischen Russland und der Ukraine",
+     "p": "tagesschau.de",
+     "h": 1.3,
+     "u": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709146.html"
     },
     {
-     "t": "\"Notwendig und angemessen\": Trump verhängt Zoll auf Kupfer - Preise steigen deutlich",
-     "p": "n-tv.de",
-     "h": 2.1
+     "t": "Verstöße gegen die Waffenruhe und Gefangenenaustausch zwischen Russland und der Ukraine",
+     "p": "tagesschau.de",
+     "h": 1.3
     },
     {
-     "t": "Trump verhängt 15 Prozent Zoll auf raffiniertes Kupfer, später soll er steigen",
-     "p": "KOSMO | Eine starke Verbindung!",
-     "h": 2.3
+     "t": "Waffenruhe zum Jahreswechsel: Russland wirft der Ukraine 420 Verstöße vor",
+     "p": "Berliner Zeitung",
+     "h": 6.6
     }
    ],
    "gross": true,
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
   },
   {
    "company": "Ferrari",
@@ -156,337 +283,219 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Leclerc soll Aston Martin für Ferrari einen Korb gegeben haben",
-     "p": "Formula Live Pulse",
+     "t": "Ferrari verpflichtet Ex-Mercedes-Ingenieur Ettore Musu – Horner weiter Kandidat",
+     "p": "懂球帝",
      "h": 0.9
     },
     {
-     "t": "Michael Schumacher wechselt 1996 von Benetton zu Ferrari – und das Risiko zahlt sich aus",
-     "p": "Motorcycle Sports",
-     "h": 1.5
+     "t": "Segunda División (Spanien): Sporting Gijóns Angreifer Andrés Ferrari blickt auf verletzungsgeprägtes 2026 zurück",
+     "p": "懂球帝",
+     "h": 1.1
     },
     {
-     "t": "Wirte-Aus: Gasthaus im Wolf-Ferrari-Haus bleibt vorerst geschlossen",
-     "p": "Merkur.de",
-     "h": 1.9
+     "t": "Ferrari holt offenbar Motorenspezialist Musu von Mercedes",
+     "p": "Formula Live Pulse",
+     "h": 3.0
     },
     {
-     "t": "Elkann entscheidet über Horner: Ferrari wägt Nachfolge für Vasseur als Teamchef ab",
-     "p": "Motorcycle Sports",
-     "h": 2.0
+     "t": "\"Ein Pulverfass\" – Rücktritts-Drohung! Ferrari-Krach wegen Horner",
+     "p": "Heute",
+     "h": 3.8
     },
     {
-     "t": "Elkann entscheidet über Christian Horner, während Ferrari die Wahl des Teamchefs abwägt",
-     "p": "Motorcycle Sports",
-     "h": 2.0
+     "t": "Hamilton überrascht Ferrari-Mitarbeiter mit besonderer Geste",
+     "p": "F1-Insider.com",
+     "h": 4.8
     }
    ],
    "bereich": "finanzen",
    "gross": true,
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
   },
   {
    "bereich": "news",
-   "thema": "Zweite Waffenruhe: Russland meldet Verstöße",
+   "thema": "Ölpreis steigt um 7 Prozent, da Trump die Wiederaufnahme von Angriffen auf den Iran in Erwägung zieht",
    "kategorie": "Geopolitik",
    "score": 19.0,
    "urgency": "HEUTE",
    "sources": 10,
    "trend": [],
-   "heikel": null,
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
    "kleinteilig": false,
    "tokens": [
-    "waffenruh",
-    "russland",
-    "ukrain",
-    "verstöß",
-    "meldet",
-    "zweit",
-    "wirft",
-    "verstöss"
+    "iran",
+    "ölprei",
+    "trump",
+    "steigt",
+    "angriff",
+    "erwägt",
+    "zieht",
+    "ufnahm"
    ],
    "stichworte": [
-    "Waffenruhe",
-    "Russland",
-    "Ukraine",
-    "Verstöße",
-    "meldet",
-    "Zweite"
+    "Iran",
+    "Ölpreis",
+    "Trump",
+    "steigt",
+    "Angriffe",
+    "erwägt"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Russland meldet einzelne Verstösse gegen Waffenruhe",
-     "p": "Nau.ch",
-     "h": 0.0
+     "t": "Ölpreis steigt um 7 Prozent, da Trump die Wiederaufnahme von Angriffen auf den Iran in Erwägung zieht",
+     "p": "TradingView",
+     "h": 0.4
     },
     {
-     "t": "Zweite Waffenruhe: Russland meldet Verstöße",
-     "p": "ORF",
-     "h": 0.7
+     "t": "Trump erwägt Berichten zufolge Großangriffe auf Iran, Ölpreis steigt um mehr als 5 Prozent",
+     "p": "Nacionale",
+     "h": 3.0
     },
     {
-     "t": "Krieg: Russland wirft Ukraine 420 Verstöße gegen Waffenruhe vor",
-     "p": "WELT",
-     "h": 1.1
+     "t": "Ölpreis steigt deutlich: Angst vor neuen US-Militärschlägen gegen Iran",
+     "p": "Finanzen.net",
+     "h": 3.5
     },
     {
-     "t": "Russland meldet 420 Verstöße gegen Neujahrs-Waffenruhe - Gefangenenaustausch abgeschlossen",
-     "p": "upday News",
-     "h": 1.3
+     "t": "Internationaler Ölpreis steigt nach Trumps Erwägung eines Angriffs auf den Iran um über 5 %",
+     "p": "재경일보",
+     "h": 6.3
     },
     {
-     "t": "Russland wirft Ukraine Verstöße gegen Waffenruhe vor - Kriegsgefangene ausgetauscht",
-     "p": "Yahoo Nachrichten",
-     "h": 2.2
+     "t": "Ölpreis zieht an: Sorge vor neuer US-Angriffswelle gegen Iran",
+     "p": "finanzen.ch",
+     "h": 8.9
     }
    ],
    "gross": true,
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
   },
   {
    "bereich": "news",
-   "thema": "Unmut über Angriffe in Straße von Hormus: Medienberichte: Trump erwägt neue Angriffe gegen den Iran",
+   "thema": "Kiew und Moskau melden Verstöße gegen Feuerpause zu Neujahr",
    "kategorie": "Geopolitik",
    "score": 19.0,
    "urgency": "HEUTE",
    "sources": 11,
    "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
-   "kleinteilig": false,
-   "tokens": [
-    "hormu",
-    "straß",
-    "iran",
-    "angriff",
-    "nahe",
-    "trump",
-    "brand",
-    "sport"
-   ],
-   "stichworte": [
-    "Hormus",
-    "Straße",
-    "Iran",
-    "Angriffe",
-    "nahe",
-    "Trump"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Irans Armee: 13 Schiffe nahe Straße von Hormus auf Minen gelaufen, sieben brennen",
-     "p": "upday News",
-     "h": 1.7
-    },
-    {
-     "t": "Iran meldet 13 Schiffe nach Minentreffern bei Hormus",
-     "p": "imTicker",
-     "h": 3.9
-    },
-    {
-     "t": "Unmut über Angriffe in Straße von Hormus: Medienberichte: Trump erwägt neue Angriffe gegen den Iran",
-     "p": "Schwarzwälder Bote",
-     "h": 4.8
-    },
-    {
-     "t": "Iran zufolge gerieten sieben Tanker in Brand, nachdem sie in der Straße von Hormus auf Seeminen gelaufen waren",
-     "p": "DE.COM",
-     "h": 5.8
-    },
-    {
-     "t": "Generalmajor Abdollahi: Rache an den Mördern des Märtyrerführers ist gewiss/ Sechster Tanker östlich der Straße von Hormus in Brand geraten",
-     "p": "Parstoday English",
-     "h": 6.4
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Auf Weg zu Silvesterfeier: 23 Menschen sterben bei Busunglück in der Türkei",
-   "kategorie": "Geopolitik",
-   "score": 15.8,
-   "urgency": "HEUTE",
-   "sources": 7,
-   "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
-   "kleinteilig": false,
-   "tokens": [
-    "türkei",
-    "busunglüc",
-    "silvester",
-    "opfer",
-    "tote",
-    "osten",
-    "mensch",
-    "sterb"
-   ],
-   "stichworte": [
-    "Türkei",
-    "Busunglück",
-    "Silvester-Reise",
-    "Opfer",
-    "Tote",
-    "Osten"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Silvester-Reise: Viele Opfer bei Busunglück in der Türkei",
-     "p": "tagesschau.de",
-     "h": 0.2,
-     "u": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html"
-    },
-    {
-     "t": "Silvester-Reise: Viele Opfer bei Busunglück in der Türkei",
-     "p": "tagesschau.de",
-     "h": 4.8
-    },
-    {
-     "t": "Türkei: Mindestens 23 Menschen sterben bei Busunglück im Bezirk Tortum",
-     "p": "spiegel.de",
-     "h": 5.0,
-     "u": "https://www.spiegel.de/panorama/bezirk-tortum-mindestens-23-menschen-sterben-bei-busunglueck-im-osten-der-tuerkei-a-f7c3c7c4-839a-4a06-a714-894b093a22b5#ref=rss"
-    },
-    {
-     "t": "Auf Weg zu Silvesterfeier: 23 Menschen sterben bei Busunglück in der Türkei",
-     "p": "n-tv.de",
-     "h": 5.5,
-     "u": "https://www.n-tv.de/panorama/23-Menschen-sterben-bei-Busunglueck-in-der-Tuerkei-id31691438.html"
-    },
-    {
-     "t": "50 Meter Abgestürzt: 23 Tote bei Busunglück im Osten der Türkei",
-     "p": "faz.net",
-     "h": 5.7,
-     "u": "https://www.faz.net/aktuell/gesellschaft/ungluecke/busunglueck-in-der-tuerkei-mindestens-23-tote-nach-absturz-in-erzurum-accg-201817329.html"
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Russland und Ukraine halten Waffenruhe bis zum 1. Januar ein",
-   "kategorie": "Geopolitik",
-   "score": 15.8,
-   "urgency": "HEUTE",
-   "sources": 7,
-   "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
+    "kiew",
+    "verstöß",
+    "meldet",
     "waffenruh",
-    "ukrain",
+    "moskau",
     "russland",
-    "kraft",
-    "stündig",
-    "halt",
-    "januar",
-    "wechsel"
+    "tausch",
+    "feuerpaus"
    ],
    "stichworte": [
+    "Kiew",
+    "Verstöße",
+    "meldet",
     "Waffenruhe",
-    "Ukraine",
-    "Russland",
-    "Kraft",
-    "stündige",
-    "halten"
+    "Moskau",
+    "Russland"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Waffenruhe zwischen Russland und Ukraine hält vorerst",
-     "p": "Presse Augsburg",
-     "h": 0.5
+     "t": "Kiew und Moskau melden Verstöße gegen Feuerpause zu Neujahr",
+     "p": "Südtirol News",
+     "h": 0.7
     },
     {
-     "t": "Russland und Ukraine halten Waffenruhe bis zum 1. Januar ein",
-     "p": "AD HOC NEWS",
-     "h": 0.5
+     "t": "Krieg in der Ukraine: Kiew meldet viele Verstöße gegen Feuerpause",
+     "p": "sueddeutsche.de",
+     "h": 1.0,
+     "u": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-angriffe-feuerpause-bruch-russland-li.3597521"
     },
     {
-     "t": "Ukraine-News: Waffenruhe zwischen Russland und der Ukraine in Kraft",
-     "p": "MDR.de",
-     "h": 1.1
+     "t": "Ukraine-Krieg: Russland meldet einzelne Verstöße gegen Waffenruhe",
+     "p": "TAG24",
+     "h": 4.4
     },
     {
-     "t": "Neue Richtlinien zu Löhnen und Steuern treten am 1. Januar 2027 in Kraft.",
-     "p": "Vietnam.vn",
-     "h": 1.2
+     "t": "Kiew und Moskau tauschen Gefangene aus - Waffenruhe in Kraft",
+     "p": "GN-Online",
+     "h": 6.0
     },
     {
-     "t": "Russland und die Ukraine halten eine 48-stündige Waffenruhe zum Jahreswechsel ein.",
-     "p": "Vietnam.vn",
-     "h": 2.6
+     "t": "Ukraine-Krieg: Kiew und Moskau tauschen Gefangene aus - Waffenruhe in Kraft",
+     "p": "Der Tagesspiegel",
+     "h": 6.0
     }
    ],
    "gross": true,
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
   },
   {
    "bereich": "news",
-   "thema": "NATO-General: Russland könnte zusätzlich 4.000 Soldaten zur Kaliningrader „Lebensader“ entsenden.",
-   "kategorie": "Geopolitik",
-   "score": 14.8,
+   "thema": "Autobahn gesperrt: Hagel führt zu mehreren Unfällen auf A31 – ein Toter",
+   "kategorie": "Auto & Mobilität",
+   "score": 14.1,
    "urgency": "HEUTE",
-   "sources": 7,
+   "sources": 6,
    "trend": [],
-   "heikel": null,
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
    "kleinteilig": false,
    "tokens": [
-    "kaliningr",
-    "soldat",
-    "nato-gene",
-    "ningrad",
-    "russland",
-    "zusätzlic",
-    "entsend",
-    "tzlich"
+    "unfäll",
+    "a31",
+    "toter",
+    "hagel",
+    "führt",
+    "mehrer",
+    "mindesten",
+    "hagelscha"
    ],
    "stichworte": [
-    "Kaliningrad",
-    "Soldaten",
-    "Nato-General",
-    "Russland",
-    "zusätzlich"
+    "Unfällen",
+    "A31",
+    "Toter",
+    "Hagel",
+    "führt",
+    "mehreren"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "NATO-General: Russland könnte zusätzlich 4.000 Soldaten zur Kaliningrader „Lebensader“ entsenden.",
-     "p": "Vietnam.vn",
-     "h": 5.5
+     "t": "Autobahn gesperrt: Hagel führt zu mehreren Unfällen auf A31 – ein Toter",
+     "p": "zeit.de",
+     "h": 0.1,
+     "u": "https://www.zeit.de/news/2026-12/31/hagel-fuehrt-zu-unfaellen-auf-a31-mindestens-ein-toter"
     },
     {
-     "t": "Die Reaktion der NATO auf Russlands geplante Stationierung von zusätzlich 4.000 Soldaten in Kaliningrad.",
-     "p": "Vietnam.vn",
-     "h": 9.9
+     "t": "Unfall auf A31: Mindestens ein Toter bei Unfällen wegen Glätte und Hagel",
+     "p": "spiegel.de",
+     "h": 2.3,
+     "u": "https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel-a-2b8d31aa-1115-4c46-8c31-c9464acc3c78#ref=rss"
     },
     {
-     "t": "Schickt Russland mehr Soldaten nach Kaliningrad? Laut Nato-General 3000 bis 4000 zusätzlich",
-     "p": "Nacionale",
-     "h": 11.4
+     "t": "Unfälle bei Hagelschauern - Toter und Verletzte",
+     "p": "tagesschau.de",
+     "h": 2.6,
+     "u": "https://www.tagesschau.de/inland/regional/niedersachsen/heftige-hagelschauer-sperrung-der-a31-nach-mehreren-unfaellen-ein-toter,hagel-158.html"
     },
     {
-     "t": "Kaliningrad: NATO-General hält bis zu 4.000 weitere Soldaten für möglich",
-     "p": "Netz Trends",
-     "h": 14.4
+     "t": "A31 im Emsland (Niedersachsen): Hagel löst schwere Unfälle mit Todesopfer aus",
+     "p": "BILD",
+     "h": 3.1
     },
     {
-     "t": "Russland wird nach Angaben eines NATO-Generals bis zu 4.000 zusätzliche Soldaten in Kaliningrad stationieren",
-     "p": "Informat.ro",
-     "h": 17.0
+     "t": "Auch mehrere Schwerverletzte: Heftige Hagelschauer sorgen für Unfälle auf A31 - ein Toter",
+     "p": "n-tv.de",
+     "h": 3.8,
+     "u": "https://www.n-tv.de/panorama/Heftige-Hagelschauer-sorgen-fuer-Unfaelle-auf-A31-ein-Toter-id31692341.html"
     }
    ],
    "gross": true,
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
   }
  ]
 }
