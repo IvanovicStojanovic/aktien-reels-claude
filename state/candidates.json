@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-31 20:28 UTC",
- "aufgabe": "EIL",
+ "stand": "2027-01-01 01:36 UTC",
+ "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2027-01-01",
   "tag": "Fr",
@@ -9,96 +9,136 @@
   "name": "Kurz erklärt",
   "anleitung": "Die wichtigste Nachricht des Tages, verständlich erklärt, immer mit der Folge für den Zuschauer."
  },
- "heute_produziert": 3,
+ "heute_produziert": 0,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 2185,
+ "meldungen": 2147,
  "trends": {
   "google": [
-   "george lucas",
-   "acun ilıcalı",
-   "zalaszentbalázs",
-   "red wings – hurricanes",
-   "andy borg",
-   "sean penn",
-   "pacers – magic",
-   "taylor swift",
-   "john wayne",
-   "basketball"
+   "thunder – heat",
+   "silvester tote",
+   "bengals – ravens",
+   "alina",
+   "michel",
+   "pelicans – lakers",
+   "ntv news",
+   "yeni yılın ilk günü",
+   "nowy rok",
+   "nachrichten"
   ],
   "x": [
-   "Rutsch",
    "Happy New Year",
+   "Frohes",
    "Silvester",
-   "Feuerwerk",
-   "Böller",
    "#Schlagerbooom",
-   "Jahreswechsel",
-   "Gute für 2027",
-   "Neujahrsansprache",
-   "Tag des Jahres"
+   "Feuerwerk",
+   "Happy 2027",
+   "Böller",
+   "Gesundes",
+   "Gesundheit",
+   "Jahreswechsel"
   ]
  },
  "kandidaten": [
   {
-   "bereich": "news",
-   "thema": "Nach US-Angriff: Kubas mögliches Verhandlungskalkül mit dem Kapital",
-   "kategorie": "Politik Deutschland",
-   "score": 21.5,
-   "urgency": "EIL",
-   "sources": 9,
-   "trend": [
-    "X-Trend: Kuba"
+   "company": "Microsoft",
+   "score": 25.0,
+   "urgency": "HEUTE",
+   "sources": 27,
+   "keywords": [
+    "fuehrungswechsel",
+    "uebernahme"
    ],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
-   "kleinteilig": false,
-   "tokens": [
-    "us-angrif",
-    "kuba",
-    "kubas",
-    "verhandlu",
-    "gierung",
-    "bundesreg",
-    "skalkül",
-    "möglich"
-   ],
-   "stichworte": [
-    "US-Angriff",
-    "Kuba",
-    "Kubas",
-    "Verhandlungskalkül",
-    "Bundesregierung"
-   ],
-   "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "US-Angriff auf Kuba: Kubas Militär zeigt nach US-Angriff Präsenz in Havanna",
+     "t": "Windows-K2-Plan: Microsoft erfüllt 11 von 15 Versprechen für Windows 11",
+     "p": "AD HOC NEWS",
+     "h": 0.7
+    },
+    {
+     "t": "Demon Cookies: Drei Phishing-Wellen zielen auf Microsoft-365-Konten",
+     "p": "AD HOC NEWS",
+     "h": 1.4
+    },
+    {
+     "t": "Warum kann ich die Taskleiste in Windows 11 nicht verschieben? Microsoft schaltet sie schrittweise frei",
+     "p": "Nacionale",
+     "h": 4.1
+    },
+    {
+     "t": "Second Seat: Microsoft-Lizenz erlaubt nur einen Nutzer gleichzeitig",
+     "p": "BornCity",
+     "h": 4.2
+    },
+    {
+     "t": "Microsoft AI Chief Outlines Key Predictions For AI In 2027",
+     "p": "finanzen.ch",
+     "h": 4.4
+    }
+   ],
+   "bereich": "finanzen",
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "USA und Kanada: Donald Trump hebt Zölle auf kanadische Autos auf 35 Prozent an",
+   "kategorie": "Geopolitik",
+   "score": 21.8,
+   "urgency": "HEUTE",
+   "sources": 12,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "autos",
+    "usa",
+    "kanada",
+    "zölle",
+    "trump",
+    "prozent-z",
+    "kündig",
+    "kanadisch"
+   ],
+   "stichworte": [
+    "Autos",
+    "USA",
+    "Kanada",
+    "Zölle",
+    "Trump",
+    "Prozent-Zoll"
+   ],
+   "keywords": [
+    "politik"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+     "p": "blue News",
+     "h": 0.1
+    },
+    {
+     "t": "USA und Kanada: Donald Trump hebt Zölle auf kanadische Autos auf 35 Prozent an",
      "p": "zeit.de",
-     "h": 1.1,
-     "u": "https://www.zeit.de/politik/ausland/2026-12/us-angriffe-kuba-havanna-militaer-miguel-diaz-canel"
+     "h": 0.6,
+     "u": "https://www.zeit.de/politik/ausland/2027-01/usa-kanada-zoelle-autos-handelskonflikt"
     },
     {
-     "t": "Nach dem US-Angriff: Kuba zwischen Angst und Ungewissheit",
-     "p": "dw.com",
-     "h": 8.5,
-     "u": "https://www.dw.com/de/nach-dem-us-angriff-kuba-zwischen-angst-und-ungewissheit/a-80324120?maca=de-rss-de-all-1119-rdf"
+     "t": "USA und Kanada: Donald Trump hebt Zölle auf kanadische Autos auf 35 Prozent an",
+     "p": "DIE ZEIT",
+     "h": 0.8
     },
     {
-     "t": "Berlin - Bundesregierung bekräftigt Zweifel an Völkerrechts-Konformität von US-Angriff auf Kuba",
-     "p": "Deutschlandfunk",
-     "h": 9.5
+     "t": "Die USA erhöhen die Zölle auf kanadische Autos, Premierminister Carney reagiert scharf.",
+     "p": "Vietnam.vn",
+     "h": 0.9
     },
     {
-     "t": "US-Angriff: Warum ein freies Kuba für Außenminister Marco Rubio so wichtig ist",
-     "p": "Spiegel",
-     "h": 15.2
-    },
-    {
-     "t": "Nach US-Angriff: Kubas mögliches Verhandlungskalkül mit dem Kapital",
-     "p": "tagesschau.de",
-     "h": 16.3,
-     "u": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html"
+     "t": "Zollstreit eskaliert: USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+     "p": "DIE ZEIT",
+     "h": 1.1
     }
    ],
    "gross": true,
@@ -106,108 +146,61 @@
   },
   {
    "bereich": "news",
-   "thema": "Silvester: Sprit-Probleme bei Berliner Feuerwehr, Männer beim Böllern schwer verletzt – News",
-   "kategorie": "Allgemein",
-   "score": 15.8,
-   "urgency": "EIL",
-   "sources": 7,
-   "trend": [
-    "X-Trend: Böller"
-   ],
+   "thema": "Änderungen 2027: Mindestlohn steigt, Deutschlandticket wird teurer",
+   "kategorie": "Geld & Alltag",
+   "score": 20.2,
+   "urgency": "HEUTE",
+   "sources": 9,
+   "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "verletzt",
-    "beim",
-    "böll",
-    "silvest",
-    "schw",
-    "berlin",
-    "sprit-pro",
-    "männ"
+    "deutschla",
+    "dticket",
+    "teur",
+    "änderung",
+    "mindestlo",
+    "estloh",
+    "bahn",
+    "nahverkeh"
    ],
    "stichworte": [
-    "verletzt",
-    "beim",
-    "Böllern",
-    "Silvester",
-    "schwer",
-    "Berliner"
+    "Deutschlandticket",
+    "teurer",
+    "Änderungen",
+    "Mindestlohn"
    ],
-   "keywords": [],
+   "keywords": [
+    "marke_im_wandel"
+   ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Silvester: Sprit-Probleme bei Berliner Feuerwehr, Männer beim Böllern schwer verletzt – News",
-     "p": "spiegel.de",
-     "h": 0.5,
-     "u": "https://www.spiegel.de/panorama/silvester-sprit-probleme-bei-berliner-feuerwehr-maenner-beim-boellern-schwer-verletzt-news-a-959f5b54-958f-4312-8381-45b538106996#ref=rss"
-    },
-    {
-     "t": "Silvester: Sprit-Probleme bei Berliner Feuerwehr, Männer beim Böllern schwer verletzt – News",
-     "p": "Spiegel",
+     "t": "Änderungen 2027: Mindestlohn steigt, Deutschlandticket wird teurer",
+     "p": "Oldenburger Online Zeitung",
      "h": 0.5
     },
     {
-     "t": "Silvester-Unfall: Mann verletzt sich beim Böllern die Hand",
-     "p": "zeit.de",
-     "h": 0.8,
-     "u": "https://www.zeit.de/news/2026-12/31/mann-verletzt-sich-beim-boellern-die-hand"
+     "t": "Änderungen 2027: Mindestlohn, Kindergeld, Krankenkasse und Deutschlandticket – das gilt jetzt",
+     "p": "RTL.de",
+     "h": 8.2
     },
     {
-     "t": "Etliche Verletzte durch Böller: Silvester startet mit Pyro-Angriffen auf die Polizei",
-     "p": "n-tv.de",
-     "h": 5.8,
-     "u": "https://www.n-tv.de/panorama/Silvester-startet-mit-Pyro-Angriffen-auf-die-Polizei-id31692103.html"
+     "t": "3,80 Euro mehr: Deutschlandticket ab morgen teurer Von dpa-AFX",
+     "p": "Investing.com Deutsch",
+     "h": 12.1
     },
     {
-     "t": "Mann in Dresden-Blasewitz durch Schüsse verletzt | Auseinandersetzung – vier Verletzte",
-     "p": "Medienservice Sachsen",
-     "h": 10.6
+     "t": "Ab morgen! Deutsche Bahn macht Deutschlandticket spürbar teurer",
+     "p": "DerWesten",
+     "h": 12.8
+    },
+    {
+     "t": "Bahn: 3,80 Euro mehr: Deutschlandticket ab morgen teurer",
+     "p": "AOL.com",
+     "h": 22.1
     }
    ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "company": "Microsoft",
-   "score": 26.2,
-   "urgency": "HEUTE",
-   "sources": 27,
-   "keywords": [
-    "fuehrungswechsel",
-    "politik",
-    "uebernahme"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Windows 11 und WESP: Microsoft verlagert Antivirus-Schutz aus dem Kernel",
-     "p": "AD HOC NEWS",
-     "h": 0.4
-    },
-    {
-     "t": "Microsoft Entra ID Free: Ivanti-Angriff ist nach 7 Tagen aus den Logs",
-     "p": "BornCity",
-     "h": 0.7
-    },
-    {
-     "t": "Microsoft Aktie News: Microsoft am Abend im Minusbereich",
-     "p": "finanzen.ch",
-     "h": 1.0
-    },
-    {
-     "t": "Anthropic wird für Microsoft zum echten KI-Rivalen – Claude bei Großkunden immer beliebter",
-     "p": "Business Insider Deutschland",
-     "h": 1.5
-    },
-    {
-     "t": "Microsoft-Support soll Windows 11 mit Piraterie-Werkzeug aktiviert haben",
-     "p": "Apfeltalk Magazin",
-     "h": 2.5
-    }
-   ],
-   "bereich": "finanzen",
    "gross": true,
    "passt_zur_reihe": true
   },
@@ -215,100 +208,61 @@
    "bereich": "news",
    "thema": "Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
    "kategorie": "Geopolitik",
-   "score": 19.0,
+   "score": 19.8,
    "urgency": "HEUTE",
-   "sources": 11,
+   "sources": 13,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
     "russland",
+    "verstöß",
     "ukrain",
     "waffenruh",
-    "verstöß",
     "wirft",
     "fenruh",
     "neujahrsw",
-    "massiv"
+    "krieg"
    ],
    "stichworte": [
     "Russland",
+    "Verstöße",
     "Ukraine",
     "Waffenruhe",
-    "Verstöße",
     "wirft"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Krieg gegen die Ukraine: Russland und Ukraine werfen sich Verstöße gegen Waffenruhe vor",
+     "p": "zeit.de",
+     "h": 2.1,
+     "u": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog"
+    },
+    {
      "t": "Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
      "p": "spiegel.de",
-     "h": 0.2,
+     "h": 5.4,
      "u": "https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss"
     },
     {
      "t": "Drei Tote, mehrere Verletzte: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
      "p": "Spiegel",
-     "h": 0.2
+     "h": 5.4
     },
     {
      "t": "Verstöße gegen die Waffenruhe und Gefangenenaustausch zwischen Russland und der Ukraine",
      "p": "tagesschau.de",
-     "h": 1.3,
+     "h": 6.4,
      "u": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709146.html"
     },
     {
      "t": "Verstöße gegen die Waffenruhe und Gefangenenaustausch zwischen Russland und der Ukraine",
      "p": "tagesschau.de",
-     "h": 1.3
-    },
-    {
-     "t": "Waffenruhe zum Jahreswechsel: Russland wirft der Ukraine 420 Verstöße vor",
-     "p": "Berliner Zeitung",
-     "h": 6.6
+     "h": 6.4
     }
    ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "company": "Ferrari",
-   "score": 22.6,
-   "urgency": "HEUTE",
-   "sources": 12,
-   "keywords": [
-    "fuehrungswechsel"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Ferrari verpflichtet Ex-Mercedes-Ingenieur Ettore Musu – Horner weiter Kandidat",
-     "p": "懂球帝",
-     "h": 0.9
-    },
-    {
-     "t": "Segunda División (Spanien): Sporting Gijóns Angreifer Andrés Ferrari blickt auf verletzungsgeprägtes 2026 zurück",
-     "p": "懂球帝",
-     "h": 1.1
-    },
-    {
-     "t": "Ferrari holt offenbar Motorenspezialist Musu von Mercedes",
-     "p": "Formula Live Pulse",
-     "h": 3.0
-    },
-    {
-     "t": "\"Ein Pulverfass\" – Rücktritts-Drohung! Ferrari-Krach wegen Horner",
-     "p": "Heute",
-     "h": 3.8
-    },
-    {
-     "t": "Hamilton überrascht Ferrari-Mitarbeiter mit besonderer Geste",
-     "p": "F1-Insider.com",
-     "h": 4.8
-    }
-   ],
-   "bereich": "finanzen",
    "gross": true,
    "passt_zur_reihe": true
   },
@@ -316,29 +270,29 @@
    "bereich": "news",
    "thema": "Ölpreis steigt um 7 Prozent, da Trump die Wiederaufnahme von Angriffen auf den Iran in Erwägung zieht",
    "kategorie": "Geopolitik",
-   "score": 19.0,
+   "score": 15.4,
    "urgency": "HEUTE",
-   "sources": 10,
+   "sources": 8,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
    "kleinteilig": false,
    "tokens": [
-    "iran",
-    "ölprei",
-    "trump",
     "steigt",
+    "ölprei",
+    "iran",
+    "trump",
     "angriff",
-    "erwägt",
-    "zieht",
-    "ufnahm"
+    "erwägung",
+    "ufnahm",
+    "wiederauf"
    ],
    "stichworte": [
-    "Iran",
-    "Ölpreis",
-    "Trump",
     "steigt",
+    "Ölpreis",
+    "Iran",
+    "Trump",
     "Angriffe",
-    "erwägt"
+    "Erwägung"
    ],
    "keywords": [],
    "neue_entwicklung": false,
@@ -346,27 +300,27 @@
     {
      "t": "Ölpreis steigt um 7 Prozent, da Trump die Wiederaufnahme von Angriffen auf den Iran in Erwägung zieht",
      "p": "TradingView",
-     "h": 0.4
+     "h": 5.6
+    },
+    {
+     "t": "Ölpreis steigt um 7 Prozent, da Trump die Wiederaufnahme von Angriffen auf den Iran in Erwägung zieht",
+     "p": "TradingView",
+     "h": 5.6
     },
     {
      "t": "Trump erwägt Berichten zufolge Großangriffe auf Iran, Ölpreis steigt um mehr als 5 Prozent",
      "p": "Nacionale",
-     "h": 3.0
+     "h": 8.1
     },
     {
      "t": "Ölpreis steigt deutlich: Angst vor neuen US-Militärschlägen gegen Iran",
      "p": "Finanzen.net",
-     "h": 3.5
+     "h": 8.6
     },
     {
      "t": "Internationaler Ölpreis steigt nach Trumps Erwägung eines Angriffs auf den Iran um über 5 %",
      "p": "재경일보",
-     "h": 6.3
-    },
-    {
-     "t": "Ölpreis zieht an: Sorge vor neuer US-Angriffswelle gegen Iran",
-     "p": "finanzen.ch",
-     "h": 8.9
+     "h": 11.4
     }
    ],
    "gross": true,
@@ -374,31 +328,87 @@
   },
   {
    "bereich": "news",
-   "thema": "Kiew und Moskau melden Verstöße gegen Feuerpause zu Neujahr",
+   "thema": "USA-News | Angriff auf Kuba: CIA widerspricht Trump",
    "kategorie": "Geopolitik",
-   "score": 19.0,
-   "urgency": "HEUTE",
-   "sources": 11,
+   "score": 12.9,
+   "urgency": "WOCHE",
+   "sources": 4,
+   "trend": [
+    "X-Trend: Kuba"
+   ],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "kleinteilig": false,
+   "tokens": [
+    "kuba",
+    "us-angrif",
+    "cia",
+    "kubas",
+    "trump",
+    "spricht",
+    "usa-new",
+    "widerspri"
+   ],
+   "stichworte": [
+    "Kuba",
+    "US-Angriff",
+    "CIA",
+    "Kubas",
+    "Trump"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "USA-News | Angriff auf Kuba: CIA widerspricht Trump",
+     "p": "T-Online",
+     "h": 7.4
+    },
+    {
+     "t": "US-Angriff auf Kuba live: CIA: Kubas Drohnen hätten USA nicht erreicht",
+     "p": "RND.de",
+     "h": 13.6
+    },
+    {
+     "t": "US-Angriff auf Kuba: Kubas Krabbe macht Karriere",
+     "p": "taz.de",
+     "h": 30.7
+    },
+    {
+     "t": "Dresdner saß in Kuba in Haft: Wie blickt seine Familie auf den US-Angriff?",
+     "p": "Sächsische Zeitung",
+     "h": 34.5
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Kiew und Moskau tauschen Gefangene aus - Waffenruhe in Kraft",
+   "kategorie": "Geopolitik",
+   "score": 12.8,
+   "urgency": "WOCHE",
+   "sources": 6,
    "trend": [],
-   "heikel": null,
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
    "kleinteilig": false,
    "tokens": [
     "kiew",
-    "verstöß",
-    "meldet",
-    "waffenruh",
     "moskau",
-    "russland",
     "tausch",
+    "waffenruh",
+    "kraft",
+    "gefangen",
+    "verstöß",
     "feuerpaus"
    ],
    "stichworte": [
     "Kiew",
-    "Verstöße",
-    "meldet",
-    "Waffenruhe",
     "Moskau",
-    "Russland"
+    "tauschen",
+    "Waffenruhe",
+    "Kraft",
+    "Gefangene"
    ],
    "keywords": [],
    "neue_entwicklung": false,
@@ -406,28 +416,29 @@
     {
      "t": "Kiew und Moskau melden Verstöße gegen Feuerpause zu Neujahr",
      "p": "Südtirol News",
-     "h": 0.7
+     "h": 5.9
     },
     {
-     "t": "Krieg in der Ukraine: Kiew meldet viele Verstöße gegen Feuerpause",
+     "t": "Krieg in der Ukraine: Kiew meldet viele Verstöße gegen Feuerpause und drei Tote",
      "p": "sueddeutsche.de",
-     "h": 1.0,
+     "h": 6.2,
      "u": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-angriffe-feuerpause-bruch-russland-li.3597521"
-    },
-    {
-     "t": "Ukraine-Krieg: Russland meldet einzelne Verstöße gegen Waffenruhe",
-     "p": "TAG24",
-     "h": 4.4
     },
     {
      "t": "Kiew und Moskau tauschen Gefangene aus - Waffenruhe in Kraft",
      "p": "GN-Online",
-     "h": 6.0
+     "h": 11.1
     },
     {
      "t": "Ukraine-Krieg: Kiew und Moskau tauschen Gefangene aus - Waffenruhe in Kraft",
-     "p": "Der Tagesspiegel",
-     "h": 6.0
+     "p": "Tagesspiegel",
+     "h": 11.1
+    },
+    {
+     "t": "\"Müssen jeden zurückbringen\": Moskau und Kiew tauschen Kriegsgefangene aus",
+     "p": "n-tv.de",
+     "h": 11.9,
+     "u": "https://www.n-tv.de/politik/Moskau-und-Kiew-tauschen-Kriegsgefangene-aus-id31691891.html"
     }
    ],
    "gross": true,
@@ -435,67 +446,68 @@
   },
   {
    "bereich": "news",
-   "thema": "Autobahn gesperrt: Hagel führt zu mehreren Unfällen auf A31 – ein Toter",
-   "kategorie": "Auto & Mobilität",
-   "score": 14.1,
-   "urgency": "HEUTE",
-   "sources": 6,
-   "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "thema": "Silvesternacht: Feiernde in Berlin mit Böllern beschossen – Sprit-Probleme bei der Feuerwehr",
+   "kategorie": "Allgemein",
+   "score": 11.9,
+   "urgency": "WOCHE",
+   "sources": 4,
+   "trend": [
+    "X-Trend: Böller"
+   ],
+   "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "unfäll",
-    "a31",
-    "toter",
-    "hagel",
-    "führt",
-    "mehrer",
-    "mindesten",
-    "hagelscha"
+    "böll",
+    "feuerwehr",
+    "beschoss",
+    "silvester",
+    "ernacht",
+    "sprit-pro",
+    "feiernd",
+    "berli"
    ],
    "stichworte": [
-    "Unfällen",
-    "A31",
-    "Toter",
-    "Hagel",
-    "führt",
-    "mehreren"
+    "Böllern",
+    "Feuerwehr",
+    "beschossen",
+    "Silvesternacht",
+    "Sprit-Probleme"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Autobahn gesperrt: Hagel führt zu mehreren Unfällen auf A31 – ein Toter",
-     "p": "zeit.de",
+     "t": "Silvesternacht: Feiernde in Berlin mit Böllern beschossen – Sprit-Probleme bei der Feuerwehr",
+     "p": "faz.net",
      "h": 0.1,
-     "u": "https://www.zeit.de/news/2026-12/31/hagel-fuehrt-zu-unfaellen-auf-a31-mindestens-ein-toter"
+     "u": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-feiernde-in-berlin-mit-boellern-beschossen-rakete-explodiert-in-gelsenkirchen-in-kirche-201818228.html"
     },
     {
-     "t": "Unfall auf A31: Mindestens ein Toter bei Unfällen wegen Glätte und Hagel",
+     "t": "Silvester: Feiernde auf der Sonnenallee mit Böllern beworfen – acht Festnahmen in Berlin",
+     "p": "WELT",
+     "h": 0.3
+    },
+    {
+     "t": "Notfälle: Feuerwehr in Frankfurt mit Feuerwerkskörpern beschossen",
+     "p": "zeit.de",
+     "h": 0.4,
+     "u": "https://www.zeit.de/news/2027-01/01/feuerwehr-in-frankfurt-mit-feuerwerkskoerpern-beschossen"
+    },
+    {
+     "t": "Silvesternacht: Böller in Düsseldorf in Menschenmenge geworfen",
+     "p": "zeit.de",
+     "h": 0.4,
+     "u": "https://www.zeit.de/news/2027-01/01/boeller-in-duesseldorf-in-menschenmenge-geworfen"
+    },
+    {
+     "t": "Silvester: Sprit-Probleme bei Berliner Feuerwehr, Männer beim Böllern schwer verletzt – News",
      "p": "spiegel.de",
-     "h": 2.3,
-     "u": "https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel-a-2b8d31aa-1115-4c46-8c31-c9464acc3c78#ref=rss"
-    },
-    {
-     "t": "Unfälle bei Hagelschauern - Toter und Verletzte",
-     "p": "tagesschau.de",
-     "h": 2.6,
-     "u": "https://www.tagesschau.de/inland/regional/niedersachsen/heftige-hagelschauer-sperrung-der-a31-nach-mehreren-unfaellen-ein-toter,hagel-158.html"
-    },
-    {
-     "t": "A31 im Emsland (Niedersachsen): Hagel löst schwere Unfälle mit Todesopfer aus",
-     "p": "BILD",
-     "h": 3.1
-    },
-    {
-     "t": "Auch mehrere Schwerverletzte: Heftige Hagelschauer sorgen für Unfälle auf A31 - ein Toter",
-     "p": "n-tv.de",
-     "h": 3.8,
-     "u": "https://www.n-tv.de/panorama/Heftige-Hagelschauer-sorgen-fuer-Unfaelle-auf-A31-ein-Toter-id31692341.html"
+     "h": 5.6,
+     "u": "https://www.spiegel.de/panorama/silvester-sprit-probleme-bei-berliner-feuerwehr-maenner-beim-boellern-schwer-verletzt-news-a-959f5b54-958f-4312-8381-45b538106996#ref=rss"
     }
    ],
    "gross": true,
-   "passt_zur_reihe": true
+   "passt_zur_reihe": false
   }
  ]
 }
