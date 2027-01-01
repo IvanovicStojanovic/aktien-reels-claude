@@ -24,7 +24,7 @@
   "thema": "neue Angriffe auf den Iran",
   "reaktion": "Teheran warnt, man sei bereit für den Krieg"
  },
- "caption": "Donald Trump denkt offenbar über neue Angriffe auf den Iran nach. Am Mittwoch ging es in Florida um militärische Optionen. In der Silvesternacht sagte er, unmittelbar stehe nichts bevor, aber der Iran benehme sich schlecht.\n\nSchon am Donnerstag warnte Irans Außenminister Abbas Araghtschi, man solle sein Land nicht bedrohen. Der Iran sei bereit für den Krieg, mehr als je zuvor. Der Ölpreis stieg am Donnerstag um mehr als fünf Prozent.\n\nGreift Trump den Iran wieder an? Schreib es in die Kommentare und folge uns für das nächste Update.\n\nQuellen: AFP, Reuters, Tagesspiegel, Times of Israel, ynet, ADAC\nStand: Freitagmorgen. Mit KI erstellt.\n\n#news #trump #iran #politik #geopolitik #ölpreis #usa",
+ "caption": "Donald Trump denkt offenbar über neue Angriffe auf den Iran nach. Am Mittwoch ging es in Florida um militärische Optionen. In der Silvesternacht sagte er, unmittelbar stehe nichts bevor, aber der Iran benehme sich schlecht.\n\nSchon am Donnerstag warnte Irans Außenminister Abbas Araghtschi, man solle sein Land nicht bedrohen. Der Iran sei bereit für den Krieg, mehr als je zuvor. Der Ölpreis stieg am Donnerstag um mehr als fünf Prozent.\n\nGreift Trump den Iran wieder an? Schreib es in die Kommentare und folge uns für das nächste Update.\n\nQuellen: AFP, Reuters, Tagesspiegel, Times of Israel, ynet, ADAC\nStand: Freitagmorgen. Mit KI erstellt.\nTitelbild: Foto von Daniel Torok · Public domain · Wikimedia Commons\n\n#news #trump #iran #politik #geopolitik #ölpreis #usa",
  "erster_kommentar": "Was könnte die USA und den Iran wieder an einen Tisch bringen?",
  "story": {
   "text": "Trump, der Iran und eine klare *Warnung*.",
@@ -348,5 +348,60 @@
   "probleme": [],
   "agent": "unabhaengig"
  },
- "faktencheck_erste_runde": "nicht ok (Adressat der Warnung und Reihenfolge der Aussagen nicht belegt), behoben, danach Nachprüfung"
+ "faktencheck_erste_runde": "nicht ok (Adressat der Warnung und Reihenfolge der Aussagen nicht belegt), behoben, danach Nachprüfung",
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 1: Satz 1 Foto -> ok",
+  "Szene 1: Satz 2 Foto -> ok",
+  "Szene 2: Satz 1 Foto -> ok",
+  "Szene 3: Satz 1 Foto -> ok",
+  "Szene 3: Satz 2 Foto -> ok",
+  "Szene 4: Satz 1 Foto -> ok",
+  "Szene 4: Satz 2 Foto -> ok",
+  "Szene 5: Satz 1 Foto -> ok",
+  "Szene 5: Satz 2 Foto -> ok",
+  "Szene 6: Satz 1 Foto -> ok",
+  "Szene 6: Satz 2 Foto -> ok",
+  "Szene 2: Satz 1 Film -> ok",
+  "Szene 3: Satz 2 Film -> ok",
+  "Szene 5: Satz 2 Film -> ok",
+  "Szene 6: Satz 1 Film -> ok",
+  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A"
+ ],
+ "stimme": "Google",
+ "cover_ms": 4410,
+ "titelbild_tag": "2027-01-01",
+ "titelbild_datei": "drafts/2027-01-01-trump-iran_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Sehr schnell gesprochen: 'Der Iran sei bereit für den Krieg.…' (4.1 Wörter/s)"
+  ],
+  "werte": {
+   "dauer": 25.4,
+   "groesse_mb": 32.3,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.8,
+   "spitze_dbfs": -4.4,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 3.24
+  }
+ },
+ "render": {
+  "run_id": "53088420644",
+  "artifact": "reels-75",
+  "ts": "2027-01-01T04:30:54+00:00"
+ }
 }

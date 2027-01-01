@@ -560,5 +560,24 @@
    "angemess",
    "notwendig"
   ]
+ },
+ {
+  "company": "Trump und der Iran",
+  "date": "2027-01-01",
+  "ts": "2027-01-01T04:30:54+00:00",
+  "id": "2027-01-01-trump-iran",
+  "status": "entwurf",
+  "media_id": null,
+  "bereich": "news",
+  "tokens": [
+   "ölprei",
+   "steigt",
+   "trump",
+   "iran",
+   "angriff",
+   "ufnahm",
+   "erwägung",
+   "wiederauf"
+  ]
  }
 ]
