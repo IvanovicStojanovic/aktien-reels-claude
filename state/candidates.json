@@ -1,81 +1,80 @@
 {
- "stand": "2027-01-01 04:21 UTC",
+ "stand": "2027-01-01 13:20 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2027-01-01",
   "tag": "Fr",
-  "platz": "morgen",
-  "reihe": "erklaert",
-  "name": "Kurz erklärt",
-  "anleitung": "Die wichtigste Nachricht des Tages, verständlich erklärt, immer mit der Folge für den Zuschauer."
+  "platz": "nachmittag",
+  "reihe": "marken",
+  "name": "Marken im Wandel",
+  "anleitung": "Ein Name, den jeder kennt, und etwas Konkretes, das sich gerade ändert (Name, Besitzer, Filialen, Preis) oder ein Duell zweier Marken."
  },
- "heute_produziert": 0,
+ "heute_produziert": 2,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 2153,
+ "meldungen": 2055,
  "trends": {
   "google": [
-   "lotterie",
-   "عيد رأس السنة",
-   "thunder – heat",
-   "silvester tote",
-   "bengals – ravens",
-   "alina",
-   "michel",
-   "pelicans – lakers",
-   "ntv news",
-   "silvester unfälle heute"
+   "biathlon",
+   "alan soutar",
+   "drensteinfurt",
+   "bond 26",
+   "openai",
+   "unwetter",
+   "sokhiev tugan",
+   "world darts federation",
+   "todesstrafe",
+   "sc magdeburg"
   ],
   "x": [
    "Happy New Year",
-   "Rutsch",
+   "Frohes",
+   "Jahr 2027",
    "Silvester",
-   "Feuerwerk",
    "Happy 2027",
+   "Feuerwerk",
    "Böller",
-   "#Schlagerbooom",
    "Gesundheit",
-   "Jahreswechsel",
-   "Gute für 2027"
+   "Gesundes",
+   "Grok 5"
   ]
  },
  "kandidaten": [
   {
    "company": "Microsoft",
-   "score": 26.8,
+   "score": 22.1,
    "urgency": "HEUTE",
-   "sources": 28,
+   "sources": 29,
    "keywords": [
-    "fuehrungswechsel",
-    "justiz",
+    "rueckruf_streik_hack",
     "uebernahme"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Windows 11: Microsoft entfernt lokale PC-zu-PC-Migration aus dem System",
+     "t": "Microsoft AutoUpdate 4.87: Mac-Nutzer müssen bis 31. Januar aktualisieren",
      "p": "AD HOC NEWS",
-     "h": 2.5
+     "h": 0.2
     },
     {
-     "t": "Microsoft-Führungskräfte warnen vor den Risiken, die von KI ausgehen, die von selbst Geld verdient.",
-     "p": "Vietnam.vn",
-     "h": 2.6
+     "t": "Purview DLP: Microsoft schaltet Instances-Location am 6. Januar ab",
+     "p": "BornCity",
+     "h": 0.2
     },
     {
-     "t": "Windows-K2-Plan: Microsoft erfüllt 11 von 15 Versprechen für Windows 11",
-     "p": "AD HOC NEWS",
-     "h": 3.5
+     "t": "Eine Woche ohne Google und Microsoft: Was europäische Software wirklich kann",
+     "p": "t3n",
+     "h": 0.3
     },
     {
-     "t": "Demon Cookies: Drei Phishing-Wellen zielen auf Microsoft-365-Konten",
-     "p": "AD HOC NEWS",
-     "h": 4.1
+     "t": "Microsoft Aktie: Windows-10-Altlast bleibt",
+     "p": "Börse Express",
+     "h": 1.0
     },
     {
-     "t": "Warum kann ich die Taskleiste in Windows 11 nicht verschieben? Microsoft schaltet sie schrittweise frei",
-     "p": "Nacionale",
-     "h": 6.9
+     "t": "Wichtige Änderung bei Microsoft – wer ein Android-Handy hat, sollte jetzt genauer hinschauen",
+     "p": "CHIP",
+     "h": 1.5
     }
    ],
    "bereich": "finanzen",
@@ -84,11 +83,11 @@
   },
   {
    "bereich": "news",
-   "thema": "USA und Kanada: Donald Trump hebt Zölle auf kanadische Autos auf 35 Prozent an",
+   "thema": "USA: Donald Trump erhöht Zölle auf Autos auf 35 Prozent – Kanada spricht von Wortbruch",
    "kategorie": "Geopolitik",
    "score": 21.8,
    "urgency": "HEUTE",
-   "sources": 13,
+   "sources": 24,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
@@ -96,19 +95,19 @@
     "zölle",
     "autos",
     "trump",
+    "kanada",
+    "erhöht",
     "usa",
     "kanadisch",
-    "kanada",
-    "donald",
-    "hebt"
+    "donald"
    ],
    "stichworte": [
     "Zölle",
     "Autos",
     "Trump",
-    "USA",
-    "kanadische",
-    "Kanada"
+    "Kanada",
+    "erhöht",
+    "USA"
    ],
    "keywords": [
     "politik"
@@ -116,395 +115,408 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Neue Zölle: Kanada wirft USA Bruch von Abkommen vor",
-     "p": "T-Online",
-     "h": 1.1
+     "t": "Donald Trump erhöht die Zölle auf in Kanada produzierte Autos und heizt den Handelskrieg wieder an",
+     "p": "Le Temps",
+     "h": 1.5
     },
     {
-     "t": "USA und Kanada: Donald Trump hebt Zölle auf kanadische Autos auf 35 Prozent an",
-     "p": "zeit.de",
-     "h": 3.4,
-     "u": "https://www.zeit.de/politik/ausland/2027-01/usa-kanada-zoelle-autos-handelskonflikt"
+     "t": "Donald Trump erhöht die Zölle für aus Kanada importierte Autos von 25 % auf 35 %",
+     "p": "Informat.ro",
+     "h": 2.0
     },
     {
-     "t": "USA und Kanada: Donald Trump hebt Zölle auf kanadische Autos auf 35 Prozent an",
-     "p": "DIE ZEIT",
-     "h": 3.4
+     "t": "Trump erhöht Zoll auf Pkw und Autoteile aus Kanada",
+     "p": "Manager Magazin",
+     "h": 2.6
     },
     {
-     "t": "USA und Kanada: Donald Trump hebt Zölle auf kanadische Autos auf 35 Prozent an",
-     "p": "DIE ZEIT",
-     "h": 3.4
+     "t": "USA: Donald Trump erhöht Zölle auf Autos auf 35 Prozent – Kanada spricht von Wortbruch",
+     "p": "spiegel.de",
+     "h": 2.9,
+     "u": "https://www.spiegel.de/ausland/usa-donald-trump-erhoeht-zoelle-auf-autos-auf-35-prozent-kanada-spricht-von-wortbruch-a-9c0d52e9-ecc8-40f6-9f8e-1bb029ddfcef#ref=rss"
     },
     {
-     "t": "Die USA erhöhen die Zölle auf kanadische Autos, Premierminister Carney reagiert scharf.",
-     "p": "Vietnam.vn",
-     "h": 3.6
+     "t": "Donald Trump erhöht Autozölle auf 35 Prozent – Kanada spricht von Wortbruch",
+     "p": "Spiegel",
+     "h": 2.9
     }
    ],
    "gross": true,
-   "passt_zur_reihe": true
+   "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Tausende Angriffe registriert: Kiew meldet Tote und Verletzte trotz Waffenruhe",
+   "thema": "Ukraine-Krieg: Trotz Waffenruhe: Kiew meldet sechs getötete Zivilisten",
    "kategorie": "Geopolitik",
-   "score": 18.8,
+   "score": 19.8,
    "urgency": "HEUTE",
-   "sources": 11,
+   "sources": 10,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
    "kleinteilig": false,
    "tokens": [
-    "verstöß",
-    "kiew",
-    "meldet",
-    "verletzt",
     "waffenruh",
+    "kiew",
+    "sechs",
     "tote",
-    "moskau",
-    "russland"
+    "meldet",
+    "trotz",
+    "zivilist",
+    "getötet"
    ],
    "stichworte": [
-    "Verstöße",
-    "Kiew",
-    "meldet",
-    "Verletzte",
     "Waffenruhe",
-    "Tote"
+    "Kiew",
+    "sechs",
+    "Tote",
+    "meldet",
+    "trotz"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Silvester-Waffenruhe in der Ukraine: Moskau meldet 420 Verstöße",
-     "p": "Dosya Haber",
-     "h": 5.1
+     "t": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+     "p": "tagesschau.de",
+     "h": 1.1,
+     "u": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html"
     },
     {
-     "t": "Kiew und Moskau melden Verstöße gegen Feuerpause zu Neujahr",
-     "p": "Südtirol News",
-     "h": 7.4
+     "t": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+     "p": "tagesschau.de",
+     "h": 1.1,
+     "u": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html"
     },
     {
-     "t": "Tausende Angriffe registriert: Kiew meldet Tote und Verletzte trotz Waffenruhe",
-     "p": "n-tv.de",
-     "h": 7.7,
-     "u": "https://www.n-tv.de/politik/Kiew-meldet-Tote-und-Verletzte-trotz-Waffenruhe-id31692518.html"
+     "t": "Ukraine-Krieg: Trotz Waffenruhe: Kiew meldet sechs getötete Zivilisten",
+     "p": "Tagesspiegel",
+     "h": 2.2
     },
     {
-     "t": "Tausende Angriffe registriert: Kiew meldet Tote und Verletzte trotz Waffenruhe",
-     "p": "n-tv.de",
-     "h": 7.7
+     "t": "Ukraine-Waffenruhe: Kiew meldet sechs getötete Zivilisten",
+     "p": "AD HOC NEWS",
+     "h": 2.2
     },
     {
-     "t": "Drei Tote, mehrere Verletzte: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
-     "p": "Spiegel",
-     "h": 8.1
+     "t": "Ukraine-News im Ticker: Kiewer Militär: Sechs tote Zivilisten trotz Waffenruhe",
+     "p": "RND.de",
+     "h": 2.3
     }
    ],
    "gross": true,
-   "passt_zur_reihe": true
+   "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
-   "kategorie": "Geopolitik",
-   "score": 18.8,
+   "thema": "Was wird ab Januar 2027 teurer? Deutschlandticket, Porto, Sprit und Zigaretten im Überblick",
+   "kategorie": "Geld & Alltag",
+   "score": 16.6,
    "urgency": "HEUTE",
-   "sources": 13,
+   "sources": 7,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "teur",
+    "dticket",
+    "deutschla",
+    "porto",
+    "sprit",
+    "estloh",
+    "mindestlo",
+    "steigt"
+   ],
+   "stichworte": [
+    "teurer",
+    "Deutschlandticket",
+    "Porto",
+    "Sprit"
+   ],
+   "keywords": [
+    "marke_im_wandel"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Was wird ab Januar 2027 teurer? Deutschlandticket, Porto, Sprit und Zigaretten im Überblick",
+     "p": "Nacionale",
+     "h": 5.0
+    },
+    {
+     "t": "Jahreswechsel - Tankrabatt läuft aus, Deutschlandticket wird teurer, Mindestlohn steigt",
+     "p": "Deutschlandfunk",
+     "h": 8.3
+    },
+    {
+     "t": "Müllgebühren, Bewohnerparken, Deutschlandticket – das wird 2027 in Leipzig teurer",
+     "p": "LVZ - Leipziger Volkszeitung",
+     "h": 9.8
+    },
+    {
+     "t": "Änderungen 2027: Mindestlohn steigt, Deutschlandticket wird teurer",
+     "p": "Oldenburger Online Zeitung",
+     "h": 12.2
+    },
+    {
+     "t": "Sprit, Porto und Bahn: Diese Produkte und Leistungen werden 2027 teurer",
+     "p": "T-Online",
+     "h": 13.2
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Silvesternacht: Deutschland startet überwiegend friedlich ins neue Jahr – Viele Festnahmen in Berlin",
+   "kategorie": "Politik Deutschland",
+   "score": 15.9,
+   "urgency": "HEUTE",
+   "sources": 4,
+   "trend": [
+    "X-Trend: Festnahmen"
+   ],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "kleinteilig": false,
+   "tokens": [
+    "silvester",
+    "ernacht",
+    "deutschla",
+    "schland",
+    "bilanz",
+    "festnahm",
+    "berli",
+    "startet"
+   ],
+   "stichworte": [
+    "Silvesternacht",
+    "Deutschland",
+    "Bilanz",
+    "Festnahmen"
+   ],
+   "keywords": [
+    "zahlen"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Silvesternacht: Deutschland startet überwiegend friedlich ins neue Jahr – Viele Festnahmen in Berlin",
+     "p": "faz.net",
+     "h": 1.8,
+     "u": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-ueberwiegend-ist-deutschland-friedlich-ins-neue-jahr-gestartet-dutzende-festnahmen-in-berlin-201818228.html"
+    },
+    {
+     "t": "Bilanz der Silvesternacht: 2027 startet meist friedlich",
+     "p": "tagesschau.de",
+     "h": 1.8,
+     "u": "https://www.tagesschau.de/video/video-1709256.html"
+    },
+    {
+     "t": "Tote in Niedersachsen und Brandenburg, 409 Festnahmen in Berlin So lief die Silvesternacht in Deutschland und Europa – eine erste Bilanz",
+     "p": "Tagesspiegel",
+     "h": 2.3
+    },
+    {
+     "t": "Tote in Niedersachsen und Brandenburg, 409 Festnahmen in Berlin So lief die Silvesternacht in Deutschland und Europa – eine erste Bilanz",
+     "p": "Tagesspiegel",
+     "h": 2.3
+    },
+    {
+     "t": "Pressevergleich Frankreich–Deutschland – Macrons Wahlappell und Merz’ Bilanz",
+     "p": "Nachrichten.fr",
+     "h": 6.3
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Waffenruhe zum Jahreswechsel: Russland wirft der Ukraine 420 Verstöße vor",
+   "kategorie": "Geopolitik",
+   "score": 15.1,
+   "urgency": "HEUTE",
+   "sources": 7,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
     "russland",
-    "ukrain",
     "verstöß",
     "waffenruh",
+    "ukrain",
     "wirft",
-    "stausch",
-    "gefangene",
-    "neujahrsw"
+    "meldet",
+    "jahreswec",
+    "wechsel"
    ],
    "stichworte": [
     "Russland",
-    "Ukraine",
     "Verstöße",
     "Waffenruhe",
-    "wirft"
+    "Ukraine",
+    "wirft",
+    "meldet"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Russland und Ukraine vollziehen Gefangenenaustausch mit 700 Personen während Neujahrswaffenruhe",
-     "p": "재경일보",
-     "h": 5.1
+     "t": "Ukraine wirft Russland mehr als 5700 Verstöße gegen Waffenruhe vor Alle Infos im News-Blog",
+     "p": "Ruhr Nachrichten",
+     "h": 1.7
     },
     {
-     "t": "Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
+     "t": "Generalstab meldet 5726 Verstöße gegen Waffenruhe durch Russland sowie 55 Gefechte entlang der Front",
+     "p": "Ukrinform News",
+     "h": 4.7
+    },
+    {
+     "t": "Waffenruhe zum Jahreswechsel: Russland wirft der Ukraine 420 Verstösse gegen die Feuerpause vor",
+     "p": "Die Weltwoche",
+     "h": 6.8
+    },
+    {
+     "t": "Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
      "p": "spiegel.de",
-     "h": 8.1,
+     "h": 17.1,
      "u": "https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss"
     },
     {
-     "t": "Verstöße gegen die Waffenruhe und Gefangenenaustausch zwischen Russland und der Ukraine",
-     "p": "tagesschau.de",
-     "h": 9.2,
-     "u": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709146.html"
-    },
-    {
-     "t": "Verstöße gegen die Waffenruhe und Gefangenenaustausch zwischen Russland und der Ukraine",
-     "p": "tagesschau.de",
-     "h": 9.2
-    },
-    {
-     "t": "Ukraine-News: Waffenruhe zwischen Russland und der Ukraine in Kraft",
-     "p": "MDR.de",
-     "h": 12.2
+     "t": "Drei Tote, mehrere Verletzte: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
+     "p": "Spiegel",
+     "h": 17.1
     }
    ],
    "gross": true,
-   "passt_zur_reihe": true
+   "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Ölpreis steigt um 7 Prozent, da Trump die Wiederaufnahme von Angriffen auf den Iran in Erwägung zieht",
-   "kategorie": "Geopolitik",
-   "score": 14.4,
-   "urgency": "HEUTE",
-   "sources": 8,
-   "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
-   "kleinteilig": false,
-   "tokens": [
-    "ölprei",
-    "steigt",
-    "trump",
-    "iran",
-    "angriff",
-    "ufnahm",
-    "erwägung",
-    "wiederauf"
-   ],
-   "stichworte": [
-    "Ölpreis",
-    "steigt",
-    "Trump",
-    "Iran",
-    "Angriffe"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Ölpreis steigt um 7 Prozent, da Trump die Wiederaufnahme von Angriffen auf den Iran in Erwägung zieht",
-     "p": "TradingView",
-     "h": 8.3
-    },
-    {
-     "t": "Ölpreis steigt um 7 Prozent, da Trump die Wiederaufnahme von Angriffen auf den Iran in Erwägung zieht",
-     "p": "TradingView",
-     "h": 8.3
-    },
-    {
-     "t": "Trump erwägt Berichten zufolge Großangriffe auf Iran, Ölpreis steigt um mehr als 5 Prozent",
-     "p": "Nacionale",
-     "h": 10.8
-    },
-    {
-     "t": "Ölpreis steigt deutlich: Angst vor neuen US-Militärschlägen gegen Iran",
-     "p": "Finanzen.net",
-     "h": 11.3
-    },
-    {
-     "t": "Internationaler Ölpreis steigt nach Trumps Erwägung eines Angriffs auf den Iran um über 5 %",
-     "p": "재경일보",
-     "h": 14.2
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Indien: Dorf in Kaschmir durch Lawine verschüttet - mindestens 28 Tote",
-   "kategorie": "Geopolitik",
-   "score": 12.6,
-   "urgency": "WOCHE",
-   "sources": 6,
-   "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
-   "kleinteilig": false,
-   "tokens": [
-    "tote",
-    "mindesten",
-    "kaschmir",
-    "lawin",
-    "chüttet",
-    "verschütt",
-    "indi",
-    "dorf"
-   ],
-   "stichworte": [
-    "Tote",
-    "mindestens",
-    "Kaschmir",
-    "Lawine",
-    "verschüttet"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
-     "p": "tagesschau.de",
-     "h": 9.0,
-     "u": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"
-    },
-    {
-     "t": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
-     "p": "tagesschau.de",
-     "h": 9.0,
-     "u": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"
-    },
-    {
-     "t": "Skigebiet in Kaschmir: 65 Tote, mehr als 1000 Touristen in Sicherheit gebracht – Lawine verschüttet Dorf in Indien",
-     "p": "WELT",
-     "h": 13.9
-    },
-    {
-     "t": "Lawine in Indien verschüttet Dorf - mindestens 28 Tote",
-     "p": "dw.com",
-     "h": 16.8,
-     "u": "https://www.dw.com/de/lawine-in-indien-verschüttet-dorf-mindestens-28-tote/a-80325138?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "t": "Indien: Dorf in Kaschmir durch Lawine verschüttet - mindestens 28 Tote",
-     "p": "sueddeutsche.de",
-     "h": 17.3,
-     "u": "https://www.sueddeutsche.de/panorama/indien-kaschmir-lawine-tote-vermisste-li.3603314"
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Nach dem US-Angriff: Kuba zwischen Angst und Ungewissheit",
+   "thema": "Wirtschaft in Deutschland: Verbände drängen auf Bürokratieabbau und Reformen",
    "kategorie": "Politik Deutschland",
-   "score": 11.9,
-   "urgency": "WOCHE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Kuba"
-   ],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
-   "kleinteilig": false,
-   "tokens": [
-    "us-angrif",
-    "kuba",
-    "angst",
-    "issheit",
-    "ungewissh",
-    "gierung",
-    "zweifel",
-    "bekräftig"
-   ],
-   "stichworte": [
-    "US-Angriff",
-    "Kuba",
-    "Angst",
-    "Ungewissheit"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Nach dem US-Angriff: Kuba zwischen Angst und Ungewissheit",
-     "p": "dw.com",
-     "h": 16.4,
-     "u": "https://www.dw.com/de/nach-dem-us-angriff-kuba-zwischen-angst-und-ungewissheit/a-80324120?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "t": "Berlin - Bundesregierung bekräftigt Zweifel an Völkerrechts-Konformität von US-Angriff auf Kuba",
-     "p": "Deutschlandfunk",
-     "h": 17.4
-    },
-    {
-     "t": "US-Angriff: Warum ein freies Kuba für Außenminister Marco Rubio so wichtig ist",
-     "p": "Spiegel",
-     "h": 23.1
-    },
-    {
-     "t": "US-Angriff auf Kuba: Kubas Krabbe macht Karriere",
-     "p": "taz.de",
-     "h": 33.5
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Charkiw: Russischer Drohnenangriff inmitten von Waffenruhe – ein Kind getötet",
-   "kategorie": "Geopolitik",
-   "score": 11.8,
+   "score": 12.8,
    "urgency": "WOCHE",
    "sources": 6,
    "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "russisch",
-    "waffenruh",
-    "angriff",
-    "charkiw",
-    "kind",
-    "getötet",
-    "drohnenan",
-    "inmitt"
+    "wirtschaf",
+    "reform",
+    "merz-regi",
+    "fordert",
+    "ieabbau",
+    "deutschla",
+    "verbänd",
+    "bürokrati"
    ],
    "stichworte": [
-    "Russischer",
-    "Waffenruhe",
-    "Angriffe",
-    "Charkiw",
-    "Kind",
-    "getötet"
+    "Wirtschaft",
+    "Reformen",
+    "Merz-Regierung",
+    "fordert",
+    "Deutschland"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Russische Drohne tötet 16-Jährigen in Charkiw wenige Stunden nach Neujahrs-Waffenruhe",
-     "p": "upday News",
-     "h": 11.0
+     "t": "Wirtschaft in Deutschland: Verbände drängen auf Bürokratieabbau und Reformen",
+     "p": "Manager Magazin",
+     "h": 4.1
     },
     {
-     "t": "Charkiw: Russischer Drohnenangriff inmitten von Waffenruhe – ein Kind getötet",
+     "t": "Wirtschaft fordert Jahr der Reformen von Merz-Regierung",
      "p": "spiegel.de",
-     "h": 11.4,
-     "u": "https://www.spiegel.de/wirtschaft/charkiw-russischer-drohnenangriff-inmitten-von-waffenruhe-ein-kind-getoetet-a-1c0d2241-9b1b-46d2-96cf-cf0e79043e6c#ref=rss"
+     "h": 4.6,
+     "u": "https://www.spiegel.de/wirtschaft/wirtschaft-fordert-jahr-der-reformen-von-merz-regierung-a-9aa410d3-605a-42cc-92a1-94edf269aea6#ref=rss"
     },
     {
-     "t": "Charkiw: Russischer Drohnenangriff inmitten von Waffenruhe – ein Kind getötet",
+     "t": "Wirtschaft fordert Jahr der Reformen von Merz-Regierung",
      "p": "Spiegel",
-     "h": 11.4
+     "h": 4.6
     },
     {
-     "t": "Trotz Waffenruhe - Russischer Drohnenangriff auf Charkiw - offenbar ein Kind getötet",
-     "p": "Deutschlandfunk",
-     "h": 11.4
+     "t": "Wirtschaft fordert mehr Reformeifer von Bundesregierung im neuen Jahr",
+     "p": "TradingView",
+     "h": 5.8
     },
     {
-     "t": "Russisches Verteidigungsministerium: Angriffe auf Energie- und Verkehrsinfrastruktur in der Ukraine vor Inkrafttreten einer Waffenruhe",
-     "p": "وكالة سبأ",
-     "h": 11.9
+     "t": "Zwischen Sorge um die Demokratie und Wirtschaftshoffnung: Merz stimmt das Land in seiner Neujahrsansprache auf mühsame Reformen ein",
+     "p": "dubisthalle",
+     "h": 18.0
     }
    ],
    "gross": true,
-   "passt_zur_reihe": true
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Keine Reue auch bei Rummenigge: Hoeneß erklärt Musiala-Eklat: \"So was hat der FC Bayern noch nie erlebt\"",
+   "kategorie": "Sport",
+   "score": 16.5,
+   "urgency": "HEUTE",
+   "sources": 5,
+   "trend": [
+    "X-Trend: Hoeneß"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "fc",
+    "bayer",
+    "hoeneß",
+    "münch",
+    "keine",
+    "musiala-e",
+    "erlebt",
+    "erklärt"
+   ],
+   "stichworte": [
+    "FC",
+    "Bayern",
+    "Hoeneß",
+    "München",
+    "Keine",
+    "Musiala-Eklat"
+   ],
+   "keywords": [
+    "fuehrungswechsel"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Keine Reue auch bei Rummenigge: Hoeneß erklärt Musiala-Eklat: \"So was hat der FC Bayern noch nie erlebt\"",
+     "p": "n-tv.de",
+     "h": 1.6,
+     "u": "https://www.n-tv.de/sport/fussball/Hoeness-erklaert-Musiala-Eklat-So-was-hat-der-FC-Bayern-noch-nie-erlebt-id31693569.html"
+    },
+    {
+     "t": "FC Bayern München: Uli Hoeneß verteidigt Äußerungen über Jamal Musiala",
+     "p": "spiegel.de",
+     "h": 3.0,
+     "u": "https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-uli-hoeness-verteidigt-aeusserungen-ueber-jamal-musiala-a-72215dd1-b74d-4da3-96c3-5c8a9be74ec9#ref=rss"
+    },
+    {
+     "t": "FC Bayern München: Hoeneß zum Musiala-Thema: Ansprechen war „notwendig“",
+     "p": "faz.net",
+     "h": 4.6,
+     "u": "https://www.faz.net/aktuell/sport/fussball/bundesliga/uli-hoeness-ueber-fall-jamal-musiala-beim-fc-bayern-muenchen-accg-201818836.html"
+    },
+    {
+     "t": "Neuer-Rücktritt noch nicht sicher: Warum der FC Bayern auf keinen Fall verlängern sollte",
+     "p": "90min.de",
+     "h": 5.3
+    },
+    {
+     "t": "Kult-Trikot-Börse: FC Bayern, BVB - und mitten drin die SSVg Heiligenhaus",
+     "p": "WAZ",
+     "h": 6.3
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": false
   }
  ]
 }
