@@ -1,204 +1,164 @@
 {
- "stand": "2027-01-01 13:32 UTC",
+ "stand": "2027-01-01 20:59 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
-  "datum": "2027-01-01",
-  "tag": "Fr",
-  "platz": "nachmittag",
-  "reihe": "marken",
-  "name": "Marken im Wandel",
-  "anleitung": "Ein Name, den jeder kennt, und etwas Konkretes, das sich gerade ändert (Name, Besitzer, Filialen, Preis) oder ein Duell zweier Marken."
+  "datum": "2027-01-02",
+  "tag": "Sa",
+  "platz": "morgen",
+  "reihe": "welt",
+  "name": "Was die Welt bewegt",
+  "anleitung": "Geopolitik (Ivan, 22.12.2026): In den ersten Sekunden sagen, was passiert ist, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit 'laut ...', jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Kriegsthemen sind erlaubt (Ivan, 31.12.2026): nur bestätigte Angaben, keine Opfer zeigen, keine drastischen Details."
  },
  "heute_produziert": 3,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 2058,
+ "meldungen": 1911,
  "trends": {
   "google": [
-   "wm darts",
-   "berlin adlershof unfall",
-   "rundfunkbeitrag",
-   "hacker",
-   "galaxy s27 ultra",
-   "katy karrenbauer",
-   "jaecki schwarz",
-   "soutar",
-   "waldkraiburg",
-   "capodanno"
+   "cameron diaz",
+   "kreuzfahrt ins glück heute",
+   "blackhawks – bruins",
+   "iphone sicherheitslücke",
+   "holnapi időjárás",
+   "ashton kutcher",
+   "darts weltrangliste",
+   "weather tomorrow",
+   "stromausfall aktuell",
+   "lausen-grünau"
   ],
   "x": [
    "Happy New Year",
    "Frohes",
    "Jahr 2027",
+   "#Traumschiff",
    "Silvester",
    "Happy 2027",
+   "#Tatort",
    "Feuerwerk",
-   "Böller",
-   "Gesundheit",
-   "Gesundes",
-   "Grok 5"
+   "#jkvsp7",
+   "Böllerverbot"
   ]
  },
  "kandidaten": [
   {
-   "company": "Microsoft",
-   "score": 22.1,
+   "bereich": "news",
+   "thema": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+   "kategorie": "Geopolitik",
+   "score": 19.0,
    "urgency": "HEUTE",
-   "sources": 29,
-   "keywords": [
-    "rueckruf_streik_hack",
-    "uebernahme"
+   "sources": 13,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "kleinteilig": false,
+   "tokens": [
+    "sechs",
+    "tote",
+    "kiew",
+    "meldet",
+    "waffenruh",
+    "trotz",
+    "russisch",
+    "zivilist"
    ],
+   "stichworte": [
+    "sechs",
+    "Tote",
+    "Kiew",
+    "meldet",
+    "Waffenruhe",
+    "trotz"
+   ],
+   "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Microsoft AutoUpdate 4.87: Mac-Nutzer müssen bis 31. Januar aktualisieren",
-     "p": "AD HOC NEWS",
-     "h": 0.3
+     "t": "Ukraine-Krieg: Mindestens sechs Tote trotz Silvesterwaffenruhe",
+     "p": "spiegel.de",
+     "h": 2.3,
+     "u": "https://www.spiegel.de/ausland/ukraine-krieg-mindestens-sechs-tote-trotz-silvesterwaffenruhe-a-c37793bb-ecd6-4c32-a588-b45df14fc9df#ref=rss"
     },
     {
-     "t": "Purview DLP: Microsoft schaltet Instances-Location am 6. Januar ab",
-     "p": "BornCity",
-     "h": 0.4
+     "t": "Russische Angriffe töten laut Kiew sechs Menschen in der Ukraine während der Neujahrswaffenruhe",
+     "p": "Nacionale",
+     "h": 3.0
     },
     {
-     "t": "Eine Woche ohne Google und Microsoft: Was europäische Software wirklich kann",
-     "p": "t3n",
-     "h": 0.5
+     "t": "Trotz Silvester-Waffenruhe: Ukraine meldet Tote bei russischen Angriffen",
+     "p": "ZDFheute",
+     "h": 3.8
     },
     {
-     "t": "Microsoft Aktie: Windows-10-Altlast bleibt",
-     "p": "Börse Express",
-     "h": 1.2
+     "t": "Feuerpause in der Ukraine: Mindestens sechs Tote trotz Waffenruhe über Neujahr",
+     "p": "DIE ZEIT",
+     "h": 6.8
     },
     {
-     "t": "Wichtige Änderung bei Microsoft – wer ein Android-Handy hat, sollte jetzt genauer hinschauen",
-     "p": "CHIP",
-     "h": 1.7
+     "t": "Neujahrs-Waffenruhe: Kiew meldet mindestens sechs tote Zivilisten",
+     "p": "www.dukagjini.com",
+     "h": 8.3
     }
    ],
-   "bereich": "finanzen",
    "gross": true,
    "passt_zur_reihe": true
   },
   {
    "bereich": "news",
-   "thema": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
-   "kategorie": "Geopolitik",
-   "score": 19.8,
+   "thema": "Was ist bei CDUplus passiert? CDU nimmt Mitgliederportal nach mutmaßlichem Angriff vom Netz",
+   "kategorie": "Politik Deutschland",
+   "score": 16.6,
    "urgency": "HEUTE",
-   "sources": 12,
+   "sources": 7,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
    "kleinteilig": false,
    "tokens": [
-    "waffenruh",
-    "meldet",
-    "kiew",
-    "sechs",
-    "russisch",
     "angriff",
-    "tote",
-    "getötet"
+    "cdu",
+    "mitgliede",
+    "mutmaßlic",
+    "ßlichem",
+    "cduplu",
+    "hackerang",
+    "netz"
    ],
    "stichworte": [
-    "Waffenruhe",
-    "meldet",
-    "Kiew",
-    "sechs",
-    "russischen",
-    "Angriffen"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
-     "p": "tagesschau.de",
-     "h": 1.3,
-     "u": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html"
-    },
-    {
-     "t": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
-     "p": "tagesschau.de",
-     "h": 1.3,
-     "u": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html"
-    },
-    {
-     "t": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
-     "p": "tagesschau.de",
-     "h": 1.3
-    },
-    {
-     "t": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
-     "p": "tagesschau.de",
-     "h": 1.3
-    },
-    {
-     "t": "Ukraine-Krieg: Trotz Waffenruhe: Kiew meldet sechs getötete Zivilisten",
-     "p": "Tagesspiegel",
-     "h": 2.4
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Was wird ab Januar 2027 teurer? Deutschlandticket, Porto, Sprit und Zigaretten im Überblick",
-   "kategorie": "Geld & Alltag",
-   "score": 15.3,
-   "urgency": "HEUTE",
-   "sources": 6,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "teur",
-    "deutschla",
-    "dticket",
-    "porto",
-    "sprit",
-    "steigt",
-    "mindestlo",
-    "estloh"
-   ],
-   "stichworte": [
-    "teurer",
-    "Deutschlandticket",
-    "Porto",
-    "Sprit",
-    "steigt"
+    "Angriff",
+    "CDU",
+    "Mitgliedernetz",
+    "mutmaßlichem",
+    "CDUplus"
    ],
    "keywords": [
-    "marke_im_wandel"
+    "rueckruf_streik_hack"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Was wird ab Januar 2027 teurer? Deutschlandticket, Porto, Sprit und Zigaretten im Überblick",
+     "t": "Was ist bei CDUplus passiert? CDU nimmt Mitgliederportal nach mutmaßlichem Angriff vom Netz",
      "p": "Nacionale",
-     "h": 5.2
+     "h": 3.3
     },
     {
-     "t": "Jahreswechsel - Tankrabatt läuft aus, Deutschlandticket wird teurer, Mindestlohn steigt",
-     "p": "Deutschlandfunk",
-     "h": 8.5
+     "t": "Was ist bei CDUplus passiert? CDU nimmt Mitgliederportal nach mutmaßlichem Angriff vom Netz",
+     "p": "Nacionale",
+     "h": 3.3
     },
     {
-     "t": "Müllgebühren, Bewohnerparken, Deutschlandticket – das wird 2027 in Leipzig teurer",
-     "p": "LVZ - Leipziger Volkszeitung",
-     "h": 10.0
+     "t": "CDUplus nach mutmaßlichem Hackerangriff abgeschaltet",
+     "p": "KarloBag.eu",
+     "h": 3.7
     },
     {
-     "t": "Änderungen 2027: Mindestlohn steigt, Deutschlandticket wird teurer",
-     "p": "Oldenburger Online Zeitung",
-     "h": 12.4
+     "t": "CDU: Mitgliedernetz nach mutmaßlichem Hackerangriff abgeschaltet",
+     "p": "spiegel.de",
+     "h": 6.7,
+     "u": "https://www.spiegel.de/politik/deutschland/cdu-mitgliedernetz-nach-mutmasslichem-hackerangriff-abgeschaltet-a-6def5df6-e042-423f-91aa-0c1ca1596b47#ref=rss"
     },
     {
-     "t": "Sprit, Porto und Bahn: Diese Produkte und Leistungen werden 2027 teurer",
-     "p": "T-Online",
-     "h": 13.4
+     "t": "CDU meldet Hackerangriff auf \"Mitgliedernetz\"",
+     "p": "dw.com",
+     "h": 6.9,
+     "u": "https://www.dw.com/de/cdu-meldet-hackerangriff-auf-mitgliedernetz/a-80331726?maca=de-rss-de-all-1119-rdf"
     }
    ],
    "gross": true,
@@ -206,152 +166,201 @@
   },
   {
    "bereich": "news",
-   "thema": "Waffenruhe zum Jahreswechsel: Russland wirft der Ukraine 420 Verstöße vor",
+   "thema": "Israel-Gaza-Krieg: Mindestens 14 Tote nach Angriffen Israels in Gaza",
    "kategorie": "Geopolitik",
-   "score": 15.1,
-   "urgency": "HEUTE",
-   "sources": 7,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "russland",
-    "verstöß",
-    "waffenruh",
-    "ukrain",
-    "wirft",
-    "meldet",
-    "jahreswec",
-    "wechsel"
-   ],
-   "stichworte": [
-    "Russland",
-    "Verstöße",
-    "Waffenruhe",
-    "Ukraine",
-    "wirft",
-    "meldet"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Ukraine wirft Russland mehr als 5700 Verstöße gegen Waffenruhe vor Alle Infos im News-Blog",
-     "p": "Ruhr Nachrichten",
-     "h": 1.9
-    },
-    {
-     "t": "Generalstab meldet 5726 Verstöße gegen Waffenruhe durch Russland sowie 55 Gefechte entlang der Front",
-     "p": "Ukrinform News",
-     "h": 4.9
-    },
-    {
-     "t": "Waffenruhe zum Jahreswechsel: Russland wirft der Ukraine 420 Verstösse gegen die Feuerpause vor",
-     "p": "Die Weltwoche",
-     "h": 7.0
-    },
-    {
-     "t": "Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
-     "p": "spiegel.de",
-     "h": 17.3,
-     "u": "https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss"
-    },
-    {
-     "t": "Drei Tote, mehrere Verletzte: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
-     "p": "Spiegel",
-     "h": 17.3
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Wirtschaft in Deutschland: Verbände drängen auf Bürokratieabbau und Reformen",
-   "kategorie": "Politik Deutschland",
-   "score": 12.8,
+   "score": 11.2,
    "urgency": "WOCHE",
-   "sources": 6,
+   "sources": 4,
    "trend": [],
-   "heikel": null,
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
    "kleinteilig": false,
    "tokens": [
-    "wirtschaf",
-    "reform",
-    "merz-regi",
-    "fordert",
-    "deutschla",
-    "verbänd",
-    "schland",
-    "bürokrati"
+    "angriff",
+    "gaza",
+    "tote",
+    "israel",
+    "kreis",
+    "nahost",
+    "israel-ga",
+    "mindesten"
    ],
    "stichworte": [
-    "Wirtschaft",
-    "Reformen",
-    "Merz-Regierung",
-    "fordert",
-    "Deutschland",
-    "Verbände"
+    "Angriffen",
+    "Gaza",
+    "Tote",
+    "Israels",
+    "Kreise",
+    "Nahost"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Wirtschaft in Deutschland: Verbände drängen auf Bürokratieabbau und Reformen",
-     "p": "Manager Magazin",
-     "h": 4.3
-    },
-    {
-     "t": "Wirtschaft fordert Jahr der Reformen von Merz-Regierung",
+     "t": "Israel-Gaza-Krieg: Mindestens 14 Tote nach Angriffen Israels in Gaza",
      "p": "spiegel.de",
-     "h": 4.8,
-     "u": "https://www.spiegel.de/wirtschaft/wirtschaft-fordert-jahr-der-reformen-von-merz-regierung-a-9aa410d3-605a-42cc-92a1-94edf269aea6#ref=rss"
+     "h": 0.6,
+     "u": "https://www.spiegel.de/ausland/israel-gaza-krieg-mindestens-14-tote-nach-angriffen-israels-in-gaza-a-8716be9a-9c9c-4846-abc0-ac8f3f36e4e0#ref=rss"
     },
     {
-     "t": "Wirtschaft fordert Jahr der Reformen von Merz-Regierung",
-     "p": "Spiegel",
-     "h": 4.8
+     "t": "Kreise: Viele Tote bei neuen Angriffen Israels in Gaza",
+     "p": "Onetz",
+     "h": 2.4
     },
     {
-     "t": "Wirtschaft fordert mehr Reformeifer von Bundesregierung im neuen Jahr",
-     "p": "TradingView",
-     "h": 6.0
+     "t": "Nahost: Kreise: Viele Tote bei neuen Angriffen Israels in Gaza",
+     "p": "zeit.de",
+     "h": 2.4,
+     "u": "https://www.zeit.de/news/2027-01/01/bericht-viele-tote-bei-neuen-angriffen-israels-in-gaza"
     },
     {
-     "t": "Zwischen Sorge um die Demokratie und Wirtschaftshoffnung: Merz stimmt das Land in seiner Neujahrsansprache auf mühsame Reformen ein",
-     "p": "dubisthalle",
-     "h": 18.2
+     "t": "Krieg in Nahost: Viele Tote bei israelischen Angriffen in Gaza – trotz Waffenruhe",
+     "p": "sueddeutsche.de",
+     "h": 6.2,
+     "u": "https://www.sueddeutsche.de/politik/liveblog-nahost-gaza-tote-israel-luftangriffe-hamas-li.3600447"
     }
    ],
-   "gross": true,
-   "passt_zur_reihe": false
+   "gross": false,
+   "passt_zur_reihe": true
   },
   {
    "bereich": "news",
-   "thema": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
-   "kategorie": "Wirtschaft",
-   "score": 14.5,
-   "urgency": "HEUTE",
-   "sources": 5,
+   "thema": "Die Außenminister von fünf Ländern besuchen den Iran; Trump lehnt die Möglichkeit eines Militärschlags ab.",
+   "kategorie": "Geopolitik",
+   "score": 10.9,
+   "urgency": "WOCHE",
+   "sources": 3,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "kleinteilig": false,
+   "tokens": [
+    "fünf",
+    "außenmini",
+    "inist",
+    "trump",
+    "iran",
+    "lehnt",
+    "ichkeit",
+    "möglichke"
+   ],
+   "stichworte": [
+    "fünf",
+    "Außenminister",
+    "Trump",
+    "Iran",
+    "lehnt"
+   ],
+   "keywords": [
+    "justiz"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Die Außenminister von fünf Ländern besuchen den Iran; Trump lehnt die Möglichkeit eines Militärschlags ab.",
+     "p": "Vietnam.vn",
+     "h": 9.2
+    },
+    {
+     "t": "Fünf Außenminister planen Vermittlungsreise nach Teheran",
+     "p": "Israel Heute",
+     "h": 14.6
+    },
+    {
+     "t": "Trump hält sich weitere Luftschläge gegen Iran offen… Außenminister aus fünf Nahost-Staaten reisen am 3. nach Iran",
+     "p": "재경일보",
+     "h": 15.3
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Kuba: US-Geheimdienste sehen chinesische Hilfe beim Bau von Drohnen",
+   "kategorie": "Geopolitik",
+   "score": 10.7,
+   "urgency": "WOCHE",
+   "sources": 3,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "kleinteilig": false,
+   "tokens": [
+    "us-geheim",
+    "kuba",
+    "drohnenka",
+    "ausgebaut",
+    "zität",
+    "hilfe",
+    "beim",
+    "esisch"
+   ],
+   "stichworte": [
+    "US-Geheimdiensten",
+    "Kuba",
+    "Drohnenkapazitäten",
+    "ausgebaut",
+    "Hilfe"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Kuba: US-Geheimdienste sehen chinesische Hilfe beim Bau von Drohnen",
+     "p": "spiegel.de",
+     "h": 0.9,
+     "u": "https://www.spiegel.de/ausland/kuba-us-geheimdienste-sehen-chinesische-hilfe-beim-bau-von-drohnen-a-b6f8ea2c-453a-4798-a05e-3f22ef9948b4#ref=rss"
+    },
+    {
+     "t": "Kuba: Kuba soll laut US-Geheimdiensten Drohnenkapazitäten ausgebaut haben",
+     "p": "zeit.de",
+     "h": 1.8,
+     "u": "https://www.zeit.de/politik/ausland/2027-01/kuba-drohnen-militaer-usa-geheimdienste"
+    },
+    {
+     "t": "Kuba: Kuba soll laut US-Geheimdiensten Drohnenkapazitäten ausgebaut haben",
+     "p": "DIE ZEIT",
+     "h": 1.8
+    },
+    {
+     "t": "Kuba: Kuba soll laut US-Geheimdiensten Drohnenkapazitäten ausgebaut haben",
+     "p": "DIE ZEIT",
+     "h": 1.8
+    },
+    {
+     "t": "USA unter Trump: US-Geheimdienste: Kuba hat Drohnenkapazitäten ausgebaut",
+     "p": "faz.net",
+     "h": 2.4,
+     "u": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-us-geheimdienste-kuba-hat-drohnenkapazitaeten-ausgebaut-faz-19444916.html"
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Neues Gesetz: Trump verbietet Import chinesischer Autos in die USA",
+   "kategorie": "Geopolitik",
+   "score": 10.7,
+   "urgency": "WOCHE",
+   "sources": 3,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "preis",
-    "steig",
-    "tankrabat",
-    "rabatt",
-    "auslauf",
-    "benzi",
-    "diesel",
-    "gestieg"
+    "autos",
+    "chinesisc",
+    "trump",
+    "esisch",
+    "gesetz",
+    "verbietet",
+    "import",
+    "sisch"
    ],
    "stichworte": [
-    "Preise",
-    "steigen",
-    "Tankrabatts",
-    "Auslaufen",
-    "Benzin"
+    "Autos",
+    "chinesische",
+    "Trump",
+    "Gesetz",
+    "verbietet"
    ],
    "keywords": [
     "politik"
@@ -359,123 +368,119 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
-     "p": "tagesschau.de",
-     "h": 0.3,
-     "u": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html"
-    },
-    {
-     "t": "Spritpreise: Ende des Tankrabatts lässt Preise über Nacht steigen",
-     "p": "spiegel.de",
-     "h": 1.1,
-     "u": "https://www.spiegel.de/wirtschaft/service/spritpreise-ende-des-tankrabatts-laesst-preise-ueber-nacht-steigen-a-fd59b10f-0ce4-44b5-bcd3-2ea014097bd8#ref=rss"
-    },
-    {
-     "t": "Strompreise steigen ab Januar: Versorger erhöhen Preise für die Verbraucher",
-     "p": "T-Online",
-     "h": 1.1
-    },
-    {
-     "t": "Deutschland Liveblog: Tankrabatt vorbei – Preise steigen an den Zapfsäulen",
+     "t": "Neues Gesetz: Trump verbietet Import chinesischer Autos in die USA",
      "p": "faz.net",
-     "h": 2.8,
-     "u": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-tankrabatt-vorbei-preise-steigen-an-den-zapfsaeulen-faz-110093143.html"
+     "h": 6.5,
+     "u": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/donald-trump-unterzeichnet-gesetz-chinesische-autos-bis-2042-verboten-accg-201819381.html"
     },
     {
-     "t": "US-Zuckerimporte: Höhere Zölle könnten Preise um 33 Prozent steigen lassen",
-     "p": "aktien.news",
-     "h": 3.8
+     "t": "Donald Trump unterzeichnet Gesetz: Chinesische Autos bis 2042 verboten",
+     "p": "FAZ",
+     "h": 6.5
+    },
+    {
+     "t": "Trump verhängt neue Zölle und verbietet chinesische Autos",
+     "p": "Oberösterreichische Nachrichten",
+     "h": 7.0
+    },
+    {
+     "t": "Trump setzt Importverbot für chinesische Autos in Kraft",
+     "p": "tagesschau.de",
+     "h": 35.3,
+     "u": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html"
     }
    ],
    "gross": false,
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
   },
   {
    "bereich": "news",
-   "thema": "China will wegen US-Autoverbot „entschlossene Gegenmaßnahmen ergreifen“ - Wirtschaft - SZ.de",
-   "kategorie": "Geopolitik",
-   "score": 13.2,
-   "urgency": "WOCHE",
-   "sources": 5,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "china",
-    "gegenmaßn",
-    "ßnahm",
-    "entschlos",
-    "us-autove",
-    "droht",
-    "lossen",
-    "wirtschaf"
-   ],
-   "stichworte": [
-    "China",
-    "Gegenmaßnahmen",
-    "entschlossene",
-    "US-Autoverbot",
-    "droht"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "China: Handelsministerium droht mit »entschlossenen Gegenmaßnahmen« nach Bann vom US-Automarkt",
-     "p": "spiegel.de",
-     "h": 2.9,
-     "u": "https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt-a-dd73496c-5e21-407a-a7b0-d7c834534289#ref=rss"
-    },
-    {
-     "t": "China will wegen US-Autoverbot „entschlossene Gegenmaßnahmen ergreifen“ - Wirtschaft - SZ.de",
-     "p": "SZ.de",
-     "h": 3.8
-    },
-    {
-     "t": "Handelsstreit: China droht nach US-Autoverbot mit Gegenmaßnahmen",
-     "p": "Dosya Haber",
-     "h": 3.8
-    },
-    {
-     "t": "USA sperren China-Autos aus: China kündigt \"entschlossene\" Reaktion auf US-Autoverbot an",
-     "p": "n-tv.de",
-     "h": 3.8,
-     "u": "https://www.n-tv.de/wirtschaft/China-kuendigt-entschlossene-Reaktion-auf-US-Autoverbot-an-id31693183.html"
-    },
-    {
-     "t": "Wirtschaftskrieg: China kündigt Gegenmaßnahmen zu US-Verbot chinesischer Autos an",
-     "p": "DIE ZEIT",
-     "h": 5.6
-    }
-   ],
-   "gross": false,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Silvesternacht: Deutschland startet überwiegend friedlich ins neue Jahr – Viele Festnahmen in Berlin",
+   "thema": "Interne Plattform - Missbräuchliche Nutzung? CDU schaltet Portal nach immer gleicher Kritik an Merz vorerst ab",
    "kategorie": "Politik Deutschland",
-   "score": 12.9,
-   "urgency": "WOCHE",
-   "sources": 4,
+   "score": 15.8,
+   "urgency": "HEUTE",
+   "sources": 5,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
    "kleinteilig": false,
    "tokens": [
-    "schland",
-    "deutschla",
-    "silvester",
-    "ernacht",
-    "bilanz",
-    "berli",
-    "festnahm",
-    "friedlich"
+    "cdu",
+    "portal",
+    "merz",
+    "schaltet",
+    "plattform",
+    "intern",
+    "chlich",
+    "kritik"
    ],
    "stichworte": [
-    "Deutschland",
-    "Silvesternacht",
-    "Bilanz",
-    "Berlin"
+    "CDU",
+    "Portal",
+    "Merz",
+    "schaltet",
+    "Plattform",
+    "Interne"
+   ],
+   "keywords": [
+    "rueckruf_streik_hack"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Interne Plattform - Missbräuchliche Nutzung? CDU schaltet Portal nach immer gleicher Kritik an Merz vorerst ab",
+     "p": "Deutschlandfunk",
+     "h": 1.1
+    },
+    {
+     "t": "Interne Plattform - Missbräuchliche Nutzung? CDU schaltet Portal nach immer gleicher Kritik an Merz vorerst ab",
+     "p": "Deutschlandfunk",
+     "h": 1.1
+    },
+    {
+     "t": "Interne Plattform - Missbräuchliche Nutzung? CDU schaltet Portal nach immer gleicher Kritik an Merz vorerst ab",
+     "p": "Deutschlandfunk",
+     "h": 1.1
+    },
+    {
+     "t": "Plattform „CDU plus“ offenbar gehackt und mit Merz-Kritik übersät",
+     "p": "Schwarzwälder Bote",
+     "h": 6.4
+    },
+    {
+     "t": "Deutschland Liveblog: CDU geht von Cyberangriff auf internes Portal aus",
+     "p": "faz.net",
+     "h": 7.4,
+     "u": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-internes-cdu-portal-offline-partei-geht-von-angriff-aus-faz-110093143.html"
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Vierschanzentournee: Windchaos beim Neujahrsspringen, Wellinger setzt Hoffnungszeichen",
+   "kategorie": "Wirtschaft",
+   "score": 12.9,
+   "urgency": "WOCHE",
+   "sources": 4,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "beim",
+    "pring",
+    "neujahrss",
+    "welling",
+    "tourne",
+    "hoffnungs",
+    "vierschan",
+    "zeich"
+   ],
+   "stichworte": [
+    "beim",
+    "Neujahrsspringen",
+    "Wellinger",
+    "Hoffnungszeichen"
    ],
    "keywords": [
     "zahlen"
@@ -483,31 +488,27 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Silvesternacht: Deutschland startet überwiegend friedlich ins neue Jahr – Viele Festnahmen in Berlin",
-     "p": "faz.net",
-     "h": 2.0,
-     "u": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-ueberwiegend-ist-deutschland-friedlich-ins-neue-jahr-gestartet-dutzende-festnahmen-in-berlin-201818228.html"
+     "t": "Vierschanzentournee: Windchaos beim Neujahrsspringen, Wellinger setzt Hoffnungszeichen",
+     "p": "spiegel.de",
+     "h": 2.6,
+     "u": "https://www.spiegel.de/sport/wintersport/skispringen-windchaos-beim-neujahrsspringen-wellinger-setzt-hoffnungszeichen-a-d126dc23-03dc-43b0-be23-abde1c807dc4#ref=rss"
     },
     {
-     "t": "Bilanz der Silvesternacht: 2027 startet meist friedlich",
-     "p": "tagesschau.de",
-     "h": 2.0,
-     "u": "https://www.tagesschau.de/video/video-1709256.html"
+     "t": "„Mich freut das unheimlich für ihn“ – Wellinger beim Neujahrsspringen mit Lichtblick",
+     "p": "WELT",
+     "h": 3.6
     },
     {
-     "t": "Tote in Niedersachsen und Brandenburg, 409 Festnahmen in Berlin So lief die Silvesternacht in Deutschland und Europa – eine erste Bilanz",
-     "p": "Tagesspiegel",
-     "h": 2.5
+     "t": "Vierschanzentournee: Hoffnungsschimmer der DSV-Adler beim Windlotto in Garmisch",
+     "p": "sportschau.de",
+     "h": 4.1,
+     "u": "https://www.sportschau.de/wintersport/skispringen/hoffnungsschimmer-der-dsv-adler-beim-windlotto-in-garmisch,vierschanzentournee-weltcup-garmisch-partenkirchen-maenner-100.html"
     },
     {
-     "t": "Tote in Niedersachsen und Brandenburg, 409 Festnahmen in Berlin So lief die Silvesternacht in Deutschland und Europa – eine erste Bilanz",
-     "p": "Tagesspiegel",
-     "h": 2.5
-    },
-    {
-     "t": "Pressevergleich Frankreich–Deutschland – Macrons Wahlappell und Merz’ Bilanz",
-     "p": "Nachrichten.fr",
-     "h": 6.5
+     "t": "Neujahrsspringen abgebrochen: Wellinger überrascht im Kampf gegen Wind, Außenseiter gewinnt",
+     "p": "n-tv.de",
+     "h": 4.7,
+     "u": "https://www.n-tv.de/sport/Wintersport/Wellinger-ueberrascht-im-Kampf-gegen-Wind-Aussenseiter-gewinnt-id31694120.html"
     }
    ],
    "gross": false,
