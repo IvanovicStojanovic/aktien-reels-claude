@@ -474,6 +474,20 @@
     "haltequote": 0.249,
     "teilen_speichern_pro_1000": 0.0,
     "abgerufen": "2026-12-26T06:38+00:00"
+   },
+   "d7": {
+    "views": 146,
+    "reach": 123,
+    "likes": 2,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 8408,
+    "ig_reels_video_view_total_time": 1093040,
+    "haltequote": 0.252,
+    "teilen_speichern_pro_1000": 0.0,
+    "abgerufen": "2027-01-01T07:38+00:00"
    }
   },
   "2026-12-25-berlin-steuern": {
@@ -860,7 +874,21 @@
    "szenen": 5,
    "dauer": 28.0,
    "experiment": null,
-   "reihe": "erklaert"
+   "reihe": "erklaert",
+   "h24": {
+    "views": 131,
+    "reach": 110,
+    "likes": 1,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 9257,
+    "ig_reels_video_view_total_time": 1036863,
+    "haltequote": 0.331,
+    "teilen_speichern_pro_1000": 0.0,
+    "abgerufen": "2027-01-01T07:38+00:00"
+   }
   },
   "2026-12-31-trump-putin": {
    "id": "2026-12-31-trump-putin",
@@ -884,7 +912,26 @@
     "standard": "blau"
    },
    "reihe": "welt"
+  },
+  "2026-12-31-trump-kupfer": {
+   "id": "2026-12-31-trump-kupfer",
+   "media_id": "18108682913452554",
+   "permalink": "https://www.instagram.com/reel/DhpHvQivIdW/",
+   "gepostet": "2027-01-01T06:07+00:00",
+   "datum": "2027-01-01",
+   "uhrzeit": "07:07",
+   "wochentag": "Fr",
+   "firma": "Trump und der Kupferzoll",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Dein Geld",
+   "hook": "Trump verhängt einen Zoll auf Kupfer.",
+   "hook_frage": false,
+   "szenen": 6,
+   "dauer": 26.8,
+   "experiment": null,
+   "reihe": "geld"
   }
  },
- "stand": "2026-12-31T20:12+00:00"
+ "stand": "2027-01-01T07:38+00:00"
 }

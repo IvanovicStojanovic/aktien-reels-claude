@@ -53,5 +53,10 @@
   "datum": "2026-12-31",
   "follower": 22,
   "beitraege": 18
+ },
+ {
+  "datum": "2027-01-01",
+  "follower": 22,
+  "beitraege": 20
  }
 ]
