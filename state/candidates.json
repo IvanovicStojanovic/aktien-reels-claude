@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01 01:36 UTC",
+ "stand": "2027-01-01 04:21 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2027-01-01",
@@ -12,9 +12,11 @@
  "heute_produziert": 0,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 2147,
+ "meldungen": 2153,
  "trends": {
   "google": [
+   "lotterie",
+   "عيد رأس السنة",
    "thunder – heat",
    "silvester tote",
    "bengals – ravens",
@@ -22,59 +24,58 @@
    "michel",
    "pelicans – lakers",
    "ntv news",
-   "yeni yılın ilk günü",
-   "nowy rok",
-   "nachrichten"
+   "silvester unfälle heute"
   ],
   "x": [
    "Happy New Year",
-   "Frohes",
+   "Rutsch",
    "Silvester",
-   "#Schlagerbooom",
    "Feuerwerk",
    "Happy 2027",
    "Böller",
-   "Gesundes",
+   "#Schlagerbooom",
    "Gesundheit",
-   "Jahreswechsel"
+   "Jahreswechsel",
+   "Gute für 2027"
   ]
  },
  "kandidaten": [
   {
    "company": "Microsoft",
-   "score": 25.0,
+   "score": 26.8,
    "urgency": "HEUTE",
-   "sources": 27,
+   "sources": 28,
    "keywords": [
     "fuehrungswechsel",
+    "justiz",
     "uebernahme"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Windows 11: Microsoft entfernt lokale PC-zu-PC-Migration aus dem System",
+     "p": "AD HOC NEWS",
+     "h": 2.5
+    },
+    {
+     "t": "Microsoft-Führungskräfte warnen vor den Risiken, die von KI ausgehen, die von selbst Geld verdient.",
+     "p": "Vietnam.vn",
+     "h": 2.6
+    },
+    {
      "t": "Windows-K2-Plan: Microsoft erfüllt 11 von 15 Versprechen für Windows 11",
      "p": "AD HOC NEWS",
-     "h": 0.7
+     "h": 3.5
     },
     {
      "t": "Demon Cookies: Drei Phishing-Wellen zielen auf Microsoft-365-Konten",
      "p": "AD HOC NEWS",
-     "h": 1.4
+     "h": 4.1
     },
     {
      "t": "Warum kann ich die Taskleiste in Windows 11 nicht verschieben? Microsoft schaltet sie schrittweise frei",
      "p": "Nacionale",
-     "h": 4.1
-    },
-    {
-     "t": "Second Seat: Microsoft-Lizenz erlaubt nur einen Nutzer gleichzeitig",
-     "p": "BornCity",
-     "h": 4.2
-    },
-    {
-     "t": "Microsoft AI Chief Outlines Key Predictions For AI In 2027",
-     "p": "finanzen.ch",
-     "h": 4.4
+     "h": 6.9
     }
    ],
    "bereich": "finanzen",
@@ -87,27 +88,27 @@
    "kategorie": "Geopolitik",
    "score": 21.8,
    "urgency": "HEUTE",
-   "sources": 12,
+   "sources": 13,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "autos",
-    "usa",
-    "kanada",
     "zölle",
+    "autos",
     "trump",
-    "prozent-z",
-    "kündig",
-    "kanadisch"
+    "usa",
+    "kanadisch",
+    "kanada",
+    "donald",
+    "hebt"
    ],
    "stichworte": [
-    "Autos",
-    "USA",
-    "Kanada",
     "Zölle",
+    "Autos",
     "Trump",
-    "Prozent-Zoll"
+    "USA",
+    "kanadische",
+    "Kanada"
    ],
    "keywords": [
     "politik"
@@ -115,30 +116,30 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
-     "p": "blue News",
-     "h": 0.1
+     "t": "Neue Zölle: Kanada wirft USA Bruch von Abkommen vor",
+     "p": "T-Online",
+     "h": 1.1
     },
     {
      "t": "USA und Kanada: Donald Trump hebt Zölle auf kanadische Autos auf 35 Prozent an",
      "p": "zeit.de",
-     "h": 0.6,
+     "h": 3.4,
      "u": "https://www.zeit.de/politik/ausland/2027-01/usa-kanada-zoelle-autos-handelskonflikt"
     },
     {
      "t": "USA und Kanada: Donald Trump hebt Zölle auf kanadische Autos auf 35 Prozent an",
      "p": "DIE ZEIT",
-     "h": 0.8
+     "h": 3.4
+    },
+    {
+     "t": "USA und Kanada: Donald Trump hebt Zölle auf kanadische Autos auf 35 Prozent an",
+     "p": "DIE ZEIT",
+     "h": 3.4
     },
     {
      "t": "Die USA erhöhen die Zölle auf kanadische Autos, Premierminister Carney reagiert scharf.",
      "p": "Vietnam.vn",
-     "h": 0.9
-    },
-    {
-     "t": "Zollstreit eskaliert: USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
-     "p": "DIE ZEIT",
-     "h": 1.1
+     "h": 3.6
     }
    ],
    "gross": true,
@@ -146,59 +147,60 @@
   },
   {
    "bereich": "news",
-   "thema": "Änderungen 2027: Mindestlohn steigt, Deutschlandticket wird teurer",
-   "kategorie": "Geld & Alltag",
-   "score": 20.2,
+   "thema": "Tausende Angriffe registriert: Kiew meldet Tote und Verletzte trotz Waffenruhe",
+   "kategorie": "Geopolitik",
+   "score": 18.8,
    "urgency": "HEUTE",
-   "sources": 9,
+   "sources": 11,
    "trend": [],
-   "heikel": null,
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
    "kleinteilig": false,
    "tokens": [
-    "deutschla",
-    "dticket",
-    "teur",
-    "änderung",
-    "mindestlo",
-    "estloh",
-    "bahn",
-    "nahverkeh"
+    "verstöß",
+    "kiew",
+    "meldet",
+    "verletzt",
+    "waffenruh",
+    "tote",
+    "moskau",
+    "russland"
    ],
    "stichworte": [
-    "Deutschlandticket",
-    "teurer",
-    "Änderungen",
-    "Mindestlohn"
+    "Verstöße",
+    "Kiew",
+    "meldet",
+    "Verletzte",
+    "Waffenruhe",
+    "Tote"
    ],
-   "keywords": [
-    "marke_im_wandel"
-   ],
+   "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Änderungen 2027: Mindestlohn steigt, Deutschlandticket wird teurer",
-     "p": "Oldenburger Online Zeitung",
-     "h": 0.5
+     "t": "Silvester-Waffenruhe in der Ukraine: Moskau meldet 420 Verstöße",
+     "p": "Dosya Haber",
+     "h": 5.1
     },
     {
-     "t": "Änderungen 2027: Mindestlohn, Kindergeld, Krankenkasse und Deutschlandticket – das gilt jetzt",
-     "p": "RTL.de",
-     "h": 8.2
+     "t": "Kiew und Moskau melden Verstöße gegen Feuerpause zu Neujahr",
+     "p": "Südtirol News",
+     "h": 7.4
     },
     {
-     "t": "3,80 Euro mehr: Deutschlandticket ab morgen teurer Von dpa-AFX",
-     "p": "Investing.com Deutsch",
-     "h": 12.1
+     "t": "Tausende Angriffe registriert: Kiew meldet Tote und Verletzte trotz Waffenruhe",
+     "p": "n-tv.de",
+     "h": 7.7,
+     "u": "https://www.n-tv.de/politik/Kiew-meldet-Tote-und-Verletzte-trotz-Waffenruhe-id31692518.html"
     },
     {
-     "t": "Ab morgen! Deutsche Bahn macht Deutschlandticket spürbar teurer",
-     "p": "DerWesten",
-     "h": 12.8
+     "t": "Tausende Angriffe registriert: Kiew meldet Tote und Verletzte trotz Waffenruhe",
+     "p": "n-tv.de",
+     "h": 7.7
     },
     {
-     "t": "Bahn: 3,80 Euro mehr: Deutschlandticket ab morgen teurer",
-     "p": "AOL.com",
-     "h": 22.1
+     "t": "Drei Tote, mehrere Verletzte: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
+     "p": "Spiegel",
+     "h": 8.1
     }
    ],
    "gross": true,
@@ -208,7 +210,7 @@
    "bereich": "news",
    "thema": "Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
    "kategorie": "Geopolitik",
-   "score": 19.8,
+   "score": 18.8,
    "urgency": "HEUTE",
    "sources": 13,
    "trend": [],
@@ -216,18 +218,18 @@
    "kleinteilig": false,
    "tokens": [
     "russland",
-    "verstöß",
     "ukrain",
+    "verstöß",
     "waffenruh",
     "wirft",
-    "fenruh",
-    "neujahrsw",
-    "krieg"
+    "stausch",
+    "gefangene",
+    "neujahrsw"
    ],
    "stichworte": [
     "Russland",
-    "Verstöße",
     "Ukraine",
+    "Verstöße",
     "Waffenruhe",
     "wirft"
    ],
@@ -235,32 +237,31 @@
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Krieg gegen die Ukraine: Russland und Ukraine werfen sich Verstöße gegen Waffenruhe vor",
-     "p": "zeit.de",
-     "h": 2.1,
-     "u": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog"
+     "t": "Russland und Ukraine vollziehen Gefangenenaustausch mit 700 Personen während Neujahrswaffenruhe",
+     "p": "재경일보",
+     "h": 5.1
     },
     {
      "t": "Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
      "p": "spiegel.de",
-     "h": 5.4,
+     "h": 8.1,
      "u": "https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss"
-    },
-    {
-     "t": "Drei Tote, mehrere Verletzte: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
-     "p": "Spiegel",
-     "h": 5.4
     },
     {
      "t": "Verstöße gegen die Waffenruhe und Gefangenenaustausch zwischen Russland und der Ukraine",
      "p": "tagesschau.de",
-     "h": 6.4,
+     "h": 9.2,
      "u": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709146.html"
     },
     {
      "t": "Verstöße gegen die Waffenruhe und Gefangenenaustausch zwischen Russland und der Ukraine",
      "p": "tagesschau.de",
-     "h": 6.4
+     "h": 9.2
+    },
+    {
+     "t": "Ukraine-News: Waffenruhe zwischen Russland und der Ukraine in Kraft",
+     "p": "MDR.de",
+     "h": 12.2
     }
    ],
    "gross": true,
@@ -270,29 +271,28 @@
    "bereich": "news",
    "thema": "Ölpreis steigt um 7 Prozent, da Trump die Wiederaufnahme von Angriffen auf den Iran in Erwägung zieht",
    "kategorie": "Geopolitik",
-   "score": 15.4,
+   "score": 14.4,
    "urgency": "HEUTE",
    "sources": 8,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
    "kleinteilig": false,
    "tokens": [
-    "steigt",
     "ölprei",
-    "iran",
+    "steigt",
     "trump",
+    "iran",
     "angriff",
-    "erwägung",
     "ufnahm",
+    "erwägung",
     "wiederauf"
    ],
    "stichworte": [
-    "steigt",
     "Ölpreis",
-    "Iran",
+    "steigt",
     "Trump",
-    "Angriffe",
-    "Erwägung"
+    "Iran",
+    "Angriffe"
    ],
    "keywords": [],
    "neue_entwicklung": false,
@@ -300,27 +300,27 @@
     {
      "t": "Ölpreis steigt um 7 Prozent, da Trump die Wiederaufnahme von Angriffen auf den Iran in Erwägung zieht",
      "p": "TradingView",
-     "h": 5.6
+     "h": 8.3
     },
     {
      "t": "Ölpreis steigt um 7 Prozent, da Trump die Wiederaufnahme von Angriffen auf den Iran in Erwägung zieht",
      "p": "TradingView",
-     "h": 5.6
+     "h": 8.3
     },
     {
      "t": "Trump erwägt Berichten zufolge Großangriffe auf Iran, Ölpreis steigt um mehr als 5 Prozent",
      "p": "Nacionale",
-     "h": 8.1
+     "h": 10.8
     },
     {
      "t": "Ölpreis steigt deutlich: Angst vor neuen US-Militärschlägen gegen Iran",
      "p": "Finanzen.net",
-     "h": 8.6
+     "h": 11.3
     },
     {
      "t": "Internationaler Ölpreis steigt nach Trumps Erwägung eines Angriffs auf den Iran um über 5 %",
      "p": "재경일보",
-     "h": 11.4
+     "h": 14.2
     }
    ],
    "gross": true,
@@ -328,9 +328,72 @@
   },
   {
    "bereich": "news",
-   "thema": "USA-News | Angriff auf Kuba: CIA widerspricht Trump",
+   "thema": "Indien: Dorf in Kaschmir durch Lawine verschüttet - mindestens 28 Tote",
    "kategorie": "Geopolitik",
-   "score": 12.9,
+   "score": 12.6,
+   "urgency": "WOCHE",
+   "sources": 6,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "kleinteilig": false,
+   "tokens": [
+    "tote",
+    "mindesten",
+    "kaschmir",
+    "lawin",
+    "chüttet",
+    "verschütt",
+    "indi",
+    "dorf"
+   ],
+   "stichworte": [
+    "Tote",
+    "mindestens",
+    "Kaschmir",
+    "Lawine",
+    "verschüttet"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
+     "p": "tagesschau.de",
+     "h": 9.0,
+     "u": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"
+    },
+    {
+     "t": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
+     "p": "tagesschau.de",
+     "h": 9.0,
+     "u": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"
+    },
+    {
+     "t": "Skigebiet in Kaschmir: 65 Tote, mehr als 1000 Touristen in Sicherheit gebracht – Lawine verschüttet Dorf in Indien",
+     "p": "WELT",
+     "h": 13.9
+    },
+    {
+     "t": "Lawine in Indien verschüttet Dorf - mindestens 28 Tote",
+     "p": "dw.com",
+     "h": 16.8,
+     "u": "https://www.dw.com/de/lawine-in-indien-verschüttet-dorf-mindestens-28-tote/a-80325138?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "t": "Indien: Dorf in Kaschmir durch Lawine verschüttet - mindestens 28 Tote",
+     "p": "sueddeutsche.de",
+     "h": 17.3,
+     "u": "https://www.sueddeutsche.de/panorama/indien-kaschmir-lawine-tote-vermisste-li.3603314"
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Nach dem US-Angriff: Kuba zwischen Angst und Ungewissheit",
+   "kategorie": "Politik Deutschland",
+   "score": 11.9,
    "urgency": "WOCHE",
    "sources": 4,
    "trend": [
@@ -339,44 +402,44 @@
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
    "kleinteilig": false,
    "tokens": [
-    "kuba",
     "us-angrif",
-    "cia",
-    "kubas",
-    "trump",
-    "spricht",
-    "usa-new",
-    "widerspri"
+    "kuba",
+    "angst",
+    "issheit",
+    "ungewissh",
+    "gierung",
+    "zweifel",
+    "bekräftig"
    ],
    "stichworte": [
-    "Kuba",
     "US-Angriff",
-    "CIA",
-    "Kubas",
-    "Trump"
+    "Kuba",
+    "Angst",
+    "Ungewissheit"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "USA-News | Angriff auf Kuba: CIA widerspricht Trump",
-     "p": "T-Online",
-     "h": 7.4
+     "t": "Nach dem US-Angriff: Kuba zwischen Angst und Ungewissheit",
+     "p": "dw.com",
+     "h": 16.4,
+     "u": "https://www.dw.com/de/nach-dem-us-angriff-kuba-zwischen-angst-und-ungewissheit/a-80324120?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "t": "US-Angriff auf Kuba live: CIA: Kubas Drohnen hätten USA nicht erreicht",
-     "p": "RND.de",
-     "h": 13.6
+     "t": "Berlin - Bundesregierung bekräftigt Zweifel an Völkerrechts-Konformität von US-Angriff auf Kuba",
+     "p": "Deutschlandfunk",
+     "h": 17.4
+    },
+    {
+     "t": "US-Angriff: Warum ein freies Kuba für Außenminister Marco Rubio so wichtig ist",
+     "p": "Spiegel",
+     "h": 23.1
     },
     {
      "t": "US-Angriff auf Kuba: Kubas Krabbe macht Karriere",
      "p": "taz.de",
-     "h": 30.7
-    },
-    {
-     "t": "Dresdner saß in Kuba in Haft: Wie blickt seine Familie auf den US-Angriff?",
-     "p": "Sächsische Zeitung",
-     "h": 34.5
+     "h": 33.5
     }
    ],
    "gross": true,
@@ -384,130 +447,64 @@
   },
   {
    "bereich": "news",
-   "thema": "Kiew und Moskau tauschen Gefangene aus - Waffenruhe in Kraft",
+   "thema": "Charkiw: Russischer Drohnenangriff inmitten von Waffenruhe – ein Kind getötet",
    "kategorie": "Geopolitik",
-   "score": 12.8,
+   "score": 11.8,
    "urgency": "WOCHE",
    "sources": 6,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
    "kleinteilig": false,
    "tokens": [
-    "kiew",
-    "moskau",
-    "tausch",
+    "russisch",
     "waffenruh",
-    "kraft",
-    "gefangen",
-    "verstöß",
-    "feuerpaus"
+    "angriff",
+    "charkiw",
+    "kind",
+    "getötet",
+    "drohnenan",
+    "inmitt"
    ],
    "stichworte": [
-    "Kiew",
-    "Moskau",
-    "tauschen",
+    "Russischer",
     "Waffenruhe",
-    "Kraft",
-    "Gefangene"
+    "Angriffe",
+    "Charkiw",
+    "Kind",
+    "getötet"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Kiew und Moskau melden Verstöße gegen Feuerpause zu Neujahr",
-     "p": "Südtirol News",
-     "h": 5.9
+     "t": "Russische Drohne tötet 16-Jährigen in Charkiw wenige Stunden nach Neujahrs-Waffenruhe",
+     "p": "upday News",
+     "h": 11.0
     },
     {
-     "t": "Krieg in der Ukraine: Kiew meldet viele Verstöße gegen Feuerpause und drei Tote",
-     "p": "sueddeutsche.de",
-     "h": 6.2,
-     "u": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-angriffe-feuerpause-bruch-russland-li.3597521"
+     "t": "Charkiw: Russischer Drohnenangriff inmitten von Waffenruhe – ein Kind getötet",
+     "p": "spiegel.de",
+     "h": 11.4,
+     "u": "https://www.spiegel.de/wirtschaft/charkiw-russischer-drohnenangriff-inmitten-von-waffenruhe-ein-kind-getoetet-a-1c0d2241-9b1b-46d2-96cf-cf0e79043e6c#ref=rss"
     },
     {
-     "t": "Kiew und Moskau tauschen Gefangene aus - Waffenruhe in Kraft",
-     "p": "GN-Online",
-     "h": 11.1
+     "t": "Charkiw: Russischer Drohnenangriff inmitten von Waffenruhe – ein Kind getötet",
+     "p": "Spiegel",
+     "h": 11.4
     },
     {
-     "t": "Ukraine-Krieg: Kiew und Moskau tauschen Gefangene aus - Waffenruhe in Kraft",
-     "p": "Tagesspiegel",
-     "h": 11.1
+     "t": "Trotz Waffenruhe - Russischer Drohnenangriff auf Charkiw - offenbar ein Kind getötet",
+     "p": "Deutschlandfunk",
+     "h": 11.4
     },
     {
-     "t": "\"Müssen jeden zurückbringen\": Moskau und Kiew tauschen Kriegsgefangene aus",
-     "p": "n-tv.de",
-     "h": 11.9,
-     "u": "https://www.n-tv.de/politik/Moskau-und-Kiew-tauschen-Kriegsgefangene-aus-id31691891.html"
+     "t": "Russisches Verteidigungsministerium: Angriffe auf Energie- und Verkehrsinfrastruktur in der Ukraine vor Inkrafttreten einer Waffenruhe",
+     "p": "وكالة سبأ",
+     "h": 11.9
     }
    ],
    "gross": true,
    "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Silvesternacht: Feiernde in Berlin mit Böllern beschossen – Sprit-Probleme bei der Feuerwehr",
-   "kategorie": "Allgemein",
-   "score": 11.9,
-   "urgency": "WOCHE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Böller"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "böll",
-    "feuerwehr",
-    "beschoss",
-    "silvester",
-    "ernacht",
-    "sprit-pro",
-    "feiernd",
-    "berli"
-   ],
-   "stichworte": [
-    "Böllern",
-    "Feuerwehr",
-    "beschossen",
-    "Silvesternacht",
-    "Sprit-Probleme"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Silvesternacht: Feiernde in Berlin mit Böllern beschossen – Sprit-Probleme bei der Feuerwehr",
-     "p": "faz.net",
-     "h": 0.1,
-     "u": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-feiernde-in-berlin-mit-boellern-beschossen-rakete-explodiert-in-gelsenkirchen-in-kirche-201818228.html"
-    },
-    {
-     "t": "Silvester: Feiernde auf der Sonnenallee mit Böllern beworfen – acht Festnahmen in Berlin",
-     "p": "WELT",
-     "h": 0.3
-    },
-    {
-     "t": "Notfälle: Feuerwehr in Frankfurt mit Feuerwerkskörpern beschossen",
-     "p": "zeit.de",
-     "h": 0.4,
-     "u": "https://www.zeit.de/news/2027-01/01/feuerwehr-in-frankfurt-mit-feuerwerkskoerpern-beschossen"
-    },
-    {
-     "t": "Silvesternacht: Böller in Düsseldorf in Menschenmenge geworfen",
-     "p": "zeit.de",
-     "h": 0.4,
-     "u": "https://www.zeit.de/news/2027-01/01/boeller-in-duesseldorf-in-menschenmenge-geworfen"
-    },
-    {
-     "t": "Silvester: Sprit-Probleme bei Berliner Feuerwehr, Männer beim Böllern schwer verletzt – News",
-     "p": "spiegel.de",
-     "h": 5.6,
-     "u": "https://www.spiegel.de/panorama/silvester-sprit-probleme-bei-berliner-feuerwehr-maenner-beim-boellern-schwer-verletzt-news-a-959f5b54-958f-4312-8381-45b538106996#ref=rss"
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
   }
  ]
 }
