@@ -237,8 +237,8 @@
     "type": "media",
     "text": "Bereit für den Krieg",
     "media": {
-     "wiki": "Abbas Araghtschi",
-     "query": "Abbas Araghchi",
+     "commons": "File:COP31 - Abbas Araghchi 06.jpg",
+     "query": "COP31 Abbas Araghchi",
      "person": true,
      "kind": "photo"
     },
@@ -248,8 +248,8 @@
       "say": "Irans Außenminister warnt, man solle sein Land nicht bedrohen.",
       "stage": 0,
       "foto": {
-       "wiki": "Abbas Araghtschi",
-       "query": "Abbas Araghchi",
+       "commons": "File:COP31 - Abbas Araghchi 06.jpg",
+       "query": "COP31 Abbas Araghchi",
        "person": true
       },
       "wichtig": "nicht bedrohen",
@@ -273,7 +273,7 @@
     "type": "media",
     "text": "Der Ölpreis steigt",
     "media": {
-     "commons": "File:Commercial crude oil supertanker AbQaiq.jpg",
+     "commons": "File:AK Navigator Inbound Golden Gate.jpg",
      "query": "oil tanker ship",
      "kind": "photo"
     },
@@ -283,7 +283,7 @@
       "say": "Der Ölpreis steigt um mehr als fünf Prozent.",
       "stage": 0,
       "foto": {
-       "commons": "File:Commercial crude oil supertanker AbQaiq.jpg",
+       "commons": "File:AK Navigator Inbound Golden Gate.jpg",
        "query": "oil tanker ship"
       },
       "wichtig": "ölpreis"
@@ -292,8 +292,8 @@
       "say": "Auch Tanken könnte teurer werden.",
       "stage": 0,
       "foto": {
-       "wiki": "Zapfsäule",
-       "query": "petrol pump"
+       "commons": "File:Hückeswagen - Peterstraße - bft 04 ies.jpg",
+       "query": "Tankstelle"
       },
       "wichtig": "teurer",
       "film": {
@@ -370,14 +370,10 @@
   "Szene 2: Satz 1 Film -> ok",
   "Szene 3: Satz 2 Film -> ok",
   "Szene 5: Satz 2 Film -> ok",
-  "Szene 6: Satz 1 Film -> ok",
-  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
-  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A"
+  "Szene 6: Satz 1 Film -> ok"
  ],
  "stimme": "Google",
- "cover_ms": 4410,
+ "cover_ms": 5040,
  "titelbild_tag": "2027-01-01",
  "titelbild_datei": "drafts/2027-01-01-trump-iran_titelbild.jpg",
  "story_video": true,
@@ -385,23 +381,23 @@
   "ok": true,
   "fehler": [],
   "hinweise": [
-   "Sehr schnell gesprochen: 'Der Iran sei bereit für den Krieg.…' (4.1 Wörter/s)"
+   "Sehr schnell gesprochen: 'Der Iran sei bereit für den Krieg.…' (4.0 Wörter/s)"
   ],
   "werte": {
-   "dauer": 25.4,
-   "groesse_mb": 32.3,
+   "dauer": 26.6,
+   "groesse_mb": 33.9,
    "aufloesung": "1080x1920",
    "fps": 30.0,
    "lautheit_lufs": -15.8,
-   "spitze_dbfs": -4.4,
+   "spitze_dbfs": -4.2,
    "lange_pausen": [],
    "schwarze_stellen": [],
-   "woerter_pro_sekunde": 3.24
+   "woerter_pro_sekunde": 3.09
   }
  },
  "render": {
-  "run_id": "53088420644",
-  "artifact": "reels-75",
-  "ts": "2027-01-01T04:30:54+00:00"
+  "run_id": "53089222785",
+  "artifact": "reels-76",
+  "ts": "2027-01-01T04:38:51+00:00"
  }
 }
