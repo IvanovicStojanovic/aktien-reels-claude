@@ -543,25 +543,6 @@
   ]
  },
  {
-  "company": "Trump und der Kupferzoll",
-  "date": "2026-12-31",
-  "ts": "2026-12-31T13:35:07+00:00",
-  "id": "2026-12-31-trump-kupfer",
-  "status": "entwurf",
-  "media_id": null,
-  "bereich": "news",
-  "tokens": [
-   "trump",
-   "kupf",
-   "verhängt",
-   "steig",
-   "zoll",
-   "preis",
-   "angemess",
-   "notwendig"
-  ]
- },
- {
   "company": "Trump und der Iran",
   "date": "2027-01-01",
   "ts": "2027-01-01T04:38:51+00:00",
@@ -578,6 +559,25 @@
    "ufnahm",
    "erwägung",
    "wiederauf"
+  ]
+ },
+ {
+  "company": "Trump und der Kupferzoll",
+  "date": "2027-01-01",
+  "ts": "2027-01-01T06:07:43+00:00",
+  "id": "2026-12-31-trump-kupfer",
+  "status": "gepostet",
+  "media_id": "18108682913452554",
+  "bereich": "news",
+  "tokens": [
+   "trump",
+   "kupf",
+   "verhängt",
+   "steig",
+   "zoll",
+   "preis",
+   "angemess",
+   "notwendig"
   ]
  }
 ]
