@@ -521,6 +521,20 @@
     "haltequote": 0.307,
     "teilen_speichern_pro_1000": 0.0,
     "abgerufen": "2026-12-26T13:45+00:00"
+   },
+   "d7": {
+    "views": 135,
+    "reach": 113,
+    "likes": 2,
+    "comments": 4,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 10084,
+    "ig_reels_video_view_total_time": 1210080,
+    "haltequote": 0.308,
+    "teilen_speichern_pro_1000": 0.0,
+    "abgerufen": "2027-01-01T20:28+00:00"
    }
   },
   "2026-12-25-chip-gesetz": {
@@ -554,6 +568,20 @@
     "haltequote": 0.353,
     "teilen_speichern_pro_1000": 0.0,
     "abgerufen": "2026-12-26T22:24+00:00"
+   },
+   "d7": {
+    "views": 1437,
+    "reach": 1180,
+    "likes": 8,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 9,
+    "ig_reels_avg_watch_time": 9533,
+    "ig_reels_video_view_total_time": 11401900,
+    "haltequote": 0.353,
+    "teilen_speichern_pro_1000": 0.0,
+    "abgerufen": "2027-01-01T20:28+00:00"
    }
   },
   "2026-12-25-ricarda-lang-2": {
@@ -911,7 +939,21 @@
     "variante": "pinnwand",
     "standard": "blau"
    },
-   "reihe": "welt"
+   "reihe": "welt",
+   "h24": {
+    "views": 136,
+    "reach": 121,
+    "likes": 2,
+    "comments": 0,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 8646,
+    "ig_reels_video_view_total_time": 1089502,
+    "haltequote": 0.301,
+    "teilen_speichern_pro_1000": 8.3,
+    "abgerufen": "2027-01-01T20:28+00:00"
+   }
   },
   "2026-12-31-trump-kupfer": {
    "id": "2026-12-31-trump-kupfer",
@@ -931,7 +973,26 @@
    "dauer": 26.8,
    "experiment": null,
    "reihe": "geld"
+  },
+  "2027-01-01-trump-iran": {
+   "id": "2027-01-01-trump-iran",
+   "media_id": "18029505311955339",
+   "permalink": "https://www.instagram.com/reel/Dhp7rT1vYjS/",
+   "gepostet": "2027-01-01T13:41+00:00",
+   "datum": "2027-01-01",
+   "uhrzeit": "14:41",
+   "wochentag": "Fr",
+   "firma": "Trump und der Iran",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Kurz erklärt",
+   "hook": "Trump denkt offenbar über neue Angriffe auf den Iran nach.",
+   "hook_frage": false,
+   "szenen": 6,
+   "dauer": 26.6,
+   "experiment": null,
+   "reihe": "erklaert"
   }
  },
- "stand": "2027-01-01T07:38+00:00"
+ "stand": "2027-01-01T20:28+00:00"
 }
