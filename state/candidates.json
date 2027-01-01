@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01 13:20 UTC",
+ "stand": "2027-01-01 13:32 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2027-01-01",
@@ -9,22 +9,22 @@
   "name": "Marken im Wandel",
   "anleitung": "Ein Name, den jeder kennt, und etwas Konkretes, das sich gerade ändert (Name, Besitzer, Filialen, Preis) oder ein Duell zweier Marken."
  },
- "heute_produziert": 2,
+ "heute_produziert": 3,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 2055,
+ "meldungen": 2058,
  "trends": {
   "google": [
-   "biathlon",
-   "alan soutar",
-   "drensteinfurt",
-   "bond 26",
-   "openai",
-   "unwetter",
-   "sokhiev tugan",
-   "world darts federation",
-   "todesstrafe",
-   "sc magdeburg"
+   "wm darts",
+   "berlin adlershof unfall",
+   "rundfunkbeitrag",
+   "hacker",
+   "galaxy s27 ultra",
+   "katy karrenbauer",
+   "jaecki schwarz",
+   "soutar",
+   "waldkraiburg",
+   "capodanno"
   ],
   "x": [
    "Happy New Year",
@@ -54,27 +54,27 @@
     {
      "t": "Microsoft AutoUpdate 4.87: Mac-Nutzer müssen bis 31. Januar aktualisieren",
      "p": "AD HOC NEWS",
-     "h": 0.2
+     "h": 0.3
     },
     {
      "t": "Purview DLP: Microsoft schaltet Instances-Location am 6. Januar ab",
      "p": "BornCity",
-     "h": 0.2
+     "h": 0.4
     },
     {
      "t": "Eine Woche ohne Google und Microsoft: Was europäische Software wirklich kann",
      "p": "t3n",
-     "h": 0.3
+     "h": 0.5
     },
     {
      "t": "Microsoft Aktie: Windows-10-Altlast bleibt",
      "p": "Börse Express",
-     "h": 1.0
+     "h": 1.2
     },
     {
      "t": "Wichtige Änderung bei Microsoft – wer ein Android-Handy hat, sollte jetzt genauer hinschauen",
      "p": "CHIP",
-     "h": 1.5
+     "h": 1.7
     }
    ],
    "bereich": "finanzen",
@@ -83,94 +83,31 @@
   },
   {
    "bereich": "news",
-   "thema": "USA: Donald Trump erhöht Zölle auf Autos auf 35 Prozent – Kanada spricht von Wortbruch",
-   "kategorie": "Geopolitik",
-   "score": 21.8,
-   "urgency": "HEUTE",
-   "sources": 24,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "zölle",
-    "autos",
-    "trump",
-    "kanada",
-    "erhöht",
-    "usa",
-    "kanadisch",
-    "donald"
-   ],
-   "stichworte": [
-    "Zölle",
-    "Autos",
-    "Trump",
-    "Kanada",
-    "erhöht",
-    "USA"
-   ],
-   "keywords": [
-    "politik"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Donald Trump erhöht die Zölle auf in Kanada produzierte Autos und heizt den Handelskrieg wieder an",
-     "p": "Le Temps",
-     "h": 1.5
-    },
-    {
-     "t": "Donald Trump erhöht die Zölle für aus Kanada importierte Autos von 25 % auf 35 %",
-     "p": "Informat.ro",
-     "h": 2.0
-    },
-    {
-     "t": "Trump erhöht Zoll auf Pkw und Autoteile aus Kanada",
-     "p": "Manager Magazin",
-     "h": 2.6
-    },
-    {
-     "t": "USA: Donald Trump erhöht Zölle auf Autos auf 35 Prozent – Kanada spricht von Wortbruch",
-     "p": "spiegel.de",
-     "h": 2.9,
-     "u": "https://www.spiegel.de/ausland/usa-donald-trump-erhoeht-zoelle-auf-autos-auf-35-prozent-kanada-spricht-von-wortbruch-a-9c0d52e9-ecc8-40f6-9f8e-1bb029ddfcef#ref=rss"
-    },
-    {
-     "t": "Donald Trump erhöht Autozölle auf 35 Prozent – Kanada spricht von Wortbruch",
-     "p": "Spiegel",
-     "h": 2.9
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Ukraine-Krieg: Trotz Waffenruhe: Kiew meldet sechs getötete Zivilisten",
+   "thema": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
    "kategorie": "Geopolitik",
    "score": 19.8,
    "urgency": "HEUTE",
-   "sources": 10,
+   "sources": 12,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
    "kleinteilig": false,
    "tokens": [
     "waffenruh",
+    "meldet",
     "kiew",
     "sechs",
+    "russisch",
+    "angriff",
     "tote",
-    "meldet",
-    "trotz",
-    "zivilist",
     "getötet"
    ],
    "stichworte": [
     "Waffenruhe",
+    "meldet",
     "Kiew",
     "sechs",
-    "Tote",
-    "meldet",
-    "trotz"
+    "russischen",
+    "Angriffen"
    ],
    "keywords": [],
    "neue_entwicklung": false,
@@ -178,29 +115,29 @@
     {
      "t": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
      "p": "tagesschau.de",
-     "h": 1.1,
+     "h": 1.3,
      "u": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html"
     },
     {
      "t": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
      "p": "tagesschau.de",
-     "h": 1.1,
+     "h": 1.3,
      "u": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html"
+    },
+    {
+     "t": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+     "p": "tagesschau.de",
+     "h": 1.3
+    },
+    {
+     "t": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+     "p": "tagesschau.de",
+     "h": 1.3
     },
     {
      "t": "Ukraine-Krieg: Trotz Waffenruhe: Kiew meldet sechs getötete Zivilisten",
      "p": "Tagesspiegel",
-     "h": 2.2
-    },
-    {
-     "t": "Ukraine-Waffenruhe: Kiew meldet sechs getötete Zivilisten",
-     "p": "AD HOC NEWS",
-     "h": 2.2
-    },
-    {
-     "t": "Ukraine-News im Ticker: Kiewer Militär: Sechs tote Zivilisten trotz Waffenruhe",
-     "p": "RND.de",
-     "h": 2.3
+     "h": 2.4
     }
    ],
    "gross": true,
@@ -210,27 +147,28 @@
    "bereich": "news",
    "thema": "Was wird ab Januar 2027 teurer? Deutschlandticket, Porto, Sprit und Zigaretten im Überblick",
    "kategorie": "Geld & Alltag",
-   "score": 16.6,
+   "score": 15.3,
    "urgency": "HEUTE",
-   "sources": 7,
+   "sources": 6,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
     "teur",
-    "dticket",
     "deutschla",
+    "dticket",
     "porto",
     "sprit",
-    "estloh",
+    "steigt",
     "mindestlo",
-    "steigt"
+    "estloh"
    ],
    "stichworte": [
     "teurer",
     "Deutschlandticket",
     "Porto",
-    "Sprit"
+    "Sprit",
+    "steigt"
    ],
    "keywords": [
     "marke_im_wandel"
@@ -240,91 +178,27 @@
     {
      "t": "Was wird ab Januar 2027 teurer? Deutschlandticket, Porto, Sprit und Zigaretten im Überblick",
      "p": "Nacionale",
-     "h": 5.0
+     "h": 5.2
     },
     {
      "t": "Jahreswechsel - Tankrabatt läuft aus, Deutschlandticket wird teurer, Mindestlohn steigt",
      "p": "Deutschlandfunk",
-     "h": 8.3
+     "h": 8.5
     },
     {
      "t": "Müllgebühren, Bewohnerparken, Deutschlandticket – das wird 2027 in Leipzig teurer",
      "p": "LVZ - Leipziger Volkszeitung",
-     "h": 9.8
+     "h": 10.0
     },
     {
      "t": "Änderungen 2027: Mindestlohn steigt, Deutschlandticket wird teurer",
      "p": "Oldenburger Online Zeitung",
-     "h": 12.2
+     "h": 12.4
     },
     {
      "t": "Sprit, Porto und Bahn: Diese Produkte und Leistungen werden 2027 teurer",
      "p": "T-Online",
-     "h": 13.2
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Silvesternacht: Deutschland startet überwiegend friedlich ins neue Jahr – Viele Festnahmen in Berlin",
-   "kategorie": "Politik Deutschland",
-   "score": 15.9,
-   "urgency": "HEUTE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Festnahmen"
-   ],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
-   "kleinteilig": false,
-   "tokens": [
-    "silvester",
-    "ernacht",
-    "deutschla",
-    "schland",
-    "bilanz",
-    "festnahm",
-    "berli",
-    "startet"
-   ],
-   "stichworte": [
-    "Silvesternacht",
-    "Deutschland",
-    "Bilanz",
-    "Festnahmen"
-   ],
-   "keywords": [
-    "zahlen"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Silvesternacht: Deutschland startet überwiegend friedlich ins neue Jahr – Viele Festnahmen in Berlin",
-     "p": "faz.net",
-     "h": 1.8,
-     "u": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-ueberwiegend-ist-deutschland-friedlich-ins-neue-jahr-gestartet-dutzende-festnahmen-in-berlin-201818228.html"
-    },
-    {
-     "t": "Bilanz der Silvesternacht: 2027 startet meist friedlich",
-     "p": "tagesschau.de",
-     "h": 1.8,
-     "u": "https://www.tagesschau.de/video/video-1709256.html"
-    },
-    {
-     "t": "Tote in Niedersachsen und Brandenburg, 409 Festnahmen in Berlin So lief die Silvesternacht in Deutschland und Europa – eine erste Bilanz",
-     "p": "Tagesspiegel",
-     "h": 2.3
-    },
-    {
-     "t": "Tote in Niedersachsen und Brandenburg, 409 Festnahmen in Berlin So lief die Silvesternacht in Deutschland und Europa – eine erste Bilanz",
-     "p": "Tagesspiegel",
-     "h": 2.3
-    },
-    {
-     "t": "Pressevergleich Frankreich–Deutschland – Macrons Wahlappell und Merz’ Bilanz",
-     "p": "Nachrichten.fr",
-     "h": 6.3
+     "h": 13.4
     }
    ],
    "gross": true,
@@ -364,28 +238,28 @@
     {
      "t": "Ukraine wirft Russland mehr als 5700 Verstöße gegen Waffenruhe vor Alle Infos im News-Blog",
      "p": "Ruhr Nachrichten",
-     "h": 1.7
+     "h": 1.9
     },
     {
      "t": "Generalstab meldet 5726 Verstöße gegen Waffenruhe durch Russland sowie 55 Gefechte entlang der Front",
      "p": "Ukrinform News",
-     "h": 4.7
+     "h": 4.9
     },
     {
      "t": "Waffenruhe zum Jahreswechsel: Russland wirft der Ukraine 420 Verstösse gegen die Feuerpause vor",
      "p": "Die Weltwoche",
-     "h": 6.8
+     "h": 7.0
     },
     {
      "t": "Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
      "p": "spiegel.de",
-     "h": 17.1,
+     "h": 17.3,
      "u": "https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss"
     },
     {
      "t": "Drei Tote, mehrere Verletzte: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
      "p": "Spiegel",
-     "h": 17.1
+     "h": 17.3
     }
    ],
    "gross": true,
@@ -406,9 +280,9 @@
     "reform",
     "merz-regi",
     "fordert",
-    "ieabbau",
     "deutschla",
     "verbänd",
+    "schland",
     "bürokrati"
    ],
    "stichworte": [
@@ -416,7 +290,8 @@
     "Reformen",
     "Merz-Regierung",
     "fordert",
-    "Deutschland"
+    "Deutschland",
+    "Verbände"
    ],
    "keywords": [],
    "neue_entwicklung": false,
@@ -424,28 +299,28 @@
     {
      "t": "Wirtschaft in Deutschland: Verbände drängen auf Bürokratieabbau und Reformen",
      "p": "Manager Magazin",
-     "h": 4.1
+     "h": 4.3
     },
     {
      "t": "Wirtschaft fordert Jahr der Reformen von Merz-Regierung",
      "p": "spiegel.de",
-     "h": 4.6,
+     "h": 4.8,
      "u": "https://www.spiegel.de/wirtschaft/wirtschaft-fordert-jahr-der-reformen-von-merz-regierung-a-9aa410d3-605a-42cc-92a1-94edf269aea6#ref=rss"
     },
     {
      "t": "Wirtschaft fordert Jahr der Reformen von Merz-Regierung",
      "p": "Spiegel",
-     "h": 4.6
+     "h": 4.8
     },
     {
      "t": "Wirtschaft fordert mehr Reformeifer von Bundesregierung im neuen Jahr",
      "p": "TradingView",
-     "h": 5.8
+     "h": 6.0
     },
     {
      "t": "Zwischen Sorge um die Demokratie und Wirtschaftshoffnung: Merz stimmt das Land in seiner Neujahrsansprache auf mühsame Reformen ein",
      "p": "dubisthalle",
-     "h": 18.0
+     "h": 18.2
     }
    ],
    "gross": true,
@@ -453,66 +328,186 @@
   },
   {
    "bereich": "news",
-   "thema": "Keine Reue auch bei Rummenigge: Hoeneß erklärt Musiala-Eklat: \"So was hat der FC Bayern noch nie erlebt\"",
-   "kategorie": "Sport",
-   "score": 16.5,
+   "thema": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
+   "kategorie": "Wirtschaft",
+   "score": 14.5,
    "urgency": "HEUTE",
    "sources": 5,
-   "trend": [
-    "X-Trend: Hoeneß"
-   ],
+   "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "fc",
-    "bayer",
-    "hoeneß",
-    "münch",
-    "keine",
-    "musiala-e",
-    "erlebt",
-    "erklärt"
+    "preis",
+    "steig",
+    "tankrabat",
+    "rabatt",
+    "auslauf",
+    "benzi",
+    "diesel",
+    "gestieg"
    ],
    "stichworte": [
-    "FC",
-    "Bayern",
-    "Hoeneß",
-    "München",
-    "Keine",
-    "Musiala-Eklat"
+    "Preise",
+    "steigen",
+    "Tankrabatts",
+    "Auslaufen",
+    "Benzin"
    ],
    "keywords": [
-    "fuehrungswechsel"
+    "politik"
    ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Keine Reue auch bei Rummenigge: Hoeneß erklärt Musiala-Eklat: \"So was hat der FC Bayern noch nie erlebt\"",
-     "p": "n-tv.de",
-     "h": 1.6,
-     "u": "https://www.n-tv.de/sport/fussball/Hoeness-erklaert-Musiala-Eklat-So-was-hat-der-FC-Bayern-noch-nie-erlebt-id31693569.html"
+     "t": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
+     "p": "tagesschau.de",
+     "h": 0.3,
+     "u": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html"
     },
     {
-     "t": "FC Bayern München: Uli Hoeneß verteidigt Äußerungen über Jamal Musiala",
+     "t": "Spritpreise: Ende des Tankrabatts lässt Preise über Nacht steigen",
      "p": "spiegel.de",
-     "h": 3.0,
-     "u": "https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-uli-hoeness-verteidigt-aeusserungen-ueber-jamal-musiala-a-72215dd1-b74d-4da3-96c3-5c8a9be74ec9#ref=rss"
+     "h": 1.1,
+     "u": "https://www.spiegel.de/wirtschaft/service/spritpreise-ende-des-tankrabatts-laesst-preise-ueber-nacht-steigen-a-fd59b10f-0ce4-44b5-bcd3-2ea014097bd8#ref=rss"
     },
     {
-     "t": "FC Bayern München: Hoeneß zum Musiala-Thema: Ansprechen war „notwendig“",
+     "t": "Strompreise steigen ab Januar: Versorger erhöhen Preise für die Verbraucher",
+     "p": "T-Online",
+     "h": 1.1
+    },
+    {
+     "t": "Deutschland Liveblog: Tankrabatt vorbei – Preise steigen an den Zapfsäulen",
      "p": "faz.net",
-     "h": 4.6,
-     "u": "https://www.faz.net/aktuell/sport/fussball/bundesliga/uli-hoeness-ueber-fall-jamal-musiala-beim-fc-bayern-muenchen-accg-201818836.html"
+     "h": 2.8,
+     "u": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-tankrabatt-vorbei-preise-steigen-an-den-zapfsaeulen-faz-110093143.html"
     },
     {
-     "t": "Neuer-Rücktritt noch nicht sicher: Warum der FC Bayern auf keinen Fall verlängern sollte",
-     "p": "90min.de",
-     "h": 5.3
+     "t": "US-Zuckerimporte: Höhere Zölle könnten Preise um 33 Prozent steigen lassen",
+     "p": "aktien.news",
+     "h": 3.8
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "China will wegen US-Autoverbot „entschlossene Gegenmaßnahmen ergreifen“ - Wirtschaft - SZ.de",
+   "kategorie": "Geopolitik",
+   "score": 13.2,
+   "urgency": "WOCHE",
+   "sources": 5,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "china",
+    "gegenmaßn",
+    "ßnahm",
+    "entschlos",
+    "us-autove",
+    "droht",
+    "lossen",
+    "wirtschaf"
+   ],
+   "stichworte": [
+    "China",
+    "Gegenmaßnahmen",
+    "entschlossene",
+    "US-Autoverbot",
+    "droht"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "China: Handelsministerium droht mit »entschlossenen Gegenmaßnahmen« nach Bann vom US-Automarkt",
+     "p": "spiegel.de",
+     "h": 2.9,
+     "u": "https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt-a-dd73496c-5e21-407a-a7b0-d7c834534289#ref=rss"
     },
     {
-     "t": "Kult-Trikot-Börse: FC Bayern, BVB - und mitten drin die SSVg Heiligenhaus",
-     "p": "WAZ",
-     "h": 6.3
+     "t": "China will wegen US-Autoverbot „entschlossene Gegenmaßnahmen ergreifen“ - Wirtschaft - SZ.de",
+     "p": "SZ.de",
+     "h": 3.8
+    },
+    {
+     "t": "Handelsstreit: China droht nach US-Autoverbot mit Gegenmaßnahmen",
+     "p": "Dosya Haber",
+     "h": 3.8
+    },
+    {
+     "t": "USA sperren China-Autos aus: China kündigt \"entschlossene\" Reaktion auf US-Autoverbot an",
+     "p": "n-tv.de",
+     "h": 3.8,
+     "u": "https://www.n-tv.de/wirtschaft/China-kuendigt-entschlossene-Reaktion-auf-US-Autoverbot-an-id31693183.html"
+    },
+    {
+     "t": "Wirtschaftskrieg: China kündigt Gegenmaßnahmen zu US-Verbot chinesischer Autos an",
+     "p": "DIE ZEIT",
+     "h": 5.6
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Silvesternacht: Deutschland startet überwiegend friedlich ins neue Jahr – Viele Festnahmen in Berlin",
+   "kategorie": "Politik Deutschland",
+   "score": 12.9,
+   "urgency": "WOCHE",
+   "sources": 4,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "kleinteilig": false,
+   "tokens": [
+    "schland",
+    "deutschla",
+    "silvester",
+    "ernacht",
+    "bilanz",
+    "berli",
+    "festnahm",
+    "friedlich"
+   ],
+   "stichworte": [
+    "Deutschland",
+    "Silvesternacht",
+    "Bilanz",
+    "Berlin"
+   ],
+   "keywords": [
+    "zahlen"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Silvesternacht: Deutschland startet überwiegend friedlich ins neue Jahr – Viele Festnahmen in Berlin",
+     "p": "faz.net",
+     "h": 2.0,
+     "u": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-ueberwiegend-ist-deutschland-friedlich-ins-neue-jahr-gestartet-dutzende-festnahmen-in-berlin-201818228.html"
+    },
+    {
+     "t": "Bilanz der Silvesternacht: 2027 startet meist friedlich",
+     "p": "tagesschau.de",
+     "h": 2.0,
+     "u": "https://www.tagesschau.de/video/video-1709256.html"
+    },
+    {
+     "t": "Tote in Niedersachsen und Brandenburg, 409 Festnahmen in Berlin So lief die Silvesternacht in Deutschland und Europa – eine erste Bilanz",
+     "p": "Tagesspiegel",
+     "h": 2.5
+    },
+    {
+     "t": "Tote in Niedersachsen und Brandenburg, 409 Festnahmen in Berlin So lief die Silvesternacht in Deutschland und Europa – eine erste Bilanz",
+     "p": "Tagesspiegel",
+     "h": 2.5
+    },
+    {
+     "t": "Pressevergleich Frankreich–Deutschland – Macrons Wahlappell und Merz’ Bilanz",
+     "p": "Nachrichten.fr",
+     "h": 6.5
     }
    ],
    "gross": false,
