@@ -24,7 +24,7 @@
   "thema": "Zölle auf Autos aus Kanada",
   "reaktion": "Kanada wirft den USA Vertragsbruch vor"
  },
- "caption": "Donald Trump will die Zölle auf Autos aus Kanada von 25 auf 35 Prozent erhöhen. Kanada wirft den USA vor, damit das gemeinsame Handelsabkommen zu brechen.\n\nDas Weiße Haus begründet den Schritt mit Kanadas Zöllen auf US-Autos. Premier Mark Carney nennt die neuen Zölle völlig ungerechtfertigt. In Kraft treten sie spätestens eine Woche nach der Veröffentlichung im US-Amtsblatt.\n\nIst das hart verhandelt oder überzogen? Schreib es in die Kommentare und folge uns.\n\nQuellen: Weißes Haus, Büro des kanadischen Premierministers, Handelsblatt, t-online, Al Jazeera\nStand: Freitagnachmittag. Mit KI erstellt.\n\n#news #trump #kanada #zoll #autos #carney #usa",
+ "caption": "Donald Trump will die Zölle auf Autos aus Kanada von 25 auf 35 Prozent erhöhen. Kanada wirft den USA vor, damit das gemeinsame Handelsabkommen zu brechen.\n\nDas Weiße Haus begründet den Schritt mit Kanadas Zöllen auf US-Autos. Premier Mark Carney nennt die neuen Zölle völlig ungerechtfertigt. In Kraft treten sie spätestens eine Woche nach der Veröffentlichung im US-Amtsblatt.\n\nIst das hart verhandelt oder überzogen? Schreib es in die Kommentare und folge uns.\n\nQuellen: Weißes Haus, Büro des kanadischen Premierministers, Handelsblatt, t-online, Al Jazeera\nStand: Freitagnachmittag. Mit KI erstellt.\nTitelbild: Foto von Daniel Torok · Public domain · Wikimedia Commons\n\n#news #trump #kanada #zoll #autos #carney #usa",
  "erster_kommentar": "Sollte Kanada mit eigenen Zöllen antworten oder lieber verhandeln?",
  "story": {
   "text": "Trump legt sich mit dem *Nachbarn* an. Was steckt dahinter?",
@@ -377,5 +377,64 @@
    "Hinweis, kein Problem (Fakt 1, Szene 2): Laut Weißem Haus gilt der Zoll bei Autos, die die USMCA-Regeln erfüllen, nur auf den Wert des Nicht-US-Anteils. Außerdem gelten die 35 Prozent auch für zentrale Autoteile aus Kanada. Beides fehlt in Fakten, Skript und Caption. Die Sätze 25 und 35 Prozent selbst stimmen mit der Quelle überein."
   ],
   "agent": "unabhaengig"
+ },
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 4: Karte 1 Foto -> ok",
+  "Szene 1: Satz 1 Foto -> ok",
+  "Szene 1: Satz 2 Foto -> ok",
+  "Szene 2: Satz 1 Foto -> ok",
+  "Szene 2: Satz 2 Foto -> ok",
+  "Szene 3: Satz 1 Foto -> ok",
+  "Szene 4: Satz 1 Foto -> ok",
+  "Szene 4: Satz 2 Foto -> ok",
+  "Szene 5: Satz 1 Foto -> ok",
+  "Szene 5: Satz 2 Foto -> ok",
+  "Szene 6: Satz 1 Foto -> ok",
+  "Szene 6: Satz 2 Foto -> ok",
+  "Szene 1: Satz 2 Film -> ok",
+  "Szene 2: Satz 2 Film -> ok",
+  "Szene 3: Satz 1 Film -> ok",
+  "Szene 4: Satz 2 Film -> ok",
+  "Szene 5: Satz 2 Film -> ok",
+  "Szene 6: Satz 1 Film -> ok",
+  "Szene 6: Satz 2 Film -> ok",
+  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 3: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 3: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A"
+ ],
+ "stimme": "Google",
+ "cover_ms": 4610,
+ "titelbild_tag": "2027-01-01",
+ "titelbild_datei": "drafts/2027-01-01-trump-kanada_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [],
+  "werte": {
+   "dauer": 29.6,
+   "groesse_mb": 37.8,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.7,
+   "spitze_dbfs": -4.3,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.81
+  }
+ },
+ "render": {
+  "run_id": "53144998177",
+  "artifact": "reels-77",
+  "ts": "2027-01-01T13:31:30+00:00"
  }
 }
