@@ -335,7 +335,9 @@
       "say": "Über Kuwait und Dubai fallen Trümmer vom Himmel.",
       "stage": 0,
       "ort": {
-       "land": "AE"
+       "land": "IR",
+       "lon": 50.0,
+       "lat": 25.5
       },
       "wichtig": "trümmer",
       "einschlaege": [
@@ -381,9 +383,21 @@
       "say": "Aber warum trifft es diese Länder?",
       "stage": 0,
       "ort": {
-       "land": "SA"
+       "land": "IR"
       },
-      "wichtig": "länder"
+      "wichtig": "länder",
+      "nur_karte": true,
+      "animation": [
+       {
+        "art": "welle",
+        "von": "IR",
+        "nach": [
+         "SA",
+         "KW",
+         "AE"
+        ]
+       }
+      ]
      },
      {
       "say": "Der Iran sagt, er ziele dort auf das amerikanische Militär.",
@@ -707,7 +721,7 @@
  ],
  "stimme": "Google",
  "stil_benutzt": "geo",
- "cover_ms": 4830,
+ "cover_ms": 4710,
  "titelbild_tag": "",
  "titelbild_datei": "drafts/2027-01-02-iran-gegenschlag_titelbild.jpg",
  "story_video": true,
@@ -715,23 +729,23 @@
   "ok": true,
   "fehler": [],
   "hinweise": [
-   "Sehr schnell gesprochen: 'Die Lufthansa fliegt bis Montag weder na…' (3.7 Wörter/s); 'Und wie lange geht das noch?…' (4.7 Wörter/s); 'Wer kann das noch stoppen?…' (4.1 Wörter/s)"
+   "Sehr schnell gesprochen: 'Aber warum trifft es diese Länder?…' (4.1 Wörter/s); 'Und das Auswärtige Amt warnt jetzt auch …' (3.7 Wörter/s); 'Und wie lange geht das noch?…' (4.6 Wörter/s)"
   ],
   "werte": {
-   "dauer": 48.2,
-   "groesse_mb": 57.5,
+   "dauer": 48.5,
+   "groesse_mb": 57.7,
    "aufloesung": "1080x1920",
    "fps": 30.0,
-   "lautheit_lufs": -15.8,
+   "lautheit_lufs": -15.9,
    "spitze_dbfs": -4.2,
    "lange_pausen": [],
    "schwarze_stellen": [],
-   "woerter_pro_sekunde": 3.36
+   "woerter_pro_sekunde": 3.35
   }
  },
  "render": {
-  "run_id": "53333132096",
-  "artifact": "reels-84",
-  "ts": "2027-01-02T17:44:42+00:00"
+  "run_id": "53334579417",
+  "artifact": "reels-85",
+  "ts": "2027-01-02T17:57:46+00:00"
  }
 }
