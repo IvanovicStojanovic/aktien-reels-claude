@@ -1,0 +1,266 @@
+[
+ {
+  "name": "Natans_0_ohne",
+  "text": "Heute geht es um Natans.",
+  "ipa": {},
+  "gehoert": "h ɔø t ə ɡ iː d ə s ʊ m n a ɾ t a n s"
+ },
+ {
+  "name": "Natans_1_original",
+  "text": "Heute geht es um Natans.",
+  "ipa": {
+   "Natans": "næˈtænz"
+  },
+  "fehler": "Google TTS 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The following custom pronunciation phrases are invalid: Natans. Please ensure the phrases are well-structured and that the phonemes are valid.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+ },
+ {
+  "name": "Natans_2_angepasst",
+  "text": "Heute geht es um Natans.",
+  "ipa": {
+   "Natans": "naˈtanz"
+  },
+  "gehoert": "h ɔ t ə ɡ eː t ə s ʊ m n a t a n ts"
+ },
+ {
+  "name": "Maschhad_0_ohne",
+  "text": "Heute geht es um Maschhad.",
+  "ipa": {},
+  "gehoert": "h ɔ t ə ɡ eː t ə s ʊ n m a ʃ h a t"
+ },
+ {
+  "name": "Maschhad_1_original",
+  "text": "Heute geht es um Maschhad.",
+  "ipa": {
+   "Maschhad": "mæʃˈhæd"
+  },
+  "fehler": "Google TTS 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The following custom pronunciation phrases are invalid: Maschhad. Please ensure the phrases are well-structured and that the phonemes are valid.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+ },
+ {
+  "name": "Maschhad_2_angepasst",
+  "text": "Heute geht es um Maschhad.",
+  "ipa": {
+   "Maschhad": "maʃˈhad"
+  },
+  "gehoert": "h ɔ t ə ɡ ɪ d ɛ s ʊ m a ʃ h a t"
+ },
+ {
+  "name": "Taebris_0_ohne",
+  "text": "Heute geht es um Täbris.",
+  "ipa": {},
+  "gehoert": "h aɪ t ə ɡ eː d ə s ʊ n t ɛ b r iː s"
+ },
+ {
+  "name": "Taebris_1_original",
+  "text": "Heute geht es um Täbris.",
+  "ipa": {
+   "Täbris": "tæbˈɾiːz"
+  },
+  "fehler": "Google TTS 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The following custom pronunciation phrases are invalid: Täbris. Please ensure the phrases are well-structured and that the phonemes are valid.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+ },
+ {
+  "name": "Taebris_2_angepasst",
+  "text": "Heute geht es um Täbris.",
+  "ipa": {
+   "Täbris": "taˈbʁiːz"
+  },
+  "gehoert": "h ɔ t ə ɡ eː t ə s ʊ m t a b r iː s"
+ },
+ {
+  "name": "Bandar_Abbas_0_ohne",
+  "text": "Heute geht es um Bandar Abbas.",
+  "ipa": {},
+  "gehoert": "h ɔø t ə ɡ iː t ɪ s ʊ m b a n d a a b a s"
+ },
+ {
+  "name": "Bandar_Abbas_1_original",
+  "text": "Heute geht es um Bandar Abbas.",
+  "ipa": {
+   "Bandar Abbas": "bænˈdæɾ æbˈbɒːs"
+  },
+  "fehler": "Google TTS 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The following custom pronunciation phrases are invalid: Bandar Abbas. Please ensure the phrases are well-structured and that the phonemes are valid.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+ },
+ {
+  "name": "Bandar_Abbas_2_angepasst",
+  "text": "Heute geht es um Bandar Abbas.",
+  "ipa": {
+   "Bandar Abbas": "banˈdaʁ aˈbɔs"
+  },
+  "gehoert": "h ɔ t ə ɡ ɪ t ə s ʊ m b a n d a r a b ɔ s"
+ },
+ {
+  "name": "Isfahan_0_ohne",
+  "text": "Heute geht es um Isfahan.",
+  "ipa": {},
+  "gehoert": "h ɔ t ə ɡ eː t ə s ʊ m ɪ s f a h a n"
+ },
+ {
+  "name": "Isfahan_1_original",
+  "text": "Heute geht es um Isfahan.",
+  "ipa": {
+   "Isfahan": "esfæˈhɒːn"
+  },
+  "fehler": "Google TTS 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The following custom pronunciation phrases are invalid: Isfahan. Please ensure the phrases are well-structured and that the phonemes are valid.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+ },
+ {
+  "name": "Isfahan_2_angepasst",
+  "text": "Heute geht es um Isfahan.",
+  "ipa": {
+   "Isfahan": "ɛsfaˈhɔn"
+  },
+  "gehoert": "h aɪ t ə ɡ eː t ə s ʊ m ɛ s f ɑː h ɔ n"
+ },
+ {
+  "name": "Chamenei_0_ohne",
+  "text": "Heute geht es um Chamenei.",
+  "ipa": {},
+  "gehoert": "h oɪ t eː ɡ iː t ɪ s ʊ m k a m ɛ n aɪ"
+ },
+ {
+  "name": "Chamenei_1_original",
+  "text": "Heute geht es um Chamenei.",
+  "ipa": {
+   "Chamenei": "xɒːmeneˈʔiː"
+  },
+  "fehler": "Google TTS 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The following custom pronunciation phrases are invalid: Chamenei. Please ensure the phrases are well-structured and that the phonemes are valid.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+ },
+ {
+  "name": "Chamenei_2_angepasst",
+  "text": "Heute geht es um Chamenei.",
+  "ipa": {
+   "Chamenei": "xɔmeneˈiː"
+  },
+  "gehoert": "h aɪ t ə ɡ eː t ə s ʊ m x ɔ m ə n iː iː"
+ },
+ {
+  "name": "Charkiw_0_ohne",
+  "text": "Heute geht es um Charkiw.",
+  "ipa": {},
+  "gehoert": "h ɔɨ t ə ɡ eː t ə s ʊ m tʃ a r k eː f"
+ },
+ {
+  "name": "Charkiw_1_original",
+  "text": "Heute geht es um Charkiw.",
+  "ipa": {
+   "Charkiw": "ˈxɑrkiu̯"
+  },
+  "fehler": "Google TTS 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The following custom pronunciation phrases are invalid: Charkiw. Please ensure the phrases are well-structured and that the phonemes are valid.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+ },
+ {
+  "name": "Charkiw_2_angepasst",
+  "text": "Heute geht es um Charkiw.",
+  "ipa": {
+   "Charkiw": "ˈxaʁkiu"
+  },
+  "fehler": "Google TTS 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The following custom pronunciation phrases are invalid: Charkiw. Please ensure the phrases are well-structured and that the phonemes are valid.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+ },
+ {
+  "name": "Cherson_0_ohne",
+  "text": "Heute geht es um Cherson.",
+  "ipa": {},
+  "gehoert": "h ɔø t ə ɡ eː t ə s ʊ m x ɛ ɾ s ɔ n"
+ },
+ {
+  "name": "Cherson_1_original",
+  "text": "Heute geht es um Cherson.",
+  "ipa": {
+   "Cherson": "xerˈsɔn"
+  },
+  "gehoert": "h aɪ t ə ɡ eː d ə s ʊ m x a z ɔ n"
+ },
+ {
+  "name": "Cherson_2_angepasst",
+  "text": "Heute geht es um Cherson.",
+  "ipa": {
+   "Cherson": "xɛʁˈsɔn"
+  },
+  "gehoert": "h aɪ t ə ɡ eː t ə s ʊ m x ɛ s ɔ n"
+ },
+ {
+  "name": "Shenzhen_0_ohne",
+  "text": "Heute geht es um Shenzhen.",
+  "ipa": {},
+  "gehoert": "h ɔ t ə ɡ ɪ t ə s ʊ m ʃ ɛ n z iː n"
+ },
+ {
+  "name": "Shenzhen_1_original",
+  "text": "Heute geht es um Shenzhen.",
+  "ipa": {
+   "Shenzhen": "ʂə́nʈʂə̂n"
+  },
+  "fehler": "Google TTS 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The following custom pronunciation phrases are invalid: Shenzhen. Please ensure the phrases are well-structured and that the phonemes are valid.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+ },
+ {
+  "name": "Shenzhen_2_angepasst",
+  "text": "Heute geht es um Shenzhen.",
+  "ipa": {
+   "Shenzhen": "ʃənˈʤən"
+  },
+  "fehler": "Google TTS 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The following custom pronunciation phrases are invalid: Shenzhen. Please ensure the phrases are well-structured and that the phonemes are valid.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+ },
+ {
+  "name": "Xi_Jinping_0_ohne",
+  "text": "Heute geht es um Xi Jinping.",
+  "ipa": {},
+  "gehoert": "h ɔ t eː ɡ eː t ə s ʊ m ʃ iː ʒ ɪ ŋ p ɪ ŋ"
+ },
+ {
+  "name": "Xi_Jinping_1_original",
+  "text": "Heute geht es um Xi Jinping.",
+  "ipa": {
+   "Xi Jinping": "ɕi tɕinˈpʰiŋ"
+  },
+  "fehler": "Google TTS 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The following custom pronunciation phrases are invalid: Xi Jinping. Please ensure the phrases are well-structured and that the phonemes are valid.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+ },
+ {
+  "name": "Xi_Jinping_2_angepasst",
+  "text": "Heute geht es um Xi Jinping.",
+  "ipa": {
+   "Xi Jinping": "ʃi ʤinˈpɪŋ"
+  },
+  "fehler": "Google TTS 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The following custom pronunciation phrases are invalid: Xi Jinping. Please ensure the phrases are well-structured and that the phonemes are valid.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+ },
+ {
+  "name": "Haifa_0_ohne",
+  "text": "Heute geht es um Haifa.",
+  "ipa": {},
+  "gehoert": "h ɔ t ə ɡ eː t ə s ʊ m x aɪ f ɑː"
+ },
+ {
+  "name": "Haifa_1_original",
+  "text": "Heute geht es um Haifa.",
+  "ipa": {
+   "Haifa": "χajˈfa"
+  },
+  "gehoert": "h ɔø t ə ɡ eː t ə s ʊ n x aɪ f ɑː"
+ },
+ {
+  "name": "Haifa_2_angepasst",
+  "text": "Heute geht es um Haifa.",
+  "ipa": {
+   "Haifa": "xaɪˈfa"
+  },
+  "gehoert": "h ɔø t ə ɡ iː t ə s ʊ m x aɪ f ɑː"
+ },
+ {
+  "name": "Rafah_0_ohne",
+  "text": "Heute geht es um Rafah.",
+  "ipa": {},
+  "gehoert": "h ɔ t a ɡ i t s ʊ m r a f a"
+ },
+ {
+  "name": "Rafah_1_original",
+  "text": "Heute geht es um Rafah.",
+  "ipa": {
+   "Rafah": "ˈrafaħ"
+  },
+  "fehler": "Google TTS 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The following custom pronunciation phrases are invalid: Rafah. Please ensure the phrases are well-structured and that the phonemes are valid.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+ },
+ {
+  "name": "Rafah_2_angepasst",
+  "text": "Heute geht es um Rafah.",
+  "ipa": {
+   "Rafah": "ˈʁafax"
+  },
+  "gehoert": "h ɔ t ə ɡ eː t ə s ʊ m r a f a x"
+ }
+]
