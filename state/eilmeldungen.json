@@ -1,0 +1,77 @@
+[
+ {
+  "ts": "2027-01-02T12:19:43+00:00",
+  "status": "geprueft",
+  "ereignis": "Iran-Krieg: gleicher Krieg, schon als Eilmeldung gelaufen; Chamenei-Tod weiter unbestätigt",
+  "tokens": [
+   "usa",
+   "iran",
+   "greif",
+   "israel",
+   "bomb",
+   "mutt",
+   "aller",
+   "nahost"
+  ]
+ },
+ {
+  "ts": "2027-01-02T12:19:43+00:00",
+  "status": "geprueft",
+  "ereignis": "Nürnberg: Kriminalfall, kein Weltereignis",
+  "tokens": [
+   "festgenom",
+   "enomm",
+   "jugendlic",
+   "nürnberg",
+   "ndlich",
+   "vier",
+   "silvester",
+   "mann"
+  ]
+ },
+ {
+  "ts": "2027-01-02T12:19:43+00:00",
+  "status": "geprueft",
+  "ereignis": "Iran-Krieg: gleicher Krieg, schon als Eilmeldung gelaufen; Chamenei-Tod weiter unbestätigt",
+  "tokens": [
+   "gierung",
+   "bundesreg",
+   "iran",
+   "angriff",
+   "dlung",
+   "verhandlu",
+   "besorgt",
+   "ruft"
+  ]
+ },
+ {
+  "ts": "2027-01-02T12:19:43+00:00",
+  "status": "geprueft",
+  "ereignis": "Iran-Krieg: gleicher Krieg, schon als Eilmeldung gelaufen; Chamenei-Tod weiter unbestätigt",
+  "tokens": [
+   "angriff",
+   "iran",
+   "erneut",
+   "atomanlag",
+   "fordo",
+   "bestätigt",
+   "roundup",
+   "dpa-afx"
+  ]
+ },
+ {
+  "ts": "2027-01-02T12:19:44+00:00",
+  "status": "geprueft",
+  "ereignis": "Iran-Krieg: gleicher Krieg, schon als Eilmeldung gelaufen; Chamenei-Tod weiter unbestätigt",
+  "tokens": [
+   "angriff",
+   "meldet",
+   "iran",
+   "tote",
+   "iran-krie",
+   "natan",
+   "atomanlag",
+   "isfaha"
+  ]
+ }
+]
