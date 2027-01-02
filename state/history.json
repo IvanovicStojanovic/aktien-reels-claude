@@ -544,11 +544,11 @@
  },
  {
   "company": "Trump und der Kupferzoll",
-  "date": "2026-12-31",
-  "ts": "2026-12-31T13:35:07+00:00",
+  "date": "2027-01-01",
+  "ts": "2027-01-01T06:07:43+00:00",
   "id": "2026-12-31-trump-kupfer",
-  "status": "entwurf",
-  "media_id": null,
+  "status": "gepostet",
+  "media_id": "18108682913452554",
   "bereich": "news",
   "tokens": [
    "trump",
@@ -559,6 +559,85 @@
    "preis",
    "angemess",
    "notwendig"
+  ]
+ },
+ {
+  "company": "Trump und der Iran",
+  "date": "2027-01-01",
+  "ts": "2027-01-01T13:41:45+00:00",
+  "id": "2027-01-01-trump-iran",
+  "status": "gepostet",
+  "media_id": "18029505311955339",
+  "bereich": "news",
+  "tokens": [
+   "ölprei",
+   "steigt",
+   "trump",
+   "iran",
+   "angriff",
+   "ufnahm",
+   "erwägung",
+   "wiederauf"
+  ]
+ },
+ {
+  "company": "Angriff auf den Iran",
+  "date": "2027-01-02",
+  "ts": "2027-01-02T01:52:25+00:00",
+  "id": "2027-01-02-iran-angriff",
+  "status": "gepostet",
+  "urgency": "EIL",
+  "media_id": "18114080197938987",
+  "bereich": "news",
+  "tokens": [
+   "iran",
+   "angriff",
+   "israel",
+   "trump",
+   "usa",
+   "raketen",
+   "teheran",
+   "vergeltun"
+  ]
+ },
+ {
+  "company": "Trump und Kanadas Autos",
+  "date": "2027-01-02",
+  "ts": "2027-01-02T06:07:48+00:00",
+  "id": "2027-01-01-trump-kanada",
+  "status": "gepostet",
+  "urgency": "HEUTE",
+  "media_id": "18117991385287008",
+  "bereich": "news",
+  "tokens": [
+   "zölle",
+   "autos",
+   "trump",
+   "kanada",
+   "erhöht",
+   "usa",
+   "kanadisch",
+   "donald"
+  ]
+ },
+ {
+  "company": "Trump und Irans oberster Führer",
+  "date": "2027-01-02",
+  "ts": "2027-01-02T06:29:16+00:00",
+  "id": "2027-01-02-trump-chamenei",
+  "status": "gepostet",
+  "urgency": "EIL",
+  "media_id": "18032351231947016",
+  "bereich": "news",
+  "tokens": [
+   "trump",
+   "chamenei",
+   "iran",
+   "führer",
+   "getötet",
+   "mojtaba",
+   "revolutionsgarden",
+   "hormus"
   ]
  }
 ]

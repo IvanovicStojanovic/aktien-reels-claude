@@ -427,6 +427,20 @@
     "haltequote": 0.341,
     "teilen_speichern_pro_1000": 2.5,
     "abgerufen": "2026-12-25T18:59+00:00"
+   },
+   "d7": {
+    "views": 960,
+    "reach": 811,
+    "likes": 3,
+    "comments": 1,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 10494,
+    "ig_reels_video_view_total_time": 8752173,
+    "haltequote": 0.342,
+    "teilen_speichern_pro_1000": 1.2,
+    "abgerufen": "2026-12-31T20:12+00:00"
    }
   },
   "2026-12-25-pflege-haus": {
@@ -460,6 +474,20 @@
     "haltequote": 0.249,
     "teilen_speichern_pro_1000": 0.0,
     "abgerufen": "2026-12-26T06:38+00:00"
+   },
+   "d7": {
+    "views": 146,
+    "reach": 123,
+    "likes": 2,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 8408,
+    "ig_reels_video_view_total_time": 1093040,
+    "haltequote": 0.252,
+    "teilen_speichern_pro_1000": 0.0,
+    "abgerufen": "2027-01-01T07:38+00:00"
    }
   },
   "2026-12-25-berlin-steuern": {
@@ -493,6 +521,20 @@
     "haltequote": 0.307,
     "teilen_speichern_pro_1000": 0.0,
     "abgerufen": "2026-12-26T13:45+00:00"
+   },
+   "d7": {
+    "views": 135,
+    "reach": 113,
+    "likes": 2,
+    "comments": 4,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 10084,
+    "ig_reels_video_view_total_time": 1210080,
+    "haltequote": 0.308,
+    "teilen_speichern_pro_1000": 0.0,
+    "abgerufen": "2027-01-01T20:28+00:00"
    }
   },
   "2026-12-25-chip-gesetz": {
@@ -526,6 +568,20 @@
     "haltequote": 0.353,
     "teilen_speichern_pro_1000": 0.0,
     "abgerufen": "2026-12-26T22:24+00:00"
+   },
+   "d7": {
+    "views": 1437,
+    "reach": 1180,
+    "likes": 8,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 9,
+    "ig_reels_avg_watch_time": 9533,
+    "ig_reels_video_view_total_time": 11401900,
+    "haltequote": 0.353,
+    "teilen_speichern_pro_1000": 0.0,
+    "abgerufen": "2027-01-01T20:28+00:00"
    }
   },
   "2026-12-25-ricarda-lang-2": {
@@ -559,6 +615,20 @@
     "haltequote": 0.525,
     "teilen_speichern_pro_1000": 3.0,
     "abgerufen": "2026-12-26T22:24+00:00"
+   },
+   "d7": {
+    "views": 1608,
+    "reach": 1327,
+    "likes": 2,
+    "comments": 5,
+    "saved": 0,
+    "shares": 4,
+    "total_interactions": 11,
+    "ig_reels_avg_watch_time": 13943,
+    "ig_reels_video_view_total_time": 18628859,
+    "haltequote": 0.524,
+    "teilen_speichern_pro_1000": 3.0,
+    "abgerufen": "2027-01-02T07:06+00:00"
    }
   },
   "2026-12-26-rente-63": {
@@ -592,6 +662,20 @@
     "haltequote": 0.31,
     "teilen_speichern_pro_1000": 17.2,
     "abgerufen": "2026-12-27T06:32+00:00"
+   },
+   "d7": {
+    "views": 142,
+    "reach": 118,
+    "likes": 2,
+    "comments": 2,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 8873,
+    "ig_reels_video_view_total_time": 1100282,
+    "haltequote": 0.303,
+    "teilen_speichern_pro_1000": 16.9,
+    "abgerufen": "2027-01-02T07:06+00:00"
    }
   },
   "2026-12-26-muenchen-flughafen": {
@@ -846,8 +930,168 @@
    "szenen": 5,
    "dauer": 28.0,
    "experiment": null,
+   "reihe": "erklaert",
+   "h24": {
+    "views": 131,
+    "reach": 110,
+    "likes": 1,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 9257,
+    "ig_reels_video_view_total_time": 1036863,
+    "haltequote": 0.331,
+    "teilen_speichern_pro_1000": 0.0,
+    "abgerufen": "2027-01-01T07:38+00:00"
+   }
+  },
+  "2026-12-31-trump-putin": {
+   "id": "2026-12-31-trump-putin",
+   "media_id": "18105066365082429",
+   "permalink": "https://www.instagram.com/reel/DhnGMXlsgzR/",
+   "gepostet": "2026-12-31T11:15+00:00",
+   "datum": "2026-12-31",
+   "uhrzeit": "12:15",
+   "wochentag": "Do",
+   "firma": "Trump und Putin",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Was die Welt bewegt",
+   "hook": "Trump glaubt, dass Putin Frieden will.",
+   "hook_frage": false,
+   "szenen": 6,
+   "dauer": 28.7,
+   "experiment": {
+    "dimension": "look",
+    "variante": "pinnwand",
+    "standard": "blau"
+   },
+   "reihe": "welt",
+   "h24": {
+    "views": 136,
+    "reach": 121,
+    "likes": 2,
+    "comments": 0,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 8646,
+    "ig_reels_video_view_total_time": 1089502,
+    "haltequote": 0.301,
+    "teilen_speichern_pro_1000": 8.3,
+    "abgerufen": "2027-01-01T20:28+00:00"
+   }
+  },
+  "2026-12-31-trump-kupfer": {
+   "id": "2026-12-31-trump-kupfer",
+   "media_id": "18108682913452554",
+   "permalink": "https://www.instagram.com/reel/DhpHvQivIdW/",
+   "gepostet": "2027-01-01T06:07+00:00",
+   "datum": "2027-01-01",
+   "uhrzeit": "07:07",
+   "wochentag": "Fr",
+   "firma": "Trump und der Kupferzoll",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Dein Geld",
+   "hook": "Trump verhängt einen Zoll auf Kupfer.",
+   "hook_frage": false,
+   "szenen": 6,
+   "dauer": 26.8,
+   "experiment": null,
+   "reihe": "geld",
+   "h24": {
+    "views": 496,
+    "reach": 446,
+    "likes": 2,
+    "comments": 0,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 6492,
+    "ig_reels_video_view_total_time": 2895661,
+    "haltequote": 0.242,
+    "teilen_speichern_pro_1000": 2.2,
+    "abgerufen": "2027-01-02T07:06+00:00"
+   }
+  },
+  "2027-01-01-trump-iran": {
+   "id": "2027-01-01-trump-iran",
+   "media_id": "18029505311955339",
+   "permalink": "https://www.instagram.com/reel/Dhp7rT1vYjS/",
+   "gepostet": "2027-01-01T13:41+00:00",
+   "datum": "2027-01-01",
+   "uhrzeit": "14:41",
+   "wochentag": "Fr",
+   "firma": "Trump und der Iran",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Kurz erklärt",
+   "hook": "Trump denkt offenbar über neue Angriffe auf den Iran nach.",
+   "hook_frage": false,
+   "szenen": 6,
+   "dauer": 26.6,
+   "experiment": null,
    "reihe": "erklaert"
+  },
+  "2027-01-01-trump-kanada": {
+   "id": "2027-01-01-trump-kanada",
+   "media_id": "18117991385287008",
+   "permalink": "https://www.instagram.com/reel/DhrsjJhBFxE/",
+   "gepostet": "2027-01-02T06:07+00:00",
+   "datum": "2027-01-02",
+   "uhrzeit": "07:07",
+   "wochentag": "Sa",
+   "firma": "Trump und Kanadas Autos",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Kurz erklärt",
+   "hook": "Trump erhöht die Zölle auf Autos aus Kanada.",
+   "hook_frage": false,
+   "szenen": 6,
+   "dauer": 29.6,
+   "experiment": null,
+   "reihe": "erklaert"
+  },
+  "2027-01-02-iran-angriff": {
+   "id": "2027-01-02-iran-angriff",
+   "media_id": "18114080197938987",
+   "permalink": "https://www.instagram.com/reel/DhrPS5kvmc4/",
+   "gepostet": "2027-01-02T01:52+00:00",
+   "datum": "2027-01-02",
+   "uhrzeit": "02:52",
+   "wochentag": "Sa",
+   "firma": "Angriff auf den Iran",
+   "dringlichkeit": "EIL",
+   "format": "reel",
+   "kicker": "Eilmeldung",
+   "hook": "Trump und Israel greifen wieder den Iran an.",
+   "hook_frage": false,
+   "szenen": 9,
+   "dauer": 52.0,
+   "experiment": null,
+   "reihe": "welt"
+  },
+  "2027-01-02-trump-chamenei": {
+   "id": "2027-01-02-trump-chamenei",
+   "media_id": "18032351231947016",
+   "permalink": "https://www.instagram.com/reel/Dhru_zVKb_0/",
+   "gepostet": "2027-01-02T06:29+00:00",
+   "datum": "2027-01-02",
+   "uhrzeit": "07:29",
+   "wochentag": "Sa",
+   "firma": "Trump und Irans oberster Führer",
+   "dringlichkeit": "EIL",
+   "format": "reel",
+   "kicker": "Eilmeldung",
+   "hook": "Trump sagt, Irans oberster Führer könnte tot sein.",
+   "hook_frage": false,
+   "szenen": 7,
+   "dauer": 42.8,
+   "experiment": null,
+   "reihe": "welt"
   }
  },
- "stand": "2026-12-31T07:19+00:00"
+ "stand": "2027-01-02T07:06+00:00"
 }

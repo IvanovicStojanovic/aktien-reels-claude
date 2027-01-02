@@ -1,0 +1,760 @@
+{
+ "id": "2027-01-02-iran-angriff",
+ "company": "Angriff auf den Iran",
+ "bereich": "news",
+ "reihe": "welt",
+ "urgency": "EIL",
+ "ausfuehrlich": true,
+ "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+ "themen_tokens": [
+  "iran",
+  "angriff",
+  "israel",
+  "trump",
+  "usa",
+  "raketen",
+  "teheran",
+  "vergeltun"
+ ],
+ "intern": "Interessant: größte Nachricht der Nacht, alle Redaktionen berichten.",
+ "gespraech": "Die USA und Israel greifen in der Nacht wieder den Iran an, der Iran feuert Raketen zurück. Alle großen Redaktionen berichten live.",
+ "folge": {
+  "satz": "Steigt der Ölpreis, wird oft auch das Tanken teurer.",
+  "fakt": 11
+ },
+ "experiment": null,
+ "muster": {
+  "person": "Donald Trump",
+  "thema": "Angriff auf den Iran",
+  "reaktion": "Der Iran meldet Vergeltungsangriffe"
+ },
+ "caption": "Eilmeldung: Die USA und Israel greifen wieder den Iran an. Donald Trump bestätigt Angriffe mit Raketen und Drohnen, Israel spricht von einem gemeinsamen Einsatz. Gemeldet werden Explosionen in Teheran, Maschhad, Täbris und Bandar Abbas.\n\nDer Iran hat nach eigenen Angaben Vergeltungsangriffe begonnen. In Tel Aviv und Jerusalem waren Explosionen zu hören. Ob es Einschläge oder abgefangene Raketen waren, ist nicht klar.\n\nTrump wirft dem Iran Mordpläne gegen sich vor, Israels Regierungschef Gadi Eisenkot spricht von einer atomaren Bedrohung. Der Iran bestreitet, an Atomwaffen zu arbeiten.\n\nWas denkst du, wie geht es jetzt weiter? Schreib es in die Kommentare und folge uns für das nächste Update.\n\nQuellen: dpa (Tagesspiegel, ad-hoc-news), AP, ABC News, Handelsblatt, Breaking Defense, Iran International, ynet, ADAC\nDie Lage ändert sich laufend. Stand: Nacht zum Samstag. Flugbahnen im Video sind eine Grafik. Mit KI erstellt.\nTitelbild: Foto von Daniel Torok · Public domain · Wikimedia Commons\n\n#news #eilmeldung #iran #israel #usa #trump #geopolitik",
+ "erster_kommentar": "Wer könnte jetzt noch zwischen den Seiten vermitteln?",
+ "story": {
+  "text": "*Eilmeldung*: Angriff auf den Iran. Das ist bisher bekannt.",
+  "land": "IR"
+ },
+ "titelbild": {
+  "zeilen": [
+   "ANGRIFF AUF",
+   "DEN *IRAN*"
+  ],
+  "land": [
+   "US",
+   "IL",
+   "IR"
+  ],
+  "person": true,
+  "foto": {
+   "wiki": "Donald Trump",
+   "query": "Donald Trump",
+   "person": true,
+   "kind": "photo"
+  }
+ },
+ "facts": [
+  {
+   "kind": "einordnung",
+   "text": "Die USA und Israel haben in der Nacht zum Samstag, 2. Januar 2027 (deutscher Zeit), gemeinsam neue Angriffe auf den Iran begonnen. Trump bestätigte auf Truth Social Angriffe mit Raketen und Drohnen, Israels Armee spricht von einem gemeinsamen Einsatz.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/internationales/dpa-krieg-in-nahost-eskaliert-israel-und-usa-greifen-iran-mit-raketen-und-drohnen-an-16474367.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://handelsblatt.com/politik/international/nahost-konflikt-usa-und-israel-greifen-iran-erneut-an-vergeltungsangriffe-gestartet/100136895.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Explosionen wurden in Teheran, Maschhad, Täbris und Bandar Abbas gemeldet.",
+   "sources": [
+    {
+     "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+     "tier": "B"
+    },
+    {
+     "url": "https://handelsblatt.com/politik/international/nahost-konflikt-usa-und-israel-greifen-iran-erneut-an-vergeltungsangriffe-gestartet/100136895.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/internationales/dpa-krieg-in-nahost-eskaliert-israel-und-usa-greifen-iran-mit-raketen-und-drohnen-an-16474367.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Israels Armee nennt als Ziele Militärkommandeure, Raketenstellungen und Luftabwehrsysteme im Zentrum und im Westen des Iran.",
+   "sources": [
+    {
+     "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.opb.org/article/2027/01/01/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/",
+     "tier": "B"
+    },
+    {
+     "url": "https://breakingdefense.com/2027/01/us-israel-launch-new-wave-of-strikes-on-iran-as-conflict-flares-in-new-year/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Trump wirft dem Iran vor, seine Ermordung und die anderer hochrangiger US-Vertreter zu planen. Das Weiße Haus spricht von groß angelegten Bemühungen, US-Amtsträger zu ermorden.",
+   "sources": [
+    {
+     "url": "https://breakingdefense.com/2027/01/us-israel-launch-new-wave-of-strikes-on-iran-as-conflict-flares-in-new-year/",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/internationales/dpa-krieg-in-nahost-eskaliert-israel-und-usa-greifen-iran-mit-raketen-und-drohnen-an-16474367.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Israels Ministerpräsident Gadi Eisenkot begründet die Angriffe mit einer atomaren und militärischen Bedrohung durch den Iran. Der Iran bestreitet, an Atomwaffen zu arbeiten.",
+   "sources": [
+    {
+     "url": "https://www.ad-hoc-news.de/ausland/iran-angriffe-eisenkot-begruendet-gemeinsame-schlaege-mit-usa/70717579",
+     "tier": "B"
+    },
+    {
+     "url": "https://handelsblatt.com/politik/international/nahost-konflikt-usa-und-israel-greifen-iran-erneut-an-vergeltungsangriffe-gestartet/100136895.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Trump sagte an Silvester zu neuen Angriffen auf den Iran, unmittelbar stehe nichts bevor.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/internationales/dpa-krieg-in-nahost-eskaliert-israel-und-usa-greifen-iran-mit-raketen-und-drohnen-an-16474367.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://handelsblatt.com/politik/international/nahost-konflikt-usa-und-israel-greifen-iran-erneut-an-vergeltungsangriffe-gestartet/100136895.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Der Iran hat nach eigenen Angaben Vergeltungsangriffe begonnen. Die Revolutionsgarden melden Angriffe mit Raketen und Drohnen auf Ziele Israels und der USA. Israels Armee hat Raketen aus dem Iran in Richtung Israel erkannt.",
+   "sources": [
+    {
+     "url": "https://www.iranintl.com/en/liveblog/202612267802",
+     "tier": "B"
+    },
+    {
+     "url": "https://handelsblatt.com/politik/international/nahost-konflikt-usa-und-israel-greifen-iran-erneut-an-vergeltungsangriffe-gestartet/100136895.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/internationales/dpa-krieg-in-nahost-eskaliert-israel-und-usa-greifen-iran-mit-raketen-und-drohnen-an-16474367.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "In Tel Aviv und Jerusalem waren in der Nacht zum Samstag Explosionen zu hören, Israels Luftabwehr war im Einsatz. Ob es Einschläge oder abgefangene Raketen waren, ist nicht klar.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/internationales/dpa-krieg-in-nahost-eskaliert-israel-und-usa-greifen-iran-mit-raketen-und-drohnen-an-16474367.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.opb.org/article/2027/01/01/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Durch die Straße von Hormus lief vor dem Krieg etwa ein Fünftel des weltweit gehandelten Öls und Gases.",
+   "sources": [
+    {
+     "url": "https://www.opb.org/article/2027/01/01/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.clickorlando.com/news/politics/2027/01/01/iranian-state-media-reports-explosions-in-tehran-and-mashhad-as-us-iran-tensions-ratchet-up/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Der Ölpreis stieg am Donnerstag, 31. Dezember 2026, schon nach Berichten über mögliche neue US-Angriffe auf den Iran deutlich.",
+   "sources": [
+    {
+     "url": "https://www.ynetnews.com/article/h1teo5eg7l",
+     "tier": "B"
+    },
+    {
+     "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Der ADAC nennt den Anstieg des Rohölpreises als einen Grund dafür, dass Benzin und Diesel Ende Dezember 2026 in Deutschland teurer wurden.",
+   "sources": [
+    {
+     "url": "https://www.presseportal.de/pm/7849/6418249",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.ariva.de/news/adac-spritpreise-sind-zum-jahresende-gestiegen-12254304",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Weltlage · Iran",
+  "hinweis": "",
+  "max_seconds": 60,
+  "scenes": [
+   {
+    "type": "hook",
+    "titel": "Iran",
+    "kicker": "Eilmeldung",
+    "accent": "red",
+    "text": "Trump und Israel greifen wieder den *Iran* an.",
+    "bg": {
+     "wiki": "Donald Trump",
+     "query": "Donald Trump",
+     "person": true,
+     "kind": "photo"
+    },
+    "source": "Quellen: dpa, Handelsblatt",
+    "beats": [
+     {
+      "say": "Trump und Israel greifen wieder den Iran an.",
+      "stage": 0,
+      "ort": {
+       "land": "IR"
+      },
+      "wichtig": "iran",
+      "foto": {
+       "wiki": "Donald Trump",
+       "query": "Donald Trump",
+       "person": true
+      },
+      "schild": {
+       "text": "Donald Trump",
+       "sub": "US-Präsident",
+       "land": "US"
+      }
+     },
+     {
+      "say": "Und der Iran schießt zurück.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "pfeil": "IL"
+      },
+      "wichtig": "zurück",
+      "einschlaege": [
+       {
+        "lon": 34.9,
+        "lat": 32.0,
+        "von": [
+         51.4,
+         34.5
+        ],
+        "art": "abfang"
+       },
+       {
+        "lon": 35.0,
+        "lat": 31.5,
+        "von": [
+         48.5,
+         33.5
+        ],
+        "art": "abfang"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Explosionen in der Nacht",
+    "source": "Quellen: ABC News, Handelsblatt · Flugbahnen: Grafik",
+    "beats": [
+     {
+      "say": "In der Nacht gibt es Explosionen in Teheran, in Maschhad, in Täbris und in Bandar Abbas.",
+      "stage": 0,
+      "ort": {
+       "land": "IR"
+      },
+      "wichtig": "explosionen",
+      "einschlaege": [
+       {
+        "text": "Teheran",
+        "lon": 51.4,
+        "lat": 35.7,
+        "art": "rakete",
+        "seite": "rechts"
+       },
+       {
+        "text": "Maschhad",
+        "lon": 59.6,
+        "lat": 36.3,
+        "art": "drohne",
+        "seite": "oben"
+       },
+       {
+        "text": "Täbris",
+        "lon": 46.3,
+        "lat": 38.1,
+        "art": "rakete",
+        "seite": "oben"
+       },
+       {
+        "text": "Bandar Abbas",
+        "lon": 56.3,
+        "lat": 27.2,
+        "art": "rakete",
+        "seite": "links"
+       }
+      ]
+     },
+     {
+      "say": "Israel sagt, die Ziele seien Kommandeure, Raketenstellungen und die Luftabwehr.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 51.4,
+       "lat": 35.7
+      },
+      "wichtig": "kommandeure raketenstellungen luftabwehr",
+      "objekt": {
+       "wiki": "Freiheitsturm (Teheran)",
+       "lon": 51.4,
+       "lat": 35.7,
+       "himmel": true,
+       "groesse": 760
+      }
+     }
+    ],
+    "media": {
+     "wiki": "Teheran",
+     "query": "Tehran skyline",
+     "kind": "photo"
+    }
+   },
+   {
+    "type": "media",
+    "text": "Warum gerade jetzt?",
+    "source": "Quellen: dpa, Breaking Defense",
+    "beats": [
+     {
+      "say": "Aber warum gerade jetzt?",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "wichtig": "jetzt",
+      "foto": {
+       "commons": "File:White House north and south sides.jpg",
+       "query": "White House"
+      }
+     },
+     {
+      "say": "Trump wirft dem Iran vor, seine Ermordung zu planen.",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "wichtig": "ermordung",
+      "foto": {
+       "commons": "File:Donald Trump participates in a signing ceremony (2025).jpg",
+       "query": "Donald Trump",
+       "person": true
+      },
+      "schild": {
+       "text": "Donald Trump",
+       "sub": "US-Präsident",
+       "land": "US"
+      }
+     }
+    ],
+    "media": {
+     "commons": "File:White House north and south sides.jpg",
+     "query": "White House",
+     "kind": "photo"
+    }
+   },
+   {
+    "type": "media",
+    "text": "Israels Regierungschef Eisenkot",
+    "source": "Quellen: dpa, Handelsblatt",
+    "beats": [
+     {
+      "say": "Israels Regierungschef Eisenkot spricht von einer atomaren Bedrohung.",
+      "stage": 0,
+      "ort": {
+       "land": "IL"
+      },
+      "wichtig": "atomaren bedrohung",
+      "foto": {
+       "wiki": "Gadi Eisenkot",
+       "query": "Gadi Eisenkot",
+       "person": true
+      },
+      "schild": {
+       "text": "Gadi Eisenkot",
+       "sub": "Ministerpräsident von Israel",
+       "land": "IL"
+      }
+     },
+     {
+      "say": "Der Iran bestreitet, dass er an Atomwaffen arbeitet.",
+      "stage": 0,
+      "ort": {
+       "land": "IR"
+      },
+      "wichtig": "bestreitet",
+      "foto": {
+       "wiki": "Teheran",
+       "query": "Tehran skyline"
+      }
+     }
+    ],
+    "media": {
+     "wiki": "Gadi Eisenkot",
+     "query": "Gadi Eisenkot",
+     "person": true,
+     "kind": "photo"
+    }
+   },
+   {
+    "type": "media",
+    "text": "An Silvester klang das anders",
+    "source": "Quellen: dpa, Handelsblatt",
+    "beats": [
+     {
+      "say": "Dabei klang Trump an Silvester noch ganz anders.",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "wichtig": "anders",
+      "foto": {
+       "commons": "File:White House north and south sides.jpg",
+       "query": "White House"
+      }
+     },
+     {
+      "say": "Da sagte er, unmittelbar stehe nichts bevor.",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "wichtig": "nichts",
+      "foto": {
+       "wiki": "Donald Trump",
+       "query": "Donald Trump",
+       "person": true
+      }
+     }
+    ],
+    "media": {
+     "commons": "File:White House north and south sides.jpg",
+     "query": "White House",
+     "kind": "photo"
+    }
+   },
+   {
+    "type": "media",
+    "text": "Raketen und Drohnen",
+    "source": "Quellen: Iran International, dpa · Flugbahnen: Grafik",
+    "beats": [
+     {
+      "say": "Jetzt melden Irans Revolutionsgarden Angriffe mit Raketen und Drohnen.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "pfeil": "IL"
+      },
+      "wichtig": "raketen drohnen",
+      "einschlaege": [
+       {
+        "lon": 34.7,
+        "lat": 31.9,
+        "von": [
+         51.5,
+         35.0
+        ],
+        "art": "abfang"
+       },
+       {
+        "lon": 35.0,
+        "lat": 32.5,
+        "von": [
+         48.0,
+         33.0
+        ],
+        "art": "drohne",
+        "abfang": true
+       },
+       {
+        "lon": 34.9,
+        "lat": 31.4,
+        "von": [
+         52.5,
+         32.5
+        ],
+        "art": "abfang"
+       }
+      ]
+     },
+     {
+      "say": "In Tel Aviv und Jerusalem sind Explosionen zu hören.",
+      "stage": 0,
+      "ort": {
+       "land": "IL"
+      },
+      "wichtig": "explosionen",
+      "einschlaege": [
+       {
+        "text": "Tel Aviv",
+        "lon": 34.8,
+        "lat": 32.08,
+        "von": [
+         39.5,
+         33.2
+        ],
+        "art": "abfang",
+        "seite": "links"
+       },
+       {
+        "text": "Jerusalem",
+        "lon": 35.22,
+        "lat": 31.78,
+        "von": [
+         39.8,
+         32.2
+        ],
+        "art": "abfang",
+        "seite": "rechts"
+       }
+      ]
+     }
+    ],
+    "media": {
+     "wiki": "Teheran",
+     "query": "Tehran skyline",
+     "kind": "photo"
+    }
+   },
+   {
+    "type": "media",
+    "text": "Ein Fünftel",
+    "source": "Quelle: AP",
+    "beats": [
+     {
+      "say": "Und die Folgen könnten bis zu dir nach Hause reichen.",
+      "stage": 0,
+      "ort": {
+       "land": "DE"
+      },
+      "wichtig": "hause",
+      "nur_karte": true,
+      "schild": {
+       "text": "Deutschland",
+       "land": "DE"
+      }
+     },
+     {
+      "say": "Durch die Straße von Hormus lief vor dem Krieg ein Fünftel des gehandelten Öls.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 56.3,
+       "lat": 26.5
+      },
+      "wichtig": "fünftel",
+      "schild": {
+       "text": "Straße von Hormus"
+      },
+      "foto": {
+       "commons": "File:Strait of Hormuz and Musandam Peninsula (MODIS 2018-12-10).jpg",
+       "query": "Strait of Hormuz MODIS"
+      }
+     }
+    ],
+    "media": {
+     "commons": "File:Strait of Hormuz and Musandam Peninsula (MODIS 2018-12-10).jpg",
+     "query": "Strait of Hormuz MODIS",
+     "kind": "photo"
+    }
+   },
+   {
+    "type": "media",
+    "text": "Der Ölpreis",
+    "source": "Quellen: ynet, ADAC",
+    "beats": [
+     {
+      "say": "Schon die Berichte vor dem Angriff trieben den Ölpreis nach oben.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 56.3,
+       "lat": 26.5
+      },
+      "wichtig": "ölpreis",
+      "foto": {
+       "commons": "File:AbQaiq.jpg",
+       "query": "oil tanker ship"
+      }
+     },
+     {
+      "say": "Und steigt der Ölpreis, wird oft auch das Tanken teurer.",
+      "stage": 0,
+      "ort": {
+       "land": "DE"
+      },
+      "wichtig": "teurer",
+      "foto": {
+       "commons": "File:Hückeswagen - Peterstraße - bft 04 ies.jpg",
+       "query": "Tankstelle"
+      }
+     }
+    ],
+    "media": {
+     "commons": "File:AbQaiq.jpg",
+     "query": "oil tanker ship",
+     "kind": "photo"
+    }
+   },
+   {
+    "type": "question",
+    "text": "Wie weit geht das noch?",
+    "lines": [
+     "Quellen: dpa, AP, ABC News, Handelsblatt, Breaking Defense, Iran International, ynet, ADAC",
+     "Stand: Nacht zum Samstag",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Wie weit geht das noch?",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "pfeil": "IL"
+      },
+      "wichtig": "weit"
+     },
+     {
+      "say": "Folg uns, dann erfährst du, wie es weitergeht.",
+      "stage": 0,
+      "ort": {
+       "land": "IR"
+      },
+      "wichtig": "folg"
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "probleme": [],
+  "nicht_pruefbar": [],
+  "agent": "unabhaengig"
+ },
+ "faktencheck_erste_runde": "nicht ok (Einschlag in Israel nicht belegt, Meldung der Revolutionsgarden nicht zugeschrieben, Überschrift ohne Zuschreibung), behoben, danach Nachprüfung mit Quellen",
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 7: photo -> photo",
+  "Szene 8: photo fehlgeschlagen, ohne Bild",
+  "Szene 1: photo -> photo",
+  "Szene 1: Satz 1 Foto -> ok",
+  "Szene 2: Satz 2 Objekt -> ok",
+  "Szene 3: Satz 1 Foto -> ok",
+  "Szene 3: Satz 2 Foto -> ok",
+  "Szene 4: Satz 1 Foto -> ok",
+  "Szene 4: Satz 2 Foto -> ok",
+  "Szene 5: Satz 1 Foto -> ok",
+  "Szene 5: Satz 2 Foto -> ok",
+  "Szene 7: Satz 2 Foto -> ok",
+  "Szene 8: Satz 1 Foto -> ok",
+  "Szene 8: Satz 2 Foto -> ok",
+  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 3: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 3: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons: kein freies Foto für File:AbQaiq.jpg (0 Treffer geprüft)",
+  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 2: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A",
+  "  Commons Versuch 3: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A"
+ ],
+ "stimme": "Google",
+ "cover_ms": 3739,
+ "titelbild_tag": "2027-01-02",
+ "titelbild_datei": "drafts/2027-01-02-iran-angriff_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Sehr schnell gesprochen: 'Dabei klang Trump an Silvester noch ganz…' (3.8 Wörter/s); 'Und die Folgen könnten bis zu dir nach H…' (4.5 Wörter/s); 'Schon die Berichte vor dem Angriff trieb…' (3.8 Wörter/s)"
+  ],
+  "werte": {
+   "dauer": 52.0,
+   "groesse_mb": 65.9,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.9,
+   "spitze_dbfs": -4.3,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 3.1
+  }
+ },
+ "render": {
+  "run_id": "53230207866",
+  "artifact": "reels-79",
+  "ts": "2027-01-02T01:42:33+00:00"
+ },
+ "sichtkontrolle": {
+  "ok": true,
+  "probleme": [],
+  "durch": "claude",
+  "ts": "2027-01-02T01:44:00+00:00"
+ },
+ "gepostet": {
+  "media_id": "18114080197938987",
+  "ts": "2027-01-02T01:52:25+00:00",
+  "permalink": "https://www.instagram.com/reel/DhrPS5kvmc4/",
+  "timestamp": "2027-01-02T01:52:15+0000",
+  "erster_kommentar_fehler": "400: This API call does not support the requested response format (Code 20/1772107) Dein Instagram-Kommentar wurde nicht gepostet."
+ }
+}
