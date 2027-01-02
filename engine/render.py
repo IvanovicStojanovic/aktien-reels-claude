@@ -1159,10 +1159,12 @@ def main():
     ap.add_argument("--keep", action="store_true")
     ap.add_argument("--lint", action="store_true")
     ap.add_argument("--no-music", action="store_true")
-    ap.add_argument("--stil", choices=["v2", "v3", "v4", "v5", "geo", "blau", "pinnwand"],
+    ap.add_argument("--stil", choices=["v2", "v3", "v4", "v5", "geo", "blau", "plakat", "raum", "pinnwand"],
                     help="v3 = Wisch-Übergänge, Fotos bildfüllend; v4 = Globus als Bühne "
                          "(engine/globus.py); v5 = Regie mit schnellen Schnitten (engine/regie.py)")
     ap.add_argument("--reihe", help="Reihe des Reels, bestimmt in v5 die Farbe")
+    ap.add_argument("--wechsel", default="", choices=["", "zoom", "stapel"],
+                    help="andere Seitenwechsel im Stil blau (Neugier-Modus)")
     a = ap.parse_args()
 
     spec = json.load(open(a.spec, encoding="utf-8"))
@@ -1174,7 +1176,7 @@ def main():
     import numpy as np
     import cv2
     stil = a.stil or os.environ.get("REEL_STIL") or spec.get("stil") or "v2"
-    neu = stil in ("v3", "v4", "v5", "geo", "blau", "pinnwand")
+    neu = stil != "v2"
 
     # ---- Zeitplan
     beats = []
@@ -1201,9 +1203,10 @@ def main():
     nframes = int(math.ceil(total * FPS))
 
     buehne = None
-    if stil in ("v4", "v5", "geo", "blau", "pinnwand"):
+    if stil not in ("v2", "v3"):
         import globus
-    for versuch in {"pinnwand": ("pinnwand", "blau", "v5", "v4"), "blau": ("blau", "v5", "v4"), "geo": ("geo", "v5", "v4"), "v5": ("v5", "v4"), "v4": ("v4",)}.get(stil, ()):  # klappt keiner, wird das ganze Reel in v3 gerendert
+    benutzt = stil
+    for versuch in {"pinnwand": ("pinnwand", "blau", "v5", "v4"), "plakat": ("plakat", "blau", "v5", "v4"), "raum": ("raum", "blau", "v5", "v4"), "blau": ("blau", "v5", "v4"), "geo": ("geo", "v5", "v4"), "v5": ("v5", "v4"), "v4": ("v4",)}.get(stil, ()):  # klappt keiner, wird das ganze Reel in v3 gerendert
         try:
             if versuch == "geo":
                 import weltlage
@@ -1214,6 +1217,10 @@ def main():
             elif versuch == "blau":
                 import ausgabe
                 buehne = ausgabe.Ausgabe(spec, beats, total, a.audio)
+                buehne.wechsel = a.wechsel if stil == "blau" else ""
+            elif versuch in ("plakat", "raum"):
+                import looks
+                buehne = looks.LOOKS[versuch](spec, beats, total, a.audio)
             elif versuch == "v5":
                 import regie
                 buehne = regie.Regie(spec, beats, total, a.audio, a.reihe)
@@ -1221,10 +1228,11 @@ def main():
                 buehne = globus.Buehne(spec, beats, total, a.audio)
             for b in beats:
                 buehne.bild(b["start"] + 0.7 * b["dur"])
+            benutzt = versuch
             break
         except Exception as e:  # noqa: BLE001
             print(f"::warning::Stil {versuch} nicht möglich, nehme den nächsten: {type(e).__name__}: {e}")
-            buehne = None
+            buehne, benutzt = None, "v3"
 
     scenes = []
     for si, sc in enumerate(spec["scenes"]):
@@ -1574,6 +1582,7 @@ def main():
         srt.append(f"{i}\n{srt_time(b['start'])} --> {srt_time(b['start'] + b['dur'])}\n{b['say']}\n")
         tl.append({"start": round(b["start"], 2), "dauer": round(b["dur"], 2), "text": b["say"]})
     open(base + ".srt", "w", encoding="utf-8").write("\n".join(srt))
+    open(base + "_stil.txt", "w", encoding="utf-8").write(benutzt)  # welcher Stil es wirklich wurde (engine/neugier.py)
     json.dump(tl, open(base + "_zeitplan.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if not a.keep:
         import shutil

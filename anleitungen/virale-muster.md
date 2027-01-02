@@ -1,6 +1,6 @@
 # Virale Muster für unsere Reels
 
-Vor jedem Skript lesen, zusammen mit `state/lessons.md`. Bei Widerspruch gelten Ivans Feedback und die eigenen Zahlen dort.
+Vor jedem Skript lesen, zusammen mit `state/lessons.md`. Bei Widerspruch gelten Ivans Feedback und die eigenen Zahlen dort, zuerst der Abschnitt "Erfolgsmuster".
 Aktuelle Beispiele aus der Nische stehen in `state/viral.md` (jeden Sonntag neu, automatisch).
 
 ## 1. Thema: das entscheidet am meisten

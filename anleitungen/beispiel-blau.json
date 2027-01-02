@@ -106,7 +106,7 @@
     "source": "Quellen: dpa, Tagesspiegel",
     "beats": [
      {
-      "say": "Ricarda Langs Antwort darauf... eine Therapie. So berichtet es die dpa.",
+      "say": "Ricarda Langs Antwort darauf... eine Therapie.",
       "stage": 0,
       "film": {
        "vorrat": "berlin-museum",
@@ -114,7 +114,7 @@
       }
      },
      {
-      "say": "Im Netz gab es dafür Kritik, schreibt der Tagesspiegel.",
+      "say": "Im Netz gab es dafür Kritik.",
       "stage": 0,
       "film": {
        "vorrat": "zeitungsdruck"
@@ -165,7 +165,7 @@
     "source": "Quelle: dpa",
     "beats": [
      {
-      "say": "Außerdem hat sie Friedrich Merz geschrieben, berichtet die dpa.",
+      "say": "Außerdem hat sie Friedrich Merz geschrieben.",
       "stage": 0,
       "film": {
        "vorrat": "berlin-mitte",
@@ -195,6 +195,15 @@
        "vorrat": "berlin-strassen",
        "nur": "grund"
       }
+     },
+     {
+      "say": "Folg uns, dann verpasst du den nächsten Streit nicht.",
+      "stage": 0,
+      "film": {
+       "vorrat": "berlin-strassen",
+       "nur": "grund"
+      },
+      "wichtig": "folg"
      }
     ]
    }
