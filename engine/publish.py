@@ -9,7 +9,8 @@ Video, das dabei geprueft wurde (Artefakt des Produktionslaufs).
 
 Automatisch (ohne --freigeben) nur mit AUTO_POST=true und wenn zusaetzlich Sichtkontrolle und
 Faktencheck ok sind, das Tageslimit, der Mindestabstand und die Ruhezeit passen und der Entwurf
-nicht veraltet ist. Mit --freigeben (Knopf in GitHub) entscheidet der Nutzer selbst.
+nicht veraltet ist. Eilmeldungen (urgency EIL) dürfen immer raus: Für sie gelten Tageslimit,
+Mindestabstand und Ruhezeit nicht (Ivan, 02.01.2027), die Kontrollen schon. Mit --freigeben (Knopf in GitHub) entscheidet der Nutzer selbst.
 """
 import argparse
 import glob
@@ -23,7 +24,7 @@ from zoneinfo import ZoneInfo
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
-from historie import load_json, note, remember, save_json  # noqa: E402
+from historie import HISTORY, load_json, note, remember, save_json  # noqa: E402
 
 # Reels, deren Veröffentlichung begonnen hat. Steht vor dem Posten auf main, damit kein Lauf dasselbe Reel zweimal postet.
 SPERRE = os.path.join(ROOT, "state", "sperre.json")
@@ -89,7 +90,7 @@ def why_not_auto(item, now):
         gr.append("Sichtkontrolle fehlt oder nicht bestanden")
     if not faktencheck_ok(item):
         gr.append("Faktencheck fehlt oder nicht bestanden")
-    if item.get("heikel"):
+    if item.get("heikel") and RULES.get("heikel_automatisch") is not True:
         gr.append("heikles Thema: nur per Freigabe")
     rendered = _ts((item.get("render") or {}).get("ts", ""))
     limit = RULES["max_alter_stunden"].get(item.get("urgency", "WOCHE"), 48)
@@ -101,14 +102,17 @@ def why_not_auto(item, now):
 
 
 def why_not_now(now):
-    """Zeitregeln: Ruhezeit, Tageslimit, Mindestabstand (Berliner Zeit)."""
+    """Zeitregeln für alles außer Eilmeldungen: Ruhezeit, Tageslimit, Mindestabstand (Berliner Zeit).
+
+    Gepostete Eilmeldungen zählen nicht zum Tageslimit, der Mindestabstand gilt aber auch nach ihnen."""
     local = now.astimezone(BERLIN)
     von, bis = RULES["ruhe_von"], RULES["ruhe_bis"]
     if (local.hour >= von or local.hour < bis) if von > bis else (von <= local.hour < bis):
         return f"Ruhezeit ({von} bis {bis} Uhr)"
-    posted = [_ts(h["ts"]) for h in load_json(os.path.join(ROOT, "state", "history.json"), [])
+    posted = [_ts(h["ts"]) for h in load_json(HISTORY, [])
               if h.get("status") == "gepostet" and _ts(h.get("ts", ""))]
-    today = [t for t in posted if t.astimezone(BERLIN).date() == local.date()]
+    today = [h for h in load_json(HISTORY, []) if h.get("status") == "gepostet" and h.get("urgency") != "EIL"
+             and _ts(h.get("ts", "")) and _ts(h["ts"]).astimezone(BERLIN).date() == local.date()]
     if len(today) >= RULES["max_pro_tag"]:
         return f"Tageslimit erreicht ({RULES['max_pro_tag']} pro Tag)"
     if posted and now - max(posted) < timedelta(hours=RULES["min_abstand_stunden"]):
@@ -140,9 +144,12 @@ def choose(freigeben=False, want_id=None, now=None):
     if not auto_an():
         return None, ["Automatisches Posten ist aus: Posten nur per Freigabe"]
     block = why_not_now(now)
-    if block:
-        return None, [block]
     reasons = []
+    if block:
+        items = [i for i in items if i.get("urgency") == "EIL"]
+        if not items:
+            return None, [block]
+        reasons.append(f"Nur Eilmeldungen: {block}")
     prio = {"EIL": 0, "HEUTE": 1, "WOCHE": 2}
     for item in sorted(items, key=lambda i: (prio.get(i.get("urgency"), 3), (i.get("render") or {}).get("ts", ""))):
         gr = why_not_auto(item, now)

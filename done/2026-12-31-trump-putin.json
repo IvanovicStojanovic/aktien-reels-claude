@@ -1,0 +1,433 @@
+{
+ "id": "2026-12-31-trump-putin",
+ "company": "Trump und Putin",
+ "bereich": "news",
+ "reihe": "welt",
+ "urgency": "HEUTE",
+ "heikel": "Krieg. Ivan hat am 31.12. um 12:00 Uhr entschieden, dass geprüfte Reels künftig ohne Rückfrage gepostet werden, auch solche Themen.",
+ "themen_tokens": [
+  "trump",
+  "putin",
+  "selenskyj",
+  "frieden",
+  "telefonat",
+  "waffenruhe",
+  "ukraine-k"
+ ],
+ "intern": "Interessant: Aufmacher des Abends, bekannte Personen, klarer Widerspruch.",
+ "gespraech": "Trump meint nach einem Telefonat, Putin wolle Frieden. Selenskyj widerspricht. Seit gestern Abend gilt eine Waffenruhe, und Moskau wirft Kiew schon Verstöße vor.",
+ "folge": null,
+ "experiment": {
+  "dimension": "look",
+  "variante": "pinnwand",
+  "standard": "blau"
+ },
+ "muster": {
+  "person": "Donald Trump",
+  "thema": "Putin und der Frieden",
+  "reaktion": "Selenskyj hält dagegen"
+ },
+ "caption": "Donald Trump hat am Mittwoch mit Wladimir Putin telefoniert. Danach schrieb er, er habe das starke Gefühl, Putin wolle den Krieg beenden und Frieden sehen.\n\nWolodymyr Selenskyj widerspricht: Putin wolle keine einzige Minute der Erleichterung zulassen. In der Nacht vor dem Telefonat hatte Russland die Ukraine massiv angegriffen, nach eigener Darstellung militärische Ziele und Energieanlagen. Auch die Ukraine griff an: In der russischen Region Kursk meldete der Gouverneur Tote und Verletzte.\n\nSeit Mittwochabend gilt eine von den USA vermittelte Waffenruhe. Russland wirft der Ukraine schon Verstöße vor, Kiew äußerte sich dazu zunächst nicht.\n\nGlaubst du, dass Putin Frieden will? Schreib es in die Kommentare und folge uns für das nächste Update.\n\nQuellen: TASS, Reuters, AP, CBS News, ZDFheute, Tagesspiegel, Salzburger Nachrichten\nStand: Donnerstagmittag. Mit KI erstellt.\n\n#news #trump #putin #selenskyj #ukraine #politik #geopolitik",
+ "erster_kommentar": "Was müsste passieren, damit die Waffenruhe hält?",
+ "story": {
+  "text": "Trump, Putin und der *Frieden*: Einer widerspricht.",
+  "land": "UA"
+ },
+ "facts": [
+  {
+   "text": "Donald Trump und Wladimir Putin haben am 30. Dezember 2026 telefoniert, 40 Minuten lang, sagt Kremlberater Juri Uschakow.",
+   "sources": [
+    {
+     "url": "https://tass.com/politics/2243635",
+     "tier": "A"
+    },
+    {
+     "url": "https://uk.lapresse.it/world-en/2026/12/30/ukraine-kremlin-putin-trump-phone-call-constructive-lasted-40-minutes/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Trump schreibt nach dem Telefonat auf Truth Social: „I get the strong feeling that President Putin would like to end the War, and see PEACE!“ (Ich habe das starke Gefühl, dass Präsident Putin den Krieg beenden und Frieden sehen möchte.)",
+   "sources": [
+    {
+     "url": "https://www.thejournal.ie/trump-says-he-has-strong-feeling-putin-wants-to-end-ukraine-war-7271477-Dec2026/",
+     "tier": "B"
+    },
+    {
+     "url": "https://cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/internationales/liveblog/trump-telefoniert-mit-putin--und-behauptet-dieser-wolle-frieden-16206302.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Selenskyj widerspricht der Darstellung, Putin wolle Frieden. Auf Telegram schreibt er: „Putin will nicht eine einzige Minute der Erleichterung in diesem Krieg zulassen.“ Die Angriffe kurz vor der Waffenruhe zeigten, dass Putin den Krieg so lange wie möglich fortsetzen wolle.",
+   "sources": [
+    {
+     "url": "https://www.sn.at/politik/weltpolitik/trump-und-putin-sprechen-erneut-ueber-den-ukraine-krieg-art-691867",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.suedtirolnews.it/politik/trump-und-putin-sprechen-erneut-ueber-den-ukraine-krieg",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/internationales/liveblog/trump-telefoniert-mit-putin--und-behauptet-dieser-wolle-frieden-16206302.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "In der Nacht zum 30. Dezember 2026 griff Russland die Ukraine massiv mit Raketen und Drohnen an. Laut Selenskyj waren mehr als 420.000 Haushalte ohne Strom. Russlands Verteidigungsministerium spricht selbst von einem massiven Angriff auf militärische Ziele und Energieanlagen.",
+   "sources": [
+    {
+     "url": "https://cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.aol.com/articles/ukraine-russia-swap-hundreds-more-124929000.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Auch die Ukraine griff an: In der russischen Region Kursk wurden laut Gouverneur Alexander Chinschtein zehn Menschen getötet und 27 verletzt.",
+   "sources": [
+    {
+     "url": "https://cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/internationales/liveblog/trump-telefoniert-mit-putin--und-behauptet-dieser-wolle-frieden-16206302.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Seit dem 30. Dezember 2026, 22:01 Uhr deutscher Zeit, gilt eine von den USA vermittelte Waffenruhe über den Jahreswechsel, 48 Stunden lang.",
+   "sources": [
+    {
+     "url": "https://www.zdfheute.de/politik/ausland/feuerpause-ukraine-krieg-russland-100.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://uk.news.yahoo.com/russia-accuses-ukraine-violating-truce-103438210.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Russlands Verteidigungsministerium wirft der Ukraine am 31. Dezember 2026 vor, die Waffenruhe 420-mal verletzt zu haben. Russland halte sie strikt ein. Kiew äußerte sich zunächst nicht dazu.",
+   "sources": [
+    {
+     "url": "https://uk.news.yahoo.com/russia-accuses-ukraine-violating-truce-103438210.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Ukraine · Weltlage",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "titel": "Ukraine",
+    "kicker": "Was die Welt bewegt",
+    "accent": "red",
+    "text": "Trump glaubt, dass Putin *Frieden* will.",
+    "bg": {
+     "kind": "photo",
+     "wiki": "Donald Trump",
+     "query": "Donald Trump",
+     "person": true
+    },
+    "source": "Quellen: CBS News, Salzburger Nachrichten",
+    "beats": [
+     {
+      "say": "Trump glaubt, dass Putin Frieden will.",
+      "stage": 0,
+      "ort": {
+       "land": "UA"
+      },
+      "wichtig": "frieden",
+      "foto": {
+       "wiki": "Donald Trump",
+       "query": "Donald Trump",
+       "person": true
+      },
+      "schild": {
+       "text": "Donald Trump",
+       "sub": "US-Präsident",
+       "land": "US"
+      }
+     },
+     {
+      "say": "Doch Selenskyj hält dagegen.",
+      "stage": 0,
+      "ort": {
+       "land": "UA"
+      },
+      "wichtig": "dagegen",
+      "foto": {
+       "wiki": "Wolodymyr Selenskyj",
+       "query": "Volodymyr Zelenskyy",
+       "person": true
+      },
+      "schild": {
+       "text": "Wolodymyr Selenskyj",
+       "sub": "Präsident der Ukraine",
+       "land": "UA"
+      }
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "40 Minuten telefoniert",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Владимир Путин (17-04-2024).jpg",
+     "query": "Vladimir Putin 2024",
+     "person": true
+    },
+    "source": "Quellen: TASS, CBS News",
+    "beats": [
+     {
+      "say": "Gestern telefonierten Trump und Putin 40 Minuten.",
+      "stage": 0,
+      "ort": {
+       "land": "RU"
+      },
+      "wichtig": "telefonierten",
+      "foto": {
+       "commons": "File:Vladimir Putin (2018-03-01) 03 (cropped).jpg",
+       "query": "Vladimir Putin 2018",
+       "person": true
+      },
+      "schild": {
+       "text": "Wladimir Putin",
+       "sub": "Russlands Präsident",
+       "land": "RU"
+      }
+     },
+     {
+      "say": "Danach schreibt Trump von einem starken Gefühl, Putin wolle den Krieg beenden.",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "wichtig": "krieg beenden",
+      "foto": {
+       "wiki": "Oval Office",
+       "query": "Oval Office"
+      }
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Massiv angegriffen",
+    "media": {
+     "kind": "photo",
+     "wiki": "Majdan Nesaleschnosti",
+     "query": "Maidan Nezalezhnosti"
+    },
+    "source": "Quellen: AP, CBS News",
+    "beats": [
+     {
+      "say": "Doch in der Nacht davor hat Russland die Ukraine massiv angegriffen.",
+      "stage": 0,
+      "ort": {
+       "land": "UA"
+      },
+      "wichtig": "massiv angegriffen",
+      "foto": {
+       "commons": "File:Maidan Nezalezhnosti view.jpg",
+       "query": "Maidan Nezalezhnosti Kyiv"
+      }
+     },
+     {
+      "say": "Laut Selenskyj hatten Hunderttausende Haushalte keinen Strom.",
+      "stage": 0,
+      "ort": {
+       "land": "UA"
+      },
+      "wichtig": "keinen strom",
+      "foto": {
+       "wiki": "Freileitung",
+       "query": "power line pylon"
+      }
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Keine einzige Minute",
+    "media": {
+     "kind": "photo",
+     "wiki": "Wolodymyr Selenskyj",
+     "query": "Volodymyr Zelenskyy",
+     "person": true
+    },
+    "source": "Quellen: Salzburger Nachrichten, Tagesspiegel",
+    "beats": [
+     {
+      "say": "Selenskyj sagt, Putin wolle keine einzige Minute Erleichterung zulassen.",
+      "stage": 0,
+      "ort": {
+       "land": "UA"
+      },
+      "wichtig": "keine einzige minute",
+      "foto": {
+       "wiki": "Wolodymyr Selenskyj",
+       "query": "Volodymyr Zelenskyy",
+       "person": true
+      }
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Waffenruhe seit gestern Abend",
+    "media": {
+     "kind": "photo",
+     "wiki": "Moskauer Kreml",
+     "query": "Moscow Kremlin"
+    },
+    "source": "Quellen: ZDFheute, Reuters",
+    "beats": [
+     {
+      "say": "Seit gestern Abend gilt eine Waffenruhe.",
+      "stage": 0,
+      "ort": {
+       "land": "UA"
+      },
+      "wichtig": "waffenruhe",
+      "foto": {
+       "wiki": "Mutter-Heimat-Statue (Kiew)",
+       "query": "Motherland Monument Kyiv"
+      }
+     },
+     {
+      "say": "Doch Moskau wirft Kiew Verstöße vor.",
+      "stage": 0,
+      "ort": {
+       "land": "RU"
+      },
+      "wichtig": "verstöße",
+      "foto": {
+       "wiki": "Moskauer Kreml",
+       "query": "Moscow Kremlin"
+      }
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Glaubst du, dass Putin Frieden will?",
+    "lines": [
+     "Quellen: TASS, Reuters, AP, CBS News, ZDFheute, Tagesspiegel, Salzburger Nachrichten",
+     "Stand: Donnerstagmittag",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Glaubst du, dass Putin Frieden will?",
+      "stage": 0,
+      "ort": {
+       "land": "UA"
+      },
+      "wichtig": "frieden"
+     },
+     {
+      "say": "Folg uns, dann bleibst du informiert.",
+      "stage": 0,
+      "ort": {
+       "land": "UA"
+      },
+      "wichtig": "folg"
+     }
+    ]
+   }
+  ]
+ },
+ "stil": "pinnwand",
+ "faktencheck": {
+  "ok": true,
+  "probleme": [
+   "Hinweis, nicht blockierend: Szene 2 nennt die 40 Minuten ohne Zuschreibung (Sprechtext und Bildtext). Laut Fakt 1 stammt die Angabe von Kremlberater Uschakow. TASS steht im Feld source, und in den Fakten widerspricht ihr niemand."
+  ],
+  "agent": "unabhaengig"
+ },
+ "faktencheck_erste_runde": "nicht ok (Fakt 4 ohne Zuschreibung an Selenskyj), behoben, danach Nachprüfung",
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 1: Satz 1 Foto -> ok",
+  "Szene 1: Satz 2 Foto -> ok",
+  "Szene 2: Satz 1 Foto -> ok",
+  "Szene 2: Satz 2 Foto -> ok",
+  "Szene 3: Satz 1 Foto -> ok",
+  "Szene 3: Satz 2 Foto -> ok",
+  "Szene 4: Satz 1 Foto -> ok",
+  "Szene 5: Satz 1 Foto -> ok",
+  "Szene 5: Satz 2 Foto -> ok",
+  "  Commons Versuch 1: HTTP Error 429: Too Many Requests",
+  "  Commons Versuch 1: {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A"
+ ],
+ "stimme": "Google",
+ "cover_ms": 1300,
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [],
+  "werte": {
+   "dauer": 28.7,
+   "groesse_mb": 30.8,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.7,
+   "spitze_dbfs": -4.3,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.86
+  }
+ },
+ "render": {
+  "run_id": "52953005945",
+  "artifact": "reels-72",
+  "ts": "2026-12-31T11:07:36+00:00"
+ },
+ "sichtkontrolle": {
+  "ok": true,
+  "probleme": [],
+  "durch": "claude",
+  "ts": "2026-12-31T11:08:37+00:00"
+ },
+ "gepostet": {
+  "media_id": "18105066365082429",
+  "ts": "2026-12-31T11:15:41+00:00",
+  "permalink": "https://www.instagram.com/reel/DhnGMXlsgzR/",
+  "timestamp": "2026-12-31T11:15:33+0000"
+ }
+}

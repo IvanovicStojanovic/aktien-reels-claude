@@ -1,0 +1,415 @@
+{
+ "id": "2027-01-01-trump-iran",
+ "company": "Trump und der Iran",
+ "bereich": "news",
+ "reihe": "erklaert",
+ "urgency": "HEUTE",
+ "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+ "themen_tokens": [
+  "ölprei",
+  "steigt",
+  "trump",
+  "iran",
+  "angriff",
+  "ufnahm",
+  "erwägung",
+  "wiederauf"
+ ],
+ "intern": "Interessant: Trump handelt, Teheran antwortet scharf, der Ölpreis springt.",
+ "gespraech": "Trump erwägt Berichten zufolge neue Großangriffe auf den Iran. Der Ölpreis springt, und Teheran nennt sich kriegsbereit.",
+ "folge": null,
+ "experiment": null,
+ "muster": {
+  "person": "Donald Trump",
+  "thema": "neue Angriffe auf den Iran",
+  "reaktion": "Teheran warnt, man sei bereit für den Krieg"
+ },
+ "caption": "Donald Trump denkt offenbar über neue Angriffe auf den Iran nach. Am Mittwoch ging es in Florida um militärische Optionen. In der Silvesternacht sagte er, unmittelbar stehe nichts bevor, aber der Iran benehme sich schlecht.\n\nSchon am Donnerstag warnte Irans Außenminister Abbas Araghtschi, man solle sein Land nicht bedrohen. Der Iran sei bereit für den Krieg, mehr als je zuvor. Der Ölpreis stieg am Donnerstag um mehr als fünf Prozent.\n\nGreift Trump den Iran wieder an? Schreib es in die Kommentare und folge uns für das nächste Update.\n\nQuellen: AFP, Reuters, Tagesspiegel, Times of Israel, ynet, ADAC\nStand: Freitagmorgen. Mit KI erstellt.\nTitelbild: Foto von Daniel Torok · Public domain · Wikimedia Commons\n\n#news #trump #iran #politik #geopolitik #ölpreis #usa",
+ "erster_kommentar": "Was könnte die USA und den Iran wieder an einen Tisch bringen?",
+ "story": {
+  "text": "Trump, der Iran und eine klare *Warnung*.",
+  "land": "IR"
+ },
+ "titelbild": {
+  "zeilen": [
+   "NEUE ANGRIFFE",
+   "AUF DEN *IRAN*?"
+  ],
+  "land": [
+   "US",
+   "IR"
+  ],
+  "person": true,
+  "foto": {
+   "wiki": "Donald Trump",
+   "query": "Donald Trump",
+   "person": true,
+   "kind": "photo"
+  }
+ },
+ "facts": [
+  {
+   "kind": "einordnung",
+   "text": "Trump erwägt Medienberichten zufolge eine neue Welle großer Angriffe auf den Iran. Am Mittwoch, 30. Dezember 2026, ging es bei einem Treffen in Mar-a-Lago in Florida mit seinen wichtigsten Sicherheitsberatern um militärische Optionen. Eine Entscheidung ist nicht gefallen.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/internationales/brennende-tanker-in-der-strasse-von-hormus-trump-erwagt-offenbar-neue-angriffe-gegen-den-iran-16471070.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.freemalaysiatoday.com/category/world/2027/01/01/trump-says-no-attacks-imminent-but-iran-is-misbehaving",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.ynetnews.com/article/h1teo5eg7l",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Trump sagt am Silvesterabend in Mar-a-Lago zu Reportern: „Nothing imminent but Iran is misbehaving.“ (Unmittelbar steht nichts bevor, aber der Iran benimmt sich schlecht.) In Deutschland war es da schon Neujahrsnacht.",
+   "sources": [
+    {
+     "url": "https://www.freemalaysiatoday.com/category/world/2027/01/01/trump-says-no-attacks-imminent-but-iran-is-misbehaving",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.ynetnews.com/article/h1teo5eg7l",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.timesofisrael.com/liveblog_entry/trump-says-nothing-imminent-planned-against-iran-even-though-its-misbehaving/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Irans Außenminister Abbas Araghtschi sagt am 31. Dezember 2026: „Do not threaten us. We are ready for war, more ready than any time before.“ (Drohen Sie uns nicht. Wir sind bereit für den Krieg, mehr als je zuvor.) Ein neuer Angriff könne die ganze Region gefährden.",
+   "sources": [
+    {
+     "url": "https://www.ynetnews.com/article/h1teo5eg7l",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/internationales/brennende-tanker-in-der-strasse-von-hormus-trump-erwagt-offenbar-neue-angriffe-gegen-den-iran-16471070.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Der Ölpreis stieg am Donnerstag, 31. Dezember 2026, nach den Berichten um mehr als fünf Prozent.",
+   "sources": [
+    {
+     "url": "https://www.ynetnews.com/article/h1teo5eg7l",
+     "tier": "B"
+    },
+    {
+     "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Der ADAC nennt den deutlichen Rohölpreisanstieg als einen Grund dafür (zumindest teilweise), dass Benzin und Diesel Ende Dezember 2026 in Deutschland teurer wurden.",
+   "sources": [
+    {
+     "url": "https://www.presseportal.de/pm/7849/6418249",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.ariva.de/news/adac-spritpreise-sind-zum-jahresende-gestiegen-12254304",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Weltlage · USA und Iran",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Kurz erklärt",
+    "accent": "red",
+    "text": "Trump denkt offenbar über *neue Angriffe* auf den Iran nach.",
+    "bg": {
+     "wiki": "Donald Trump",
+     "query": "Donald Trump",
+     "person": true,
+     "kind": "photo"
+    },
+    "source": "Quellen: AFP, Tagesspiegel",
+    "beats": [
+     {
+      "say": "Trump denkt offenbar über neue Angriffe auf den Iran nach.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Donald Trump",
+       "query": "Donald Trump",
+       "person": true
+      },
+      "wichtig": "neue angriffe",
+      "schild": {
+       "text": "Donald Trump",
+       "sub": "US-Präsident"
+      }
+     },
+     {
+      "say": "Und aus dem Iran kommt eine Warnung.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Teheran",
+       "query": "Tehran skyline"
+      },
+      "wichtig": "warnung"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Militärische Optionen",
+    "media": {
+     "wiki": "Mar-a-Lago",
+     "query": "Mar-a-Lago",
+     "kind": "photo"
+    },
+    "source": "Quellen: Reuters, Tagesspiegel",
+    "beats": [
+     {
+      "say": "In Florida ging es offenbar schon um militärische Optionen.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Mar-a-Lago",
+       "query": "Mar-a-Lago"
+      },
+      "wichtig": "militärische optionen",
+      "film": {
+       "vorrat": "zeitungsdruck",
+       "nur": "grund"
+      }
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Der Iran benehme sich schlecht",
+    "media": {
+     "commons": "File:Donald Trump participates in a signing ceremony (2025).jpg",
+     "wiki": "Donald Trump",
+     "query": "Donald Trump",
+     "person": true,
+     "kind": "photo"
+    },
+    "source": "Quellen: AFP, Times of Israel",
+    "beats": [
+     {
+      "say": "In der Silvesternacht sagt Trump, unmittelbar stehe nichts bevor.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Donald Trump participates in a signing ceremony (2025).jpg",
+       "wiki": "Donald Trump",
+       "query": "Donald Trump",
+       "person": true
+      },
+      "wichtig": "nichts"
+     },
+     {
+      "say": "Doch der Iran benehme sich schlecht.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:White House north and south sides.jpg",
+       "query": "White House"
+      },
+      "wichtig": "schlecht",
+      "film": {
+       "vorrat": "zeitungsdruck",
+       "nur": "grund"
+      }
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Bereit für den Krieg",
+    "media": {
+     "commons": "File:COP31 - Abbas Araghchi 06.jpg",
+     "query": "COP31 Abbas Araghchi",
+     "person": true,
+     "kind": "photo"
+    },
+    "source": "Quellen: ynet, Tagesspiegel",
+    "beats": [
+     {
+      "say": "Irans Außenminister warnt, man solle sein Land nicht bedrohen.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:COP31 - Abbas Araghchi 06.jpg",
+       "query": "COP31 Abbas Araghchi",
+       "person": true
+      },
+      "wichtig": "nicht bedrohen",
+      "schild": {
+       "text": "Abbas Araghtschi",
+       "sub": "Außenminister des Iran"
+      }
+     },
+     {
+      "say": "Der Iran sei bereit für den Krieg.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Freiheitsturm (Teheran)",
+       "query": "Azadi Tower"
+      },
+      "wichtig": "krieg"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Der Ölpreis steigt",
+    "media": {
+     "commons": "File:AK Navigator Inbound Golden Gate.jpg",
+     "query": "oil tanker ship",
+     "kind": "photo"
+    },
+    "source": "Quellen: ynet, ADAC",
+    "beats": [
+     {
+      "say": "Der Ölpreis steigt um mehr als fünf Prozent.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:AK Navigator Inbound Golden Gate.jpg",
+       "query": "oil tanker ship"
+      },
+      "wichtig": "ölpreis"
+     },
+     {
+      "say": "Auch Tanken könnte teurer werden.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Hückeswagen - Peterstraße - bft 04 ies.jpg",
+       "query": "Tankstelle"
+      },
+      "wichtig": "teurer",
+      "film": {
+       "vorrat": "berlin-strassen",
+       "nur": "grund"
+      }
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Greift Trump wieder an?",
+    "bg": {
+     "commons": "File:White House north and south sides.jpg",
+     "query": "White House",
+     "kind": "photo"
+    },
+    "lines": [
+     "Quellen: AFP, Reuters, Tagesspiegel, Times of Israel, ynet, ADAC",
+     "Stand: Freitagmorgen",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Greift Trump wieder an?",
+      "stage": 0,
+      "foto": {
+       "commons": "File:White House north and south sides.jpg",
+       "query": "White House"
+      },
+      "wichtig": "wieder",
+      "film": {
+       "vorrat": "zeitungsdruck",
+       "nur": "grund"
+      }
+     },
+     {
+      "say": "Folg uns, dann erfährst du mehr.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Teheran",
+       "query": "Tehran skyline"
+      },
+      "wichtig": "folg"
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "probleme": [],
+  "agent": "unabhaengig"
+ },
+ "faktencheck_erste_runde": "nicht ok (Adressat der Warnung und Reihenfolge der Aussagen nicht belegt), behoben, danach Nachprüfung",
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 1: Satz 1 Foto -> ok",
+  "Szene 1: Satz 2 Foto -> ok",
+  "Szene 2: Satz 1 Foto -> ok",
+  "Szene 3: Satz 1 Foto -> ok",
+  "Szene 3: Satz 2 Foto -> ok",
+  "Szene 4: Satz 1 Foto -> ok",
+  "Szene 4: Satz 2 Foto -> ok",
+  "Szene 5: Satz 1 Foto -> ok",
+  "Szene 5: Satz 2 Foto -> ok",
+  "Szene 6: Satz 1 Foto -> ok",
+  "Szene 6: Satz 2 Foto -> ok",
+  "Szene 2: Satz 1 Film -> ok",
+  "Szene 3: Satz 2 Film -> ok",
+  "Szene 5: Satz 2 Film -> ok",
+  "Szene 6: Satz 1 Film -> ok"
+ ],
+ "stimme": "Google",
+ "cover_ms": 5040,
+ "titelbild_tag": "2027-01-01",
+ "titelbild_datei": "drafts/2027-01-01-trump-iran_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Sehr schnell gesprochen: 'Der Iran sei bereit für den Krieg.…' (4.0 Wörter/s)"
+  ],
+  "werte": {
+   "dauer": 26.6,
+   "groesse_mb": 33.9,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.8,
+   "spitze_dbfs": -4.2,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 3.09
+  }
+ },
+ "render": {
+  "run_id": "53089222785",
+  "artifact": "reels-76",
+  "ts": "2027-01-01T04:38:51+00:00"
+ },
+ "sichtkontrolle": {
+  "ok": true,
+  "probleme": [],
+  "durch": "claude",
+  "ts": "2027-01-01T04:39:39+00:00"
+ },
+ "gepostet": {
+  "media_id": "18029505311955339",
+  "ts": "2027-01-01T13:41:45+00:00",
+  "permalink": "https://www.instagram.com/reel/Dhp7rT1vYjS/",
+  "timestamp": "2027-01-01T13:41:36+0000"
+ }
+}

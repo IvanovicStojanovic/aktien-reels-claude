@@ -1,0 +1,434 @@
+{
+ "id": "2026-12-30-merz-mehrwertsteuer",
+ "company": "Merz und die Mehrwertsteuer",
+ "bereich": "news",
+ "reihe": "erklaert",
+ "urgency": "HEUTE",
+ "heikel": null,
+ "themen_tokens": [
+  "wirtschaf",
+  "höher",
+  "sweis",
+  "hält",
+  "steu",
+  "steuererh",
+  "trug",
+  "vermeidba",
+  "mehrwerts",
+  "merz"
+ ],
+ "intern": "Interessant: Steuerstreit, der jeden Einkauf betrifft, mit Merz, Klingbeil und neuer Aussage eines Wirtschaftsweisen.",
+ "gespraech": "Merz schließt eine höhere Mehrwertsteuer nicht aus, SPD-Politiker halten dagegen, und heute nennt der Wirtschaftsweise Truger höhere Steuern kaum vermeidbar.",
+ "folge": null,
+ "experiment": null,
+ "muster": {
+  "person": "Friedrich Merz",
+  "thema": "höhere Mehrwertsteuer",
+  "reaktion": "SPD-Politiker lehnen eine Erhöhung ab"
+ },
+ "caption": "Friedrich Merz schließt eine höhere Mehrwertsteuer nicht aus. Im Podcast „Machtwechsel“ sagte der Kanzler vergangene Woche auf die Frage danach, er wisse nicht, was im nächsten Jahr noch auf uns zukommt. Beschlossen ist nichts.\n\nSPD-Politiker Sebastian Roloff nennt eine Erhöhung das falsche Signal. Finanzminister Lars Klingbeil (SPD) sagte schon im März, das sei nicht sein Weg.\n\nAm Mittwoch legte der Wirtschaftsweise Achim Truger nach: Ohne eine höhere Einkommensteuer oder Mehrwertsteuer werde es kaum gehen. Die Mehrwertsteuer treffe kleine Einkommen aber überproportional.\n\nWo würdest du ansetzen: Steuern rauf oder Ausgaben runter?\n\nQuellen: Podcast „Machtwechsel“, Tagesspiegel, dpa, Augsburger Allgemeine, t-online, Umsatzsteuergesetz\nStand: Mittwochnachmittag. Mit KI erstellt.\nTitelbild: Foto von European People's Party · CC BY 2.0 · Wikimedia Commons\n\n#news #politik #merz #mehrwertsteuer #steuern #klingbeil #deutschland",
+ "erster_kommentar": "Bei welchem Einkauf würdest du eine höhere Mehrwertsteuer am meisten merken?",
+ "story": {
+  "text": "Wird dein Einkauf bald *teurer*?",
+  "land": "DE"
+ },
+ "titelbild": {
+  "zeilen": [
+   "MEHRWERTSTEUER",
+   "BALD *HÖHER?*"
+  ],
+  "land": [
+   "DE"
+  ],
+  "person": true,
+  "foto": {
+   "kind": "photo",
+   "commons": "File:Friedrich Merz, EPP Political Assembly, 04-05 May, Munich (cropped).jpg",
+   "query": "Friedrich Merz",
+   "wiki": "Friedrich Merz",
+   "person": true
+  }
+ },
+ "facts": [
+  {
+   "kind": "einordnung",
+   "text": "Bundeskanzler Friedrich Merz (CDU) schließt eine höhere Mehrwertsteuer nicht aus. Im Podcast „Machtwechsel“ (22. Dezember 2026) antwortete er auf die Frage, ob er eine Erhöhung ausschließen könne: „Ich weiß nicht, was im nächsten Jahr alles noch auf uns zukommt“. Beschlossen ist keine Erhöhung.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/politik/dpa-milliardenlucken-im-haushalt-wirtschaftsweiser-halt-steuererhohungen-fur-unvermeidbar-16464850.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://aktiencheck.de/artikel/mehrwertsteuer-merz-spd-haushaltsloch-2028-konsumaktien-dax",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.echo24.de/welt/mehrwertsteuer-erhoehung-das-bedeutet-sie-fuer-verbraucher-zr-94652294.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/politik/letzter-ausweg-angesichts-des-haushaltslochs-merz-lasst-hohere-mehrwertsteuer-offen--widerstand-aus-der-spd-16459600.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Der Regelsatz der Mehrwertsteuer (Umsatzsteuer) beträgt 19 Prozent, für bestimmte Waren gilt ein ermäßigter Satz von 7 Prozent.",
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/ustg_1980/__12.html",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.netz-trends.de/merz-mehrwertsteuer-regelsatz-dezember-2026/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Aus der SPD kommt Widerstand: Sebastian Roloff, wirtschaftspolitischer Sprecher der SPD-Fraktion, sagt, eine Erhöhung wäre „in jeder Hinsicht das falsche Signal“. Auch der SPD-Finanzpolitiker Parsa Marvi will keine Erhöhung der Mehrwertsteuer.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/politik/letzter-ausweg-angesichts-des-haushaltslochs-merz-lasst-hohere-mehrwertsteuer-offen--widerstand-aus-der-spd-16459600.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://aktiencheck.de/artikel/mehrwertsteuer-merz-spd-haushaltsloch-2028-konsumaktien-dax",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Bundesfinanzminister Lars Klingbeil (SPD) lehnte eine höhere Mehrwertsteuer im März 2026 ab: „Zur Mehrwertsteuer kann ich heute nur sagen: Mein Weg ist es nicht.“",
+   "sources": [
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/parteien/id_101190260/reformpaket-lars-klingbeil-spd-macht-klare-ansage-zur-mehrwertsteuer.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://aktiencheck.de/artikel/mehrwertsteuer-merz-spd-haushaltsloch-2028-konsumaktien-dax",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Ab dem Jahr 2028 gibt es im Bundeshaushalt große Löcher, es fehlen Milliarden (für 2028 mindestens 26 Milliarden Euro laut Tagesspiegel).",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/politik/letzter-ausweg-angesichts-des-haushaltslochs-merz-lasst-hohere-mehrwertsteuer-offen--widerstand-aus-der-spd-16459600.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101596932/-wirtschaftsweiser-truger-steuererhoehungen-kaum-vermeidbar.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/politik/dpa-milliardenlucken-im-haushalt-wirtschaftsweiser-halt-steuererhohungen-fur-unvermeidbar-16464850.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Der Wirtschaftsweise Achim Truger hält Steuererhöhungen für kaum vermeidbar (Interview der Augsburger Allgemeinen, dpa vom Mittwoch, 30. Dezember 2026). Ohne eine Erhöhung von Einkommensteuer oder Mehrwertsteuer werde es „kaum gehen“. Bei der Mehrwertsteuer würden die kleinen Einkommen überproportional getroffen, also besonders stark, „was natürlich ungerecht ist“.",
+   "sources": [
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101596932/-wirtschaftsweiser-truger-steuererhoehungen-kaum-vermeidbar.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/politik/dpa-milliardenlucken-im-haushalt-wirtschaftsweiser-halt-steuererhohungen-fur-unvermeidbar-16464850.html",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Politik · Steuern",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Kurz erklärt",
+    "accent": "red",
+    "text": "Merz schließt eine höhere *Mehrwertsteuer* nicht aus.",
+    "bg": {
+     "kind": "photo",
+     "commons": "File:Friedrich Merz, EPP Political Assembly, 04-05 May, Munich (cropped).jpg",
+     "query": "Friedrich Merz",
+     "wiki": "Friedrich Merz",
+     "person": true
+    },
+    "source": "Quellen: Podcast „Machtwechsel“, Tagesspiegel",
+    "beats": [
+     {
+      "say": "Merz schließt eine höhere Mehrwertsteuer nicht aus.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Friedrich Merz, EPP Political Assembly, 04-05 May, Munich (cropped).jpg",
+       "query": "Friedrich Merz",
+       "wiki": "Friedrich Merz",
+       "person": true
+      },
+      "film": {
+       "commons": "File:Conversation with Friedrich Merz, Leader of the Opposition, Federal Assembly of Germany - Davos 2025.webm",
+       "ab": 93.6,
+       "person": true
+      },
+      "wichtig": "mehrwertsteuer",
+      "schild": {
+       "text": "Friedrich Merz",
+       "sub": "Bundeskanzler, CDU"
+      }
+     },
+     {
+      "say": "Doch aus der SPD kommt Widerstand.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Berlin Reichstag BW 1.jpg",
+       "query": "Reichstag Berlin"
+      },
+      "film": {
+       "vorrat": "berlin-mitte",
+       "nur": "grund"
+      },
+      "wichtig": "widerstand"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Was noch auf uns zukommt",
+    "media": {
+     "kind": "photo",
+     "commons": "File:2024-08-21 Event, CDU, Wahlkampf mit Friedrich Merz in Erfurt 2024 STP 3111 by Stepro.jpg",
+     "query": "Friedrich Merz",
+     "person": true
+    },
+    "source": "Quellen: Podcast „Machtwechsel“, dpa, Umsatzsteuergesetz",
+    "beats": [
+     {
+      "say": "Er wisse nicht, was noch auf uns zukommt, sagt er.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:2024-08-21 Event, CDU, Wahlkampf mit Friedrich Merz in Erfurt 2024 STP 3111 by Stepro.jpg",
+       "query": "Friedrich Merz",
+       "person": true
+      },
+      "film": {
+       "commons": "File:Conversation with Friedrich Merz, Leader of the Opposition, Federal Assembly of Germany - Davos 2025.webm",
+       "ab": 161,
+       "person": true
+      },
+      "wichtig": "auf uns zukommt"
+     },
+     {
+      "say": "Heute liegt der normale Satz bei 19 Prozent.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Euro coins in hand.jpg",
+       "query": "Euro coins hand"
+      },
+      "wichtig": "19 prozent",
+      "zahl": "19 %"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Das falsche Signal",
+    "media": {
+     "kind": "photo",
+     "wiki": "Lars Klingbeil",
+     "query": "Lars Klingbeil",
+     "person": true
+    },
+    "source": "Quellen: Tagesspiegel, t-online",
+    "beats": [
+     {
+      "say": "SPD-Politiker Roloff nennt eine Erhöhung das falsche Signal.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Bundestag Plenarsaal 24.06.2023 2.jpg",
+       "query": "Bundestag Plenarsaal"
+      },
+      "film": {
+       "vorrat": "berlin-museum",
+       "nur": "grund"
+      },
+      "wichtig": "falsche signal"
+     },
+     {
+      "say": "Finanzminister Klingbeil sagte im März, das sei nicht sein Weg.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Lars Klingbeil",
+       "query": "Lars Klingbeil",
+       "person": true
+      },
+      "film": {
+       "vorrat": "zeitungsdruck",
+       "nur": "grund"
+      },
+      "wichtig": "nicht sein weg"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Ab 2028 fehlen Milliarden",
+    "media": {
+     "kind": "photo",
+     "commons": "File:20 Euro banknotes.jpg",
+     "query": "Euro banknotes"
+    },
+    "source": "Quellen: dpa, Augsburger Allgemeine",
+    "beats": [
+     {
+      "say": "Aber ab 2028 fehlen im Haushalt Milliarden.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:20 Euro banknotes.jpg",
+       "query": "Euro banknotes"
+      },
+      "film": {
+       "vorrat": "berlin-hochhaus",
+       "nur": "grund"
+      },
+      "wichtig": "milliarden"
+     },
+     {
+      "say": "Der Wirtschaftsweise Truger hält höhere Steuern für kaum vermeidbar.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Euro coins and banknotes.jpg",
+       "query": "euro coins banknotes"
+      },
+      "film": {
+       "vorrat": "berlin-fernsehturm",
+       "nur": "grund"
+      },
+      "wichtig": "kaum vermeidbar"
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Wäre das für dich okay?",
+    "bg": {
+     "kind": "photo",
+     "wiki": "Einkaufswagen",
+     "query": "supermarket shopping cart"
+    },
+    "lines": [
+     "Quellen: Tagesspiegel, dpa, t-online, Umsatzsteuergesetz",
+     "Stand: Mittwochnachmittag",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Wäre das für dich okay?",
+      "stage": 0,
+      "foto": {
+       "wiki": "Einkaufswagen",
+       "query": "supermarket shopping cart"
+      },
+      "film": {
+       "vorrat": "berlin-strassen",
+       "nur": "grund"
+      },
+      "wichtig": "okay"
+     },
+     {
+      "say": "Folg uns, wir bleiben am Steuerstreit dran.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Einkaufswagen",
+       "query": "supermarket shopping cart"
+      },
+      "film": {
+       "vorrat": "berlin-mitte",
+       "nur": "grund"
+      },
+      "wichtig": "folg"
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "geprueft": 6,
+  "probleme": [],
+  "nicht_pruefbar": [
+   "Fakt 1 (Einordnung): Das Podcast-Datum 22. Dezember 2026 und damit \"vergangene Woche\" in der Caption sind nicht belegt. Beide geöffneten Tagesspiegel-Artikel bestätigen Zitat und Podcast \"Machtwechsel\", nennen aber kein Datum. aktiencheck.de und echo24.de wurden wegen des Budgets von 5 WebFetch nicht geöffnet."
+  ],
+  "agent": "unabhaengig"
+ },
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 1: Satz 1 Foto -> ok",
+  "Szene 1: Satz 2 Foto -> ok",
+  "Szene 2: Satz 1 Foto -> ok",
+  "Szene 2: Satz 2 Foto -> ok",
+  "Szene 3: Satz 1 Foto -> ok",
+  "Szene 3: Satz 2 Foto -> ok",
+  "Szene 4: Satz 1 Foto -> ok",
+  "Szene 4: Satz 2 Foto -> ok",
+  "Szene 5: Satz 1 Foto -> ok",
+  "Szene 5: Satz 2 Foto -> ok",
+  "Szene 1: Satz 1 Film -> ok",
+  "Szene 1: Satz 2 Film -> ok",
+  "Szene 2: Satz 1 Film -> ok",
+  "Szene 3: Satz 1 Film -> ok",
+  "Szene 3: Satz 2 Film -> ok",
+  "Szene 4: Satz 1 Film -> ok",
+  "Szene 4: Satz 2 Film -> ok",
+  "Szene 5: Satz 1 Film -> ok",
+  "Szene 5: Satz 2 Film -> ok"
+ ],
+ "stimme": "Google",
+ "cover_ms": 3890,
+ "titelbild_tag": "2026-12-30",
+ "titelbild_datei": "drafts/2026-12-30-merz-mehrwertsteuer_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Sehr schnell gesprochen: 'Er wisse nicht, was noch auf uns zukommt…' (4.3 Wörter/s)"
+  ],
+  "werte": {
+   "dauer": 26.2,
+   "groesse_mb": 33.4,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.8,
+   "spitze_dbfs": -4.3,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 3.06
+  }
+ },
+ "render": {
+  "run_id": "52760684847",
+  "artifact": "reels-68",
+  "ts": "2026-12-30T13:37:31+00:00"
+ },
+ "sichtkontrolle": {
+  "ok": false,
+  "probleme": [
+   "Nicht mehr posten: Bild ist in Ordnung, aber am 31.12. ist kein Platz mehr frei, und ab dem 1.1. stimmen Zeitangaben wie 'im nächsten Jahr' und 'Stand: Mittwochnachmittag' nicht mehr. Thema nur mit neuem Auftrag bringen"
+  ],
+  "durch": "claude",
+  "ts": "2026-12-31T11:01:26+00:00"
+ }
+}
