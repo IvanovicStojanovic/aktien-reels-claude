@@ -1,0 +1,5 @@
+{"szene": "jet_abwurf", "teile": [
+  {"teil": "vorbei", "breite": 1080, "proben": 20},
+  {"teil": "abwurf", "breite": 1080, "proben": 20},
+  {"teil": "fall", "breite": 1080, "proben": 20},
+  {"teil": "einschlag", "breite": 720, "proben": 14}]}

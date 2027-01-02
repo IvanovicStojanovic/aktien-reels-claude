@@ -1,0 +1,99 @@
+name: Filmszene rechnen (nur ansehen)
+# Rechnet eine 3D-Filmszene aus engine/film3d mit Blender auf vielen Rechnern gleichzeitig. Auslöser: geänderte proben/film-*.json.
+# Postet nichts. Das Ergebnis liegt danach ohne Ton als proben/film/<szene>-<teil>.mp4 im selben Zweig.
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["proben/film-*.json"]
+permissions:
+  contents: write
+env:
+  BPY: bpy==5.3.1
+jobs:
+  rauch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    outputs:
+      auftrag: ${{ steps.a.outputs.auftrag }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - id: a
+        run: |
+          f=$(git diff --name-only --diff-filter=AM HEAD~1 -- 'proben/film-*.json' | head -1)
+          echo "auftrag=$(python3 -c "import json,sys; print(json.dumps(json.load(open(sys.argv[1]))))" "$f")" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        id: c
+        with:
+          path: /tmp/explosion
+          key: explosion-150-${{ hashFiles('engine/film3d/explosion.py') }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - if: steps.c.outputs.cache-hit != 'true'
+        run: |
+          pip install -q "$BPY" scipy
+          python engine/film3d/explosion.py /tmp/explosion 150 78
+  bilder:
+    needs: rauch
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      matrix:
+        n: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with:
+          path: /tmp/explosion
+          key: explosion-150-${{ hashFiles('engine/film3d/explosion.py') }}
+          fail-on-cache-miss: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - env:
+          AUFTRAG: ${{ needs.rauch.outputs.auftrag }}
+          N: ${{ matrix.n }}
+        run: |
+          pip install -q "$BPY" scipy
+          python - <<'P' > /tmp/liste
+          import json, os
+          a = json.loads(os.environ["AUFTRAG"])
+          for t in a["teile"]:
+              print(a["szene"], t["teil"], t.get("breite", 720), t.get("proben", 20))
+          P
+          while read -r szene teil breite proben; do
+            python "engine/film3d/$szene.py" "$teil" "bilder/$teil" "$N" 9999 18 --breite "$breite" --proben "$proben" < /dev/null | grep BILD || true
+          done < /tmp/liste
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bilder-${{ matrix.n }}
+          path: bilder
+          retention-days: 3
+  film:
+    needs: [rauch, bilder]
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: bilder
+          merge-multiple: true
+      - env:
+          AUFTRAG: ${{ needs.rauch.outputs.auftrag }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          szene=$(python3 -c "import json,os; print(json.loads(os.environ['AUFTRAG'])['szene'])")
+          mkdir -p proben/film
+          for d in bilder/*/; do
+            t=$(basename "$d")
+            echo "$t: $(ls "$d" | wc -l) Bilder"
+            ffmpeg -y -loglevel error -framerate 30 -pattern_type glob -i "$d*.jpg" -c:v libx264 -preset slow -crf 13 -pix_fmt yuv420p "proben/film/$szene-$t.mp4"
+          done
+          git config user.name "aktien-reels-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add proben/film
+          git commit -q -m "Filmszene gerechnet" || exit 0
+          git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME"
