@@ -466,5 +466,49 @@
   "probleme": [],
   "agent": "unabhaengig"
  },
- "faktencheck_erste_runde": "nicht ok (Himmelsrichtung Riad, Treffen nicht als vermutet erkennbar, Objekt Teheran irreführend), behoben, danach Nachprüfung ok"
+ "faktencheck_erste_runde": "nicht ok (Himmelsrichtung Riad, Treffen nicht als vermutet erkennbar, Objekt Teheran irreführend), behoben, danach Nachprüfung ok",
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 1: Satz 1 Foto -> ok",
+  "Szene 2: Satz 1 Foto -> ok",
+  "Szene 3: Satz 1 Foto -> ok",
+  "Szene 3: Satz 2 Foto -> ok",
+  "Szene 3: Satz 3 Foto -> ok",
+  "Szene 4: Satz 2 Foto -> ok",
+  "Szene 5: Satz 1 Foto -> ok",
+  "Szene 5: Satz 2 Foto -> ok"
+ ],
+ "stimme": "Google",
+ "cover_ms": 4290,
+ "titelbild_tag": "2027-01-02",
+ "titelbild_datei": "drafts/2027-01-02-trump-chamenei_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Sehr schnell gesprochen: 'Und wie sicher ist sich Trump?…' (3.9 Wörter/s); 'In ein bis zwei Tagen will er Klarheit h…' (3.9 Wörter/s); 'Und es wird noch heikler.…' (3.8 Wörter/s)"
+  ],
+  "werte": {
+   "dauer": 43.1,
+   "groesse_mb": 55.3,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.6,
+   "spitze_dbfs": -4.2,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 3.23
+  }
+ },
+ "render": {
+  "run_id": "53248323828",
+  "artifact": "reels-80",
+  "ts": "2027-01-02T04:33:25+00:00"
+ }
 }
