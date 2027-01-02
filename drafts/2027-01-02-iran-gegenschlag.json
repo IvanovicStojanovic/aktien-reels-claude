@@ -695,5 +695,43 @@
   "nicht_pruefbar": [],
   "agent": "unabhaengig"
  },
- "faktencheck_erste_runde": "nicht ok (Bedingung der Drohung, Grund für den Hafenstopp, Aussage der Revolutionsgarden), behoben, zweite Runde ok"
+ "faktencheck_erste_runde": "nicht ok (Bedingung der Drohung, Grund für den Hafenstopp, Aussage der Revolutionsgarden), behoben, zweite Runde ok",
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 1: Satz 1 Foto -> ok"
+ ],
+ "stimme": "Google",
+ "stil_benutzt": "geo",
+ "cover_ms": 4830,
+ "titelbild_tag": "",
+ "titelbild_datei": "drafts/2027-01-02-iran-gegenschlag_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Sehr schnell gesprochen: 'Die Lufthansa fliegt bis Montag weder na…' (3.7 Wörter/s); 'Und wie lange geht das noch?…' (4.7 Wörter/s); 'Wer kann das noch stoppen?…' (4.1 Wörter/s)"
+  ],
+  "werte": {
+   "dauer": 48.2,
+   "groesse_mb": 57.5,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.8,
+   "spitze_dbfs": -4.2,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 3.36
+  }
+ },
+ "render": {
+  "run_id": "53333132096",
+  "artifact": "reels-84",
+  "ts": "2027-01-02T17:44:42+00:00"
+ }
 }

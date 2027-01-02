@@ -659,5 +659,24 @@
    "natan",
    "isfaha"
   ]
+ },
+ {
+  "company": "Iran schlägt zurück",
+  "date": "2027-01-02",
+  "ts": "2027-01-02T17:44:42+00:00",
+  "id": "2027-01-02-iran-gegenschlag",
+  "status": "entwurf",
+  "urgency": "HEUTE",
+  "media_id": null,
+  "bereich": "news",
+  "tokens": [
+   "iran",
+   "golf",
+   "gegenangriff",
+   "saudi",
+   "katar",
+   "kuwait",
+   "dubai"
+  ]
  }
 ]
