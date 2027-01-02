@@ -1,0 +1,51 @@
+[
+{
+"name": "1_Iran_vorher",
+"text": "Vorher. Im Iran liegen Natans, Maschhad, Täbris, Bandar Abbas, Isfahan und Teheran. Der oberste Führer heißt Modschtaba Chamenei. Und Chameneis Außenminister heißt Araghtschi.",
+"ipa": {}
+},
+{
+"name": "1_Iran_nachher",
+"text": "Nachher. Im Iran liegen Natans, Maschhad, Täbris, Bandar Abbas, Isfahan und Teheran. Der oberste Führer heißt Modschtaba Chamenei. Und Chameneis Außenminister heißt Araghtschi."
+},
+{
+"name": "2_Ukraine_vorher",
+"text": "Vorher. In der Ukraine liegen Charkiw, Cherson, Saporischschja, Lwiw und Mykolajiw. Der Präsident heißt Wolodymyr Selenskyj.",
+"ipa": {}
+},
+{
+"name": "2_Ukraine_nachher",
+"text": "Nachher. In der Ukraine liegen Charkiw, Cherson, Saporischschja, Lwiw und Mykolajiw. Der Präsident heißt Wolodymyr Selenskyj."
+},
+{
+"name": "3_China_vorher",
+"text": "Vorher. In China liegen Shenzhen, Guangzhou, Chongqing, Xiamen und Wuhan. Der Konzern Huawei sitzt in Shenzhen.",
+"ipa": {}
+},
+{
+"name": "3_China_nachher",
+"text": "Nachher. In China liegen Shenzhen, Guangzhou, Chongqing, Xiamen und Wuhan. Der Konzern Huawei sitzt in Shenzhen."
+},
+{
+"name": "4_Israel_und_Nachbarn_vorher",
+"text": "Vorher. In Israel liegen Be’er Scheva, Haifa, Aschkelon und Tel Aviv. Nicht weit weg sind Rafah, Chan Yunis und Dschenin.",
+"ipa": {}
+},
+{
+"name": "4_Israel_und_Nachbarn_nachher",
+"text": "Nachher. In Israel liegen Be’er Scheva, Haifa, Aschkelon und Tel Aviv. Nicht weit weg sind Rafah, Chan Yunis und Dschenin."
+},
+{
+"name": "5_Europa_vorher",
+"text": "Vorher. In Polen liegen Łódź und Rzeszów. In der Slowakei regiert Robert Fico. Und in Ungarn kennt jeder Péter Magyar.",
+"ipa": {}
+},
+{
+"name": "5_Europa_nachher",
+"text": "Nachher. In Polen liegen Łódź und Rzeszów. In der Slowakei regiert Robert Fico. Und in Ungarn kennt jeder Péter Magyar."
+},
+{
+"name": "99_kontrolle",
+"text": "Es geht um Ghom, und um Keschm, und um Ghalibaf, und um Araghtschi, und um Cherson, und um Teheran, und um Jermak."
+}
+]

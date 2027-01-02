@@ -376,6 +376,10 @@ def run(item):
         errors += sprech_lint(item["spec"])
     else:
         warns += sprech_lint(item["spec"])
+    import aussprache
+    e_, w_ = aussprache.pruefen(item)
+    errors += e_
+    warns += w_
     if item["id"][:10] >= (cfg.get("muster") or {}).get("ab", "9999"):
         errors += quellen_lint(item) + muster_lint(item)
     if item["id"][:10] >= (cfg.get("muster") or {}).get("folgen_ab", "9999"):

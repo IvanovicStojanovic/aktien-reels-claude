@@ -21,6 +21,7 @@ Die Stimme liest wie ein Vorleser: Jedes Satzende fällt ab, und das letzte Inha
     - Vor der Auflösung werden die Sätze kürzer (4 bis 7 Wörter), dann folgt die Pause mit "..." und die Pointe.
     - Danach nur noch ein ruhiger Satz, die Frage an die Zuschauer und der Folgen-Hinweis. Nach der Pointe nichts Neues mehr nachschieben.
 12. **Keine Sätze gleicher Länge hintereinander.** Lang, kurz, mittel abwechseln. Drei gleich gebaute Sätze klingen wie eine Liste.
+13. **Namen klingen wie in der Landessprache (Ivan 02.01.2027).** Gilt für Städte und Personen aus jedem Land. Die Namen in `assets/aussprache_namen.json` spricht die Stimme von selbst richtig, auch im Genitiv. Fehlt ein fremder Name, vor dem Abgeben die Lautschrift nachschlagen (`python3 engine/aussprache.py suchen "Name"`, sonst Duden oder eine andere verlässliche Quelle) und im Auftrag als `spec.aussprache` angeben, zum Beispiel `{"Tschassiw Jar": "ˈtʃasiu̯ ˈjar"}`. Nie raten. Dauerhaft wichtige Namen in die Datei eintragen. Feste deutsche Namen wie Moskau, Peking, Kiew und Warschau bleiben deutsch.
 
 Beispiel (Ricarda-Lang-Reel, vorher → nachher):
 - "Ein Witz über Merz." → "Ein Witz über Merz sorgt für Ärger."

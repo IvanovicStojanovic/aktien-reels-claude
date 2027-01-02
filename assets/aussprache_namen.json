@@ -1,0 +1,733 @@
+{
+ "_info": "Name wie im Sprechtext -> Lautschrift (IPA) in der Landessprache. Die Umrechnung auf die Laute der Stimme macht engine/aussprache.py. stimme (selten) = Laute von Hand, wenn die Umrechnung undeutlich klang. quelle: Wikipedia = Lautschrift dort angegeben, hier vereinfacht; Umschrift = aus der amtlichen Schreibweise und den Ausspracheregeln der Sprache abgeleitet. Feste deutsche Namen (Moskau, Peking, Kiew, Warschau, Jerusalem, Damaskus, Bagdad, Hormus) stehen unter deutsch und bleiben, wie sie sind.",
+ "deutsch": [
+  "Moskau",
+  "Peking",
+  "Kiew",
+  "Odessa",
+  "Warschau",
+  "Krakau",
+  "Danzig",
+  "Breslau",
+  "Jerusalem",
+  "Damaskus",
+  "Aleppo",
+  "Bagdad",
+  "Basra",
+  "Mossul",
+  "Beirut",
+  "Gaza",
+  "Kairo",
+  "Amman",
+  "Dubai",
+  "Maskat",
+  "Hormus",
+  "Istanbul",
+  "Ankara",
+  "Izmir",
+  "Athen",
+  "Rom",
+  "Mailand",
+  "Paris",
+  "Straßburg",
+  "London",
+  "Brüssel",
+  "Madrid",
+  "Lissabon",
+  "Kopenhagen",
+  "Stockholm",
+  "Oslo",
+  "Helsinki",
+  "Riga",
+  "Tallinn",
+  "Vilnius",
+  "Prag",
+  "Budapest",
+  "Bukarest",
+  "Belgrad",
+  "Sofia",
+  "Seoul",
+  "Tokio",
+  "Hongkong",
+  "Taipeh",
+  "Shanghai",
+  "Singapur",
+  "Kabul",
+  "Havanna",
+  "Washington",
+  "Florida",
+  "Texas",
+  "Kalifornien",
+  "Berlin",
+  "Hamburg",
+  "München",
+  "Köln",
+  "Frankfurt",
+  "Wien",
+  "Zürich",
+  "Bern",
+  "Deutschland",
+  "USA",
+  "China",
+  "Russland",
+  "Ukraine",
+  "Iran",
+  "Irak",
+  "Israel",
+  "Syrien",
+  "Libanon",
+  "Jemen",
+  "Katar",
+  "Kuwait",
+  "Bahrain",
+  "Oman",
+  "Türkei",
+  "Polen",
+  "Frankreich",
+  "Italien",
+  "Spanien",
+  "Großbritannien",
+  "Kanada",
+  "Mexiko",
+  "Kuba",
+  "Venezuela",
+  "Brasilien",
+  "Japan",
+  "Indien",
+  "Pakistan",
+  "Nordkorea",
+  "Südkorea",
+  "Taiwan",
+  "Grönland",
+  "Finnland",
+  "Norwegen",
+  "Schweden",
+  "Dänemark",
+  "Europa",
+  "Ostsee",
+  "Golf",
+  "New York",
+  "Neu-Delhi",
+  "Straße von Hormus"
+ ],
+ "namen": {
+  "Iran": {
+   "Natans": {
+    "ipa": "næˈtænz",
+    "quelle": "Umschrift"
+   },
+   "Maschhad": {
+    "ipa": "mæʃˈhæd",
+    "quelle": "Wikipedia"
+   },
+   "Täbris": {
+    "ipa": "tæbˈɾiːz",
+    "quelle": "Wikipedia"
+   },
+   "Bandar Abbas": {
+    "ipa": "bænˈdæɾ æbˈbɒːs",
+    "quelle": "Umschrift"
+   },
+   "Isfahan": {
+    "ipa": "esfæˈhɒːn",
+    "quelle": "Wikipedia"
+   },
+   "Fordo": {
+    "ipa": "foɾˈdo",
+    "quelle": "Umschrift"
+   },
+   "Teheran": {
+    "ipa": "tehˈɾɒːn",
+    "quelle": "Wikipedia",
+    "stimme": "teheˈrɔn"
+   },
+   "Ghom": {
+    "ipa": "ɢom",
+    "quelle": "Umschrift"
+   },
+   "Schiras": {
+    "ipa": "ʃiːˈɾɒːz",
+    "quelle": "Wikipedia"
+   },
+   "Buschehr": {
+    "ipa": "buːˈʃehɾ",
+    "quelle": "Umschrift"
+   },
+   "Karadsch": {
+    "ipa": "kæˈɾædʒ",
+    "quelle": "Umschrift"
+   },
+   "Ahvaz": {
+    "ipa": "æhˈvɒːz",
+    "quelle": "Wikipedia"
+   },
+   "Ahwas": {
+    "ipa": "æhˈvɒːz",
+    "quelle": "Wikipedia"
+   },
+   "Kermanschah": {
+    "ipa": "kermɒːnˈʃɒːh",
+    "quelle": "Wikipedia"
+   },
+   "Yazd": {
+    "ipa": "jæzd",
+    "quelle": "Wikipedia"
+   },
+   "Abadan": {
+    "ipa": "ɒːbɒːˈdɒːn",
+    "quelle": "Wikipedia"
+   },
+   "Keschm": {
+    "ipa": "ɢeʃm",
+    "quelle": "Umschrift"
+   },
+   "Charg": {
+    "ipa": "xɒːɾɡ",
+    "quelle": "Umschrift"
+   },
+   "Arak": {
+    "ipa": "æˈɾɒːk",
+    "quelle": "Umschrift"
+   },
+   "Parchin": {
+    "ipa": "pɒːɾˈtʃiːn",
+    "quelle": "Umschrift"
+   },
+   "Chomeini": {
+    "ipa": "xomejˈniː",
+    "quelle": "Wikipedia"
+   },
+   "Chamenei": {
+    "ipa": "xɒːmeneˈiː",
+    "quelle": "Wikipedia"
+   },
+   "Modschtaba": {
+    "ipa": "modʒtæˈbɒː",
+    "quelle": "Umschrift"
+   },
+   "Peseschkian": {
+    "ipa": "pezeʃkiːˈjɒːn",
+    "quelle": "Umschrift"
+   },
+   "Araghtschi": {
+    "ipa": "æɾɒːɢˈtʃiː",
+    "quelle": "Wikipedia"
+   },
+   "Ghalibaf": {
+    "ipa": "ɢɒːliːˈbɒːf",
+    "quelle": "Umschrift"
+   },
+   "Laridschani": {
+    "ipa": "lɒːɾiːdʒɒːˈniː",
+    "quelle": "Wikipedia"
+   },
+   "Raisi": {
+    "ipa": "ræiːˈsiː",
+    "quelle": "Umschrift"
+   },
+   "Pasdaran": {
+    "ipa": "pɒːsdɒːˈɾɒːn",
+    "quelle": "Umschrift"
+   }
+  },
+  "Ukraine": {
+   "Charkiw": {
+    "ipa": "ˈxɑrkiu̯",
+    "quelle": "Wikipedia"
+   },
+   "Cherson": {
+    "ipa": "xerˈsɔn",
+    "quelle": "Wikipedia",
+    "stimme": "xɛʁˈsɔn"
+   },
+   "Saporischschja": {
+    "ipa": "zapoˈrʲiʒʲːa",
+    "quelle": "Wikipedia"
+   },
+   "Dnipro": {
+    "ipa": "dʲnʲiˈprɔ",
+    "quelle": "Wikipedia"
+   },
+   "Lwiw": {
+    "ipa": "ˈlʲʋiu̯",
+    "quelle": "Wikipedia"
+   },
+   "Mykolajiw": {
+    "ipa": "mɪkoˈlajiu̯",
+    "quelle": "Umschrift"
+   },
+   "Pokrowsk": {
+    "ipa": "poˈkrɔu̯sʲk",
+    "quelle": "Umschrift"
+   },
+   "Kramatorsk": {
+    "ipa": "kramaˈtɔrsʲk",
+    "quelle": "Umschrift"
+   },
+   "Bachmut": {
+    "ipa": "baxˈmut",
+    "quelle": "Umschrift"
+   },
+   "Awdijiwka": {
+    "ipa": "au̯ˈdijiu̯ka",
+    "quelle": "Umschrift"
+   },
+   "Mariupol": {
+    "ipa": "marʲiˈupɔlʲ",
+    "quelle": "Wikipedia"
+   },
+   "Donezk": {
+    "ipa": "doˈnɛt͡sʲk",
+    "quelle": "Wikipedia"
+   },
+   "Luhansk": {
+    "ipa": "luˈɦɑnsʲk",
+    "quelle": "Umschrift"
+   },
+   "Sumy": {
+    "ipa": "ˈsumɪ",
+    "quelle": "Umschrift"
+   },
+   "Tschernihiw": {
+    "ipa": "tʃerˈniɦiu̯",
+    "quelle": "Umschrift"
+   },
+   "Poltawa": {
+    "ipa": "pɔɫˈtɑwɑ",
+    "quelle": "Wikipedia"
+   },
+   "Winnyzja": {
+    "ipa": "ˈwinːɪtsʲa",
+    "quelle": "Umschrift"
+   },
+   "Krywyj Rih": {
+    "ipa": "krɪˈwɪj ˈriɦ",
+    "quelle": "Umschrift"
+   },
+   "Butscha": {
+    "ipa": "ˈbutʃa",
+    "quelle": "Umschrift"
+   },
+   "Kupjansk": {
+    "ipa": "ˈkupjansʲk",
+    "quelle": "Umschrift"
+   },
+   "Slowjansk": {
+    "ipa": "sloˈu̯jɑnsʲk",
+    "quelle": "Umschrift"
+   },
+   "Kostjantyniwka": {
+    "ipa": "kostʲanˈtɪniu̯ka",
+    "quelle": "Umschrift"
+   },
+   "Selenskyj": {
+    "ipa": "zeˈlɛnsʲkɪj",
+    "quelle": "Umschrift"
+   },
+   "Jermak": {
+    "ipa": "jerˈmɑk",
+    "quelle": "Umschrift"
+   },
+   "Swyrydenko": {
+    "ipa": "swɪrɪˈdɛnko",
+    "quelle": "Umschrift"
+   },
+   "Sybiha": {
+    "ipa": "sɪˈbiɦa",
+    "quelle": "Umschrift"
+   },
+   "Umjerow": {
+    "ipa": "uˈmjɛrou̯",
+    "quelle": "Umschrift"
+   },
+   "Syrskyj": {
+    "ipa": "ˈsɪrsʲkɪj",
+    "quelle": "Umschrift"
+   }
+  },
+  "Russland": {
+   "Lawrow": {
+    "ipa": "laˈvrof",
+    "quelle": "Umschrift"
+   },
+   "Peskow": {
+    "ipa": "pʲɪˈskof",
+    "quelle": "Umschrift"
+   },
+   "Belgorod": {
+    "ipa": "ˈbʲeɫɡorot",
+    "quelle": "Umschrift"
+   },
+   "Woronesch": {
+    "ipa": "vaˈronʲɪʂ",
+    "quelle": "Umschrift"
+   },
+   "Brjansk": {
+    "ipa": "brʲansk",
+    "quelle": "Umschrift"
+   },
+   "Noworossijsk": {
+    "ipa": "novoraˈsʲijsk",
+    "quelle": "Umschrift"
+   },
+   "Sotschi": {
+    "ipa": "ˈsotɕɪ",
+    "quelle": "Umschrift"
+   },
+   "Medwedew": {
+    "ipa": "mʲɪdˈvʲedʲɪf",
+    "quelle": "Umschrift"
+   },
+   "Belousow": {
+    "ipa": "bʲɪlaˈusof",
+    "quelle": "Umschrift"
+   }
+  },
+  "China": {
+   "Xi Jinping": {
+    "ipa": "ɕi tɕinˈpʰiŋ",
+    "quelle": "Wikipedia"
+   },
+   "Shenzhen": {
+    "ipa": "ʂɛnˈʈʂɛn",
+    "quelle": "Umschrift"
+   },
+   "Guangzhou": {
+    "ipa": "kwɑŋˈʈʂoʊ",
+    "quelle": "Umschrift"
+   },
+   "Chongqing": {
+    "ipa": "ʈʂʰʊŋˈtɕʰiŋ",
+    "quelle": "Umschrift"
+   },
+   "Chengdu": {
+    "ipa": "ʈʂʰɛŋˈtu",
+    "quelle": "Umschrift"
+   },
+   "Wuhan": {
+    "ipa": "uˈxan",
+    "quelle": "Umschrift"
+   },
+   "Hangzhou": {
+    "ipa": "xɑŋˈʈʂoʊ",
+    "quelle": "Umschrift"
+   },
+   "Nanjing": {
+    "ipa": "nanˈtɕiŋ",
+    "quelle": "Umschrift"
+   },
+   "Tianjin": {
+    "ipa": "tʰjɛnˈtɕin",
+    "quelle": "Umschrift"
+   },
+   "Xiamen": {
+    "ipa": "ɕjaˈmɛn",
+    "quelle": "Umschrift"
+   },
+   "Fujian": {
+    "ipa": "fuˈtɕjɛn",
+    "quelle": "Umschrift"
+   },
+   "Xinjiang": {
+    "ipa": "ɕinˈtɕjɑŋ",
+    "quelle": "Umschrift"
+   },
+   "Qingdao": {
+    "ipa": "tɕʰiŋˈtaʊ",
+    "quelle": "Umschrift"
+   },
+   "Li Qiang": {
+    "ipa": "li ˈtɕʰjɑŋ",
+    "quelle": "Umschrift"
+   },
+   "Wang Yi": {
+    "ipa": "wɑŋ ˈi",
+    "quelle": "Umschrift"
+   },
+   "Huawei": {
+    "ipa": "xwaˈweɪ",
+    "quelle": "Wikipedia"
+   },
+   "Xiaomi": {
+    "ipa": "ɕjaʊˈmi",
+    "quelle": "Umschrift"
+   }
+  },
+  "Taiwan": {
+   "Kaohsiung": {
+    "ipa": "kaʊˈɕjʊŋ",
+    "quelle": "Umschrift"
+   },
+   "Lai Ching-te": {
+    "ipa": "laɪ tɕʰiŋˈtɛ",
+    "quelle": "Umschrift"
+   }
+  },
+  "Israel": {
+   "Be’er Scheva": {
+    "ipa": "beˈeʁ ˈʃɛva",
+    "quelle": "Wikipedia"
+   },
+   "Be'er Scheva": {
+    "ipa": "beˈeʁ ˈʃɛva",
+    "quelle": "Wikipedia"
+   },
+   "Beerscheba": {
+    "ipa": "beˈeʁ ˈʃɛva",
+    "quelle": "Wikipedia"
+   },
+   "Aschkelon": {
+    "ipa": "aʃkeˈlɔn",
+    "quelle": "Wikipedia"
+   },
+   "Aschdod": {
+    "ipa": "aʃˈdod",
+    "quelle": "Umschrift"
+   },
+   "Haifa": {
+    "ipa": "ˈχajfa",
+    "quelle": "Wikipedia"
+   },
+   "Dimona": {
+    "ipa": "diˈmɔna",
+    "quelle": "Wikipedia"
+   },
+   "Sderot": {
+    "ipa": "sdeˈʁɔt",
+    "quelle": "Wikipedia"
+   },
+   "Tel Aviv": {
+    "ipa": "tɛl aˈviv",
+    "quelle": "Umschrift"
+   },
+   "Eisenkot": {
+    "ipa": "ˈajzenkot",
+    "quelle": "Wikipedia"
+   },
+   "Lapid": {
+    "ipa": "laˈpid",
+    "quelle": "Umschrift"
+   },
+   "Smotrich": {
+    "ipa": "ˈsmotʁitʃ",
+    "quelle": "Umschrift"
+   },
+   "Ben-Gvir": {
+    "ipa": "bɛn ˈɡviʁ",
+    "quelle": "Umschrift"
+   }
+  },
+  "Arabische Länder": {
+   "Rafah": {
+    "ipa": "ˈrafaħ",
+    "quelle": "Umschrift"
+   },
+   "Chan Yunis": {
+    "ipa": "xaːn ˈjuːnɪs",
+    "quelle": "Umschrift"
+   },
+   "Dschenin": {
+    "ipa": "dʒɪˈniːn",
+    "quelle": "Umschrift"
+   },
+   "Ramallah": {
+    "ipa": "raːmˈaɫɫa",
+    "quelle": "Umschrift"
+   },
+   "Homs": {
+    "ipa": "ħɔmsˁ",
+    "quelle": "Wikipedia"
+   },
+   "Sanaa": {
+    "ipa": "sˤanˈʕaːʔ",
+    "quelle": "Wikipedia"
+   },
+   "Hudaida": {
+    "ipa": "ħuˈdajda",
+    "quelle": "Umschrift"
+   },
+   "Riad": {
+    "ipa": "riˈjaːdˤ",
+    "quelle": "Umschrift"
+   },
+   "Dschidda": {
+    "ipa": "ˈdʒɪdda",
+    "quelle": "Umschrift"
+   },
+   "Doha": {
+    "ipa": "ˈdoːħa",
+    "quelle": "Wikipedia"
+   },
+   "Hisbollah": {
+    "ipa": "ħizbuˈɫaːh",
+    "quelle": "Umschrift"
+   },
+   "Hamas": {
+    "ipa": "ħaˈmaːs",
+    "quelle": "Umschrift"
+   },
+   "Huthi": {
+    "ipa": "ˈħuːθi",
+    "quelle": "Umschrift"
+   },
+   "Huthis": {
+    "ipa": "ˈħuːθiːs",
+    "quelle": "Umschrift"
+   },
+   "al-Scharaa": {
+    "ipa": "aʃ ˈʃaraʕ",
+    "quelle": "Umschrift"
+   },
+   "Nasrallah": {
+    "ipa": "nasˤraˈɫaːh",
+    "quelle": "Umschrift"
+   }
+  },
+  "Türkei": {
+   "Erdoğan": {
+    "ipa": "ˈɛɾdoan",
+    "quelle": "Wikipedia"
+   },
+   "Erdogan": {
+    "ipa": "ˈɛɾdoan",
+    "quelle": "Wikipedia"
+   },
+   "Diyarbakır": {
+    "ipa": "diˈjaɾbakɯɾ",
+    "quelle": "Umschrift"
+   },
+   "Gaziantep": {
+    "ipa": "ɡaːziˈantɛp",
+    "quelle": "Umschrift"
+   },
+   "Incirlik": {
+    "ipa": "indʒiɾˈlik",
+    "quelle": "Wikipedia"
+   },
+   "Imamoğlu": {
+    "ipa": "iˈmaːmoːlu",
+    "quelle": "Umschrift"
+   }
+  },
+  "Polen": {
+   "Łódź": {
+    "ipa": "ˈwut͡ɕ",
+    "quelle": "Wikipedia"
+   },
+   "Lodz": {
+    "ipa": "ˈwut͡ɕ",
+    "quelle": "Wikipedia"
+   },
+   "Rzeszów": {
+    "ipa": "ˈʐɛʂuf",
+    "quelle": "Umschrift"
+   },
+   "Nawrocki": {
+    "ipa": "naˈvrɔtskʲi",
+    "quelle": "Umschrift"
+   },
+   "Sikorski": {
+    "ipa": "ɕiˈkɔrskʲi",
+    "quelle": "Umschrift"
+   }
+  },
+  "Ungarn": {
+   "Orbán": {
+    "ipa": "ˈorbaːn",
+    "quelle": "Wikipedia"
+   },
+   "Orban": {
+    "ipa": "ˈorbaːn",
+    "quelle": "Wikipedia"
+   },
+   "Magyar": {
+    "ipa": "ˈmɒɟɒr",
+    "quelle": "Wikipedia"
+   },
+   "Debrecen": {
+    "ipa": "ˈdɛbrɛt͡sɛn",
+    "quelle": "Wikipedia"
+   }
+  },
+  "Serbien": {
+   "Vučić": {
+    "ipa": "ˈʋutʃitɕ",
+    "quelle": "Umschrift"
+   },
+   "Vucic": {
+    "ipa": "ˈʋutʃitɕ",
+    "quelle": "Umschrift"
+   }
+  },
+  "Tschechien": {
+   "Babiš": {
+    "ipa": "ˈbabɪʃ",
+    "quelle": "Wikipedia"
+   }
+  },
+  "Slowakei": {
+   "Fico": {
+    "ipa": "ˈfitsɔ",
+    "quelle": "Wikipedia"
+   }
+  },
+  "Frankreich": {
+   "Bardella": {
+    "ipa": "baʁdɛˈla",
+    "quelle": "Umschrift"
+   },
+   "Lecornu": {
+    "ipa": "lɛkɔʁˈny",
+    "quelle": "Umschrift"
+   }
+  },
+  "Spanien": {
+   "Sánchez": {
+    "ipa": "ˈsantʃeθ",
+    "quelle": "Umschrift"
+   }
+  },
+  "Großbritannien": {
+   "Starmer": {
+    "ipa": "ˈstaːmə",
+    "quelle": "Wikipedia"
+   }
+  },
+  "Niederlande": {
+   "Rutte": {
+    "ipa": "ˈrʏtə",
+    "quelle": "Wikipedia"
+   }
+  },
+  "Korea": {
+   "Pjöngjang": {
+    "ipa": "pʰjɔŋˈjaŋ",
+    "quelle": "Wikipedia"
+   },
+   "Lee Jae-myung": {
+    "ipa": "iː tɕɛˈmjɔŋ",
+    "quelle": "Umschrift"
+   },
+   "Kim Jong-un": {
+    "ipa": "kiːm tɕɔŋˈʊn",
+    "quelle": "Wikipedia"
+   }
+  },
+  "Japan": {
+   "Takaichi": {
+    "ipa": "takaˈitɕi",
+    "quelle": "Umschrift"
+   }
+  },
+  "Lateinamerika": {
+   "Maduro": {
+    "ipa": "maˈduɾo",
+    "quelle": "Wikipedia"
+   },
+   "Milei": {
+    "ipa": "miˈlej",
+    "quelle": "Wikipedia"
+   }
+  }
+ }
+}
