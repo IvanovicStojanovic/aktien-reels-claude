@@ -85,6 +85,11 @@ Geht vor allen anderen Regeln zu Themenwahl, Hook und Zuschreibung, hier, im Ski
 - Eilmeldungen gehen sofort online, auch nachts (Ivan, 02.01.2027: "die leben von Aktualität"): Ruhezeit, Tageslimit und 4 Stunden Abstand gelten für `urgency` EIL nicht. Faktencheck und Sichtkontrolle bleiben Pflicht. Deshalb EIL streng vergeben.
 - Pro Ereignis nur eine Eilmeldung (02.01.2027): Vor jedem EIL die Reels der letzten 48 Stunden und `state/eilmeldungen.json` ansehen. In einem laufenden Krieg ist nur eine echte Wendung neu (zum Beispiel Tod eines Staatschefs, Waffenruhe, ein weiteres Land tritt ein, Angriff auf eine Atomanlage), weitere Angriffswellen sind HEUTE.
 - EIL nur, wenn es viele Menschen in Deutschland direkt betrifft oder alle darüber reden, zwei verlässliche Redaktionen es bestätigen und `eilmeldung_moeglich` true ist. Sonst HEUTE.
+- **Zweite Auflage (Ivan, 02.01.2027: "immer machen, wenn eines besonders gut lief, gleich nochmal leicht abgeändert"):** Nennt `engine/plan.py` unter `zweite_auflage` ein Original, bekommt es den nächsten Platz. Nur ein ganz neues großes Ereignis geht vor, dann kommt die Auflage einen Platz später.
+  - Besonders gut heißt: mindestens das Fünffache des mittleren Werts der letzten 20 Reels, nie unter 1.500 Aufrufen (Werte in `config.json` unter `zweite_auflage`). Das zählt schon ab dem Zwischenstand nach 6 Stunden.
+  - Gleiches Thema, gleicher Aufbau, aber neuer erster Satz, neues Titelbild und der neueste Stand der Fakten, mit neuem Faktencheck. Nie dasselbe Video noch einmal. Das Original bleibt online.
+  - Auftrag bekommt `"auflage_von": "<ID des Originals>"`. Zählt als normales Reel (HEUTE, nie EIL). Höchstens eine Auflage je Original und je Tag, keine Auflage einer Auflage.
+  - Hat ein anderes Reel dasselbe Ereignis seitdem schon neu erzählt oder ist es überholt, die Auflage auslassen und den Grund in der Meldung nennen.
 - Nach vier Wochen (Wochenbericht, Abschnitt "Reihe") Ivan die Reihen im Vergleich vorlegen.
 
 ## Aus viralen Videos der Nische (Annahmen, noch nicht mit eigenen Zahlen belegt)

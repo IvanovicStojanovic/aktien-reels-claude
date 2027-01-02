@@ -51,6 +51,10 @@
    }
   }
  },
+ "zweite_auflage": {
+  "_hinweis": "Besonders gute Reels gleich nochmal, leicht abgeändert (Ivan, 02.01.2027). Schwelle: faktor mal der mittlere Wert (Median) der letzten Reels nach 24 Stunden, mindestens min_aufrufe. Gilt auch schon für den Zwischenstand nach 6 Stunden. Siehe engine/plan.py und state/lessons.md.",
+  "aktiv": true, "faktor": 5, "min_aufrufe": 1500, "vergleich_reels": 20, "max_alter_tage": 3
+ },
  "alltagsmarken": ["Adidas", "Puma", "BMW", "Mercedes-Benz", "Volkswagen", "Porsche", "Tesla", "BYD", "Toyota", "Renault", "Stellantis", "Ferrari", "Commerzbank", "Deutsche Bank", "Allianz", "DHL Group", "Deutsche Telekom", "Beiersdorf", "Henkel", "Lufthansa", "Zalando", "Vonovia", "Apple", "Microsoft", "Alphabet", "Amazon", "Meta", "Netflix", "OpenAI", "Xiaomi", "Nestlé", "Rewe", "Edeka", "Aldi", "Lidl", "Kaufland", "Rossmann", "Toom", "Obi", "Hornbach", "Ikea", "Jysk", "MediaMarkt", "Deichmann", "H&M", "Zara", "Shein", "Temu", "Tchibo", "Galeria", "Birkenstock", "Haribo", "Ferrero", "Milka", "Coca-Cola", "McDonald's", "Burger King", "Starbucks", "Deutsche Bahn", "Flixbus", "Ryanair", "TUI", "Sparkasse", "PayPal", "Klarna", "Spotify", "Disney", "Nintendo", "Samsung", "Miele", "Lego", "WhatsApp", "dm", "Netto"],
  "leitlinie": {
   "_hinweis": "Was heute passiert ist und was es für dich bedeutet (Ivan, 22.12.2026). Seit 24.12. zählt zuerst, ob viele darüber reden (Feld gespraech). Die Folge ist freiwillig.",
