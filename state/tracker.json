@@ -615,6 +615,20 @@
     "haltequote": 0.525,
     "teilen_speichern_pro_1000": 3.0,
     "abgerufen": "2026-12-26T22:24+00:00"
+   },
+   "d7": {
+    "views": 1608,
+    "reach": 1327,
+    "likes": 2,
+    "comments": 5,
+    "saved": 0,
+    "shares": 4,
+    "total_interactions": 11,
+    "ig_reels_avg_watch_time": 13943,
+    "ig_reels_video_view_total_time": 18628859,
+    "haltequote": 0.524,
+    "teilen_speichern_pro_1000": 3.0,
+    "abgerufen": "2027-01-02T07:06+00:00"
    }
   },
   "2026-12-26-rente-63": {
@@ -648,6 +662,20 @@
     "haltequote": 0.31,
     "teilen_speichern_pro_1000": 17.2,
     "abgerufen": "2026-12-27T06:32+00:00"
+   },
+   "d7": {
+    "views": 142,
+    "reach": 118,
+    "likes": 2,
+    "comments": 2,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 8873,
+    "ig_reels_video_view_total_time": 1100282,
+    "haltequote": 0.303,
+    "teilen_speichern_pro_1000": 16.9,
+    "abgerufen": "2027-01-02T07:06+00:00"
    }
   },
   "2026-12-26-muenchen-flughafen": {
@@ -972,7 +1000,21 @@
    "szenen": 6,
    "dauer": 26.8,
    "experiment": null,
-   "reihe": "geld"
+   "reihe": "geld",
+   "h24": {
+    "views": 496,
+    "reach": 446,
+    "likes": 2,
+    "comments": 0,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 6492,
+    "ig_reels_video_view_total_time": 2895661,
+    "haltequote": 0.242,
+    "teilen_speichern_pro_1000": 2.2,
+    "abgerufen": "2027-01-02T07:06+00:00"
+   }
   },
   "2027-01-01-trump-iran": {
    "id": "2027-01-01-trump-iran",
@@ -992,7 +1034,64 @@
    "dauer": 26.6,
    "experiment": null,
    "reihe": "erklaert"
+  },
+  "2027-01-01-trump-kanada": {
+   "id": "2027-01-01-trump-kanada",
+   "media_id": "18117991385287008",
+   "permalink": "https://www.instagram.com/reel/DhrsjJhBFxE/",
+   "gepostet": "2027-01-02T06:07+00:00",
+   "datum": "2027-01-02",
+   "uhrzeit": "07:07",
+   "wochentag": "Sa",
+   "firma": "Trump und Kanadas Autos",
+   "dringlichkeit": "HEUTE",
+   "format": "reel",
+   "kicker": "Kurz erklärt",
+   "hook": "Trump erhöht die Zölle auf Autos aus Kanada.",
+   "hook_frage": false,
+   "szenen": 6,
+   "dauer": 29.6,
+   "experiment": null,
+   "reihe": "erklaert"
+  },
+  "2027-01-02-iran-angriff": {
+   "id": "2027-01-02-iran-angriff",
+   "media_id": "18114080197938987",
+   "permalink": "https://www.instagram.com/reel/DhrPS5kvmc4/",
+   "gepostet": "2027-01-02T01:52+00:00",
+   "datum": "2027-01-02",
+   "uhrzeit": "02:52",
+   "wochentag": "Sa",
+   "firma": "Angriff auf den Iran",
+   "dringlichkeit": "EIL",
+   "format": "reel",
+   "kicker": "Eilmeldung",
+   "hook": "Trump und Israel greifen wieder den Iran an.",
+   "hook_frage": false,
+   "szenen": 9,
+   "dauer": 52.0,
+   "experiment": null,
+   "reihe": "welt"
+  },
+  "2027-01-02-trump-chamenei": {
+   "id": "2027-01-02-trump-chamenei",
+   "media_id": "18032351231947016",
+   "permalink": "https://www.instagram.com/reel/Dhru_zVKb_0/",
+   "gepostet": "2027-01-02T06:29+00:00",
+   "datum": "2027-01-02",
+   "uhrzeit": "07:29",
+   "wochentag": "Sa",
+   "firma": "Trump und Irans oberster Führer",
+   "dringlichkeit": "EIL",
+   "format": "reel",
+   "kicker": "Eilmeldung",
+   "hook": "Trump sagt, Irans oberster Führer könnte tot sein.",
+   "hook_frage": false,
+   "szenen": 7,
+   "dauer": 42.8,
+   "experiment": null,
+   "reihe": "welt"
   }
  },
- "stand": "2027-01-01T20:28+00:00"
+ "stand": "2027-01-02T07:06+00:00"
 }
