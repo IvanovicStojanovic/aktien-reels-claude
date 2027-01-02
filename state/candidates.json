@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-02 17:45 UTC",
+ "stand": "2027-01-02 18:45 UTC",
  "aufgabe": "EIL",
  "sendeplatz": {
   "datum": "2027-01-02",
@@ -9,94 +9,98 @@
   "name": "Was die Welt bewegt",
   "anleitung": "Geopolitik, Schwerpunkt des Kanals (Ivan, 02.01.2027): Das Video spiegelt das Weltgeschehen. In den ersten Sekunden sagen, was gerade passiert ist, auf der Karte zeigen, wo, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit Namen (wer sagt was), Medien nur in der Quellenzeile, jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Kriegsthemen sind erlaubt (Ivan, 31.12.2026): nur bestätigte Angaben, keine Opfer zeigen, keine drastischen Details."
  },
- "heute_produziert": 5,
+ "heute_produziert": 6,
  "feeds_ok": 47,
  "feeds_fehler": 0,
- "meldungen": 1955,
+ "meldungen": 1942,
  "trends": {
   "google": [
-   "ard",
-   "hosen trends",
-   "josé mourinho",
-   "thw kiel",
-   "fentanyl aerosole",
-   "jeanette biedermann",
-   "real sociedad – osasuna",
-   "jonas schuster",
-   "südthüringen",
-   "bournemouth – aston villa"
+   "sven hannawald",
+   "ralf seeger",
+   "lotto ziehung heute",
+   "paulina krasa",
+   "klein gegen groß",
+   "rtl roberta bieling",
+   "raymond smith",
+   "hannover 96 news",
+   "luca roth",
+   "das traumschiff"
   ],
   "x": [
    "Mullahs",
-   "#담장넘고_스무살주훈의_시작",
-   "Regime",
-   "Israel",
    "Iraner",
-   "#biathlon",
-   "Cyprus",
-   "Einordnung",
-   "#Blooming19ForJju",
-   "Fentanyl"
+   "Regime",
+   "Teheran",
+   "Azerbaijan",
+   "Mojtaba Khamenei",
+   "Zypern",
+   "USA und Israel",
+   "#IWillAlwaysSaveYouEP3",
+   "#KingRezaPahlavi‌ForIran"
   ]
  },
  "kandidaten": [
   {
    "bereich": "news",
-   "thema": "Moskau nimmt Angriffe nach Waffenruhe auf - Livebericht - Ukraine",
+   "thema": "Iran: Gerade gelangte wieder Öl durch die Straße von Hormus. Jetzt stiftet Trump erneut Chaos",
    "kategorie": "Geopolitik",
-   "score": 22.0,
+   "score": 23.8,
    "urgency": "EIL",
-   "sources": 12,
+   "sources": 10,
    "trend": [
-    "X-Trend: Angriffe"
+    "X-Trend: Iraner",
+    "X-Trend: #IranWar"
    ],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "waffenruh",
-    "angriff",
-    "ukrain",
-    "russland",
-    "nimmt",
-    "moskau",
+    "straß",
+    "hormu",
+    "iran",
     "erneut",
-    "bericht"
+    "gerad",
+    "chaos",
+    "gelangt",
+    "trump"
    ],
    "stichworte": [
-    "Waffenruhe",
-    "Angriffe",
-    "Ukraine",
-    "Russland",
-    "nimmt",
-    "Moskau"
+    "Straße",
+    "Hormus",
+    "Iran",
+    "erneut",
+    "Gerade",
+    "Chaos"
    ],
-   "keywords": [],
+   "keywords": [
+    "kurssprung"
+   ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Moskau nimmt Angriffe nach Waffenruhe auf - Livebericht - Ukraine",
-     "p": "Der Standard",
-     "h": 0.7
+     "t": "Iran sperrt Straße von Hormus erneut: Ölpreis droht die Marke von US$100 zu überschreiten?",
+     "p": "IDNFinancials",
+     "h": 0.8
     },
     {
-     "t": "Moskau nimmt Angriffe nach Waffenruhe auf - Livebericht - Ukraine",
-     "p": "Der Standard",
-     "h": 0.7
+     "t": "Tankerpassage durch Straße von Hormus wird riskanter",
+     "p": "VOL.AT",
+     "h": 1.9
     },
     {
-     "t": "ROUNDUP: Moskau nimmt Angriffe nach Waffenruhe auf - Drohnen in Kiew - 02.01.27 - News",
-     "p": "Ariva",
-     "h": 1.2
+     "t": "\"Straße von Hormus ist größtes Druckmittel\"",
+     "p": "ZDFheute",
+     "h": 2.6
     },
     {
-     "t": "Waffenruhe vorbei: Russland startet erneut mit Angriffen in der Ukraine",
-     "p": "Kleine Zeitung",
-     "h": 1.7
+     "t": "\"Straße von Hormus gerät in den Mittelpunkt\"",
+     "p": "tagesschau.de",
+     "h": 3.3,
+     "u": "https://www.tagesschau.de/video/video-1709742.html"
     },
     {
-     "t": "Waffenruhe vorbei: Russland startet erneut mit Angriffen in der Ukraine",
-     "p": "Kleine Zeitung",
-     "h": 1.7
+     "t": "Erneute Luftangriffe der USA und Israels auf den Iran fachen Spannungen in der Straße von Hormus wieder an",
+     "p": "재경일보",
+     "h": 5.2
     }
    ],
    "gross": true,
@@ -104,93 +108,135 @@
   },
   {
    "bereich": "news",
-   "thema": "Irankrieg: Merz fordert rasches Ende der Angriffe im Iran",
-   "kategorie": "Geopolitik",
-   "score": 18.1,
+   "thema": "Wegen Raketen – Zypern bittet Italien und Frankreich um Unterstützung",
+   "kategorie": "Wissenschaft & Raumfahrt",
+   "score": 17.1,
    "urgency": "EIL",
-   "sources": 7,
+   "sources": 6,
    "trend": [
-    "X-Trend: Iraner",
-    "X-Trend: Angriffe"
+    "X-Trend: Zypern"
    ],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "fordert",
-    "ende",
-    "angriff",
-    "merz",
-    "iran",
-    "rasch",
-    "irankrieg",
-    "reaktio"
+    "zyper",
+    "bittet",
+    "itali",
+    "frankreic",
+    "raket",
+    "tützung",
+    "unterstüt",
+    "enalarm"
    ],
    "stichworte": [
-    "fordert",
-    "Ende",
-    "Angriffe",
-    "Merz",
-    "Iran",
-    "rasches"
+    "Zypern",
+    "bittet",
+    "Italien",
+    "Frankreich",
+    "Raketen"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Reaktion auf Krieg: Irans Botschaft wirft Bundesregierung „Doppelmoral“ vor – Koalition fordert Ende iranischer Angriffe",
+     "t": "Wegen Raketen – Zypern bittet Italien und Frankreich um Unterstützung",
+     "p": "blue News",
+     "h": 1.5
+    },
+    {
+     "t": "Geschosse abgefangen : Zypern in Sorge vor iranischen Raketen",
+     "p": "fvw|TravelTalk",
+     "h": 1.5
+    },
+    {
+     "t": "Raketenalarm auf EU-Inselstaat: Zypern bittet Italien und Frankreich um Unterstützung – Macron entsendet Kriegsschiff",
      "p": "WELT",
-     "h": 0.6
+     "h": 2.2
     },
     {
-     "t": "Irankrieg: Merz fordert rasches Ende der Angriffe im Iran",
-     "p": "zeit.de",
-     "h": 0.6,
-     "u": "https://www.zeit.de/politik/ausland/2027-01/iran-krieg-friedrich-merz-benjamin-netanjahu-angriffe-gxe"
+     "t": "Raketenalarm auf EU-Inselstaat: Zypern bittet Italien und Frankreich um Unterstützung – Macron entsendet Kriegsschiff",
+     "p": "WELT",
+     "h": 2.2
     },
     {
-     "t": "Irankrieg: Merz fordert rasches Ende der Angriffe im Iran",
-     "p": "DIE ZEIT",
-     "h": 0.6
-    },
-    {
-     "t": "Irankrieg: USA wollen Angriffe gegen Iran ausweiten",
-     "p": "zeit.de",
-     "h": 1.0,
-     "u": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live"
-    },
-    {
-     "t": "Merz fordert Ende der Iran-Eskalation",
-     "p": "Hasepost",
-     "h": 2.9
+     "t": "Erneut Raketen vor Zypern abgefangen",
+     "p": "boerse.de",
+     "h": 2.4
     }
    ],
    "gross": true,
-   "passt_zur_reihe": true
+   "passt_zur_reihe": false
   }
  ],
  "eil_pruefen": [
   {
+   "redaktionen": 13,
+   "tokens": [
+    "führ",
+    "chamenei",
+    "oberst",
+    "trump",
+    "irans",
+    "modschtab",
+    "iranisch",
+    "oberstem"
+   ],
+   "seit": "2027-01-02T17:36+00:00",
+   "titel": [
+    "Trump meldet Tod von Irans Oberstem Führer Chamenei (KOSMO | Eine starke Verbindung!, 18:29 UTC)",
+    "Iran-Krieg: Trump: Oberster iranischer Führer Modschtaba Chamenei tot (zeit.de, 18:24 UTC)",
+    "USA und Israel melden Tod von Irans Oberstem Führer Chamenei (tagesschau.de, 18:17 UTC)",
+    "USA und Israel melden Tod von Irans Oberstem Führer Chamenei (tagesschau.de, 18:17 UTC)",
+    "Irankrieg: Irans oberster Führer Modschtaba Chamenei ist laut Donald Trump tot (zeit.de, 18:12 UTC)",
+    "Eilmeldung: Trump meldet Tod von Irans oberstem Führer Modschtaba Chamenei (Blaulicht-Report, 18:11 UTC)",
+    "Israel: Oberster iranischer Führer Chamenei bei Angriff getötet (Badische Zeitung, 18:06 UTC)",
+    "Iran-Krieg im Liveticker: Trump: Irans Oberster Führer Chamenei ist tot (RTL.de, 18:05 UTC)"
+   ]
+  },
+  {
+   "redaktionen": 9,
+   "tokens": [
+    "iran",
+    "usa",
+    "israel",
+    "angriff",
+    "greif",
+    "reagiert",
+    "ölprei",
+    "chläg"
+   ],
+   "seit": "2027-01-02T16:00+00:00",
+   "titel": [
+    "Israel startet neue Angriffe auf Ziele im Iran (zeit.de, 18:37 UTC)",
+    "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels (tagesschau.de, 18:28 UTC)",
+    "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels (tagesschau.de, 18:28 UTC)",
+    "Nach den Angriffen der USA und Israels auf den Iran haben mehrere Airlines ihre Flüge vom BER in den Nahen Osten gestrichen. Lufthansa und C (Instagram, 17:59 UTC)",
+    "USA und Israel haben den Iran angegriffen – das ist bekannt (SRF, 17:48 UTC)",
+    "Massiver Angriff von USA und Israel auf den Iran: Liveticker (Kurier, 17:41 UTC)",
+    "Vorschau: phoenix vor ort • u. a. Gespräch mit Thomas Jäger (Politikwissenschaftler) zum Angriff der USA auf den Iran (ARD Mediathek, 17:06 UTC)",
+    "Krieg in der Golfregion - Iran reagiert mit Vergeltungsschlägen unter anderem auf Saudi-Arabien (Deutschlandfunk, 16:59 UTC)"
+   ]
+  },
+  {
    "redaktionen": 5,
    "tokens": [
-    "angriff",
-    "iran",
-    "israel",
-    "usa",
-    "merz",
-    "krisensit",
-    "vermeidet",
-    "kritik"
+    "zyper",
+    "bittet",
+    "itali",
+    "frankreic",
+    "raket",
+    "tützung",
+    "unterstüt",
+    "enalarm"
    ],
-   "seit": "2027-01-02T14:49+00:00",
+   "seit": "2027-01-02T16:16+00:00",
    "titel": [
-    "Israels Netanyahu unterstützt Eisenkot bei Angriff auf den Iran (MarketScreener Deutschland, 15:44 UTC)",
-    "Großangriff gegen den Iran: Diese Ziele haben die USA und Israel angegriffen (DIE ZEIT, 15:39 UTC)",
-    "USA und Israel starten Angriffe auf Ziele im Iran (tagesschau.de, 15:20 UTC)",
-    "Massiver Angriff von USA und Israel: 161 Tote im Iran, 765 Verletzte (Kurier, 15:17 UTC)",
-    "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels (tagesschau.de, 14:50 UTC)",
-    "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels (tagesschau.de, 14:50 UTC)",
-    "Reaktionen auf Angriff auf Iran: Merz beruft Krisensitzung ein - Berlin vermeidet Kritik an USA und Israel (n-tv.de, 14:49 UTC)",
-    "Reaktionen auf Angriff auf Iran: Merz beruft Krisensitzung ein - Berlin vermeidet Kritik an USA und Israel (n-tv.de, 14:49 UTC)"
+    "Wegen Raketen – Zypern bittet Italien und Frankreich um Unterstützung (blue News, 17:18 UTC)",
+    "Geschosse abgefangen : Zypern in Sorge vor iranischen Raketen (fvw|TravelTalk, 17:15 UTC)",
+    "Raketenalarm auf EU-Inselstaat: Zypern bittet Italien und Frankreich um Unterstützung – Macron entsendet Kriegsschiff (WELT, 16:33 UTC)",
+    "Raketenalarm auf EU-Inselstaat: Zypern bittet Italien und Frankreich um Unterstützung – Macron entsendet Kriegsschiff (WELT, 16:33 UTC)",
+    "Erneut Raketen vor Zypern abgefangen (boerse.de, 16:20 UTC)",
+    "Zweimal Raketenalarm am Samstag Zypern bittet Italien und Frankreich um Hilfe bei der Luftabwehr (Tagesspiegel, 16:16 UTC)"
    ]
   }
  ]
