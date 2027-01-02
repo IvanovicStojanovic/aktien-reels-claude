@@ -747,5 +747,11 @@
   "run_id": "53334579417",
   "artifact": "reels-85",
   "ts": "2027-01-02T17:57:46+00:00"
+ },
+ "sichtkontrolle": {
+  "ok": true,
+  "probleme": [],
+  "durch": "claude",
+  "ts": "2027-01-02T17:59:52+00:00"
  }
 }
