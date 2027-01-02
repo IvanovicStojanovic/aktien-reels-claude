@@ -16,7 +16,7 @@
   "maschhad"
  ],
  "intern": "Interessant: Trump legt sich fest, der Iran bestätigt nicht.",
- "gespraech": "Trump erklärt Irans obersten Führer für tot, der Iran bestätigt das nicht. Alle großen Redaktionen melden es als Eilmeldung.",
+ "gespraech": "Trump und Israels Regierung erklären Irans obersten Führer für tot, der Iran bestätigt das nicht. Alle großen Redaktionen melden es als Eilmeldung.",
  "folge": null,
  "experiment": null,
  "muster": {
@@ -24,7 +24,7 @@
   "thema": "Irans oberster Führer Chamenei",
   "reaktion": "Der Iran hat das nicht bestätigt"
  },
- "caption": "Eilmeldung: Donald Trump erklärt Irans obersten Führer Modschtaba Chamenei für tot. Auf Truth Social schreibt er, auch viele hohe Generäle seien tot. Eine Bestätigung aus dem Iran gibt es bisher nicht, Belege liegen nicht vor.\n\nIsraels Armee bestätigt, dass sie Chamenei ins Visier nahm, offenbar in Maschhad, ließ seinen Tod am Nachmittag aber offen. Irans Außenminister Araghtschi sagte vor Trumps Post, er sei zuversichtlich, dass es Chamenei gut gehe. Persönlichen Kontakt habe er nicht gehabt. Der Chef der Revolutionsgarden wies Berichte über den Tod zurück.\n\nWas glaubst du, wie geht es jetzt weiter?\n\nQuellen: Trump (Truth Social), ZDFheute, t-online, Türkiye Today, CBS News, ORF, Times of Israel, IBTimes, Reuters, Clash Report, Al Jazeera, dpa\nDie Lage ändert sich laufend. Stand: Samstagabend. Karte im Video ist eine Grafik. Mit KI erstellt.\n\n#news #eilmeldung #iran #trump #chamenei #israel #geopolitik",
+ "caption": "Eilmeldung: Donald Trump erklärt Irans obersten Führer Modschtaba Chamenei für tot. Auf Truth Social schreibt er, auch viele hohe Generäle seien tot. Belege nennt er nicht. Eine Bestätigung aus dem Iran gibt es bisher nicht.\n\nAuch das Büro des israelischen Ministerpräsidenten erklärt inzwischen, Chamenei sei getötet worden. Die Armee hatte ihn in der Nacht ins Visier genommen, offenbar in Maschhad. Irans Außenminister Araghtschi sagte vor Trumps Post, er sei zuversichtlich, dass es Chamenei gut gehe. Persönlichen Kontakt habe er nicht gehabt. Der Chef der Revolutionsgarden wies Berichte über den Tod zurück.\n\nWas glaubst du, wie geht es jetzt weiter?\n\nQuellen: Trump (Truth Social), ZDFheute, t-online, Türkiye Today, CBS News, ORF, Times of Israel, IBTimes, Reuters, Clash Report, news.de, Al Jazeera, dpa\nDie Lage ändert sich laufend. Stand: Samstagabend. Karte im Video ist eine Grafik. Mit KI erstellt.\n\n#news #eilmeldung #iran #trump #chamenei #israel #geopolitik",
  "erster_kommentar": "Reicht dir Trumps Wort, oder wartest du auf eine Bestätigung?",
  "story": {
   "text": "Trump erklärt Irans *Führer* für tot. Was sagt der Iran?",
@@ -73,18 +73,18 @@
   },
   {
    "kind": "einordnung",
-   "text": "Der Iran hat den Tod Chameneis bisher nicht bestätigt, Belege für Trumps Aussage liegen bislang nicht vor (Stand: Samstagabend, 2. Januar 2027).",
+   "text": "Der Iran hat den Tod Chameneis bisher nicht bestätigt (Stand: Samstagabend, 2. Januar 2027, nach 19 Uhr). Trump nennt in seinem Post keine Belege dafür.",
    "sources": [
     {
-     "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101600356/irans-staatschef-modschtaba-chamenei-soll-laut-trump-tot-sein.html",
+     "url": "https://cbsnews.com/news/iran-supreme-leader-mojtaba-khamenei-us-israel-strikes",
      "tier": "B"
     },
     {
-     "url": "https://www.jfeed.com/news-world/trump-says-mojtaba-khamenei-dead",
+     "url": "https://www.news.de/politik/860310289/israel-oberster-iranischer-fuehrer-chamenei-bei-angriff-getoetet-iran-krieg-news-der-dpa-aktuell-zu-konflikten-krieg-und-staatsoberhaupt/1/",
      "tier": "B"
     },
     {
-     "url": "https://www.turkiyetoday.com/region/trump-claims-irans-supreme-leader-mojtaba-khamenei-killed-in-us-israeli-strikes-3235781",
+     "url": "https://jbiznews.com/trump-says-irans-supreme-leader-mojtaba-khamenei-is-dead/",
      "tier": "B"
     }
    ]
@@ -181,6 +181,20 @@
     },
     {
      "url": "https://www.blick.ch/ausland/dreier-rat-fuer-iran-nach-chameneis-tod-uebernimmt-ein-trio-die-fuehrung-id21739201.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Das Büro des israelischen Ministerpräsidenten erklärte am Samstagabend, Chamenei sei beim ersten Schlag des gemeinsamen Angriffs der USA und Israels getötet worden.",
+   "sources": [
+    {
+     "url": "https://cbsnews.com/news/iran-supreme-leader-mojtaba-khamenei-us-israel-strikes",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.news.de/politik/860310289/israel-oberster-iranischer-fuehrer-chamenei-bei-angriff-getoetet-iran-krieg-news-der-dpa-aktuell-zu-konflikten-krieg-und-staatsoberhaupt/1/",
      "tier": "B"
     }
    ]
@@ -304,7 +318,7 @@
       }
      },
      {
-      "say": "Belege dafür liegen bisher nicht vor.",
+      "say": "Belege nennt er in seinem Post nicht.",
       "stage": 0,
       "ort": {
        "land": "US"
@@ -358,10 +372,32 @@
      "query": "Tehran skyline",
      "kind": "photo"
     },
-    "source": "Quellen: Times of Israel, IBTimes · Karte: Grafik",
+    "source": "Quellen: CBS News, news.de, Times of Israel, IBTimes · Karte: Grafik",
     "beats": [
      {
-      "say": "Israel bestätigt, dass seine Armee Chamenei ins Visier nahm, offenbar in Maschhad.",
+      "say": "Auch Israels Regierung erklärt jetzt, Chamenei sei getötet worden.",
+      "stage": 0,
+      "ort": {
+       "land": "IL"
+      },
+      "wichtig": "israels regierung",
+      "animation": [
+       {
+        "art": "figur",
+        "ort": [
+         35.0,
+         31.5
+        ],
+        "figur": "podium"
+       }
+      ],
+      "schild": {
+       "text": "Israel",
+       "land": "IL"
+      }
+     },
+     {
+      "say": "Die Armee hatte ihn in der Nacht ins Visier genommen, offenbar in Maschhad.",
       "stage": 0,
       "ort": {
        "land": "IR",
@@ -379,28 +415,6 @@
         "fakt": 5
        }
       ]
-     },
-     {
-      "say": "Ob er dabei starb, ließ die Armee am Nachmittag noch offen.",
-      "stage": 0,
-      "ort": {
-       "land": "IL"
-      },
-      "wichtig": "offen",
-      "animation": [
-       {
-        "art": "figur",
-        "ort": [
-         35.0,
-         31.5
-        ],
-        "figur": "podium"
-       }
-      ],
-      "schild": {
-       "text": "Israel",
-       "land": "IL"
-      }
      }
     ]
    },
@@ -613,12 +627,13 @@
    }
   ]
  },
+ "faktencheck_erste_runde": "Runde 1 ok mit Hinweisen (Wortwahl Lüge, Ort Maschhad), entschärft. Runde 2 nicht ok (Überschrift Szene 7 ohne Bedingung), geändert. Runde 3 ok, von Ivan am 02.01.2027 freigegeben. Danach neue Lage (Israels Regierung erklärt den Tod): neue Stellen eigens geprüft, ok.",
  "faktencheck": {
   "ok": true,
+  "geprueft": 7,
   "probleme": [],
   "agent": "unabhaengig"
  },
- "faktencheck_erste_runde": "Runde 1 ok mit Hinweisen (Wortwahl Lüge, Ort Maschhad), entschärft. Runde 2 nicht ok (Überschrift Szene 7 ohne Bedingung), geändert. Runde 3 ok, von Ivan am 02.01.2027 freigegeben.",
  "medien": [
   "Szene 2: photo -> photo",
   "Szene 3: photo -> photo",
@@ -632,7 +647,7 @@
  ],
  "stimme": "Google",
  "stil_benutzt": "geo",
- "cover_ms": 4370,
+ "cover_ms": 4340,
  "titelbild_tag": "",
  "titelbild_datei": "drafts/2027-01-02-trump-chamenei-tot_titelbild.jpg",
  "story_video": true,
@@ -640,23 +655,23 @@
   "ok": true,
   "fehler": [],
   "hinweise": [
-   "Sehr schnell gesprochen: 'In der Nacht hatte er den Tod nur für mö…' (4.1 Wörter/s); 'Und was sagt der Iran dazu?…' (4.2 Wörter/s); 'Folg uns, dann bleibst du bei dieser Lag…' (3.7 Wörter/s)"
+   "Sehr schnell gesprochen: 'In der Nacht hatte er den Tod nur für mö…' (4.2 Wörter/s); 'Und was sagt der Iran dazu?…' (4.2 Wörter/s)"
   ],
   "werte": {
-   "dauer": 46.2,
-   "groesse_mb": 51.7,
+   "dauer": 46.6,
+   "groesse_mb": 52.2,
    "aufloesung": "1080x1920",
    "fps": 30.0,
    "lautheit_lufs": -15.6,
-   "spitze_dbfs": -4.4,
+   "spitze_dbfs": -4.2,
    "lange_pausen": [],
    "schwarze_stellen": [],
-   "woerter_pro_sekunde": 3.23
+   "woerter_pro_sekunde": 3.2
   }
  },
  "render": {
-  "run_id": "53335059786",
-  "artifact": "reels-86",
-  "ts": "2027-01-02T18:05:33+00:00"
+  "run_id": "53336771817",
+  "artifact": "reels-87",
+  "ts": "2027-01-02T18:29:31+00:00"
  }
 }
