@@ -103,5 +103,20 @@
    "nimmt",
    "moskau"
   ]
+ },
+ {
+  "ts": "2027-01-02T14:39:27+00:00",
+  "status": "geprueft",
+  "ereignis": "Trumps Pressekonferenz begründet die laufenden Angriffe, keine Wendung; Chameneis Schicksal weiter offen",
+  "tokens": [
+   "trump",
+   "iran",
+   "donald",
+   "angriff",
+   "krieg",
+   "äußert",
+   "us-angrif",
+   "nahost"
+  ]
  }
 ]
