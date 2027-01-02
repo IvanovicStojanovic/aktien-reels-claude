@@ -1,507 +1,525 @@
 {
- "stand": "2027-01-02 04:21 UTC",
+ "stand": "2027-01-02 12:00 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2027-01-02",
   "tag": "Sa",
-  "platz": "morgen",
-  "reihe": "welt",
-  "name": "Was die Welt bewegt",
-  "anleitung": "Geopolitik (Ivan, 22.12.2026): In den ersten Sekunden sagen, was passiert ist, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit 'laut ...', jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Kriegsthemen sind erlaubt (Ivan, 31.12.2026): nur bestätigte Angaben, keine Opfer zeigen, keine drastischen Details."
+  "platz": "nachmittag",
+  "reihe": "kurios",
+  "name": "Kurios, aber wahr",
+  "anleitung": "Eine überraschende, harmlose Meldung, die man Freunden schickt. Nie auf Kosten von Opfern oder Privatpersonen."
  },
- "heute_produziert": 1,
+ "heute_produziert": 3,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 1896,
+ "meldungen": 1879,
  "trends": {
   "google": [
-   "dubai iran",
-   "saeed jalili",
-   "bucks – 76ers",
-   "rockets – mavericks",
-   "سعید جلیلی",
-   "اژه ای",
-   "pistons – magic",
-   "aaron taylor-johnson",
-   "cnn live",
-   "lawine"
+   "brighton – manunited",
+   "aktie",
+   "brighton vs man utd",
+   "carney chukwuemeka",
+   "festnahme",
+   "netflix miniserie thriller neu",
+   "justus strelow",
+   "lucas fratzscher",
+   "brücke",
+   "coletta rydzek"
   ],
   "x": [
    "Happy New Year",
    "Frohes",
    "Iran",
+   "Jahr 2027",
    "Israel",
-   "rutsch",
-   "IRGC",
+   "Einordnung",
+   "Neujahrsansprache",
    "Silvester",
-   "MOAB",
    "Happy 2027",
-   "Feuerwerk"
+   "Grok 5"
   ]
  },
  "kandidaten": [
   {
    "bereich": "news",
-   "thema": "Ukraine-Krieg: Mindestens sechs Tote trotz Silvesterwaffenruhe",
+   "thema": "Bundespolitik - Dröge (Grüne) wirft Merz \"Gestümper\" im Kanzleramt vor",
+   "kategorie": "Politik Deutschland",
+   "score": 19.8,
+   "urgency": "HEUTE",
+   "sources": 11,
+   "trend": [],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "wirft",
+    "gestümp",
+    "merz",
+    "dröge",
+    "grünen-fr",
+    "kanzleram",
+    "grüne",
+    "kanzl"
+   ],
+   "stichworte": [
+    "wirft",
+    "Gestümper",
+    "Merz",
+    "Dröge",
+    "Grünen-Fraktionschefin",
+    "Kanzleramt"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Bundespolitik - Dröge (Grüne) wirft Merz \"Gestümper\" im Kanzleramt vor",
+     "p": "Deutschlandfunk",
+     "h": 1.0
+    },
+    {
+     "t": "Innenpolitik im Berliner Koalitionsvertrag Videoüberwachung, Gefährder, Bandenkriminelle – darauf haben sich Linke, Grüne und SPD geeinigt",
+     "p": "Der Tagesspiegel",
+     "h": 1.5
+    },
+    {
+     "t": "Grünen-Fraktionschefin Dröge: „Dieses Gestümper“ im Kanzleramt – das Land hat das echt nicht verdient",
+     "p": "Frankfurter Rundschau",
+     "h": 2.1
+    },
+    {
+     "t": "„Hat das Land echt nicht verdient“: Grünen-Fraktionschefin Dröge wirft Kanzler Merz Gestümper vor",
+     "p": "Berliner Zeitung",
+     "h": 2.6
+    },
+    {
+     "t": "Deutschland Liveblog: Grünen-Fraktionsvorsitzende wirft Merz „Gestümper“ vor",
+     "p": "faz.net",
+     "h": 4.5,
+     "u": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-gruenen-fraktionsvorsitzende-droege-wirft-merz-gestuemper-im-kanzleramt-vor-faz-110093143.html"
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt",
    "kategorie": "Geopolitik",
-   "score": 13.1,
-   "urgency": "WOCHE",
+   "score": 17.6,
+   "urgency": "HEUTE",
+   "sources": 6,
+   "trend": [
+    "X-Trend: Iran"
+   ],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "kleinteilig": false,
+   "tokens": [
+    "angriff",
+    "gierung",
+    "bundesreg",
+    "iran",
+    "besorgt",
+    "dlung",
+    "verhandlu",
+    "artei"
+   ],
+   "stichworte": [
+    "Angriffen",
+    "Bundesregierung",
+    "Iran",
+    "besorgt"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt",
+     "p": "tagesschau.de",
+     "h": 0.1,
+     "u": "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html"
+    },
+    {
+     "t": "Iran: Bundesregierung ruft Kriegsparteien nach Angriffen zu Verhandlungen auf",
+     "p": "spiegel.de",
+     "h": 0.2,
+     "u": "https://www.spiegel.de/politik/deutschland/iran-bundesregierung-ruft-kriegsparteien-nach-angriffen-zu-verhandlungen-auf-a-fc2c25ba-d7fd-4ae6-a611-7bb4ab8fb2bb#ref=rss"
+    },
+    {
+     "t": "Nach neuen Angriffen: Bundesregierung fordert Verhandlungen zwischen USA und Iran",
+     "p": "upday News",
+     "h": 0.6
+    },
+    {
+     "t": "„Illegal, völlig irrsinnig“ – Heftige Kritik an Trumps Angriffen, Bundesregierung besorgt",
+     "p": "WELT",
+     "h": 0.8
+    },
+    {
+     "t": "Bundesregierung \"sehr besorgt\" über neue Angriffe auf den Iran",
+     "p": "Presse Augsburg",
+     "h": 1.8
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Jessica Alba muss Ex-Mann Cash Warren Teil ihrer Rente abtreten",
+   "kategorie": "Politik Deutschland",
+   "score": 15.1,
+   "urgency": "HEUTE",
    "sources": 7,
    "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "tote",
-    "trotz",
-    "sechs",
-    "silvester",
-    "ukraine-k",
-    "mindesten",
-    "meldet",
-    "ukrain"
+    "jessica",
+    "alba",
+    "rente",
+    "ihrer",
+    "cash",
+    "warr",
+    "ex-man",
+    "teil"
    ],
    "stichworte": [
-    "Tote",
-    "trotz",
-    "sechs",
-    "Silvester-Waffenruhe",
-    "Ukraine-Krieg",
-    "Mindestens"
+    "Jessica",
+    "Alba",
+    "Rente",
+    "ihrer",
+    "Cash",
+    "Warren"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Brüchige Silvester-Waffenruhe im Ukraine-Krieg beendet",
-     "p": "Yahoo Nachrichten",
-     "h": 7.0
+     "t": "Cash Warren profitiert: Jessica Alba muss Schauspielrente teilweise an Ex-Mann abtreten",
+     "p": "n-tv.de",
+     "h": 0.9,
+     "u": "https://www.n-tv.de/leute/Jessica-Alba-muss-Schauspielrente-teilweise-an-Ex-Mann-abtreten-id31695080.html"
     },
     {
-     "t": "Ukraine-Krieg: Mindestens sechs Tote trotz Silvesterwaffenruhe",
-     "p": "spiegel.de",
-     "h": 9.7,
-     "u": "https://www.spiegel.de/ausland/ukraine-krieg-mindestens-sechs-tote-trotz-silvesterwaffenruhe-a-c37793bb-ecd6-4c32-a588-b45df14fc9df#ref=rss"
+     "t": "Jessica Alba muss ihrem Ex-Mann einen Teil ihrer Rente überlassen",
+     "p": "BUNTE.de",
+     "h": 1.7
     },
     {
-     "t": "Trotz Silvester-Waffenruhe: Ukraine meldet Tote bei russischen Angriffen",
-     "p": "ZDFheute",
-     "h": 11.2
+     "t": "Jessica Alba muss Ex-Mann Cash Warren Teil ihrer Rente abtreten",
+     "p": "RTL.de",
+     "h": 1.9
     },
     {
-     "t": "Feuerpause in der Ukraine: Mindestens sechs Tote trotz Waffenruhe über Neujahr",
-     "p": "DIE ZEIT",
-     "h": 14.1
+     "t": "Jessica Alba muss Ex-Mann Cash Warren Teil ihrer Rente abtreten",
+     "p": "GMX.AT",
+     "h": 2.0
     },
     {
-     "t": "Neujahrs-Waffenruhe: Kiew meldet mindestens sechs tote Zivilisten",
-     "p": "www.dukagjini.com",
-     "h": 15.7
+     "t": "Jessica Albas Ex kassiert lebenslang einen Teil ihrer Rente",
+     "p": "Promiflash",
+     "h": 2.7
     }
    ],
    "gross": true,
-   "passt_zur_reihe": true
+   "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+   "thema": "Straße von Hormus: US-Militär setzt Unterstützung für Schiffe aus",
    "kategorie": "Geopolitik",
-   "score": 11.8,
-   "urgency": "WOCHE",
-   "sources": 6,
-   "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
-   "kleinteilig": false,
-   "tokens": [
-    "sechs",
-    "kiew",
-    "tote",
-    "waffenruh",
-    "russisch",
-    "meldet",
-    "zivilist",
-    "angriff"
-   ],
-   "stichworte": [
-    "sechs",
-    "Kiew",
-    "tote",
-    "Waffenruhe",
-    "russischen",
-    "meldet"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Russische Angriffe töten laut Kiew sechs Menschen in der Ukraine während der Neujahrswaffenruhe",
-     "p": "Nacionale",
-     "h": 10.4
-    },
-    {
-     "t": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
-     "p": "tagesschau.de",
-     "h": 16.1,
-     "u": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html"
-    },
-    {
-     "t": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
-     "p": "tagesschau.de",
-     "h": 16.1,
-     "u": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html"
-    },
-    {
-     "t": "Ukraine-Waffenruhe: Kiew meldet sechs getötete Zivilisten",
-     "p": "AD HOC NEWS",
-     "h": 17.2
-    },
-    {
-     "t": "Ukraine-Waffenruhe: Kiew meldet sechs tote Zivilisten über Silvester",
-     "p": "AD HOC NEWS",
-     "h": 17.4
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Der Iran hat die Außenminister von fünf Ländern zu Gesprächen über die regionale Sicherheit eingeladen.",
-   "kategorie": "Geopolitik",
-   "score": 15.9,
+   "score": 14.2,
    "urgency": "HEUTE",
-   "sources": 3,
+   "sources": 4,
    "trend": [
     "X-Trend: Iran"
    ],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "inist",
-    "außenmini",
-    "fünf",
+    "straß",
+    "hormu",
+    "us-militä",
+    "setzt",
     "iran",
-    "länd",
-    "gespräch",
-    "trump",
-    "sicherhei"
+    "tützung",
+    "schiff",
+    "unterstüt"
    ],
    "stichworte": [
-    "Außenminister",
-    "fünf",
-    "Iran",
-    "Ländern",
-    "Gesprächen"
+    "Straße",
+    "Hormus",
+    "US-Militär",
+    "setzt",
+    "Iran"
    ],
-   "keywords": [
-    "justiz"
-   ],
+   "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Der Iran hat die Außenminister von fünf Ländern zu Gesprächen über die regionale Sicherheit eingeladen.",
-     "p": "Vietnam.vn",
+     "t": "Straße von Hormus: US-Militär setzt Unterstützung für Schiffe aus",
+     "p": "KOSMO | Eine starke Verbindung!",
+     "h": 2.2
+    },
+    {
+     "t": "Blockade der Straße von Hormus als Druckmittel",
+     "p": "tagesschau.de",
+     "h": 4.3
+    },
+    {
+     "t": "US-Militär setzt Geleitschutz in Straße von Hormus aus – Iran droht Ölterminals im Golf",
+     "p": "Investing.com Deutsch",
+     "h": 13.0
+    },
+    {
+     "t": "Dschalili fordert Vergeltung für die Verbrechen gegen Iran – IRGC-Marine warnt regelwidrig fahrende Öltanker in der Straße von Hormus",
+     "p": "Parstoday English",
+     "h": 16.0
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Ukraine: Erster Luftalarm nach Ende der Waffenruhe",
+   "kategorie": "Geopolitik",
+   "score": 14.1,
+   "urgency": "HEUTE",
+   "sources": 7,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "kleinteilig": false,
+   "tokens": [
+    "ukrain",
+    "neujahrs-",
+    "luftalarm",
+    "erst",
+    "ende",
+    "ukraine-k",
+    "waffenruh",
+    "direkt"
+   ],
+   "stichworte": [
+    "Ukraine",
+    "Neujahrs-Waffenruhe",
+    "Luftalarm",
+    "Erster",
+    "Ende",
+    "Ukraine-Krieg"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Ukraine: Erster Luftalarm nach Ende der Waffenruhe",
+     "p": "ZDFheute",
+     "h": 5.8
+    },
+    {
+     "t": "Ukraine: Luftalarm direkt nach Ende der Neujahrs-Waffenruhe",
+     "p": "upday News",
+     "h": 7.1
+    },
+    {
+     "t": "Ukraine-Krieg: Erster Luftalarm nach Neujahrs-Waffenruhe in der Ukraine",
+     "p": "Der Tagesspiegel",
+     "h": 7.2
+    },
+    {
+     "t": "Erster Luftalarm nach Neujahrs-Waffenruhe in der Ukraine",
+     "p": "Der Patriot",
+     "h": 7.2
+    },
+    {
+     "t": "Raketenalarme in der Ukraine wenige Minuten nach Ende der Neujahrs-Waffenruhe",
+     "p": "www.dukagjini.com",
+     "h": 14.2
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Bundesregierung beruft Sicherheitskabinett ein: Merz berät mit Ministern über Iran-Angriffe",
+   "kategorie": "Geopolitik",
+   "score": 13.8,
+   "urgency": "WOCHE",
+   "sources": 6,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "kleinteilig": false,
+   "tokens": [
+    "abinett",
+    "sicherhei",
+    "beruft",
+    "gierung",
+    "bundesreg",
+    "iran-angr",
+    "merz",
+    "iran-krie"
+   ],
+   "stichworte": [
+    "Sicherheitskabinett",
+    "beruft",
+    "Bundesregierung",
+    "Iran-Angriffen"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Merz beruft Sicherheitskabinett nach Iran-Angriffen zu Telefonkonferenz",
+     "p": "AD HOC NEWS",
+     "h": 0.5
+    },
+    {
+     "t": "Iran-Krieg: Bundesregierung beruft Sicherheitskabinett ein Von dpa-AFX",
+     "p": "Investing.com Deutsch",
      "h": 2.0
     },
     {
-     "t": "Die Außenminister von fünf Ländern treffen im Iran zu Gesprächen ein, um die festgefahrene Situation zu lösen.",
-     "p": "Vietnam.vn",
-     "h": 3.2
+     "t": "Iran-Krieg: Bundesregierung beruft Sicherheitskabinett ein",
+     "p": "Schwarzwälder Bote",
+     "h": 2.6
     },
     {
-     "t": "Die Außenminister von fünf Ländern besuchen den Iran; Trump lehnt die Möglichkeit eines Militärschlags ab.",
-     "p": "Vietnam.vn",
-     "h": 16.5
+     "t": "Iran-Krise: Bundesregierung beruft Sicherheitskabinett ein",
+     "p": "upday News",
+     "h": 2.7
     },
     {
-     "t": "Fünf Außenminister planen Vermittlungsreise nach Teheran",
-     "p": "Israel Heute",
-     "h": 22.0
-    },
-    {
-     "t": "Trump hält sich weitere Luftschläge gegen Iran offen… Außenminister aus fünf Nahost-Staaten reisen am 3. nach Iran",
-     "p": "재경일보",
-     "h": 22.7
+     "t": "Bundesregierung beruft Sicherheitskabinett ein: Merz berät mit Ministern über Iran-Angriffe",
+     "p": "Der Tagesspiegel",
+     "h": 2.9
     }
    ],
-   "gross": false,
-   "passt_zur_reihe": true
+   "gross": true,
+   "passt_zur_reihe": false
   },
   {
    "bereich": "news",
-   "thema": "Kolumbien: Mindestens 29 Tote bei Armeeangriff auf bewaffnete Gruppe",
+   "thema": "Direkt nach Angriffen auf Kuba: Warum eskaliert Trump den Iran-Krieg gerade jetzt?",
    "kategorie": "Geopolitik",
-   "score": 11.9,
-   "urgency": "WOCHE",
-   "sources": 3,
-   "trend": [
-    "X-Trend: Israel"
-   ],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
-   "kleinteilig": false,
-   "tokens": [
-    "angriff",
-    "tote",
-    "gaza",
-    "israel",
-    "mindesten",
-    "armeeangr",
-    "grupp",
-    "kolumbi"
-   ],
-   "stichworte": [
-    "Angriffen",
-    "Tote",
-    "Gaza",
-    "Israels",
-    "Mindestens",
-    "Armeeangriff"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Kolumbien: Mindestens 29 Tote bei Armeeangriff auf bewaffnete Gruppe",
-     "p": "spiegel.de",
-     "h": 3.9,
-     "u": "https://www.spiegel.de/ausland/kolumbien-mindestens-29-tote-bei-armeeangriff-auf-bewaffnete-gruppe-a-545fd5bc-bdc7-4387-b0c1-25b7df4ca5d0#ref=rss"
-    },
-    {
-     "t": "Israel-Gaza-Krieg: Mindestens 14 Tote nach Angriffen Israels in Gaza",
-     "p": "spiegel.de",
-     "h": 7.9,
-     "u": "https://www.spiegel.de/ausland/israel-gaza-krieg-mindestens-14-tote-nach-angriffen-israels-in-gaza-a-8716be9a-9c9c-4846-abc0-ac8f3f36e4e0#ref=rss"
-    },
-    {
-     "t": "Bericht: Viele Tote bei neuen Angriffen Israels in Gaza",
-     "p": "Aachener Zeitung",
-     "h": 19.5
-    },
-    {
-     "t": "Nahost: Kreise: Viele Tote bei neuen Angriffen Israels in Gaza",
-     "p": "Allgäuer Zeitung",
-     "h": 19.6
-    }
-   ],
-   "gross": false,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Neue Gesetze und Regeln in Europa - Gesetz für \"rauchfreie Generation\" in Großbritannien in Kraft getreten",
-   "kategorie": "Geopolitik",
-   "score": 10.9,
-   "urgency": "WOCHE",
-   "sources": 4,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "generatio",
-    "großbrita",
-    "tanni",
-    "kraft",
-    "getret",
-    "rauchfrei",
-    "führt",
-    "zweitägig"
-   ],
-   "stichworte": [
-    "Generation",
-    "Großbritannien",
-    "Kraft",
-    "getreten",
-    "rauchfreie"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Zweitägige Waffenruhe im Ukraine-Krieg in Kraft getreten",
-     "p": "VOL.AT",
-     "h": 5.3
-    },
-    {
-     "t": "Neue Gesetze und Regeln in Europa - Gesetz für \"rauchfreie Generation\" in Großbritannien in Kraft getreten",
-     "p": "Deutschlandfunk",
-     "h": 5.5
-    },
-    {
-     "t": "Für \"rauchfreie Generation\": Großbritannien führt neues Tabak-Verkaufsverbot ein",
-     "p": "n-tv.de",
-     "h": 14.8,
-     "u": "https://www.n-tv.de/wirtschaft/Grossbritannien-fuehrt-neues-Tabak-Verkaufsverbot-ein-id31693869.html"
-    },
-    {
-     "t": "Business-Ticker: Großbritannien führt Generationen-Verkaufsverbot für Tabakwaren ein",
-     "p": "faz.net",
-     "h": 16.3,
-     "u": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-grossbritannien-fuehrt-generationen-verkaufsverbot-fuer-tabakwaren-ein-faz-200452404.html"
-    }
-   ],
-   "gross": false,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Neue Angriffe im Gazastreifen trotz geltender Waffenruhe",
-   "kategorie": "Geopolitik",
-   "score": 10.9,
-   "urgency": "WOCHE",
-   "sources": 3,
-   "trend": [
-    "X-Trend: Israel"
-   ],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
-   "kleinteilig": false,
-   "tokens": [
-    "treif",
-    "trotz",
-    "gazastrei",
-    "waffenruh",
-    "angriff",
-    "israel",
-    "geltend",
-    "eisenkot"
-   ],
-   "stichworte": [
-    "trotz",
-    "Gazastreifen",
-    "Waffenruhe",
-    "Angriffe",
-    "Israel"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Neue Angriffe im Gazastreifen trotz geltender Waffenruhe",
-     "p": "Dosya Haber",
-     "h": 11.6
-    },
-    {
-     "t": "Kein Kurswechsel unter Eisenkot: Israel tötet trotz Waffenruhe etliche Menschen im Gazastreifen",
-     "p": "n-tv.de",
-     "h": 11.8
-    },
-    {
-     "t": "Nahost-Konflikt: Israels Angriffe im Gazastreifen gehen trotz Waffenruhe weiter",
-     "p": "TAG24",
-     "h": 19.3
-    }
-   ],
-   "gross": false,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Iran-Krieg: Trump ordnet nach Angriffen auf Kuba neue Offensive an",
-   "kategorie": "Geopolitik",
-   "score": 10.7,
-   "urgency": "WOCHE",
-   "sources": 3,
-   "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
-   "kleinteilig": false,
-   "tokens": [
-    "angriff",
-    "kuba",
-    "trump",
-    "ordnet",
-    "offensiv",
-    "iran-krie",
-    "wegzug",
-    "castro-fa"
-   ],
-   "stichworte": [
-    "Angriff",
-    "Kuba",
-    "Trump",
-    "ordnet",
-    "Offensive",
-    "Iran-Krieg"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Iran-Krieg: Trump ordnet nach Angriffen auf Kuba neue Offensive an",
-     "p": "AD HOC NEWS",
-     "h": 0.2
-    },
-    {
-     "t": "US-Militärangriff auf Kuba: Trump rechnet nach Angriff mit Wegzug der Castro-Familie aus Kuba",
-     "p": "DIE ZEIT",
-     "h": 19.0
-    },
-    {
-     "t": "Angriff auf Kuba: Trump findet immer einen Schuldigen, er selbst ist es nie",
-     "p": "faz.net",
-     "h": 19.4,
-     "u": "https://www.faz.net/aktuell/politik/usa-unter-trump/kommentar-wer-glaubt-trump-noch-seine-geschichten-201813702.html"
-    }
-   ],
-   "gross": false,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Ukraine-Krieg: Neujahrs-Waffenruhe endet - beide Parteien verstießen gegen Abmachungen",
-   "kategorie": "Geopolitik",
-   "score": 10.5,
-   "urgency": "WOCHE",
+   "score": 14.2,
+   "urgency": "HEUTE",
    "sources": 5,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
    "kleinteilig": false,
    "tokens": [
-    "ukraine-k",
-    "endet",
-    "neujahrs-",
-    "ukrain",
-    "abmachung",
-    "verstieß",
-    "chung",
-    "beide"
+    "trump",
+    "angriff",
+    "eskalatio",
+    "iran-krie",
+    "gerad",
+    "kuba",
+    "eskaliert",
+    "direkt"
    ],
    "stichworte": [
-    "Ukraine-Krieg",
-    "endet",
-    "Neujahrs-Waffenruhe",
-    "Ukraine",
-    "Abmachungen",
-    "verstießen"
+    "Trump",
+    "Angriff",
+    "Eskalation",
+    "Iran-Krieg",
+    "gerade",
+    "Kuba"
    ],
-   "keywords": [],
+   "keywords": [
+    "kurssprung"
+   ],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Ukraine-Krieg: Neujahrs-Waffenruhe endet - beide Parteien verstießen gegen Abmachungen",
-     "p": "TAG24",
-     "h": 7.2
+     "t": "Trumps Eskalation im Iran-Krieg: Warum gerade jetzt?",
+     "p": "WEB.DE",
+     "h": 2.3
     },
     {
-     "t": "Neujahrs-Waffenruhe in der Ukraine endet",
-     "p": "Nau.ch",
-     "h": 7.2
+     "t": "Direkt nach Angriffen auf Kuba: Warum eskaliert Trump den Iran-Krieg gerade jetzt?",
+     "p": "n-tv.de",
+     "h": 5.9,
+     "u": "https://www.n-tv.de/politik/Warum-eskaliert-Trump-den-Iran-Krieg-gerade-jetzt-id31694648.html"
     },
     {
-     "t": "Ukraine-Krieg: Neujahrs-Waffenruhe in der Ukraine endet",
-     "p": "News.de",
-     "h": 7.3
+     "t": "Timing für Angriff: Warum kommt Trumps Eskalation im Irankrieg jetzt?",
+     "p": "faz.net",
+     "h": 7.1,
+     "u": "https://www.faz.net/aktuell/politik/ausland/warum-kommt-trumps-eskalation-im-irankrieg-jetzt-accg-201820532.html"
     },
     {
-     "t": "Ukraine-Krieg - Waffenruhe zum Jahreswechsel endet am Abend",
-     "p": "Deutschlandfunk",
-     "h": 10.8
+     "t": "Eskalation am Persischen Golf: Trump prüft Angriff auf Pickaxe Mountain – Ölpreis springt um 7 Prozent",
+     "p": "Frankfurter Rundschau",
+     "h": 23.9
     },
     {
-     "t": "Ukraine-Krieg aktuell: Neujahrs-Waffenruhe wankt nach Drohnenangriffen und Vorwürfen",
-     "p": "Merkur.de",
-     "h": 22.3
+     "t": "US-Militärangriff auf Kuba: Trump rechnet nach Angriff mit Wegzug der Castro-Familie aus Kuba",
+     "p": "DIE ZEIT",
+     "h": 26.7
     }
    ],
    "gross": false,
-   "passt_zur_reihe": true
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Sturm in Baden-Württemberg, Bayern, Österreich: Mehrere Verletzte, ein Toter",
+   "kategorie": "Geopolitik",
+   "score": 13.9,
+   "urgency": "WOCHE",
+   "sources": 4,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "kleinteilig": false,
+   "tokens": [
+    "verletzt",
+    "toter",
+    "mehrer",
+    "sturm",
+    "österreic",
+    "baden-wür",
+    "bayer",
+    "angriff"
+   ],
+   "stichworte": [
+    "Verletzte",
+    "Toter",
+    "Mehrere",
+    "Sturm",
+    "Österreich",
+    "Baden-Württemberg"
+   ],
+   "keywords": [
+    "politik"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Sturm in Baden-Württemberg, Bayern, Österreich: Mehrere Verletzte, ein Toter",
+     "p": "spiegel.de",
+     "h": 1.9,
+     "u": "https://www.spiegel.de/panorama/sturm-in-baden-wuerttemberg-bayern-oesterreich-mehrere-verletzte-ein-toter-a-455196e3-d739-4750-b734-b76ece860961#ref=rss"
+    },
+    {
+     "t": "Angriff auf den Iran im Ticker: +++ 05:58 Toter und Verletzte in Dubai +++",
+     "p": "n-tv.de",
+     "h": 12.6
+    },
+    {
+     "t": "Großalarm im Zollernalbkreis: Mehrere Verletzte bei Kohlenmonoxid-Austritt",
+     "p": "Schwäbische",
+     "h": 17.8
+    },
+    {
+     "t": "Trotz Verbots - Toter und Verletzte bei Böllerei in den Niederlande",
+     "p": "tagesschau.de",
+     "h": 27.2,
+     "u": "https://www.tagesschau.de/ausland/europa/niederlande-silvester-boellerverbot-toter-100.html"
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": false
   }
  ]
 }
