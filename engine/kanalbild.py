@@ -11,7 +11,7 @@ import os
 
 import cv2
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, features
 
 from globus import ASSETS, H, W, laender, lage, ringe, schrift
 
@@ -21,6 +21,7 @@ RADIUS, MX, MY, LAND_UEBER = 560, 620, OBEN + 1100, 130
 TEXT_X, TEXT_Y, BREITE, TEXT_HOEHE, LAUF = 80, OBEN + 174, 920, 350, -4 / 138
 GROSS, ZWEI_MIN, KLEIN = 138, 104, 64   # unter ZWEI_MIN lieber drei Zeilen
 KARTE = (8192, 4096)
+OHNE_LIGATUR = {"features": ["-liga"]} if features.check("raqm") else {}   # ohne libraqm gibt es keine Ligaturen
 
 
 def _f(*c):
@@ -108,7 +109,7 @@ def serife(s):
 
 
 def _lang(text, s):
-    return serife(s).getlength(text, features=["-liga"]) + LAUF * s * (len(text) - 1)
+    return serife(s).getlength(text, **OHNE_LIGATUR) + LAUF * s * (len(text) - 1)
 
 
 def _aufteilungen(w, n):
