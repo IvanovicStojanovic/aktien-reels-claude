@@ -25,7 +25,7 @@
   "thema": "Atomanlage Natans",
   "reaktion": "Der Iran verbietet Tankern das Anlegen am Golf"
  },
- "caption": "Eilmeldung: Israel greift die iranische Atomanlage Natans an. Israels Armee spricht von einem umfassenden Angriff, der iranische Staatsrundfunk bestätigt ihn. Auch Fordo und Isfahan wurden nach iranischen Angaben getroffen.\n\nIsrael sagt, der Iran habe Natans heimlich wieder aufbauen wollen. Der Iran bestreitet, nach Atomwaffen zu streben.\n\nFür Fordo und Isfahan meldet der Iran keine erhöhte Strahlung außerhalb der Anlagen. Das ist die Angabe des Iran, keine eigene Messung der Atomenergiebehörde. Für Natans gibt es bisher keine Angaben.\n\nWie gefährlich wird das noch? Schreib es in die Kommentare.\n\nQuellen: IAEA, dpa (Tagesspiegel), CBS News, Jerusalem Post, Axios, LB.ua, Israel.com, dpa-AFX, APA/Reuters (VOL.AT), Handelsblatt\nDie Lage ändert sich laufend. Stand: Samstagnachmittag. Karte und Flugbahnen im Video sind eine Grafik. Mit KI erstellt.\nTitelbild: Foto von Hamed Saber · CC BY 2.0 · Wikimedia Commons\n\n#news #eilmeldung #iran #israel #natans #usa #geopolitik",
+ "caption": "Eilmeldung: Israel greift die iranische Atomanlage Natans an. Israels Armee spricht von einem umfassenden Angriff, der iranische Staatsrundfunk bestätigt ihn. Auch Fordo und Isfahan wurden nach iranischen Angaben getroffen.\n\nIsrael sagt, der Iran habe Natans heimlich wieder aufbauen wollen. Der Iran bestreitet, nach Atomwaffen zu streben.\n\nFür Fordo und Isfahan meldet der Iran keine erhöhte Strahlung außerhalb der Anlagen. Das ist die Angabe des Iran, keine eigene Messung der Atomenergiebehörde. Für Natans gibt es bisher keine Angaben.\n\nWie gefährlich wird das noch? Schreib es in die Kommentare.\n\nQuellen: IAEA, dpa (Tagesspiegel), CBS News, Jerusalem Post, Axios, LB.ua, Israel.com, dpa-AFX, APA/Reuters (VOL.AT), Handelsblatt\nDie Lage ändert sich laufend. Stand: Samstagnachmittag. Karte und Flugbahnen im Video sind eine Grafik. Mit KI erstellt.\n\n#news #eilmeldung #iran #israel #natans #usa #geopolitik",
  "erster_kommentar": "Sollten Atomanlagen in einem Krieg grundsätzlich tabu sein?",
  "story": {
   "text": "Eine *Atomanlage* wird angegriffen. Was ist mit der Strahlung?",
@@ -497,7 +497,8 @@
          ]
         ],
         "stopp": true,
-        "fakt": 7
+        "fakt": 7,
+        "anzahl": 1
        }
       ]
      },
@@ -573,20 +574,10 @@
        {
         "art": "figur",
         "ort": [
-         50.99,
-         34.88
+         51.4,
+         35.7
         ],
-        "figur": "radar",
-        "text": "Fordo"
-       },
-       {
-        "art": "figur",
-        "ort": [
-         51.7,
-         32.6
-        ],
-        "figur": "radar",
-        "text": "Isfahan"
+        "figur": "dokument"
        }
       ]
      },
@@ -667,42 +658,5 @@
   "agent": "unabhaengig"
  },
  "faktencheck_notiz": "Fakt 2 und 7 bei der Recherche selbst an der Quelle gelesen: LB.ua und Israel.com (größte Anlage laut IDF), dpa-AFX bei Investing.com (Anlegeverbot ab 17 Uhr Ortszeit, legitimes Ziel).",
- "medien": [
-  "Szene 2: photo -> photo",
-  "Szene 3: photo -> photo",
-  "Szene 4: photo -> photo",
-  "Szene 5: photo -> photo",
-  "Szene 1: photo -> photo",
-  "Szene 1: Satz 2 Foto -> ok",
-  "Szene 5: Satz 1 Foto -> ok"
- ],
- "stimme": "Google",
- "stil_benutzt": "geo",
- "cover_ms": 4160,
- "titelbild_tag": "2027-01-02",
- "titelbild_datei": "drafts/2027-01-02-natans-atomanlage_titelbild.jpg",
- "story_video": true,
- "technik": {
-  "ok": true,
-  "fehler": [],
-  "hinweise": [
-   "Sehr schnell gesprochen: 'Aber was ist mit der Strahlung?…' (3.7 Wörter/s); 'Und Natans ist nicht das einzige Ziel, d…' (3.8 Wörter/s); 'Und was ist nun mit der Strahlung?…' (4.3 Wörter/s)"
-  ],
-  "werte": {
-   "dauer": 44.4,
-   "groesse_mb": 52.5,
-   "aufloesung": "1080x1920",
-   "fps": 30.0,
-   "lautheit_lufs": -15.6,
-   "spitze_dbfs": -4.2,
-   "lange_pausen": [],
-   "schwarze_stellen": [],
-   "woerter_pro_sekunde": 3.2
-  }
- },
- "render": {
-  "run_id": "53303701880",
-  "artifact": "reels-82",
-  "ts": "2027-01-02T13:34:44+00:00"
- }
+ "aenderung_nach_faktencheck": "Nur Bild: ein Tanker statt zwei, Dokument statt zwei überlappender Radarschirme. Kein Text geändert."
 }
