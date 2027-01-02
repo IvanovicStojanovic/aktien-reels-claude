@@ -60,6 +60,9 @@ GitHub Actions: privat 2.000 Minuten im Monat gratis. Der Scout alle 30 Minuten 
 - **Stimme:** `engine/tts.py` bereitet Zahlen, Einheiten und Fachwörter für die Aussprache auf.
   Falsch gesprochene Wörter trägst du in `assets/aussprache.json` ein. Der Knopf **Stimmen testen**
   (Actions) erzeugt dieselbe Hörprobe mit sechs Stimmen in `proben/`.
+- **Namen aus aller Welt** klingen wie in der Landessprache: `assets/aussprache_namen.json` enthält die Lautschrift je Land,
+  `engine/aussprache.py` rechnet sie auf die Laute der Stimme um. Neue Namen: `python3 engine/aussprache.py suchen "Name"`.
+  Anhören: Sätze in `proben/aussprache/auftrag.json` auf einem Zweig `claude/…` ändern, das Ergebnis kommt als mp3 zurück.
 - **Vorschau:** Nach jeder Produktion liegen `drafts/<id>_vorschau.mp4` und `drafts/<id>_bogen.jpg` im Repo,
   zum Ansehen in der GitHub-App. Es werden nur die neuesten 8 aufbewahrt.
 

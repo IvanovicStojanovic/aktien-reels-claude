@@ -101,6 +101,38 @@ def ersetzen(text, form, extra=None):
     return text
 
 
+def pruefen(item):
+    """Für check.py: (Fehler, Hinweise). Fehler: Lautschrift im Auftrag unbrauchbar. Hinweis: Ort auf der Karte wird
+    gesprochen, steht aber weder in der Liste noch bei den festen deutschen Namen."""
+    spec, fehler, hinweise = item.get("spec") or {}, [], []
+    extra = spec.get("aussprache") or {}
+    if not isinstance(extra, dict):
+        return ['spec.aussprache muss {"Name": "IPA"} sein'], []
+    for n, ipa in extra.items():
+        try:
+            stimm_laute(ipa)
+        except (ValueError, AttributeError) as e:
+            fehler.append(f"Aussprache {n}: {e}")
+    d = json.load(open(DATEI, encoding="utf-8"))
+    bekannt = set(d["deutsch"]) | set(extra) | {n for liste in d["namen"].values() for n in liste}
+    text = " ".join(b.get("say", "") for sc in spec.get("scenes", []) for b in sc.get("beats") or [])
+
+    def orte(x):
+        if isinstance(x, dict):
+            if isinstance(x.get("text"), str) and "lat" in x:  # Beschriftung auf der Karte
+                yield x["text"]
+            x = x.values()
+        elif not isinstance(x, list):
+            return
+        for y in x:
+            yield from orte(y)
+    for n in sorted(set(orte(spec.get("scenes")))):
+        if n not in bekannt and not any(b in n for b in bekannt) and re.search(r"(?<!\w)" + re.escape(n) + r"s?(?!\w)", text):
+            hinweise.append(f"Aussprache: '{n}' ist nicht in assets/aussprache_namen.json. Lautschrift nachschlagen "
+                            f"(python3 engine/aussprache.py suchen \"{n}\") und als spec.aussprache angeben")
+    return fehler, hinweise
+
+
 def suchen(name):
     import urllib.parse
     import urllib.request
