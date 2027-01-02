@@ -178,5 +178,35 @@
    "führer",
    "tod"
   ]
+ },
+ {
+  "ts": "2027-01-02T18:46:55+00:00",
+  "status": "geprueft",
+  "ereignis": "Iran-Krieg: weitere Angriffswelle und Reaktionen, keine Wendung",
+  "tokens": [
+   "iran",
+   "usa",
+   "israel",
+   "angriff",
+   "greif",
+   "reagiert",
+   "ölprei",
+   "chläg"
+  ]
+ },
+ {
+  "ts": "2027-01-02T18:46:55+00:00",
+  "status": "geprueft",
+  "ereignis": "Zypern: Raketen abgefangen, kein Einschlag, Bitte um Hilfe bei Luftabwehr; Folge des laufenden Krieges",
+  "tokens": [
+   "zyper",
+   "bittet",
+   "itali",
+   "frankreic",
+   "raket",
+   "tützung",
+   "unterstüt",
+   "enalarm"
+  ]
  }
 ]
