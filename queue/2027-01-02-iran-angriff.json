@@ -28,7 +28,7 @@
   "thema": "Angriff auf den Iran",
   "reaktion": "Der Iran meldet Vergeltungsangriffe"
  },
- "caption": "Eilmeldung: Die USA und Israel greifen wieder den Iran an. Donald Trump bestätigt Angriffe mit Raketen und Drohnen, Israel spricht von einem gemeinsamen Einsatz. Gemeldet werden Explosionen in Teheran, Maschhad, Täbris und Bandar Abbas.\n\nDer Iran hat nach eigenen Angaben Vergeltungsangriffe begonnen. In Tel Aviv und Jerusalem waren Explosionen zu hören. Ob es Einschläge oder abgefangene Raketen waren, ist nicht klar.\n\nTrump wirft dem Iran Mordpläne gegen sich vor, Israels Regierungschef Gadi Eisenkot spricht von einer atomaren Bedrohung. Der Iran bestreitet, an Atomwaffen zu arbeiten.\n\nWas denkst du, wie geht es jetzt weiter? Schreib es in die Kommentare und folge uns für das nächste Update.\n\nQuellen: dpa (Tagesspiegel, ad-hoc-news), AP, ABC News, Handelsblatt, Breaking Defense, Iran International, ynet, ADAC\nDie Lage ändert sich laufend. Stand: Nacht zum Samstag. Flugbahnen im Video sind eine Grafik. Mit KI erstellt.\nTitelbild: Foto von Daniel Torok · Public domain · Wikimedia Commons\n\n#news #eilmeldung #iran #israel #usa #trump #geopolitik",
+ "caption": "Eilmeldung: Die USA und Israel greifen wieder den Iran an. Donald Trump bestätigt Angriffe mit Raketen und Drohnen, Israel spricht von einem gemeinsamen Einsatz. Gemeldet werden Explosionen in Teheran, Maschhad, Täbris und Bandar Abbas.\n\nDer Iran hat nach eigenen Angaben Vergeltungsangriffe begonnen. In Tel Aviv und Jerusalem waren Explosionen zu hören. Ob es Einschläge oder abgefangene Raketen waren, ist nicht klar.\n\nTrump wirft dem Iran Mordpläne gegen sich vor, Israels Regierungschef Gadi Eisenkot spricht von einer atomaren Bedrohung. Der Iran bestreitet, an Atomwaffen zu arbeiten.\n\nWas denkst du, wie geht es jetzt weiter? Schreib es in die Kommentare und folge uns für das nächste Update.\n\nQuellen: dpa (Tagesspiegel, ad-hoc-news), AP, ABC News, Handelsblatt, Breaking Defense, Iran International, ynet, ADAC\nDie Lage ändert sich laufend. Stand: Nacht zum Samstag. Flugbahnen im Video sind eine Grafik. Mit KI erstellt.\n\n#news #eilmeldung #iran #israel #usa #trump #geopolitik",
  "erster_kommentar": "Wer könnte jetzt noch zwischen den Seiten vermitteln?",
  "story": {
   "text": "*Eilmeldung*: Angriff auf den Iran. Das ist bisher bekannt.",
@@ -595,20 +595,18 @@
        "lat": 26.5
       },
       "wichtig": "fünftel",
-      "objekt": {
-       "commons": "File:AK Navigator Inbound Golden Gate.jpg",
-       "query": "oil tanker ship",
-       "lon": 56.6,
-       "lat": 26.3
-      },
       "schild": {
        "text": "Straße von Hormus"
+      },
+      "foto": {
+       "commons": "File:Strait of Hormuz and Musandam Peninsula (MODIS 2018-12-10).jpg",
+       "query": "Strait of Hormuz MODIS"
       }
      }
     ],
     "media": {
-     "wiki": "Teheran",
-     "query": "Tehran skyline",
+     "commons": "File:Strait of Hormuz and Musandam Peninsula (MODIS 2018-12-10).jpg",
+     "query": "Strait of Hormuz MODIS",
      "kind": "photo"
     }
    },
@@ -627,7 +625,7 @@
       },
       "wichtig": "ölpreis",
       "foto": {
-       "commons": "File:AK Navigator Inbound Golden Gate.jpg",
+       "commons": "File:AbQaiq.jpg",
        "query": "oil tanker ship"
       }
      },
@@ -645,7 +643,7 @@
      }
     ],
     "media": {
-     "commons": "File:AK Navigator Inbound Golden Gate.jpg",
+     "commons": "File:AbQaiq.jpg",
      "query": "oil tanker ship",
      "kind": "photo"
     }
@@ -686,54 +684,5 @@
   "nicht_pruefbar": [],
   "agent": "unabhaengig"
  },
- "faktencheck_erste_runde": "nicht ok (Einschlag in Israel nicht belegt, Meldung der Revolutionsgarden nicht zugeschrieben, Überschrift ohne Zuschreibung), behoben, danach Nachprüfung mit Quellen",
- "medien": [
-  "Szene 2: photo -> photo",
-  "Szene 3: photo -> photo",
-  "Szene 4: photo -> photo",
-  "Szene 5: photo -> photo",
-  "Szene 6: photo -> photo",
-  "Szene 7: photo -> photo",
-  "Szene 8: photo -> photo",
-  "Szene 1: photo -> photo",
-  "Szene 1: Satz 1 Foto -> ok",
-  "Szene 2: Satz 2 Objekt -> ok",
-  "Szene 3: Satz 1 Foto -> ok",
-  "Szene 3: Satz 2 Foto -> ok",
-  "Szene 4: Satz 1 Foto -> ok",
-  "Szene 4: Satz 2 Foto -> ok",
-  "Szene 5: Satz 1 Foto -> ok",
-  "Szene 5: Satz 2 Foto -> ok",
-  "Szene 7: Satz 2 Objekt -> ok",
-  "Szene 8: Satz 1 Foto -> ok",
-  "Szene 8: Satz 2 Foto -> ok"
- ],
- "stimme": "Google",
- "cover_ms": 4180,
- "titelbild_tag": "2027-01-02",
- "titelbild_datei": "drafts/2027-01-02-iran-angriff_titelbild.jpg",
- "story_video": true,
- "technik": {
-  "ok": true,
-  "fehler": [],
-  "hinweise": [
-   "Sehr schnell gesprochen: 'Und die Folgen könnten bis zu dir nach H…' (4.5 Wörter/s); 'Wie weit geht das noch?…' (4.5 Wörter/s)"
-  ],
-  "werte": {
-   "dauer": 53.9,
-   "groesse_mb": 67.8,
-   "aufloesung": "1080x1920",
-   "fps": 30.0,
-   "lautheit_lufs": -15.8,
-   "spitze_dbfs": -4.2,
-   "lange_pausen": [],
-   "schwarze_stellen": [],
-   "woerter_pro_sekunde": 2.99
-  }
- },
- "render": {
-  "run_id": "53229313362",
-  "artifact": "reels-78",
-  "ts": "2027-01-02T01:31:30+00:00"
- }
+ "faktencheck_erste_runde": "nicht ok (Einschlag in Israel nicht belegt, Meldung der Revolutionsgarden nicht zugeschrieben, Überschrift ohne Zuschreibung), behoben, danach Nachprüfung mit Quellen"
 }
