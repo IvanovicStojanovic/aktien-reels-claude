@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-02 16:37 UTC",
+ "stand": "2027-01-02 17:45 UTC",
  "aufgabe": "EIL",
  "sendeplatz": {
   "datum": "2027-01-02",
@@ -9,40 +9,40 @@
   "name": "Was die Welt bewegt",
   "anleitung": "Geopolitik, Schwerpunkt des Kanals (Ivan, 02.01.2027): Das Video spiegelt das Weltgeschehen. In den ersten Sekunden sagen, was gerade passiert ist, auf der Karte zeigen, wo, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit Namen (wer sagt was), Medien nur in der Quellenzeile, jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Kriegsthemen sind erlaubt (Ivan, 31.12.2026): nur bestätigte Angaben, keine Opfer zeigen, keine drastischen Details."
  },
- "heute_produziert": 4,
+ "heute_produziert": 5,
  "feeds_ok": 47,
  "feeds_fehler": 0,
- "meldungen": 1987,
+ "meldungen": 1955,
  "trends": {
   "google": [
-   "halbfinale darts wm 2027",
-   "roma – frosinone",
-   "rosenheim cops",
-   "stade brest – marseille",
-   "hsv",
-   "agnes reisch",
-   "wilsberg",
-   "mike waltz",
-   "barbara dunst",
-   "vinícius júnior"
+   "ard",
+   "hosen trends",
+   "josé mourinho",
+   "thw kiel",
+   "fentanyl aerosole",
+   "jeanette biedermann",
+   "real sociedad – osasuna",
+   "jonas schuster",
+   "südthüringen",
+   "bournemouth – aston villa"
   ],
   "x": [
-   "#Blooming19ForJju",
-   "#담장넘고_스무살주훈의_시작",
-   "GOLDEN YEAR FOR JUHOON",
    "Mullahs",
-   "Iraner",
-   "Israel",
-   "JJUBIRTHDAY",
+   "#담장넘고_스무살주훈의_시작",
    "Regime",
+   "Israel",
+   "Iraner",
    "#biathlon",
-   "Brighton"
+   "Cyprus",
+   "Einordnung",
+   "#Blooming19ForJju",
+   "Fentanyl"
   ]
  },
  "kandidaten": [
   {
    "bereich": "news",
-   "thema": "Waffenruhe vorbei: Russland startet erneut mit Angriffen in der Ukraine",
+   "thema": "Moskau nimmt Angriffe nach Waffenruhe auf - Livebericht - Ukraine",
    "kategorie": "Geopolitik",
    "score": 22.0,
    "urgency": "EIL",
@@ -54,49 +54,49 @@
    "kleinteilig": false,
    "tokens": [
     "waffenruh",
-    "ukrain",
     "angriff",
+    "ukrain",
     "russland",
+    "nimmt",
     "moskau",
-    "setzt",
-    "fort",
-    "erneut"
+    "erneut",
+    "bericht"
    ],
    "stichworte": [
     "Waffenruhe",
-    "Ukraine",
     "Angriffe",
+    "Ukraine",
     "Russland",
-    "Moskau",
-    "setzt"
+    "nimmt",
+    "Moskau"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Moskau nimmt Angriffe nach Waffenruhe auf - Livebericht - Ukraine",
+     "p": "Der Standard",
+     "h": 0.7
+    },
+    {
+     "t": "Moskau nimmt Angriffe nach Waffenruhe auf - Livebericht - Ukraine",
+     "p": "Der Standard",
+     "h": 0.7
+    },
+    {
+     "t": "ROUNDUP: Moskau nimmt Angriffe nach Waffenruhe auf - Drohnen in Kiew - 02.01.27 - News",
+     "p": "Ariva",
+     "h": 1.2
+    },
+    {
      "t": "Waffenruhe vorbei: Russland startet erneut mit Angriffen in der Ukraine",
      "p": "Kleine Zeitung",
-     "h": 0.6
+     "h": 1.7
     },
     {
-     "t": "Moskau nimmt Angriffe auf Ukraine nach Waffenruhe auf",
-     "p": "Südtirol News",
-     "h": 1.1
-    },
-    {
-     "t": "Moskau setzt Angriffe auf Ukraine nach 48-Stunden-Waffenruhe fort",
-     "p": "Welt Stimme",
-     "h": 2.5
-    },
-    {
-     "t": "Moskau setzt Angriffe auf Ukraine nach 48-Stunden-Waffenruhe fort",
-     "p": "Welt Stimme",
-     "h": 2.5
-    },
-    {
-     "t": "Russland nimmt nach Waffenruhe über Silvester Angriffe auf Ukraine wieder auf",
-     "p": "Yahoo Nachrichten",
-     "h": 3.2
+     "t": "Waffenruhe vorbei: Russland startet erneut mit Angriffen in der Ukraine",
+     "p": "Kleine Zeitung",
+     "h": 1.7
     }
    ],
    "gross": true,
@@ -104,65 +104,68 @@
   },
   {
    "bereich": "news",
-   "thema": "Nürnberg: Jugendliche nach tödlichem Silvesterstreit festgenommen",
-   "kategorie": "Allgemein",
-   "score": 14.6,
+   "thema": "Irankrieg: Merz fordert rasches Ende der Angriffe im Iran",
+   "kategorie": "Geopolitik",
+   "score": 18.1,
    "urgency": "EIL",
-   "sources": 6,
+   "sources": 7,
    "trend": [
-    "X-Trend: Jugendliche"
+    "X-Trend: Iraner",
+    "X-Trend: Angriffe"
    ],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
    "kleinteilig": false,
    "tokens": [
-    "jugendlic",
-    "ndlich",
-    "silvester",
-    "nürnberg",
-    "rstreit",
-    "festgenom",
-    "enomm",
-    "stirbt"
+    "fordert",
+    "ende",
+    "angriff",
+    "merz",
+    "iran",
+    "rasch",
+    "irankrieg",
+    "reaktio"
    ],
    "stichworte": [
-    "Jugendliche",
-    "Silvesterstreit",
-    "Nürnberg",
-    "festgenommen"
+    "fordert",
+    "Ende",
+    "Angriffe",
+    "Merz",
+    "Iran",
+    "rasches"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "48-Jähriger stirbt: Tödlicher Silvesterstreit: Zwei Jugendliche in U-Haft",
+     "t": "Reaktion auf Krieg: Irans Botschaft wirft Bundesregierung „Doppelmoral“ vor – Koalition fordert Ende iranischer Angriffe",
+     "p": "WELT",
+     "h": 0.6
+    },
+    {
+     "t": "Irankrieg: Merz fordert rasches Ende der Angriffe im Iran",
      "p": "zeit.de",
-     "h": 0.1,
-     "u": "https://www.zeit.de/news/2027-01/02/toedlicher-silvesterstreit-jugendliche-festgenommen"
+     "h": 0.6,
+     "u": "https://www.zeit.de/politik/ausland/2027-01/iran-krieg-friedrich-merz-benjamin-netanjahu-angriffe-gxe"
     },
     {
-     "t": "Nürnberg: Jugendliche nach tödlichem Silvesterstreit festgenommen",
-     "p": "faz.net",
-     "h": 1.9,
-     "u": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/nuernberg-jugendliche-nach-toedlichem-silvesterstreit-festgenommen-accg-201821175.html"
+     "t": "Irankrieg: Merz fordert rasches Ende der Angriffe im Iran",
+     "p": "DIE ZEIT",
+     "h": 0.6
     },
     {
-     "t": "Tödlicher Angriff in der Silvesternacht in Nürnberg – vier Jugendliche festgenommen",
-     "p": "Mittelbayerische Zeitung",
-     "h": 2.5
+     "t": "Irankrieg: USA wollen Angriffe gegen Iran ausweiten",
+     "p": "zeit.de",
+     "h": 1.0,
+     "u": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live"
     },
     {
-     "t": "Nürnberg: Mann stirbt in Silvesternacht, Jugendliche unter Verdacht auf Totschlag - Bayern - SZ.de",
-     "p": "SZ.de",
-     "h": 2.8
-    },
-    {
-     "t": "Nürnberg: Mann stirbt in Silvesternacht, Jugendliche unter Verdacht auf Totschlag - Bayern - SZ.de",
-     "p": "SZ.de",
-     "h": 2.8
+     "t": "Merz fordert Ende der Iran-Eskalation",
+     "p": "Hasepost",
+     "h": 2.9
     }
    ],
    "gross": true,
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
   }
  ],
  "eil_pruefen": [
@@ -170,68 +173,24 @@
    "redaktionen": 5,
    "tokens": [
     "angriff",
-    "trump",
     "iran",
-    "sieg",
-    "ändig",
-    "vollständ",
-    "fortsetz",
-    "tehera"
-   ],
-   "seit": "2027-01-02T14:24+00:00",
-   "titel": [
-    "Irankrieg: Trump will Angriffe bis zum »vollständigen Sieg« fortsetzen (zeit.de, 16:23 UTC)",
-    "Angriff auf Iran: Trump will vollständigen Sieg über Teheran (tagesschau.de, 16:16 UTC)",
-    "Angriff auf Iran: Trump will vollständigen Sieg über Teheran (tagesschau.de, 16:16 UTC)",
-    "\"Das sind einfach böse Leute\": Trump rechtfertigt neue US-israelische Angriffe auf Iran (n-tv.de, 15:56 UTC)",
-    "Angriff auf Iran: Trump will Offensive fortsetzen (ZDFheute, 15:52 UTC)",
-    "Nahost-Konflikt: Jetzt live – Trump äußert sich nach Angriffen auf den Iran (Handelsblatt, 14:24 UTC)",
-    "Nahost-Konflikt: Jetzt live – Trump äußert sich nach Angriffen auf den Iran (Handelsblatt, 14:24 UTC)"
-   ]
-  },
-  {
-   "redaktionen": 5,
-   "tokens": [
-    "angriff",
-    "iran",
-    "usa",
     "israel",
+    "usa",
     "merz",
-    "beruft",
-    "sitzung",
-    "krisensit"
+    "krisensit",
+    "vermeidet",
+    "kritik"
    ],
-   "seit": "2027-01-02T13:54+00:00",
+   "seit": "2027-01-02T14:49+00:00",
    "titel": [
-    "USA kündigen weitere Angriffe auf Iran an (ORF, 16:05 UTC)",
+    "Israels Netanyahu unterstützt Eisenkot bei Angriff auf den Iran (MarketScreener Deutschland, 15:44 UTC)",
+    "Großangriff gegen den Iran: Diese Ziele haben die USA und Israel angegriffen (DIE ZEIT, 15:39 UTC)",
     "USA und Israel starten Angriffe auf Ziele im Iran (tagesschau.de, 15:20 UTC)",
+    "Massiver Angriff von USA und Israel: 161 Tote im Iran, 765 Verletzte (Kurier, 15:17 UTC)",
     "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels (tagesschau.de, 14:50 UTC)",
     "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels (tagesschau.de, 14:50 UTC)",
     "Reaktionen auf Angriff auf Iran: Merz beruft Krisensitzung ein - Berlin vermeidet Kritik an USA und Israel (n-tv.de, 14:49 UTC)",
-    "Reaktionen auf Angriff auf Iran: Merz beruft Krisensitzung ein - Berlin vermeidet Kritik an USA und Israel (n-tv.de, 14:49 UTC)",
-    "Reaktionen auf Angriff auf Iran: Merz beruft Krisensitzung ein - Berlin vermeidet Kritik an USA und Israel (n-tv.de, 14:49 UTC)",
-    "Angriffe auf Iran: Merz telefoniert mit Israels Premier Eisenkot (Presse Augsburg, 14:20 UTC)"
-   ]
-  },
-  {
-   "redaktionen": 5,
-   "tokens": [
-    "israel",
-    "usa",
-    "greif",
-    "iran",
-    "ruft",
-    "meldet",
-    "tote",
-    "raket"
-   ],
-   "seit": "2027-01-02T13:47+00:00",
-   "titel": [
-    "Ronaldo ruft zum Weltfrieden auf, kurz darauf greifen USA und Israel den Iran an (AllFootball, 15:41 UTC)",
-    "USA und Israel greifen Iran an - Luftalarm in Israel (ZDFheute, 14:50 UTC)",
-    "Raketen und Gegenschläge: USA und Israel greifen Iran an (NZZ, 14:19 UTC)",
-    "USA und Israel greifen Iran an – das musst du wissen (Blick, 13:49 UTC)",
-    "USA und Israel greifen Iran an: BTC fällt, Ölpreis auf Hyperliquid schnellt um 10 % nach oben (CoinDesk, 13:47 UTC)"
+    "Reaktionen auf Angriff auf Iran: Merz beruft Krisensitzung ein - Berlin vermeidet Kritik an USA und Israel (n-tv.de, 14:49 UTC)"
    ]
   }
  ]
