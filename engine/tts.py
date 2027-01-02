@@ -145,14 +145,14 @@ class Azure:
             f.write(r.read())
 
 
-def chirp_input(text):
+def chirp_input(text, ipa=None):
     """Eingabe fuer Chirp 3 HD: kurze Pause nach einer Frage, wenn danach noch etwas kommt
     (die Frage klingt dann fragender), und eigene Aussprache aus assets/aussprache_ipa.json."""
     markup = re.sub(r"\?\s+(?=\S)", "? [pause short] ", text) if os.environ.get("GOOGLE_FRAGEPAUSE", "1") == "1" else text
     inp = {"markup": markup} if "[pause" in markup else {"text": markup}
     path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "aussprache_ipa.json")
-    if os.path.exists(path):
-        d = {k: v for k, v in json.load(open(path, encoding="utf-8")).items() if not k.startswith("_")}
+    if ipa is not None or os.path.exists(path):
+        d = ipa if ipa is not None else {k: v for k, v in json.load(open(path, encoding="utf-8")).items() if not k.startswith("_")}
         hits = [{"phrase": k, "phonetic_encoding": "PHONETIC_ENCODING_IPA", "pronunciation": v}
                 for k, v in d.items() if re.search(r"(?<!\w)" + re.escape(k) + r"(?!\w)", markup)]
         if hits:
@@ -171,6 +171,7 @@ class Google:
         # model leer = Chirp 3 HD (voice z. B. de-DE-Chirp3-HD-Charon).
         # model z. B. gemini-2.5-flash-tts = Gemini-TTS (voice z. B. Charon, prompt = Sprechanweisung).
         self.voice, self.rate, self.model, self.prompt = voice, float(rate), model, prompt
+        self.ipa = None  # feste Aussprache {Wort: IPA} statt der Wörterbücher (nur für Proben)
 
     def say(self, text, path):
         import base64
@@ -186,7 +187,7 @@ class Google:
             if self.rate != 1.0:
                 body["audioConfig"]["speakingRate"] = self.rate
         else:
-            body = {"input": chirp_input(sprechtext(text)),
+            body = {"input": chirp_input(sprechtext(text), self.ipa),
                     "voice": {"languageCode": "-".join(self.voice.split("-")[:2]), "name": self.voice},
                     "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": SR, "speakingRate": self.rate}}
         req = urllib.request.Request("https://texttospeech.googleapis.com/v1/text:synthesize",

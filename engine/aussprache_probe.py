@@ -21,42 +21,43 @@ ORDNER = os.path.join(ROOT, "proben", "aussprache")
 MODELL = "facebook/wav2vec2-lv-60-espeak-cv-ft"
 
 
-def eingabe(ipa):
-    def f(text):
-        inp = {"text": text}
-        if ipa:
-            inp["custom_pronunciations"] = {"pronunciations": [
-                {"phrase": k, "phonetic_encoding": "PHONETIC_ENCODING_IPA", "pronunciation": v} for k, v in ipa.items()]}
-        return inp
-    return f
+def sprechen(p):
+    """Ein Auftrag -> (Zeile, wav oder None). Läuft parallel, darum eine eigene Stimme je Aufruf."""
+    zeile, wav = dict(p), os.path.join("/tmp", p["name"] + ".wav")
+    stimme = tts.Google(os.environ.get("GOOGLE_VOICE", "de-DE-Chirp3-HD-Charon"), 1.0)
+    stimme.ipa = p.get("ipa")
+    try:
+        stimme.say(p["text"], wav)
+    except Exception as e:  # noqa: BLE001
+        zeile["fehler"] = str(e)[:400]
+        return zeile, None
+    return zeile, wav
 
 
 def main():
-    import numpy as np
-    import torch
-    from transformers import AutoModelForCTC, AutoProcessor
-    proc, modell = AutoProcessor.from_pretrained(MODELL), AutoModelForCTC.from_pretrained(MODELL)
-    stimme = tts.Google(os.environ.get("GOOGLE_VOICE", "de-DE-Chirp3-HD-Charon"), 1.0)
-    produktion, ergebnis = tts.chirp_input, []
-    for p in json.load(open(os.path.join(ORDNER, "auftrag.json"), encoding="utf-8")):
-        wav, mono = os.path.join("/tmp", p["name"] + ".wav"), os.path.join("/tmp", p["name"] + "_16k.wav")
-        tts.chirp_input = eingabe(p["ipa"]) if "ipa" in p else produktion
-        zeile = dict(p)
-        try:
-            stimme.say(p["text"], wav)
+    from concurrent.futures import ThreadPoolExecutor
+    auftrag = json.load(open(os.path.join(ORDNER, "auftrag.json"), encoding="utf-8"))
+    with ThreadPoolExecutor(6) as ex:
+        fertig = list(ex.map(sprechen, auftrag))
+    if any(w and not z.get("nur_pruefen") for z, w in fertig):
+        import numpy as np
+        import torch
+        from transformers import AutoModelForCTC, AutoProcessor
+        proc, modell = AutoProcessor.from_pretrained(MODELL), AutoModelForCTC.from_pretrained(MODELL)
+    for z, wav in fertig:
+        if wav and not z.get("nur_pruefen"):
+            mono = wav[:-4] + "_16k.wav"
             subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-ar", "16000", "-ac", "1", mono])
             with wave.open(mono) as w:
                 x = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype("float32") / 32768
             with torch.no_grad():
                 ids = modell(proc(x, sampling_rate=16000, return_tensors="pt").input_values).logits.argmax(-1)
-            zeile["gehoert"] = proc.batch_decode(ids)[0]
+            z["gehoert"] = proc.batch_decode(ids)[0]
             subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-b:a", "128k",
-                                   os.path.join(ORDNER, p["name"] + ".mp3")])
-        except Exception as e:  # noqa: BLE001
-            zeile["fehler"] = str(e)[:400]
-        print(p["name"], zeile.get("gehoert") or zeile.get("fehler"), flush=True)
-        ergebnis.append(zeile)
-    json.dump(ergebnis, open(os.path.join(ORDNER, "ergebnis.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+                                   os.path.join(ORDNER, z["name"] + ".mp3")])
+        print(z["name"], z.get("gehoert") or z.get("fehler") or "ok", flush=True)
+    json.dump([z for z, _ in fertig], open(os.path.join(ORDNER, "ergebnis.json"), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
 
 
 if __name__ == "__main__":
