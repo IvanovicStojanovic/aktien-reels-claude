@@ -68,8 +68,8 @@
  "faktencheck": "alle",
  "min_score": 10,
  "eil_min_sources": 6,
- "eil_max_pro_woche": 2,
- "_eil": "Eilmeldungen nur in echten Ausnahmen (Ivan, 22.12.2026). Ist das Wochenkontingent voll, laufen sie als HEUTE.",
+ "eil_max_pro_woche": null,
+ "_eil": "Eilmeldungen dürfen immer raus (Ivan, 02.01.2027), kein Wochenkontingent mehr. Nur echte neue Ereignisse, pro Ereignis ein Reel.",
  "wiederholung_fruehestens_stunden": 24,
  "cooldown_days": 14,
  "max_age_hours": 48,
@@ -528,6 +528,12 @@
    "Ölpreis OR Hormus OR OPEC",
    "NATO OR Taiwan OR Außenminister"
   ],
+  "eil_wache": {
+   "_hinweis": "Wache rund um die Uhr (Ivan, 02.01.2027), siehe engine/wache.py: viele Redaktionen in den letzten Stunden und ein Ereigniswort.",
+   "stunden": 3, "min_quellen": 5, "min_treffer": 3,
+   "suche": ["Eilmeldung", "Angriff OR Luftangriffe OR Raketen OR Explosionen", "Waffenruhe OR Einmarsch OR Putsch OR Attentat"],
+   "muster": "eilmeldung|greif(?:t|en)\\b.{0,80}\\ban\\b|angriff|luftschl|rakete|explosion|einmarsch|invasion|kriegserklärung|erklärt.{0,30}krieg|waffenruhe|waffenstillstand|friedensabkommen|putsch|staatsstreich|attentat|anschlag|getötet|\\btot\\b|gestürzt|rücktritt|tritt zurück|festgenommen|notstand|erdbeben|tsunami|blockade"
+  },
   "gnews_rubriken": [
    "WORLD",
    "NATION",

@@ -115,6 +115,7 @@ def trend_stems(term):
 
 
 WEAK_STEMS = {_stem(w) for w in WEAK}
+EIL_PRUEFEN = []  # mögliche Eilmeldungen für die Wache (engine/wache.py), auch zu Themen, die gerade gesperrt sind
 DEBUG = []  # alle bewerteten Themen, fuer das Log
 MIN_OVERLAP = 2.0
 
@@ -159,6 +160,24 @@ def cluster(items, now, max_age):
     return clusters
 
 
+def eil_kandidat(g, top, nc, now):
+    """Sprunghafte Berichterstattung: viele Redaktionen in wenigen Stunden, dazu ein Ereigniswort in mehreren Titeln.
+
+    Nur ein Vorschlag. Ob es ein neues Ereignis ist oder das übliche Kriegsgeschehen, entscheidet die Wache."""
+    ew = nc.get("eil_wache") or {}
+    if not ew:
+        return
+    neu = [i for i in g if i["ts"] and now - i["ts"] <= timedelta(hours=ew.get("stunden", 3))]
+    pubs = {pub_key(i["pub"]) for i in neu}
+    rx = _rx(ew["muster"])
+    treffer = {pub_key(i["pub"]) for i in neu if rx.search(i["title"])}
+    if len(pubs) < ew.get("min_quellen", 5) or len(treffer) < ew.get("min_treffer", 3):
+        return
+    neu.sort(key=lambda i: i["ts"], reverse=True)
+    EIL_PRUEFEN.append({"redaktionen": len(pubs), "tokens": top, "seit": min(i["ts"] for i in neu).isoformat(timespec="minutes"),
+                        "titel": [f'{i["title"][:140]} ({i["pub"]}, {i["ts"]:%H:%M} UTC)' for i in neu[:8]]})
+
+
 def score_clusters(items, cfg, now, history, kws, trends_g, trends_x, company_rx=None,
                    eil_frei=True):
     nc = cfg.get("news", {})
@@ -196,6 +215,7 @@ def score_clusters(items, cfg, now, history, kws, trends_g, trends_x, company_rx
             continue
         top = [s for s, _ in c["stems"].most_common(8)]
         topset = set(top)
+        eil_kandidat(g, top, nc, now)
         blocked, wieder_ok = False, True
         for t, toks in recent:
             if len(topset & toks) >= 3:
