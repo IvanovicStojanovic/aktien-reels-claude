@@ -226,8 +226,10 @@ def route(a, L, K, x, u, al, t):
     stueck = int(x.get("anzahl") or 3)
     dauer = max(2.2, min(6, (x.get("_dauer") or 4) * (1.1 if art == "jet" else 1.6)))
     px = int(max(178, min(236, 252 - 46 * K.d)) * figuren.GROESSE.get("transporter" if art == "waffen" else art, 1))
-    weit = .95 if art in SCHIFFE else .75
     laenge = max(1.0, float(np.linalg.norm(np.diff(Q, axis=0), axis=1).sum()))
+    weit = 1.12 if art in SCHIFFE else .75
+    if art in SCHIFFE and stueck > 1:   # kurze Strecke: lieber kleinere Schiffe als ineinandergeschobene
+        px = int(max(130, min(px, laenge * .8 / (2 * weit))))
     stueck = max(1, min(stueck, int(laenge / (px * weit))))   # nicht mehr, als nebeneinander passen
     abstand = min(.3, px * weit / laenge)
 
@@ -238,7 +240,7 @@ def route(a, L, K, x, u, al, t):
                 p -= 1
             elif p > s:   # erst sichtbar, wenn die Spur dort angekommen ist
                 continue
-            fertig = .86 - i * abstand * .9 if x.get("stopp") else 1
+            fertig = .86 - i * abstand if x.get("stopp") else 1
             if x.get("stopp"):
                 p = fertig * ease(u / (.6 * dauer) + .12) if fertig > 0 else -1
             if p <= 0 or p > 1:
@@ -463,6 +465,7 @@ def zeichnen(a, K, liste, u, al, t):
     if u <= 0 or al <= 0:
         return a
     L = Licht()
+    szenen.auseinander(K, liste)
     danach = [FUNKTION[x["art"]](a, L, K, x, u, al, t) for x in liste]
     for f in danach:
         if hasattr(f, "vorher"):   # Verdunkeln, bevor das Licht darüberkommt
