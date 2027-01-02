@@ -758,6 +758,7 @@
   "media_id": "18139617076681886",
   "ts": "2027-01-02T18:16:30+00:00",
   "permalink": "https://www.instagram.com/reel/Dhs_5PriYZn/",
-  "timestamp": "2027-01-02T18:16:22+0000"
+  "timestamp": "2027-01-02T18:16:22+0000",
+  "erster_kommentar_fehler": "400: This API call does not support the requested response format (Code 20/1772107) Dein Instagram-Kommentar wurde nicht gepostet."
  }
 }
