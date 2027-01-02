@@ -1,0 +1,230 @@
+[
+{
+"name": "Natans_0_ohne",
+"text": "Heute geht es um Natans.",
+"ipa": {}
+},
+{
+"name": "Natans_1_original",
+"text": "Heute geht es um Natans.",
+"ipa": {
+"Natans": "næˈtænz"
+}
+},
+{
+"name": "Natans_2_angepasst",
+"text": "Heute geht es um Natans.",
+"ipa": {
+"Natans": "naˈtanz"
+}
+},
+{
+"name": "Maschhad_0_ohne",
+"text": "Heute geht es um Maschhad.",
+"ipa": {}
+},
+{
+"name": "Maschhad_1_original",
+"text": "Heute geht es um Maschhad.",
+"ipa": {
+"Maschhad": "mæʃˈhæd"
+}
+},
+{
+"name": "Maschhad_2_angepasst",
+"text": "Heute geht es um Maschhad.",
+"ipa": {
+"Maschhad": "maʃˈhad"
+}
+},
+{
+"name": "Taebris_0_ohne",
+"text": "Heute geht es um Täbris.",
+"ipa": {}
+},
+{
+"name": "Taebris_1_original",
+"text": "Heute geht es um Täbris.",
+"ipa": {
+"Täbris": "tæbˈɾiːz"
+}
+},
+{
+"name": "Taebris_2_angepasst",
+"text": "Heute geht es um Täbris.",
+"ipa": {
+"Täbris": "taˈbʁiːz"
+}
+},
+{
+"name": "Bandar_Abbas_0_ohne",
+"text": "Heute geht es um Bandar Abbas.",
+"ipa": {}
+},
+{
+"name": "Bandar_Abbas_1_original",
+"text": "Heute geht es um Bandar Abbas.",
+"ipa": {
+"Bandar Abbas": "bænˈdæɾ æbˈbɒːs"
+}
+},
+{
+"name": "Bandar_Abbas_2_angepasst",
+"text": "Heute geht es um Bandar Abbas.",
+"ipa": {
+"Bandar Abbas": "banˈdaʁ aˈbɔs"
+}
+},
+{
+"name": "Isfahan_0_ohne",
+"text": "Heute geht es um Isfahan.",
+"ipa": {}
+},
+{
+"name": "Isfahan_1_original",
+"text": "Heute geht es um Isfahan.",
+"ipa": {
+"Isfahan": "esfæˈhɒːn"
+}
+},
+{
+"name": "Isfahan_2_angepasst",
+"text": "Heute geht es um Isfahan.",
+"ipa": {
+"Isfahan": "ɛsfaˈhɔn"
+}
+},
+{
+"name": "Chamenei_0_ohne",
+"text": "Heute geht es um Chamenei.",
+"ipa": {}
+},
+{
+"name": "Chamenei_1_original",
+"text": "Heute geht es um Chamenei.",
+"ipa": {
+"Chamenei": "xɒːmeneˈʔiː"
+}
+},
+{
+"name": "Chamenei_2_angepasst",
+"text": "Heute geht es um Chamenei.",
+"ipa": {
+"Chamenei": "xɔmeneˈiː"
+}
+},
+{
+"name": "Charkiw_0_ohne",
+"text": "Heute geht es um Charkiw.",
+"ipa": {}
+},
+{
+"name": "Charkiw_1_original",
+"text": "Heute geht es um Charkiw.",
+"ipa": {
+"Charkiw": "ˈxɑrkiu̯"
+}
+},
+{
+"name": "Charkiw_2_angepasst",
+"text": "Heute geht es um Charkiw.",
+"ipa": {
+"Charkiw": "ˈxaʁkiu"
+}
+},
+{
+"name": "Cherson_0_ohne",
+"text": "Heute geht es um Cherson.",
+"ipa": {}
+},
+{
+"name": "Cherson_1_original",
+"text": "Heute geht es um Cherson.",
+"ipa": {
+"Cherson": "xerˈsɔn"
+}
+},
+{
+"name": "Cherson_2_angepasst",
+"text": "Heute geht es um Cherson.",
+"ipa": {
+"Cherson": "xɛʁˈsɔn"
+}
+},
+{
+"name": "Shenzhen_0_ohne",
+"text": "Heute geht es um Shenzhen.",
+"ipa": {}
+},
+{
+"name": "Shenzhen_1_original",
+"text": "Heute geht es um Shenzhen.",
+"ipa": {
+"Shenzhen": "ʂə́nʈʂə̂n"
+}
+},
+{
+"name": "Shenzhen_2_angepasst",
+"text": "Heute geht es um Shenzhen.",
+"ipa": {
+"Shenzhen": "ʃənˈʤən"
+}
+},
+{
+"name": "Xi_Jinping_0_ohne",
+"text": "Heute geht es um Xi Jinping.",
+"ipa": {}
+},
+{
+"name": "Xi_Jinping_1_original",
+"text": "Heute geht es um Xi Jinping.",
+"ipa": {
+"Xi Jinping": "ɕi tɕinˈpʰiŋ"
+}
+},
+{
+"name": "Xi_Jinping_2_angepasst",
+"text": "Heute geht es um Xi Jinping.",
+"ipa": {
+"Xi Jinping": "ʃi ʤinˈpɪŋ"
+}
+},
+{
+"name": "Haifa_0_ohne",
+"text": "Heute geht es um Haifa.",
+"ipa": {}
+},
+{
+"name": "Haifa_1_original",
+"text": "Heute geht es um Haifa.",
+"ipa": {
+"Haifa": "χajˈfa"
+}
+},
+{
+"name": "Haifa_2_angepasst",
+"text": "Heute geht es um Haifa.",
+"ipa": {
+"Haifa": "xaɪˈfa"
+}
+},
+{
+"name": "Rafah_0_ohne",
+"text": "Heute geht es um Rafah.",
+"ipa": {}
+},
+{
+"name": "Rafah_1_original",
+"text": "Heute geht es um Rafah.",
+"ipa": {
+"Rafah": "ˈrafaħ"
+}
+},
+{
+"name": "Rafah_2_angepasst",
+"text": "Heute geht es um Rafah.",
+"ipa": {
+"Rafah": "ˈʁafax"
+}
+}
+]
