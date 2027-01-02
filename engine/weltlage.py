@@ -4,12 +4,17 @@ Die Karte verschwindet nie. Freigestellte Gebäude und Gegenstände wachsen aus 
 heraus und wieder zurück, Lichtringe und Pfeile zeigen Zusammenhänge. Personen bleiben immer ein ganzes Foto.
 
 Zusätzliche Felder je Satz (beats), alle freiwillig (sonst gelten cards, media, bg und value der Szene):
+  "nur_karte": true                                                kein Foto, nur die Karte
   "ort":     {"land": "CN", "pfeil": "EU", "lon": .., "lat": ..}   sonst gilt der Ort der Szene oder des Satzes davor
   "foto":    {..., "person": true}                                 Fotokarte, Personen im Hochformat
   "objekt":  {"commons": "...", "lon": .., "lat": .., "groesse": 900,
              "himmel": true, "ausschnitt": [x0, y0, x1, y1]}      freigestellt auf der Karte; himmel für Gebäude vor freiem Himmel
   "schild":  {"text": "PEKING", "sub": "Regierung", "land": "CN"}
   "zahl":    "98 %"
+  "einschlaege": [{"text": "Teheran", "lon": 51.4, "lat": 35.7, "von": [34.8, 31.5], "art": "rakete", "seite": "rechts"}]
+             Grafik: Rakete oder Drohne fliegt zum Ort und schlägt ein, wenn der Name gesprochen wird. "art": "rakete",
+             "drohne" oder "abfang" (Blitz in der Luft, kein Einschlag; bei Drohnen "abfang": true). Ohne "von" kommt sie aus dem All (Startort
+             unbekannt). Nur Orte nehmen, die ein Fakt als getroffen oder angegriffen belegt.
 """
 import functools
 import math
@@ -53,6 +58,8 @@ class Weltlage:
                 e["foto"] = Karte(q["foto"])
             e["nachweis"] = next((x.nachweis for x in (e["foto"], e["objekt"]) if x), "")
             e["lines"] = sc.get("lines") if e["frage"] else None
+            e["treffer"] = self._treffer(q.get("einschlaege"), b, w, e["bis"])
+            self.sfx += [(x["t"], "tief") for x in e["treffer"]]
             self.b.append(e)
             if i:
                 self.sfx.append((e["von"] + .25, "plopp"))
@@ -60,6 +67,18 @@ class Weltlage:
         self._kamera()
         self.grenzen = [np.asarray(r, np.float64)[::1] for land in g.laender() for r in g.ringe(land)]
         self.grenzen = [(v3_viele(r), v3(*r.mean(0))) for r in self.grenzen if len(r) > 8]
+
+    @staticmethod
+    def _treffer(liste, b, w, bis):
+        """Zeitpunkt je Einschlag: wenn der Ortsname gesprochen wird, sonst gleichmäßig über den Satz verteilt."""
+        aus, n = [], len(liste or [])
+        for i, x in enumerate(liste or []):
+            name = str(x.get("text") or "").lower().split()
+            t = next((z for z, wo in w if name and wo.lower().strip(".,;:!?") == name[0]), None)
+            if t is None:
+                t = b["start"] + 1.2 + (min(bis, b["start"] + b["dur"]) - b["start"] - 1.6) * i / max(1, n)
+            aus.append(dict(x, t=max(t + .15, b["start"] + .9)))
+        return aus
 
     # ---- Kamera
     def _kamera(self):
@@ -134,10 +153,12 @@ class Weltlage:
             if rest < -.3:
                 continue
             o = e["ort"]
-            if o["pfeil"] and rest > 0:
+            if o["pfeil"] and rest > 0 and not e["treffer"]:
                 a = strahl(a, K, lage(o["land"])[:2], lage(o["pfeil"])[:2], u - .35, FARBE)
             ziel = o["punkt"] or lage(o["land"])[:2]
-            if rest > 0 and not o["pfeil"] and (j or u > .6):
+            if e["treffer"] and rest > -.25:
+                a = einschlagen(a, K, e["treffer"], t, klemm((rest + .25) / .3))
+            elif rest > 0 and not o["pfeil"] and (j or u > .6):
                 a = ring(a, K, ziel, u - .2, lage(o["land"])[2])
             if e["objekt"]:
                 e["objekt"].zeichne(a, K, u - (.15 if j else 1.35), rest, self.k[j][1][2])
@@ -250,7 +271,7 @@ def ableiten(sc):
                 q.pop(feld, None)
         if q.get("foto") and q["foto"].get("wiki") and "person" not in q["foto"]:
             q["foto"] = dict(q["foto"], person=q["foto"]["wiki"] in " ".join(c.get("big", "") for c in sc.get("cards") or []))
-        if not q.get("foto") and not q.get("objekt") and not q.get("zahl"):
+        if not q.get("foto") and not q.get("objekt") and not q.get("zahl") and not q.get("einschlaege") and not q.get("nur_karte"):
             if wert and i == 0:
                 q["zahl"] = str(wert)
             elif karten:
@@ -358,6 +379,88 @@ def strahl(a, K, p, q, u, farbe):
         k = int(((u * .55 + n / 4) % 1) * (len(P) - 1))
         cv2.circle(punkte, tuple(np.int32(P[k] * 4).tolist()), 7 * 8, 255, -1, cv2.LINE_AA, 3)
     return leuchten(a, punkte, (255, 240, 220))
+
+
+FLUGZEIT = {"rakete": .85, "abfang": .85, "drohne": 1.5}
+
+
+def einschlagen(a, K, treffer, t, al):
+    """Stilisierte Raketen und Drohnen mit Leuchtspur, am Ziel Blitz, Druckwelle und ein glühender Punkt mit Ortsnamen."""
+    spur, blitz = np.zeros((H // 2, W // 2), np.uint8), np.zeros((H // 2, W // 2), np.uint8)
+    koepfe, namen = [], []
+    for n, x in enumerate(treffer):
+        ziel, art = (float(x["lon"]), float(x["lat"])), x.get("art", "rakete")
+        ab = art == "abfang" or bool(x.get("abfang"))
+        dauer, luft = FLUGZEIT.get(art, .85), .07 * min(1, K.d) if ab else 0
+        u = t - x["t"]
+        if u < -dauer:
+            continue
+        B = v3(*ziel)
+        if x.get("von"):
+            A = v3(*x["von"])
+            bogen = min(.14, math.acos(max(-1.0, min(1.0, float(A @ B)))) * (.10 if art == "drohne" else .30))
+        else:  # Startort unbekannt: schräg von oben
+            A, bogen = v3(ziel[0] - 5 + 2 * (n % 3), ziel[1] + 5), 0
+
+        def ort(p):
+            hoch = bogen * math.sin(math.pi * p) if x.get("von") else .22 * (1 - p)
+            return K.punkt(*lonlat(zwischen(A, B, p)), hoch + luft * p)
+        p = klemm(1 + u / dauer)
+        ende = klemm(1 - u / .9) if u > 0 else 1   # Spur verglüht nach dem Einschlag
+        if ende > 0:
+            L = [ort(max(0, p - .55) + min(p, .55) * k / 24) for k in range(25)]
+            for k in range(24):
+                if L[k][2] and L[k + 1][2]:
+                    cv2.line(spur, *[tuple(np.int32(np.clip(np.array(q[:2]) * 4, -20000, 20000)).tolist()) for q in L[k:k + 2]],
+                             int(230 * (k + 1) / 24 * ende * al), 2 + k // 7, cv2.LINE_AA, 3)
+        if u < 0:
+            h, v = ort(p), ort(max(0, p - .04))
+            if h[2]:
+                koepfe.append((h[:2], math.atan2(h[1] - v[1], h[0] - v[0]), art))
+            continue
+        q = K.punkt(*ziel, luft)
+        if not q[2]:
+            continue
+        m = tuple(np.int32(np.array(q[:2]) * 4).tolist())
+        hell = math.exp(-u * 4.5)
+        cv2.circle(blitz, m, int((16 + 50 * ease(u / .25)) * 8 * (.4 + .6 * hell)), int(255 * hell * al), -1, cv2.LINE_AA, 3)
+        if ab:
+            for k in range(8):   # Funken statt Druckwelle: in der Luft abgefangen oder explodiert
+                w, r0, r1 = k * math.pi / 4 + .3, 30 + 90 * ease(u / .5), 50 + 130 * ease(u / .5)
+                pk = [tuple(np.int32((np.array(q[:2]) / 2 + r / 2 * np.array([math.cos(w), math.sin(w)])) * 8).tolist()) for r in (r0, r1)]
+                cv2.line(blitz, *pk, int(255 * klemm(1 - u / .7) * al), 2, cv2.LINE_AA, 3)
+        else:
+            a = ring(a, K, ziel, u * 1.3, 4.5)
+        boden = K.punkt(*ziel)   # Name und Punkt stehen am Ort auf der Karte, nicht beim Blitz in der Luft
+        m = tuple(np.int32(np.array(boden[:2]) * 4).tolist())
+        if not ab or x.get("text"):
+            cv2.circle(blitz, m, int((7 + 1.5 * math.sin(t * 6 + n)) * 8), int(235 * al), -1, cv2.LINE_AA, 3)
+        namen.append((x, boden, u))
+    a = leuchten(leuchten(a, spur, (255, 150, 70)), blitz, (255, 176, 96))
+    for (x, y), w, art in koepfe:
+        einfuegen(a, flugkoerper(art, round(math.degrees(w) / 3) * 3), x - 95, y - 95, al)
+    for x, q, u in namen:
+        if x.get("text"):
+            f = schrift(48, 850, 100)
+            dx = -30 - f.getlength(x["text"]) if x.get("seite") == "links" else 30
+            px = min(max(q[0] + dx, 30), W - 30 - f.getlength(x["text"]))
+            setze(a, wort(x["text"], 48, WEISS, None, 4, 850, 100), px, q[1] + (-34 if x.get("seite") == "oben" else 16), 48, 1, ease(u / .25) * al)
+    return a
+
+
+@functools.lru_cache(256)
+def flugkoerper(art, grad):
+    """Einfaches Sinnbild, Nase in Flugrichtung: schlanke Rakete oder Drohne mit Deltaflügeln."""
+    im = Image.new("RGBA", (480, 480))
+    d = ImageDraw.Draw(im)
+    if art == "drohne":
+        d.polygon([(360, 240), (150, 110), (175, 240), (150, 370)], fill=(232, 236, 244, 255), outline=(40, 46, 60, 255), width=8)
+        d.ellipse((150, 222, 345, 258), fill=(168, 178, 196, 255))
+    else:
+        d.polygon([(150, 240), (95, 190), (150, 214), (150, 266), (95, 290)], fill=(206, 60, 48, 255))
+        d.polygon([(140, 214), (330, 214), (392, 240), (330, 266), (140, 266)], fill=(240, 243, 250, 255), outline=(40, 46, 60, 255), width=7)
+        d.polygon([(330, 214), (392, 240), (330, 266)], fill=(206, 60, 48, 255))
+    return np.asarray(im.rotate(-grad, Image.BICUBIC).resize((190, 190), Image.LANCZOS))
 
 
 def beschriften(a, s, x, y, u, al):
