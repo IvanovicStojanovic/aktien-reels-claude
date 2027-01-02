@@ -618,5 +618,45 @@
   "probleme": [],
   "agent": "unabhaengig"
  },
- "faktencheck_erste_runde": "Runde 1 ok mit Hinweisen (Wortwahl Lüge, Ort Maschhad), entschärft. Runde 2 nicht ok (Überschrift Szene 7 ohne Bedingung), geändert. Runde 3 ok, von Ivan am 02.01.2027 freigegeben."
+ "faktencheck_erste_runde": "Runde 1 ok mit Hinweisen (Wortwahl Lüge, Ort Maschhad), entschärft. Runde 2 nicht ok (Überschrift Szene 7 ohne Bedingung), geändert. Runde 3 ok, von Ivan am 02.01.2027 freigegeben.",
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 7: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 1: Satz 1 Foto -> ok",
+  "Szene 3: Satz 1 Foto -> ok"
+ ],
+ "stimme": "Google",
+ "stil_benutzt": "geo",
+ "cover_ms": 4370,
+ "titelbild_tag": "",
+ "titelbild_datei": "drafts/2027-01-02-trump-chamenei-tot_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Sehr schnell gesprochen: 'In der Nacht hatte er den Tod nur für mö…' (4.1 Wörter/s); 'Und was sagt der Iran dazu?…' (4.2 Wörter/s); 'Folg uns, dann bleibst du bei dieser Lag…' (3.7 Wörter/s)"
+  ],
+  "werte": {
+   "dauer": 46.2,
+   "groesse_mb": 51.7,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.6,
+   "spitze_dbfs": -4.4,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 3.23
+  }
+ },
+ "render": {
+  "run_id": "53335059786",
+  "artifact": "reels-86",
+  "ts": "2027-01-02T18:05:33+00:00"
+ }
 }
