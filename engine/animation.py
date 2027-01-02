@@ -2,15 +2,17 @@
 
 Feld je Satz (beat): "animation": [{"art": ..., ...}], höchstens zwei je Satz. Orte sind Länderkürzel ("CN", "EU") oder [lon, lat].
   route    {"art": "route", "von": "CN", "nach": "DE", "fahrzeug": "schiff", "ueber": "asien-europa", "anzahl": 3}
-           Fahrzeuge fahren oder fliegen von A nach B: schiff, tanker, kriegsschiff, lkw, panzer (am Boden),
-           flugzeug, transporter (Militär), jet, hubschrauber (in der Luft), waffen (Kisten), container, geld (im Bogen).
+           Fahrzeuge fahren oder fliegen von A nach B, Liste in animation_regeln.py: Schiffe, Flugzeuge, Panzer, Menschen auf der
+           Flucht, Waren im Bogen (WAREN); waffen = Transportflugzeuge und Waffenkisten im Wechsel.
            Schiffe brauchen "ueber": einen fertigen Seeweg ("asien-europa", Liste in animation_regeln.py) oder Wegpunkte auf dem Meer. "stopp": true hält sie vor dem Ziel auf.
   mauer    {"art": "mauer", "land": "US"}            leuchtende Mauer wächst aus der Grenze: Zölle, Einreisestopp, Sanktionen
-  sperre   {"art": "sperre", "ort": [56.3, 26.5], "text": "Hormus"}   rotes Sperrschild fällt auf den Ort
+  sperre   {"art": "sperre", "ort": [56.3, 26.5], "text": "Hormus"}   rotes Sperrschild fällt auf den Ort;
+           mit "figur": "chip" (flugzeug, fass, ...) wird die Figur durchgestrichen: Exportverbot, Flugverbot, Embargo
   gipfel   {"art": "gipfel", "ort": [6.1, 46.2], "laender": ["US", "RU"], "text": "Genf"}   Flaggen fliegen zum Treffpunkt
   saeulen  {"art": "saeulen", "werte": [{"land": "CN", "wert": "98 %", "hoehe": 98}]}   Zahlen wachsen als Säulen aus den Ländern
   welle    {"art": "welle", "von": "IR", "nach": ["DE", "FR"]}        Folgen breiten sich aus und erreichen die Länder
   grenze   {"art": "grenze", "land": "UA"}           Licht läuft um die Grenze; kommt von selbst, wenn ein Satz nichts anderes zeigt
+Alle weiteren (Vormarsch, Luftabwehr, Cyberangriff, Protest, Wahl, Pipeline, Katastrophen, ...): engine/szenen.py.
 Raketen und Drohnen mit Einschlag: Feld "einschlaege" (engine/weltlage.py). Anleitung: anleitungen/stil-geopolitik.md.
 """
 import functools
@@ -20,13 +22,15 @@ import cv2
 import numpy as np
 from PIL import Image, ImageDraw
 
+import figuren
 import globus as g
-from animation_regeln import MILITAER, SEEWEGE, pruefen  # noqa: F401
+from animation_regeln import DREHBAR, MILITAER, SEEWEGE, WAREN, pruefen  # noqa: F401
 from globus import H, W, WEISS, ease, einfuegen, feder, klemm, lage, lonlat, schrift, v3, zwischen
 from regie import setze, wort
 
 ROT, LICHT, KUEHL = (255, 70, 58), (255, 214, 130), (120, 205, 255)
-LUFT = {"flugzeug": .10, "transporter": .10, "jet": .07, "hubschrauber": .03, "waffen": .12, "container": .12, "geld": .14}
+LUFT = {"flugzeug": .10, "transporter": .10, "bomber": .10, "aufklaerer": .09, "jet": .07, "drohne": .05, "hubschrauber": .03, "waffen": .12, **{w: .13 for w in WAREN}}
+SCHIFFE = {"schiff", "tanker", "lng", "kriegsschiff", "traeger", "boot", "uboot"}
 SAEULE = .30   # Höhe der höchsten Säule in Erdradien, aus der Nähe weniger
 
 
@@ -38,6 +42,9 @@ def ort(x):
 def orte(x):
     """Alle Punkte, die im Bild sein müssen."""
     art = x["art"]
+    q = szenen.orte(x)
+    if q:
+        return q
     if art == "route":
         if isinstance(x.get("ueber"), str):   # fertiger Seeweg von Hafen zu Hafen, in Fahrtrichtung
             weg, A, B = SEEWEGE[x["ueber"]], v3(*ort(x["von"])), v3(*ort(x["nach"]))
@@ -164,99 +171,6 @@ def name(a, text, p, k, seite="rechts", z=48):
     setze(a, wort(text, z, WEISS, None, 4, 850, 100), min(max(x, 30), W - 30 - b), p[1], z, 1, k)
 
 
-# ----------------------------------------------------------------- Sinnbilder (von oben, Bug nach rechts)
-def _sinnbild(art):
-    im = Image.new("RGBA", (480, 480))
-    d = ImageDraw.Draw(im)
-    hell, mitte, dunkel, rot, oliv, sand = (240, 243, 250), (168, 178, 196), (40, 46, 60), (206, 60, 48), (118, 128, 84), (196, 160, 96)
-
-    def form(p, farbe, rand=7):
-        d.polygon(p, fill=farbe + (255,), outline=dunkel + (255,), width=rand)
-
-    def kasten(x0, y0, x1, y1, farbe, rand=6):
-        d.rectangle((x0, y0, x1, y1), fill=farbe + (255,), outline=dunkel + (255,), width=rand)
-    if art in ("schiff", "tanker", "kriegsschiff"):
-        rumpf = {"schiff": (52, 84, 140), "tanker": (164, 52, 44), "kriegsschiff": (128, 138, 152)}[art]
-        b = 46 if art == "kriegsschiff" else 62
-        form([(45, 240 - b), (330, 240 - b), (445, 240), (330, 240 + b), (45, 240 + b)], rumpf, 9)
-        if art == "schiff":
-            farben = [(232, 116, 52), (240, 243, 250), (62, 160, 120), (240, 196, 70), (206, 60, 48)]
-            for i in range(5):
-                for j in range(3):
-                    kasten(112 + i * 44, 190 + j * 34, 153 + i * 44, 221 + j * 34, farben[(i * 2 + j) % 5], 4)
-            kasten(58, 192, 102, 288, hell)
-        elif art == "tanker":
-            kasten(58, 190, 112, 290, hell)
-            d.line((125, 240, 350, 240), fill=hell + (255,), width=12)
-            for i in range(4):
-                d.ellipse((140 + i * 52, 196, 172 + i * 52, 228), fill=(214, 112, 100, 255))
-                d.ellipse((140 + i * 52, 252, 172 + i * 52, 284), fill=(214, 112, 100, 255))
-        else:
-            kasten(70, 208, 130, 272, mitte)
-            kasten(165, 212, 250, 268, hell)
-            d.ellipse((275, 217, 321, 263), fill=mitte + (255,), outline=dunkel + (255,), width=6)
-            d.line((310, 240, 385, 240), fill=dunkel + (255,), width=10)
-    elif art == "lkw":
-        kasten(60, 178, 318, 302, hell, 9)
-        d.line((60, 240, 318, 240), fill=mitte + (255,), width=5)
-        kasten(330, 184, 415, 296, rot, 9)
-        kasten(378, 198, 400, 282, (150, 200, 235), 4)
-    elif art == "panzer":
-        for y in (150, 286):
-            kasten(80, y, 370, y + 44, (70, 76, 56), 8)
-        kasten(95, 184, 360, 296, oliv, 8)
-        d.ellipse((150, 185, 265, 295), fill=(138, 148, 100, 255), outline=dunkel + (255,), width=8)
-        d.line((255, 240, 450, 240), fill=dunkel + (255,), width=22)
-        d.line((255, 240, 445, 240), fill=(138, 148, 100, 255), width=10)
-    elif art in ("flugzeug", "transporter"):
-        f = hell if art == "flugzeug" else (132, 142, 124)
-        form([(285, 225), (175, 45), (125, 45), (190, 225)], f)
-        form([(285, 255), (175, 435), (125, 435), (190, 255)], f)
-        form([(110, 228), (60, 150), (30, 150), (55, 232)], f)
-        form([(110, 252), (60, 330), (30, 330), (55, 248)], f)
-        d.rounded_rectangle((35, 208, 445, 272), 32, fill=f + (255,), outline=dunkel + (255,), width=7)
-        for x, y in ((205, 130), (205, 350), (165, 75), (165, 405)) if art == "transporter" else ((210, 130), (210, 350)):
-            d.rounded_rectangle((x, y - 15, x + 58, y + 15), 10, fill=mitte + (255,), outline=dunkel + (255,), width=5)
-        d.ellipse((400, 222, 432, 258), fill=(90, 150, 200, 255))
-    elif art == "jet":
-        form([(450, 240), (330, 212), (210, 205), (95, 100), (70, 100), (110, 210), (50, 180), (40, 240),
-              (50, 300), (110, 270), (70, 380), (95, 380), (210, 275), (330, 268)], (150, 160, 176), 9)
-        d.ellipse((300, 226, 365, 254), fill=(60, 100, 140, 255))
-    elif art == "hubschrauber":
-        d.line((40, 240, 190, 240), fill=dunkel + (255,), width=26)
-        d.line((45, 240, 190, 240), fill=oliv + (255,), width=14)
-        d.line((55, 195, 55, 285), fill=dunkel + (255,), width=12)
-        d.ellipse((160, 180, 380, 300), fill=oliv + (255,), outline=dunkel + (255,), width=8)
-        d.ellipse((310, 205, 370, 275), fill=(120, 170, 200, 255))
-        for w in (.4, .4 + math.pi / 2):
-            dx, dy = 190 * math.cos(w), 190 * math.sin(w)
-            d.line((265 - dx, 240 - dy, 265 + dx, 240 + dy), fill=(225, 230, 240, 235), width=12)
-    elif art == "waffen":   # Kiste mit Raketen
-        kasten(90, 130, 390, 350, sand, 10)
-        for y in (180, 240, 300):
-            d.rounded_rectangle((125, y - 17, 310, y + 17), 8, fill=hell + (255,), outline=dunkel + (255,), width=5)
-            d.polygon([(310, y - 17), (358, y), (310, y + 17)], fill=rot + (255,), outline=dunkel + (255,), width=5)
-    elif art == "container":
-        kasten(70, 160, 410, 320, (232, 116, 52), 10)
-        for x in range(110, 400, 42):
-            d.line((x, 172, x, 308), fill=(178, 80, 32, 255), width=9)
-    else:   # geld
-        d.ellipse((110, 110, 370, 370), fill=(240, 190, 60, 255), outline=(140, 96, 20, 255), width=12)
-        d.ellipse((145, 145, 335, 335), outline=(176, 128, 30, 255), width=9)
-        d.text((240, 240), "€", font=schrift(170, 900, 100), fill=(120, 80, 14, 255), anchor="mm")
-    return im
-
-
-@functools.lru_cache(512)
-def sinnbild(art, grad, px):
-    im = _bild(art)
-    im = im.rotate(-grad, Image.BICUBIC) if grad else im
-    return np.asarray(im.resize((px, px), Image.LANCZOS))
-
-
-_bild = functools.lru_cache(None)(_sinnbild)
-
-
 @functools.lru_cache(None)
 def sperrschild(px):
     im = Image.new("RGBA", (400, 400))
@@ -311,10 +225,11 @@ def route(a, L, K, x, u, al, t):
     # Fahrzeuge sind gleichmäßig über die Strecke verteilt; im Lauf des Satzes legt jedes einen guten Teil davon zurück
     stueck = int(x.get("anzahl") or 3)
     dauer = max(2.2, min(6, (x.get("_dauer") or 4) * (1.1 if art == "jet" else 1.6)))
-    px = int(max(150, min(200, 215 - 40 * K.d)))
+    px = int(max(178, min(236, 252 - 46 * K.d)) * figuren.GROESSE.get("transporter" if art == "waffen" else art, 1))
+    weit = .95 if art in SCHIFFE else .75
     laenge = max(1.0, float(np.linalg.norm(np.diff(Q, axis=0), axis=1).sum()))
-    stueck = max(1, min(stueck, int(laenge / (px * 1.05))))   # nicht mehr, als nebeneinander passen
-    abstand = min(.3, px * .8 / laenge)
+    stueck = max(1, min(stueck, int(laenge / (px * weit))))   # nicht mehr, als nebeneinander passen
+    abstand = min(.3, px * weit / laenge)
 
     def setzen(a):
         for i in range(stueck):
@@ -332,16 +247,19 @@ def route(a, L, K, x, u, al, t):
             if not da[0]:
                 continue
             v = B[1] - B[2]
-            ding = "transporter" if art == "waffen" and i % 2 == 0 else art   # Transportflugzeug und Kiste im Wechsel
-            grad = 0 if ding in ("geld", "container", "waffen") else round(math.degrees(math.atan2(v[1], v[0])) / 4) * 4
-            sb = sinnbild(ding, grad, px)
-            rand = al * klemm(p / .05) * (1 if x.get("stopp") else klemm((1 - p) / .05))
+            ding = ("transporter" if i % 2 == 0 else "kiste") if art == "waffen" else art   # Transportflugzeug und Kiste im Wechsel
+            grad = (-28 if ding in DREHBAR else 0) if ding in WAREN else math.degrees(math.atan2(v[1], v[0]))
+            sichtbar = al * klemm(p / .05) * (1 if x.get("stopp") else klemm((1 - p) / .05))
+            boden = None
             if hoch:   # Schatten am Boden
                 so, s0 = sehen(K, np.array([stelle(p) / np.linalg.norm(stelle(p)) * 1.0005]))
-                if s0[0]:
-                    dunkel = np.dstack([np.zeros_like(sb[:, :, :3]), sb[:, :, 3]])
-                    einfuegen(a, dunkel, so[0][0] - px / 2, so[0][1] - px / 2, .32 * rand)
-            einfuegen(a, sb, B[0][0] - px / 2, B[0][1] - px / 2, rand)
+                boden = so[0] + (12, 22) if s0[0] else None
+            elif art in SCHIFFE:   # Kielwasser
+                H_, sh = sehen(K, np.array([stelle(max(0, p - .1 * q / 6)) for q in range(7)]))
+                for q in range(1, 6):
+                    if sh[q] and sh[q - 1]:
+                        weisse_linie(a, H_[q - 1], H_[q], 10 - q, .30 * (1 - q / 6) * sichtbar)
+            figuren.setze(a, ding, B[0], px * (.72 if ding == "kiste" else 1), grad, sichtbar, boden)
         if x.get("stopp") and u > .9:
             B, da = sehen(K, np.array([stelle(.94)]))
             if da[0]:
@@ -352,6 +270,16 @@ def route(a, L, K, x, u, al, t):
                 name(a, x["text"], (Q[i][0], Q[i][1] + 16), al * ease((u - .5) / .25), x.get("seite", "rechts"))
         return a
     return setzen
+
+
+def weisse_linie(a, p, q, dick, al):
+    x0, y0 = np.maximum(0, np.int32(np.minimum(p, q)) - dick)
+    x1, y1 = np.int32(np.maximum(p, q)) + dick + 1
+    s = a[y0:y1, x0:x1]
+    if s.size and al > .01:
+        lay = s.copy()
+        cv2.line(lay, tuple(int(v) for v in p - (x0, y0)), tuple(int(v) for v in q - (x0, y0)), (235, 246, 255), dick, cv2.LINE_AA)
+        a[y0:y1, x0:x1] = cv2.addWeighted(lay, al, s, 1 - al, 0)
 
 
 def schild_fallen(a, p, u, al, px):
@@ -413,7 +341,13 @@ def sperre(a, L, K, x, u, al, t):
             L.linie(ROT, R, da, 230 * (1 - f) * al, 3)
 
     def setzen(a):
-        schild_fallen(a, Q[0], u, al, 170)
+        if x.get("figur"):   # Verbot: die Figur mit durchgestrichenem Ring
+            szenen.steht(a, x["figur"], Q[0], 300, u - .05, al)
+            k = klemm((u - .75) / .2)
+            gr = int(300 * (1.7 - .7 * k ** 2)) // 4 * 4
+            einfuegen(a, szenen.verbotsring(gr), Q[0][0] - gr / 2, Q[0][1] - 50 - gr / 2, al * k)
+        else:
+            schild_fallen(a, Q[0], u, al, 170)
         if x.get("text") and u > .2:
             name(a, x["text"], (Q[0][0], Q[0][1] + 148), al * ease((u - .2) / .25), "mitte")
         return a
@@ -519,7 +453,9 @@ def welle(a, L, K, x, u, al, t):
     return None
 
 
-FUNKTION = {"route": route, "mauer": mauer, "sperre": sperre, "gipfel": gipfel, "saeulen": saeulen, "welle": welle, "grenze": grenze}
+import szenen  # noqa: E402  (braucht die Helfer von oben)
+
+FUNKTION = {**szenen.FUNKTION, "route": route, "mauer": mauer, "sperre": sperre, "gipfel": gipfel, "saeulen": saeulen, "welle": welle, "grenze": grenze}
 
 
 def zeichnen(a, K, liste, u, al, t):
@@ -528,6 +464,9 @@ def zeichnen(a, K, liste, u, al, t):
         return a
     L = Licht()
     danach = [FUNKTION[x["art"]](a, L, K, x, u, al, t) for x in liste]
+    for f in danach:
+        if hasattr(f, "vorher"):   # Verdunkeln, bevor das Licht darüberkommt
+            a = f.vorher(a)
     a = L.auftragen(a)
     for f in danach:
         if f:
@@ -551,15 +490,5 @@ def satelliten(a, K, t):
             koerper.append(Q[0])
     a = L.auftragen(a)
     for q in koerper:
-        einfuegen(a, satellit(), q[0] - 24, q[1] - 24, al)
+        einfuegen(a, figuren.figur("satellit", 0, 84), q[0] - 42, q[1] - 42, al)
     return a
-
-
-@functools.lru_cache(None)
-def satellit():
-    im = Image.new("RGBA", (192, 192))
-    d = ImageDraw.Draw(im)
-    for x in (14, 124):
-        d.rectangle((x, 72, x + 54, 120), fill=(64, 110, 190, 255), outline=(220, 230, 250, 255), width=5)
-    d.rectangle((74, 66, 118, 126), fill=(225, 228, 236, 255))
-    return np.asarray(im.rotate(25, Image.BICUBIC).resize((48, 48), Image.LANCZOS))
