@@ -4,6 +4,8 @@ Ivan: "Desto mehr Animationen und Einschläge, desto besser. Das Video soll das 
 
 **Grundsatz: Was gesagt wird, passiert sichtbar auf dem Globus.** Beim Skript für jeden Satz fragen: Was bewegt sich hier, von wo nach wo? Sätze so schreiben, dass es etwas zu zeigen gibt. Ein Satz mit Animation hat mindestens 6, besser 8 Wörter, sonst ist er vorbei, bevor man sie sieht.
 
+Der Globus sieht realistisch aus: Satellitenfarben, Sonne, Wolken und eine Nachtseite (Ivan, 02.01.2027). Dafür ist im Auftrag nichts nötig, der Schalter ist `globus` in `config.json`.
+
 ## Was zu welchem Thema passt
 | Im Satz geht es um | Animation |
 |---|---|

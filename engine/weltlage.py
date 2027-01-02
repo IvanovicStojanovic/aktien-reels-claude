@@ -18,7 +18,9 @@ Zusätzliche Felder je Satz (beats), alle freiwillig (sonst gelten cards, media,
   "animation": [{"art": "route", ...}]   Schiffe, Lieferungen, Zollmauern, Gipfel und mehr: engine/animation.py
 """
 import functools
+import json
 import math
+import os
 import re
 
 import cv2
@@ -28,6 +30,7 @@ from PIL import Image, ImageDraw, ImageFilter
 import animation
 import figuren
 import globus as g
+import satellit
 from globus import H, W, WEISS, ease, einfuegen, feder, klemm, lage, lonlat, schatten, schrift, v3, weich, zwischen
 from regie import Bild, kleintext, nachweis, setze, wort
 
@@ -39,8 +42,13 @@ TEXT_Y = 330
 
 class Weltlage:
     def __init__(self, spec, beats, total, audio=None):
-        self.total, self.sfx, self.welt = total, [(0.0, "tief")], g.Welt()
-        self.welt.stufen = [abendlicht(t) for t in self.welt.stufen]
+        self.total, self.sfx, self.welt = total, [(0.0, "tief")], None
+        self.echt = globus_art() != "dunkel"
+        if self.echt:
+            self.welt = satellit.Welt()
+        else:
+            self.welt = g.Welt()
+            self.welt.stufen = [abendlicht(t) for t in self.welt.stufen]
         zeiten = g.wortzeiten(beats, audio)
         quellen = [(sc, q) for sc in spec["scenes"] for q in ableiten(sc)]
         self.titel = spec["scenes"][0].get("titel") or "Weltlage"
@@ -143,7 +151,9 @@ class Weltlage:
             hoch = math.sin(math.pi * s)
             z = [lon, lat, math.exp(math.log(v[2]) * (1 - s) + math.log(z[2]) * s) * (1 + min(1.6, w) * .6 * hoch),
                  (v[3] * (1 - s) + z[3] * s) * (1 - .4 * min(1, w) * hoch), v[4] * (1 - s) + z[4] * s]
-        return g.Kamera(z[0], z[1], min(z[2], 3.2), z[3], z[4])
+        K = (satellit.Kamera if self.echt else g.Kamera)(z[0], z[1], min(z[2], 3.2), z[3], z[4])
+        K.zug = t * .35
+        return K
 
     # ---- Bild
     def bild(self, t):
@@ -306,6 +316,11 @@ def ableiten(sc):
             {w.strip(".,;:!?").lower() for w in b["say"].split() if any(z.isdigit() for z in w)}
         aus.append(q)
     return aus
+
+
+def globus_art():
+    with open(os.path.join(g.HERE, "..", "config.json"), encoding="utf-8") as f:
+        return json.load(f).get("globus", "realistisch")
 
 
 def abendlicht(t):

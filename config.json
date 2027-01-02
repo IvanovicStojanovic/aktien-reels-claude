@@ -4,6 +4,8 @@
  "stil": "geo",
  "stil_je_reihe": {},
  "_stil_je_reihe": "Ausnahmen je Reihe, zum Beispiel {\"marken\": \"blau\"}. Seit 02.01.2027 leer: Alle Reels laufen im Globus-Stil.",
+ "globus": "realistisch",
+ "_globus": "Aussehen der Erde im Stil geo: realistisch = Satellitenfarben, Sonne, Wolken, Nachtseite (engine/satellit.py; Ivan, 02.01.2027), dunkel = bisheriger dunkler Globus.",
  "animationen": {"ab": "2027-01-03", "min_anteil": 0.5, "min_arten": 2},
  "_animationen": "Aufwendiger Globus-Stil als Standard (Ivan, 02.01.2027): Mindestens die Hälfte der Sätze zeigt eine Animation, mindestens zwei verschiedene je Reel. Anleitung: anleitungen/stil-geopolitik.md.",
  "_stil": "geo = Globus mit Animationen (engine/weltlage.py, engine/animation.py), klappt er nicht, folgt automatisch v5. blau = Zeitungsseite in Blau mit laufenden Videos (engine/ausgabe.py; Ivan, 25.12.2026), klappt er nicht, folgt automatisch v5. Zurück: v5 = schnelle Schnitte, große Fotos, Farbe je Reihe (Ivan, 25.12.2026), v4 = Globus als Bühne, v3 = Fotos bildfüllend, v2 = Tafeln.",
