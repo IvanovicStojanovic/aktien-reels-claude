@@ -59,6 +59,7 @@ def news_urls(cfg):
         urls.append(f"https://news.google.com/rss?{loc}")
     urls += [f"https://news.google.com/rss/headlines/section/topic/{r}?{loc}" for r in nc.get("gnews_rubriken", [])]
     urls += [gnews(q, "de", "1d") for q in nc.get("gnews_suche", [])]
+    urls += [gnews(q, "de", "3h") for q in (nc.get("eil_wache") or {}).get("suche", [])]
     return urls
 
 
@@ -357,7 +358,8 @@ def main():
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
     json.dump({"stand": now.strftime("%Y-%m-%d %H:%M UTC"), "aufgabe": task, "sendeplatz": platz, "heute_produziert": done_today,
                "feeds_ok": ok, "feeds_fehler": bad, "meldungen": len(items) + len(news_items),
-               "trends": {"google": [t for t, _ in trends_g[:10]], "x": trends_x[:10]}, "kandidaten": cands},
+               "trends": {"google": [t for t, _ in trends_g[:10]], "x": trends_x[:10]}, "kandidaten": cands,
+               "eil_pruefen": sorted(themen.EIL_PRUEFEN, key=lambda e: -e["redaktionen"])[:6]},
               open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"Aufgabe {task} | {ok} Feeds ok, {bad} Fehler, {len(items) + len(news_items)} Meldungen, "
           f"{len(trends_g)} Google-Trends, {len(trends_x)} X-Trends, {len(cands)} Kandidaten, "
