@@ -623,11 +623,11 @@
  {
   "company": "Trump und Irans oberster Führer",
   "date": "2027-01-02",
-  "ts": "2027-01-02T06:19:57+00:00",
+  "ts": "2027-01-02T06:29:16+00:00",
   "id": "2027-01-02-trump-chamenei",
-  "status": "entwurf",
+  "status": "gepostet",
   "urgency": "EIL",
-  "media_id": null,
+  "media_id": "18032351231947016",
   "bereich": "news",
   "tokens": [
    "trump",
