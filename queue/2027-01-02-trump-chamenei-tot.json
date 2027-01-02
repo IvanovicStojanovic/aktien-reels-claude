@@ -1,0 +1,637 @@
+{
+ "id": "2027-01-02-trump-chamenei-tot",
+ "company": "Trump erklärt Irans obersten Führer für tot",
+ "bereich": "news",
+ "reihe": "welt",
+ "urgency": "EIL",
+ "ausfuehrlich": true,
+ "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+ "themen_tokens": [
+  "trump",
+  "chamenei",
+  "iran",
+  "führer",
+  "tot",
+  "generäle",
+  "maschhad"
+ ],
+ "intern": "Interessant: Trump legt sich fest, der Iran bestätigt nicht.",
+ "gespraech": "Trump und Israels Regierung erklären Irans obersten Führer für tot, der Iran bestätigt das nicht. Alle großen Redaktionen melden es als Eilmeldung.",
+ "folge": null,
+ "experiment": null,
+ "muster": {
+  "person": "Donald Trump",
+  "thema": "Irans oberster Führer Chamenei",
+  "reaktion": "Der Iran hat das nicht bestätigt"
+ },
+ "caption": "Eilmeldung: Donald Trump erklärt Irans obersten Führer Modschtaba Chamenei für tot. Auf Truth Social schreibt er, auch viele hohe Generäle seien tot. Belege nennt er nicht. Eine Bestätigung aus dem Iran gibt es bisher nicht.\n\nAuch das Büro des israelischen Ministerpräsidenten erklärt inzwischen, Chamenei sei getötet worden. Die Armee hatte ihn in der Nacht ins Visier genommen, offenbar in Maschhad. Irans Außenminister Araghtschi sagte vor Trumps Post, er sei zuversichtlich, dass es Chamenei gut gehe. Persönlichen Kontakt habe er nicht gehabt. Der Chef der Revolutionsgarden wies Berichte über den Tod zurück.\n\nWas glaubst du, wie geht es jetzt weiter?\n\nQuellen: Trump (Truth Social), ZDFheute, t-online, Türkiye Today, CBS News, ORF, Times of Israel, IBTimes, Reuters, Clash Report, news.de, Al Jazeera, dpa\nDie Lage ändert sich laufend. Stand: Samstagabend. Karte im Video ist eine Grafik. Mit KI erstellt.\n\n#news #eilmeldung #iran #trump #chamenei #israel #geopolitik",
+ "erster_kommentar": "Reicht dir Trumps Wort, oder wartest du auf eine Bestätigung?",
+ "story": {
+  "text": "Trump erklärt Irans *Führer* für tot. Was sagt der Iran?",
+  "land": "IR"
+ },
+ "titelbild": {
+  "zeilen": [
+   "Trump erklärt Chamenei für tot"
+  ],
+  "land": [
+   "IR"
+  ]
+ },
+ "facts": [
+  {
+   "kind": "einordnung",
+   "text": "Trump hat am Samstag, 2. Januar 2027, gegen 18:30 Uhr deutscher Zeit auf Truth Social geschrieben, Irans oberster Führer Modschtaba Chamenei sei tot, zusammen mit zahlreichen seiner ranghöchsten Generäle.",
+   "sources": [
+    {
+     "url": "https://www.zdfheute.de/politik/ausland/trump-modschtaba-chamenei-tod-100.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101600356/irans-staatschef-modschtaba-chamenei-soll-laut-trump-tot-sein.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.turkiyetoday.com/region/trump-claims-irans-supreme-leader-mojtaba-khamenei-killed-in-us-israeli-strikes-3235781",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Trump nennt den Tod Chameneis in dem Post einen gewaltigen militärischen Sieg (\"a colossal Military Victory\").",
+   "sources": [
+    {
+     "url": "https://www.turkiyetoday.com/region/trump-claims-irans-supreme-leader-mojtaba-khamenei-killed-in-us-israeli-strikes-3235781",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.jfeed.com/news-world/trump-says-mojtaba-khamenei-dead",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Der Iran hat den Tod Chameneis bisher nicht bestätigt (Stand: Samstagabend, 2. Januar 2027, nach 19 Uhr). Trump nennt in seinem Post keine Belege dafür.",
+   "sources": [
+    {
+     "url": "https://cbsnews.com/news/iran-supreme-leader-mojtaba-khamenei-us-israel-strikes",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.news.de/politik/860310289/israel-oberster-iranischer-fuehrer-chamenei-bei-angriff-getoetet-iran-krieg-news-der-dpa-aktuell-zu-konflikten-krieg-und-staatsoberhaupt/1/",
+     "tier": "B"
+    },
+    {
+     "url": "https://jbiznews.com/trump-says-irans-supreme-leader-mojtaba-khamenei-is-dead/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "In der Nacht zu Samstag hatte Trump der New York Times gesagt, Chamenei könnte getötet worden sein, die Chance sei 50 zu 50, vielleicht 70 zu 30.",
+   "sources": [
+    {
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+     "tier": "B"
+    },
+    {
+     "url": "https://orf.at/stories/3452599",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Israels Armee bestätigt, dass sie Chamenei in der Nacht zu Samstag ins Visier genommen hat. Der Angriff traf nach Medienberichten Maschhad im Nordosten des Iran. Das Ergebnis werde noch geprüft, den Tod hat Israels Armee offiziell nicht bestätigt (Stand: Samstagnachmittag).",
+   "sources": [
+    {
+     "url": "https://www.ibtimes.co.uk/mojtaba-khamenei-targeted-mashhad-airstrike-1842457",
+     "tier": "B"
+    },
+    {
+     "url": "https://timesofisrael.com/liveblog_entry/defense-officials-tell-nyt-that-israel-assesses-mojtaba-khamenei-killed-in-overnight-strike",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Irans Außenminister Abbas Araghtschi sagte am Samstag, vor Trumps Post, er sei zuversichtlich, dass es Chamenei gut gehe. Persönlich habe er keinen Kontakt zu ihm gehabt.",
+   "sources": [
+    {
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+     "tier": "B"
+    },
+    {
+     "url": "https://clashreport.com/world/articles/trump-says-iran-s-supreme-leader-mojtaba-khamenei-is-dead-along-with-generals-9ewz2o8i0l",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Der Chef der iranischen Revolutionsgarden, Ahmad Wahidi, wies am Samstag, vor Trumps Post, im Staatsfernsehen Berichte zurück, dass er und Chamenei getötet worden seien.",
+   "sources": [
+    {
+     "url": "https://clashreport.com/world/articles/trump-says-iran-s-supreme-leader-mojtaba-khamenei-is-dead-along-with-generals-9ewz2o8i0l",
+     "tier": "B"
+    },
+    {
+     "url": "https://sg.news.yahoo.com/supreme-leader-mojtaba-khamenei-fate-161540678.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.ibtimes.co.uk/mojtaba-khamenei-targeted-mashhad-airstrike-1842457",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Modschtaba Chamenei wurde im März 2026 oberster Führer und ist seitdem nicht öffentlich aufgetreten.",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.ad-hoc-news.de/ausland/iran-trump-haelt-tod-von-chamenei-und-wahidi-fuer-moeglich/70717749",
+     "tier": "B"
+    },
+    {
+     "url": "https://sg.news.yahoo.com/supreme-leader-mojtaba-khamenei-fate-161540678.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Stirbt der oberste Führer, übernimmt nach der iranischen Verfassung zunächst ein Rat aus drei Personen: Präsident, Justizchef und ein Mitglied des Wächterrats.",
+   "sources": [
+    {
+     "url": "https://sg.news.yahoo.com/supreme-leader-mojtaba-khamenei-fate-161540678.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.pbs.org/newshour/world/inside-irans-succession-process-and-who-could-be-the-countrys-next-supreme-leader",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.blick.ch/ausland/dreier-rat-fuer-iran-nach-chameneis-tod-uebernimmt-ein-trio-die-fuehrung-id21739201.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Das Büro des israelischen Ministerpräsidenten erklärte am Samstagabend, Chamenei sei beim ersten Schlag des gemeinsamen Angriffs der USA und Israels getötet worden.",
+   "sources": [
+    {
+     "url": "https://cbsnews.com/news/iran-supreme-leader-mojtaba-khamenei-us-israel-strikes",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.news.de/politik/860310289/israel-oberster-iranischer-fuehrer-chamenei-bei-angriff-getoetet-iran-krieg-news-der-dpa-aktuell-zu-konflikten-krieg-und-staatsoberhaupt/1/",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Weltlage · Iran",
+  "hinweis": "",
+  "max_seconds": 60,
+  "scenes": [
+   {
+    "type": "hook",
+    "titel": "Iran",
+    "kicker": "Eilmeldung",
+    "accent": "red",
+    "text": "Trump erklärt Irans obersten Führer für *tot*.",
+    "bg": {
+     "wiki": "Donald Trump",
+     "query": "Donald Trump",
+     "person": true,
+     "kind": "photo"
+    },
+    "source": "Quellen: ZDFheute, t-online · Karte: Grafik",
+    "beats": [
+     {
+      "say": "Trump erklärt Irans obersten Führer für tot.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 51.4,
+       "lat": 35.7
+      },
+      "wichtig": "tot",
+      "foto": {
+       "wiki": "Donald Trump",
+       "query": "Donald Trump",
+       "person": true,
+       "kind": "photo"
+      },
+      "schild": {
+       "text": "Donald Trump",
+       "sub": "US-Präsident",
+       "land": "US"
+      }
+     },
+     {
+      "say": "Aber der Iran hat das bisher nicht bestätigt.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 51.4,
+       "lat": 35.7
+      },
+      "wichtig": "nicht bestätigt",
+      "animation": [
+       {
+        "art": "figur",
+        "ort": [
+         51.4,
+         35.7
+        ],
+        "figur": "megafon"
+       }
+      ],
+      "schild": {
+       "text": "Iran",
+       "land": "IR"
+      }
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Trump schreibt",
+    "media": {
+     "wiki": "Donald Trump",
+     "query": "Donald Trump",
+     "person": true,
+     "kind": "photo"
+    },
+    "source": "Quellen: Trump (Truth Social), ZDFheute, t-online, Türkiye Today · Karte: Grafik",
+    "beats": [
+     {
+      "say": "Trump schreibt, Modschtaba Chamenei sei tot, zusammen mit vielen seiner höchsten Generäle.",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "wichtig": "generäle",
+      "animation": [
+       {
+        "art": "welle",
+        "von": "US",
+        "nach": [
+         "IR"
+        ]
+       }
+      ]
+     },
+     {
+      "say": "Er feiert das als gewaltigen militärischen Sieg.",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "wichtig": "sieg",
+      "animation": [
+       {
+        "art": "figur",
+        "ort": [
+         -98,
+         39
+        ],
+        "figur": "podium"
+       }
+      ],
+      "schild": {
+       "text": "Donald Trump",
+       "sub": "US-Präsident",
+       "land": "US"
+      }
+     },
+     {
+      "say": "Belege nennt er in seinem Post nicht.",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "wichtig": "belege",
+      "animation": [
+       {
+        "art": "figur",
+        "ort": [
+         -98,
+         39
+        ],
+        "figur": "dokument"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "In der Nacht",
+    "media": {
+     "wiki": "Donald Trump",
+     "query": "Donald Trump",
+     "person": true,
+     "kind": "photo"
+    },
+    "source": "Quellen: CBS News, ORF",
+    "beats": [
+     {
+      "say": "In der Nacht hatte er den Tod nur für möglich gehalten.",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "wichtig": "möglich",
+      "foto": {
+       "wiki": "Donald Trump",
+       "query": "Donald Trump",
+       "person": true,
+       "kind": "photo"
+      }
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Maschhad",
+    "media": {
+     "wiki": "Teheran",
+     "query": "Tehran skyline",
+     "kind": "photo"
+    },
+    "source": "Quellen: CBS News, news.de, Times of Israel, IBTimes · Karte: Grafik",
+    "beats": [
+     {
+      "say": "Auch Israels Regierung erklärt jetzt, Chamenei sei getötet worden.",
+      "stage": 0,
+      "ort": {
+       "land": "IL"
+      },
+      "wichtig": "israels regierung",
+      "animation": [
+       {
+        "art": "figur",
+        "ort": [
+         35.0,
+         31.5
+        ],
+        "figur": "podium"
+       }
+      ],
+      "schild": {
+       "text": "Israel",
+       "land": "IL"
+      }
+     },
+     {
+      "say": "Die Armee hatte ihn in der Nacht ins Visier genommen, offenbar in Maschhad.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 59.6,
+       "lat": 36.3
+      },
+      "wichtig": "maschhad",
+      "einschlaege": [
+       {
+        "text": "Maschhad",
+        "lon": 59.6,
+        "lat": 36.3,
+        "art": "rakete",
+        "seite": "links",
+        "fakt": 5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Was sagt der Iran?",
+    "media": {
+     "wiki": "Teheran",
+     "query": "Tehran skyline",
+     "kind": "photo"
+    },
+    "source": "Quellen: CBS News, Reuters, Clash Report · Karte: Grafik",
+    "beats": [
+     {
+      "say": "Und was sagt der Iran dazu?",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 51.4,
+       "lat": 35.7
+      },
+      "wichtig": "iran",
+      "animation": [
+       {
+        "art": "welle",
+        "von": "US",
+        "nach": [
+         "IR"
+        ]
+       }
+      ]
+     },
+     {
+      "say": "Schon vor Trumps Post sagte der Außenminister, es gehe Chamenei wohl gut.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 51.4,
+       "lat": 35.7
+      },
+      "wichtig": "gut",
+      "animation": [
+       {
+        "art": "figur",
+        "ort": [
+         51.4,
+         35.7
+        ],
+        "figur": "podium"
+       }
+      ],
+      "schild": {
+       "text": "Abbas Araghtschi",
+       "sub": "Irans Außenminister",
+       "land": "IR"
+      }
+     },
+     {
+      "say": "Persönlich gesprochen... hatte er ihn aber nicht.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 51.4,
+       "lat": 35.7
+      },
+      "wichtig": "nicht",
+      "animation": [
+       {
+        "art": "figur",
+        "ort": [
+         51.4,
+         35.7
+        ],
+        "figur": "megafon"
+       }
+      ]
+     },
+     {
+      "say": "Und der Chef der Revolutionsgarden wies Berichte über den Tod zurück.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 51.4,
+       "lat": 35.7
+      },
+      "wichtig": "zurück",
+      "animation": [
+       {
+        "art": "figur",
+        "ort": [
+         51.4,
+         35.7
+        ],
+        "figur": "radar"
+       }
+      ],
+      "schild": {
+       "text": "Ahmad Wahidi",
+       "sub": "Chef der Revolutionsgarden",
+       "land": "IR"
+      }
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Nicht öffentlich aufgetreten",
+    "media": {
+     "wiki": "Teheran",
+     "query": "Tehran skyline",
+     "kind": "photo"
+    },
+    "source": "Quellen: Al Jazeera, dpa, Reuters · Karte: Grafik",
+    "beats": [
+     {
+      "say": "Seit Chamenei im März übernahm, ist er nicht öffentlich aufgetreten.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 51.4,
+       "lat": 35.7
+      },
+      "wichtig": "öffentlich",
+      "animation": [
+       {
+        "art": "figur",
+        "ort": [
+         51.4,
+         35.7
+        ],
+        "figur": "podium"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Stirbt der oberste Führer",
+    "media": {
+     "wiki": "Teheran",
+     "query": "Tehran skyline",
+     "kind": "photo"
+    },
+    "source": "Quellen: Reuters, PBS News, Blick · Karte: Grafik",
+    "beats": [
+     {
+      "say": "Stirbt der oberste Führer, übernimmt im Iran zunächst ein Rat aus drei Personen.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 51.4,
+       "lat": 35.7
+      },
+      "wichtig": "drei personen",
+      "animation": [
+       {
+        "art": "figur",
+        "ort": [
+         51.4,
+         35.7
+        ],
+        "figur": "parlament"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Was würde sein Tod verändern?",
+    "lines": [
+     "Quellen: ZDFheute, t-online, CBS News, ORF, Times of Israel, Reuters, Al Jazeera",
+     "Stand: Samstagabend · Karte: Grafik",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Was würde sein Tod verändern?",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 51.4,
+       "lat": 35.7
+      },
+      "wichtig": "verändern",
+      "animation": [
+       {
+        "art": "welle",
+        "von": "IR",
+        "nach": [
+         "IL",
+         "SA",
+         "DE"
+        ]
+       }
+      ]
+     },
+     {
+      "say": "Folg uns, dann bleibst du bei dieser Lage dran.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 51.4,
+       "lat": 35.7
+      },
+      "wichtig": "folg"
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck_erste_runde": "Runde 1 ok mit Hinweisen (Wortwahl Lüge, Ort Maschhad), entschärft. Runde 2 nicht ok (Überschrift Szene 7 ohne Bedingung), geändert. Runde 3 ok, von Ivan am 02.01.2027 freigegeben. Danach neue Lage (Israels Regierung erklärt den Tod): neue Stellen eigens geprüft, ok.",
+ "faktencheck": {
+  "ok": true,
+  "geprueft": 7,
+  "probleme": [],
+  "agent": "unabhaengig"
+ }
+}
