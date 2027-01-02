@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-02 14:38 UTC",
+ "stand": "2027-01-02 15:37 UTC",
  "aufgabe": "EIL",
  "sendeplatz": {
   "datum": "2027-01-02",
@@ -10,61 +10,124 @@
   "anleitung": "Geopolitik, Schwerpunkt des Kanals (Ivan, 02.01.2027): Das Video spiegelt das Weltgeschehen. In den ersten Sekunden sagen, was gerade passiert ist, auf der Karte zeigen, wo, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit Namen (wer sagt was), Medien nur in der Quellenzeile, jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Kriegsthemen sind erlaubt (Ivan, 31.12.2026): nur bestätigte Angaben, keine Opfer zeigen, keine drastischen Details."
  },
  "heute_produziert": 4,
- "feeds_ok": 47,
- "feeds_fehler": 0,
- "meldungen": 2001,
+ "feeds_ok": 46,
+ "feeds_fehler": 1,
+ "meldungen": 1985,
  "trends": {
   "google": [
-   "landwirtschaft",
-   "győri eto kc",
-   "brentford – crystal palace",
-   "zara tindall",
-   "jetblue fort lauderdale",
-   "liverpool – coventry",
-   "arsenal – ipswich",
-   "hürth",
-   "eisklettern",
-   "avengers"
+   "prinzessin isabella",
+   "dwayne johnson",
+   "paul mescal",
+   "dayot upamecano",
+   "hochwasser",
+   "levante – valencia",
+   "1 fc union berlin",
+   "merlin polzin",
+   "leipzig",
+   "gracie abrams"
   ],
   "x": [
+   "JJUBIRTHDAY",
    "GOLDEN YEAR FOR JUHOON",
    "#Blooming19ForJju",
    "#담장넘고_스무살주훈의_시작",
-   "JJUBIRTHDAY",
-   "Israel",
-   "Iraner",
    "Mullahs",
+   "Iraner",
+   "Israel",
    "Regime",
-   "Einordnung",
-   "Grieche"
+   "#biathlon",
+   "Brighton"
   ]
  },
  "kandidaten": [
   {
    "bereich": "news",
-   "thema": "Russland nimmt nach Waffenruhe über Silvester Angriffe auf Ukraine wieder auf",
+   "thema": "Iran: Bundesregierung ruft Kriegsparteien nach Angriffen zu Verhandlungen auf",
    "kategorie": "Geopolitik",
    "score": 22.0,
    "urgency": "EIL",
-   "sources": 10,
+   "sources": 11,
+   "trend": [
+    "X-Trend: Iraner",
+    "X-Trend: Angriffe"
+   ],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "kleinteilig": false,
+   "tokens": [
+    "gierung",
+    "bundesreg",
+    "iran",
+    "angriff",
+    "verhandlu",
+    "dlung",
+    "ruft",
+    "iran-krie"
+   ],
+   "stichworte": [
+    "Bundesregierung",
+    "Iran",
+    "Angriffen",
+    "Verhandlungen"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt",
+     "p": "tagesschau.de",
+     "h": 0.4,
+     "u": "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html"
+    },
+    {
+     "t": "Iran: Bundesregierung ruft Kriegsparteien nach Angriffen zu Verhandlungen auf",
+     "p": "spiegel.de",
+     "h": 3.9,
+     "u": "https://www.spiegel.de/politik/deutschland/iran-bundesregierung-ruft-kriegsparteien-nach-angriffen-zu-verhandlungen-auf-a-fc2c25ba-d7fd-4ae6-a611-7bb4ab8fb2bb#ref=rss"
+    },
+    {
+     "t": "Nach neuen Angriffen: Bundesregierung fordert Verhandlungen zwischen USA und Iran",
+     "p": "upday News",
+     "h": 4.2
+    },
+    {
+     "t": "„Illegal, völlig irrsinnig“ – Heftige Kritik an Trumps Angriffen, Bundesregierung besorgt",
+     "p": "WELT",
+     "h": 4.4
+    },
+    {
+     "t": "Iran-Krieg: Bundesregierung ruft nach Eskalation zu Verhandlungen auf",
+     "p": "GMX",
+     "h": 5.4
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Russland nimmt nach Waffenruhe über Silvester Angriffe auf Ukraine wieder auf",
+   "kategorie": "Geopolitik",
+   "score": 20.7,
+   "urgency": "EIL",
+   "sources": 9,
    "trend": [
     "X-Trend: Angriffe"
    ],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
    "kleinteilig": false,
    "tokens": [
-    "waffenruh",
     "ukrain",
+    "waffenruh",
     "russland",
     "angriff",
     "nimmt",
     "silvest",
-    "nehm",
-    "kämpf"
+    "beendet",
+    "nehm"
    ],
    "stichworte": [
-    "Waffenruhe",
     "Ukraine",
+    "Waffenruhe",
     "Russland",
     "Angriffe",
     "nimmt",
@@ -76,27 +139,28 @@
     {
      "t": "Russland nimmt nach Waffenruhe über Silvester Angriffe auf Ukraine wieder auf",
      "p": "Yahoo Nachrichten",
-     "h": 1.2
+     "h": 2.2
     },
     {
      "t": "Russland nimmt nach Waffenruhe über Silvester Angriffe auf Ukraine wieder auf",
      "p": "Yahoo Nachrichten",
-     "h": 1.2
+     "h": 2.2
     },
     {
      "t": "Russland nimmt nach Waffenruhe über Silvester Angriffe auf Ukraine wieder auf",
      "p": "Yahoo Nachrichten",
-     "h": 1.2
+     "h": 2.2
     },
     {
      "t": "Russland und Ukraine nehmen Kämpfe nach Waffenruhe wieder auf",
      "p": "Periskopi",
-     "h": 2.3
+     "h": 3.3
     },
     {
-     "t": "Russland und Ukraine nehmen Kämpfe nach Waffenruhe wieder auf",
-     "p": "Periskopi",
-     "h": 2.3
+     "t": "Krieg gegen die Ukraine: Waffenruhe beendet - erneut Angriffe",
+     "p": "tagesschau.de",
+     "h": 3.5,
+     "u": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html"
     }
    ],
    "gross": true,
@@ -104,275 +168,239 @@
   },
   {
    "bereich": "news",
-   "thema": "Irankrieg: Gerade gelangte wieder Öl durch die Straße von Hormus. Jetzt stiftet Trump erneut Chaos",
+   "thema": "Iran-Krieg: Angriffe auf Irans Atomanlagen - Oberster Führer im Visier",
    "kategorie": "Geopolitik",
-   "score": 19.1,
+   "score": 19.8,
    "urgency": "EIL",
-   "sources": 7,
+   "sources": 6,
    "trend": [
-    "X-Trend: Iraner",
-    "X-Trend: Iran"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "hormu",
-    "straß",
-    "iran",
-    "erneut",
-    "gelangt",
-    "gerad",
-    "irankrieg",
-    "chaos"
-   ],
-   "stichworte": [
-    "Hormus",
-    "Straße",
-    "Iran",
-    "erneut",
-    "gelangte",
-    "Gerade"
-   ],
-   "keywords": [
-    "kurssprung"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Iran: Die Straße von Hormus ist nach Angaben des iranischen Außenministers Abbas Araghchi nun geschlossen",
-     "p": "MarketScreener Schweiz",
-     "h": 0.3
-    },
-    {
-     "t": "Irankrieg: Gerade gelangte wieder Öl durch die Straße von Hormus. Jetzt stiftet Trump erneut Chaos",
-     "p": "spiegel.de",
-     "h": 2.3,
-     "u": "https://www.spiegel.de/wirtschaft/irankrieg-gerade-gelangte-wieder-oel-durch-die-strasse-von-hormus-jetzt-stiftet-trump-erneut-chaos-a-1b255fe3-2c43-44fb-9fe9-8f3fbf71fee1#ref=rss"
-    },
-    {
-     "t": "Irankrieg: Gerade gelangte wieder Öl durch die Straße von Hormus. Jetzt stiftet Trump erneut Chaos",
-     "p": "Spiegel",
-     "h": 2.3
-    },
-    {
-     "t": "Irankrieg: Gerade gelangte wieder Öl durch die Straße von Hormus. Jetzt stiftet Trump erneut Chaos",
-     "p": "Spiegel",
-     "h": 2.3
-    },
-    {
-     "t": "Straße von Hormus: USA stoppen Geleitschutz für Handelsschiffe – Risiken für Seefahrt spitzen sich zu",
-     "p": "Investing.com Deutsch",
-     "h": 2.6
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Eilmeldung: Iran meldet fast hundert Tote nach Angriffen",
-   "kategorie": "Geopolitik",
-   "score": 18.9,
-   "urgency": "EIL",
-   "sources": 7,
-   "trend": [
-    "X-Trend: Iraner",
     "X-Trend: Angriffe"
    ],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
    "kleinteilig": false,
    "tokens": [
-    "meldet",
+    "führ",
+    "oberst",
+    "irans",
+    "visi",
     "angriff",
-    "iran",
-    "tote",
-    "hundert",
-    "natan",
+    "iran-krie",
     "anlag",
-    "eilmeldun"
+    "atomanlag"
    ],
    "stichworte": [
+    "Führer",
+    "Oberster",
+    "Irans",
+    "Visier",
+    "Angriffe",
+    "Iran-Krieg"
+   ],
+   "keywords": [
+    "justiz"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Iran-Krieg: Angriffe auf Irans Atomanlagen - Oberster Führer im Visier",
+     "p": "DIE ZEIT",
+     "h": 2.3
+    },
+    {
+     "t": "Iran-Krieg: Angriffe auf Irans Atomanlagen - Oberster Führer im Visier",
+     "p": "Saarbrücker Zeitung",
+     "h": 2.3
+    },
+    {
+     "t": "Iran-Krieg: Angriffe auf Irans Atomanlagen - Oberster Führer im Visier",
+     "p": "Westdeutsche Zeitung",
+     "h": 2.3
+    },
+    {
+     "t": "Krieg mit Iran: Wieder ist der Oberste Führer im Visier",
+     "p": "faz.net",
+     "h": 5.7,
+     "u": "https://www.faz.net/aktuell/politik/ausland/khamenei-getoetet-was-die-usa-und-israel-in-iran-erreichen-wollen-accg-201820563.html"
+    },
+    {
+     "t": "Angriff vor MItternacht: Irankrieg flammt wieder auf – Oberster Führer im Visier",
+     "p": "faz.net",
+     "h": 10.3,
+     "u": "https://www.faz.net/aktuell/politik/ausland/irankrieg-flammt-wieder-auf-oberster-fuehrer-im-visier-accg-201820559.html"
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+   "kategorie": "Geopolitik",
+   "score": 19.4,
+   "urgency": "EIL",
+   "sources": 8,
+   "trend": [
+    "X-Trend: Angriffe"
+   ],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "kleinteilig": false,
+   "tokens": [
+    "angriff",
+    "kiew",
     "meldet",
-    "Angriffen",
-    "Iran",
-    "Tote",
-    "hundert",
-    "Natans"
+    "waffenruh",
+    "russisch",
+    "tote",
+    "trotz",
+    "sechs"
+   ],
+   "stichworte": [
+    "Angriffe",
+    "Kiew",
+    "meldet",
+    "Waffenruhe",
+    "russischen",
+    "Tote"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Irankrieg: Iran meldet Angriff auf Urananreicherungsanlage Natans",
-     "p": "zeit.de",
-     "h": 0.1,
-     "u": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live"
+     "t": "102 Drohnen nach der Feuerpause: Kiew meldet neue russische Angriffe",
+     "p": "VOL.AT",
+     "h": 0.5
     },
     {
-     "t": "Eilmeldung: Iran meldet auch Angriffe auf Atomanlagen Natans und Isfahan",
-     "p": "News.de",
-     "h": 2.5
+     "t": "Ukraine-Krieg: Moskau nimmt Angriffe nach Waffenruhe auf - Drohnen in Kiew",
+     "p": "TAG24",
+     "h": 5.4
     },
     {
-     "t": "Iran meldet Angriffe auf Nuklearanlagen in Isfahan und Natans",
-     "p": "AD HOC NEWS",
-     "h": 2.5
+     "t": "Trotz Waffenruhe meldet Kiew mehrere Tote",
+     "p": "Badische Zeitung",
+     "h": 15.7
     },
     {
-     "t": "Iran-Krieg: Iran meldet fast hundert Tote nach Angriffen",
-     "p": "General-Anzeiger Bonn",
-     "h": 2.6
+     "t": "Russische Angriffe töten laut Kiew sechs Menschen in der Ukraine während der Neujahrswaffenruhe",
+     "p": "Nacionale",
+     "h": 21.6
     },
     {
-     "t": "Iran meldet fast hundert Tote nach Angriffen",
-     "p": "Nau.ch",
-     "h": 2.6
+     "t": "Trotz Silvester-Waffenruhe: Ukraine meldet Tote bei russischen Angriffen",
+     "p": "ZDFheute",
+     "h": 22.4
     }
    ],
    "gross": true,
    "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Nürnberg: Jugendliche nach tödlichem Silvesterstreit festgenommen",
+   "kategorie": "Allgemein",
+   "score": 15.8,
+   "urgency": "EIL",
+   "sources": 7,
+   "trend": [
+    "X-Trend: Jugendliche"
+   ],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "kleinteilig": false,
+   "tokens": [
+    "nürnberg",
+    "silvester",
+    "ndlich",
+    "jugendlic",
+    "festgenom",
+    "enomm",
+    "ernacht",
+    "rstreit"
+   ],
+   "stichworte": [
+    "Nürnberg",
+    "Silvesternacht",
+    "Jugendliche",
+    "festgenommen"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Nürnberg: Jugendliche nach tödlichem Silvesterstreit festgenommen",
+     "p": "faz.net",
+     "h": 0.9,
+     "u": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/nuernberg-jugendliche-nach-toedlichem-silvesterstreit-festgenommen-accg-201821175.html"
+    },
+    {
+     "t": "Tödlicher Angriff in der Silvesternacht in Nürnberg – vier Jugendliche festgenommen",
+     "p": "Mittelbayerische Zeitung",
+     "h": 1.5
+    },
+    {
+     "t": "Nürnberg: Mann stirbt in Silvesternacht, Jugendliche unter Verdacht auf Totschlag - Bayern - SZ.de",
+     "p": "SZ.de",
+     "h": 1.8
+    },
+    {
+     "t": "Nürnberg: Mann stirbt in Silvesternacht, Jugendliche unter Verdacht auf Totschlag - Bayern - SZ.de",
+     "p": "SZ.de",
+     "h": 1.8
+    },
+    {
+     "t": "Nürnberg: Vier Jugendliche nach Angriff auf 48-Jährigen festgenommen",
+     "p": "BILD",
+     "h": 2.3
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
   }
  ],
  "eil_pruefen": [
   {
-   "redaktionen": 10,
+   "redaktionen": 11,
    "tokens": [
-    "iran",
     "israel",
+    "iran",
     "usa",
+    "angriff",
     "greif",
-    "angriff",
-    "raket",
-    "tote",
-    "schlägt"
+    "merz",
+    "beruft",
+    "chläg"
    ],
-   "seit": "2027-01-02T11:49+00:00",
+   "seit": "2027-01-02T13:16+00:00",
    "titel": [
-    "Raketen und Gegenschläge: USA und Israel greifen Iran an (NZZ, 14:19 UTC)",
-    "Iran schlägt zurück: US-Stützpunkte im Golf angegriffen, Raketen auf Israel abgefeuert (vreme.com, 14:10 UTC)",
-    "krieg im iran: Nach Luftschlägen der USA und Israels: Iran meldet über 90 Tote (faz.net, 14:07 UTC)",
-    "Massiver Angriff von USA und Israel: Fast 100 Tote im Iran, 389 verletzt (Kurier, 13:38 UTC)",
-    "Iran: USA und Israel greifen Atomanlagen und Chamenei an (AD HOC NEWS, 13:19 UTC)",
-    "USA und Israel haben den Iran angegriffen – das ist bekannt (SRF, 12:29 UTC)",
-    "Nach Angriff durch USA und Israel attackiert auch Iran mehrere Golf-Staaten (Die Glocke, 12:25 UTC)",
-    "USA und Israel greifen Iran an: Iran meldet fast hundert Tote nach Angriffen (Ruhr Nachrichten, 12:11 UTC)"
-   ]
-  },
-  {
-   "redaktionen": 7,
-   "tokens": [
-    "trump",
-    "iran",
-    "donald",
-    "angriff",
-    "krieg",
-    "äußert",
-    "us-angrif",
-    "nahost"
-   ],
-   "seit": "2027-01-02T11:41+00:00",
-   "titel": [
-    "Krieg in Nahost: US-Präsident Trump äußert sich zu Angriffen auf Iran (sueddeutsche.de, 14:24 UTC)",
-    "Iran-Krieg Live-Ticker: Das sagt Donald Trump zu den neuen Angriffen auf Iran (spiegel.de, 14:24 UTC)",
-    "US-Angriff auf den Iran: Live: Donald Trump äußert sich zu Angriffen auf Iran (zeit.de, 14:22 UTC)",
-    "US-Angriff auf den Iran: Live: Donald Trump äußert sich zu Angriffen auf Iran (DIE ZEIT, 14:22 UTC)",
-    "\"Krank\": Trump äußert sich zu Iran (T-Online, 13:56 UTC)",
-    "Donald Trump und Iran: Instagram-Fotos verwischen Grenzen zwischen Krieg und Show (spiegel.de, 13:35 UTC)",
-    "Pressestimmen zum Angriff auf den Iran „Wie ein verwundetes Tier schlägt Trump im Ausland mit Feuer und Zorn um sich“ (Tagesspiegel, 13:30 UTC)",
-    "Donald Trump: So begründet er die neuen Luftangriffe auf den Iran (Nau.ch, 12:39 UTC)"
-   ]
-  },
-  {
-   "redaktionen": 7,
-   "tokens": [
-    "nürnberg",
-    "jugendlic",
-    "ndlich",
-    "silvester",
-    "enomm",
-    "festgenom",
-    "ernacht",
-    "angriff"
-   ],
-   "seit": "2027-01-02T11:56+00:00",
-   "titel": [
-    "Tödlicher Angriff in der Silvesternacht in Nürnberg – vier Jugendliche festgenommen (Mittelbayerische Zeitung, 14:09 UTC)",
-    "Nürnberg: Mann stirbt in Silvesternacht, Jugendliche unter Verdacht auf Totschlag - Bayern - SZ.de (SZ.de, 13:51 UTC)",
-    "Nürnberg: Mann stirbt in Silvesternacht, Jugendliche unter Verdacht auf Totschlag - Bayern - SZ.de (SZ.de, 13:51 UTC)",
-    "Nürnberg: Vier Jugendliche nach Angriff auf 48-Jährigen festgenommen (BILD, 13:21 UTC)",
-    "Nürnberg: 48-Jähriger nach Angriff in der Silvesternacht gestorben (Welt Stimme, 12:43 UTC)",
-    "48-Jähriger in Nürnberg getötet: Jugendliche nach tödlichem Silvesterstreit festgenommen (n-tv.de, 12:30 UTC)",
-    "Nürnberg: Jugendliche nach tödlichem Silvesterstreit festgenommen (spiegel.de, 11:59 UTC)",
-    "Mann (48) in Bayern an Silvester hirntot geprügelt – vier Jugendliche festgenommen (Rosenheim24, 11:56 UTC)"
-   ]
-  },
-  {
-   "redaktionen": 6,
-   "tokens": [
-    "meldet",
-    "angriff",
-    "iran",
-    "tote",
-    "hundert",
-    "natan",
-    "anlag",
-    "eilmeldun"
-   ],
-   "seit": "2027-01-02T11:40+00:00",
-   "titel": [
-    "Irankrieg: Iran meldet Angriff auf Urananreicherungsanlage Natans (zeit.de, 14:29 UTC)",
-    "Eilmeldung: Iran meldet auch Angriffe auf Atomanlagen Natans und Isfahan (News.de, 12:10 UTC)",
-    "Iran meldet Angriffe auf Nuklearanlagen in Isfahan und Natans (AD HOC NEWS, 12:07 UTC)",
-    "Iran-Krieg: Iran meldet fast hundert Tote nach Angriffen (General-Anzeiger Bonn, 12:05 UTC)",
-    "Iran meldet fast hundert Tote nach Angriffen (Nau.ch, 12:01 UTC)",
-    "Eilmeldung: Iran meldet fast hundert Tote nach Angriffen (News.de, 11:41 UTC)",
-    "Iran meldet fast hundert Tote nach Angriffen (FLZ, 11:40 UTC)"
-   ]
-  },
-  {
-   "redaktionen": 6,
-   "tokens": [
-    "nahen",
-    "osten",
-    "urananrei",
-    "israel",
-    "iranisch",
-    "angriff",
-    "sanlag",
-    "konflikt"
-   ],
-   "seit": "2027-01-02T11:39+00:00",
-   "titel": [
-    "Konflikt im Nahen Osten: Israel bestätigt Angriff auf iranische Urananreicherungsanlage. (Vietnam.vn, 13:31 UTC)",
-    "US-Angriff im Iran: Meinl-Reisinger warnt vor „Flächenbrand“ im Nahen Osten (Kurier, 13:06 UTC)",
-    "Wichtig für Urananreicherung: Israel greift iranische Atomanlage in Natans an (n-tv.de, 12:35 UTC)",
-    "Iran-Angriff: Austrian setzt Flüge in Nahen Osten aus (noe.ORF.at, 12:19 UTC)",
-    "Israel: Angriff auf iranische Urananreicherungsanlage läuft (WELT, 11:39 UTC)",
-    "Israel: Angriff auf iranische Urananreicherungsanlage läuft (Pnp.de, 11:39 UTC)"
+    "USA und Israel starten Angriffe auf Ziele im Iran (tagesschau.de, 15:20 UTC)",
+    "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels (tagesschau.de, 14:50 UTC)",
+    "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels (tagesschau.de, 14:50 UTC)",
+    "USA und Israel greifen Iran an - Luftalarm in Israel (ZDFheute, 14:50 UTC)",
+    "Reaktionen auf Angriff auf Iran: Merz beruft Krisensitzung ein - Berlin vermeidet Kritik an USA und Israel (n-tv.de, 14:49 UTC)",
+    "Reaktionen auf Angriff auf Iran: Merz beruft Krisensitzung ein - Berlin vermeidet Kritik an USA und Israel (n-tv.de, 14:49 UTC)",
+    "Reaktionen auf Angriff auf Iran: Merz beruft Krisensitzung ein - Berlin vermeidet Kritik an USA und Israel (n-tv.de, 14:49 UTC)",
+    "Angriffe auf Iran: Merz telefoniert mit Israels Premier Eisenkot (Presse Augsburg, 14:20 UTC)"
    ]
   },
   {
    "redaktionen": 5,
    "tokens": [
-    "waffenruh",
-    "ukrain",
-    "russland",
-    "angriff",
-    "nimmt",
-    "silvest",
-    "nehm",
-    "kämpf"
+    "nürnberg",
+    "silvester",
+    "ndlich",
+    "jugendlic",
+    "festgenom",
+    "enomm",
+    "ernacht",
+    "rstreit"
    ],
-   "seit": "2027-01-02T11:58+00:00",
+   "seit": "2027-01-02T12:43+00:00",
    "titel": [
-    "Russland nimmt nach Waffenruhe über Silvester Angriffe auf Ukraine wieder auf (Yahoo Nachrichten, 13:25 UTC)",
-    "Russland nimmt nach Waffenruhe über Silvester Angriffe auf Ukraine wieder auf (Yahoo Nachrichten, 13:25 UTC)",
-    "Russland nimmt nach Waffenruhe über Silvester Angriffe auf Ukraine wieder auf (Yahoo Nachrichten, 13:25 UTC)",
-    "Russland und Ukraine nehmen Kämpfe nach Waffenruhe wieder auf (Periskopi, 12:22 UTC)",
-    "Russland und Ukraine nehmen Kämpfe nach Waffenruhe wieder auf (Periskopi, 12:22 UTC)",
-    "Krieg gegen die Ukraine: Waffenruhe beendet - erneut Angriffe (tagesschau.de, 12:08 UTC)",
-    "Moskau nimmt Angriffe auf Ukraine nach Waffenruhe auf (News.at, 12:01 UTC)",
-    "Waffenruhe vorbei: Russland und Ukraine greifen wieder an (DW.com, 11:58 UTC)"
+    "Nürnberg: Jugendliche nach tödlichem Silvesterstreit festgenommen (faz.net, 14:46 UTC)",
+    "Tödlicher Angriff in der Silvesternacht in Nürnberg – vier Jugendliche festgenommen (Mittelbayerische Zeitung, 14:09 UTC)",
+    "Nürnberg: Mann stirbt in Silvesternacht, Jugendliche unter Verdacht auf Totschlag - Bayern - SZ.de (SZ.de, 13:51 UTC)",
+    "Nürnberg: Mann stirbt in Silvesternacht, Jugendliche unter Verdacht auf Totschlag - Bayern - SZ.de (SZ.de, 13:51 UTC)",
+    "Nürnberg: Vier Jugendliche nach Angriff auf 48-Jährigen festgenommen (BILD, 13:21 UTC)",
+    "Nürnberg: 48-Jähriger nach Angriff in der Silvesternacht gestorben (Welt Stimme, 12:43 UTC)"
    ]
   }
  ]
