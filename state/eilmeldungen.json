@@ -163,5 +163,20 @@
    "fortsetz",
    "tehera"
   ]
+ },
+ {
+  "ts": "2027-01-02T17:42:20+00:00",
+  "status": "gemeldet",
+  "ereignis": "Trump erklärt Irans obersten Führer Modschtaba Chamenei offiziell für tot (02.01.2027, gegen 18:30 Uhr Berlin), Iran bisher ohne Bestätigung",
+  "tokens": [
+   "trump",
+   "iran",
+   "chamenei",
+   "tot",
+   "modschtab",
+   "oberster",
+   "führer",
+   "tod"
+  ]
  }
 ]
