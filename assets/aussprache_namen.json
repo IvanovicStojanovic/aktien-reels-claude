@@ -1,5 +1,5 @@
 {
- "_info": "Name wie im Sprechtext -> Lautschrift (IPA) in der Landessprache. Die Umrechnung auf die Laute der Stimme macht engine/aussprache.py. quelle: Wikipedia = Lautschrift dort angegeben, hier vereinfacht; Umschrift = aus der amtlichen Schreibweise und den Ausspracheregeln der Sprache abgeleitet. Feste deutsche Namen (Moskau, Peking, Kiew, Warschau, Jerusalem, Damaskus, Bagdad, Hormus) stehen unter deutsch und bleiben, wie sie sind.",
+ "_info": "Name wie im Sprechtext -> Lautschrift (IPA) in der Landessprache. Die Umrechnung auf die Laute der Stimme macht engine/aussprache.py. stimme (selten) = Laute von Hand, wenn die Umrechnung undeutlich klang. quelle: Wikipedia = Lautschrift dort angegeben, hier vereinfacht; Umschrift = aus der amtlichen Schreibweise und den Ausspracheregeln der Sprache abgeleitet. Feste deutsche Namen (Moskau, Peking, Kiew, Warschau, Jerusalem, Damaskus, Bagdad, Hormus) stehen unter deutsch und bleiben, wie sie sind.",
  "deutsch": [
   "Moskau",
   "Peking",
@@ -138,7 +138,8 @@
    },
    "Teheran": {
     "ipa": "tehˈɾɒːn",
-    "quelle": "Wikipedia"
+    "quelle": "Wikipedia",
+    "stimme": "teheˈrɔn"
    },
    "Ghom": {
     "ipa": "ɢom",
@@ -209,7 +210,7 @@
     "quelle": "Umschrift"
    },
    "Araghtschi": {
-    "ipa": "æɾɒːˈɢtʃiː",
+    "ipa": "æɾɒːɢˈtʃiː",
     "quelle": "Wikipedia"
    },
    "Ghalibaf": {
@@ -236,7 +237,8 @@
    },
    "Cherson": {
     "ipa": "xerˈsɔn",
-    "quelle": "Wikipedia"
+    "quelle": "Wikipedia",
+    "stimme": "xɛʁˈsɔn"
    },
    "Saporischschja": {
     "ipa": "zapoˈrʲiʒʲːa",
@@ -474,10 +476,6 @@
     "ipa": "beˈeʁ ˈʃɛva",
     "quelle": "Wikipedia"
    },
-   "Netanja": {
-    "ipa": "nɛˈtanja",
-    "quelle": "Wikipedia"
-   },
    "Aschkelon": {
     "ipa": "aʃkeˈlɔn",
     "quelle": "Wikipedia"
@@ -485,10 +483,6 @@
    "Aschdod": {
     "ipa": "aʃˈdod",
     "quelle": "Umschrift"
-   },
-   "Eilat": {
-    "ipa": "ejˈlat",
-    "quelle": "Wikipedia"
    },
    "Haifa": {
     "ipa": "ˈχajfa",
@@ -504,10 +498,6 @@
    },
    "Tel Aviv": {
     "ipa": "tɛl aˈviv",
-    "quelle": "Umschrift"
-   },
-   "Netanjahu": {
-    "ipa": "netanˈjahu",
     "quelle": "Umschrift"
    },
    "Eisenkot": {
@@ -602,10 +592,6 @@
     "ipa": "ˈɛɾdoan",
     "quelle": "Wikipedia"
    },
-   "Hakan Fidan": {
-    "ipa": "haˈkan fiˈdan",
-    "quelle": "Umschrift"
-   },
    "Diyarbakır": {
     "ipa": "diˈjaɾbakɯɾ",
     "quelle": "Umschrift"
@@ -693,10 +679,6 @@
    "Lecornu": {
     "ipa": "lɛkɔʁˈny",
     "quelle": "Umschrift"
-   },
-   "Mélenchon": {
-    "ipa": "melɑ̃ˈʃɔ̃",
-    "quelle": "Umschrift"
    }
   },
   "Spanien": {
@@ -742,30 +724,9 @@
     "ipa": "maˈduɾo",
     "quelle": "Wikipedia"
    },
-   "Díaz-Canel": {
-    "ipa": "ˈdi.as kaˈnel",
-    "quelle": "Wikipedia"
-   },
-   "Guantánamo": {
-    "ipa": "ɡwanˈtanamo",
-    "quelle": "Umschrift"
-   },
    "Milei": {
     "ipa": "miˈlej",
     "quelle": "Wikipedia"
-   },
-   "Machado": {
-    "ipa": "maˈtʃaðo",
-    "quelle": "Umschrift"
-   },
-   "Ciudad Juárez": {
-    "ipa": "sjuˈðað ˈxwaɾes",
-    "quelle": "Wikipedia"
-   },
-   "São Paulo": {
-    "ipa": "ˈsɐ̃w ˈpawlu",
-    "quelle": "Wikipedia",
-    "stimme": "ˈsaʊ ˈpaʊlu"
    }
   }
  }
