@@ -1,6 +1,6 @@
 {
- "titelbild": "A",
- "_titelbild": "Eigenes Titelbild (engine/titelbild.py, Ivan wählte A am 22.12.2026): A = Reihe groß, B = Zahl oder Name groß, C = Foto füllt alles, aus = Standbild aus dem Video.",
+ "titelbild": "K",
+ "_titelbild": "Eigenes Titelbild (engine/titelbild.py): K = Kanal-Vorlage der Marke, hellblau mit Rot als Akzent, Eilmeldungen dunkelblau, kein Foto (Ivan, 02.01.2027), A = Reihe groß, B = Zahl oder Name groß, C = Foto füllt alles, aus = Standbild aus dem Video.",
  "stil": "geo",
  "stil_je_reihe": {},
  "_stil_je_reihe": "Ausnahmen je Reihe, zum Beispiel {\"marken\": \"blau\"}. Seit 02.01.2027 leer: Alle Reels laufen im Globus-Stil.",

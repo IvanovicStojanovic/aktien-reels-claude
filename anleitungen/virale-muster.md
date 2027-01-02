@@ -28,7 +28,7 @@ Dann prüfen. Ein Nein bei den ersten beiden Fragen wirft den Hook raus:
 4. Versteht man ihn ohne Ton, nur mit dem Text im Bild?
 
 ## 3. Titelbild
-- Es zeigt, worum es geht: der bekannte Name oder das Produkt steht in der Schlagzeile und ist im Foto zu sehen.
+- Es zeigt, worum es geht: der bekannte Name, das Land oder das Produkt steht in der Schlagzeile. Die Kanal-Vorlage hat kein Foto.
 - Immer mit Schlagzeile, nie nur ein Bild. Lieber konkret (bis 10 Wörter) als kurz und vage. Auf Daumengröße noch lesbar.
 - Eine Zahl darf in die Schlagzeile, wenn sie die Folge greifbar macht. Der Hook bleibt eine Geschichte oder Frage, die Zahl trägt ihn nicht allein.
 
