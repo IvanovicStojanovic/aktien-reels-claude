@@ -1,0 +1,426 @@
+{
+ "_hinweis": "Zweites Testvideo: 3D-Figuren und neue Szenarien, postet nichts",
+ "stil": "geo",
+ "id": "globus-test-2",
+ "company": "Stiltest",
+ "bereich": "news",
+ "reihe": "welt",
+ "urgency": "HEUTE",
+ "gespraech": "Stiltest",
+ "caption": "Testvideo, wird nicht gepostet.",
+ "facts": [
+  {
+   "kind": "einordnung",
+   "text": "Beispiele für das Testvideo: Teheran, Maschhad, Haifa, Taiwan, Ukraine, Florida. Keine Nachricht.",
+   "sources": [
+    {
+     "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+     "tier": "B"
+    },
+    {
+     "url": "https://handelsblatt.com/politik/international/nahost-konflikt-usa-und-israel-greifen-iran-erneut-an-vergeltungsangriffe-gestartet/100136895.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/internationales/dpa-krieg-in-nahost-eskaliert-israel-und-usa-greifen-iran-mit-raketen-und-drohnen-an-16474367.html",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Test",
+  "hinweis": "",
+  "max_seconds": 75,
+  "probe": "TESTVIDEO · KEINE NACHRICHT",
+  "scenes": [
+   {
+    "type": "hook",
+    "text": "Jetzt neu gebaut",
+    "titel": "Test 2",
+    "kicker": "Was die Welt bewegt",
+    "source": "Testvideo, keine Nachricht · Karte: Grafik",
+    "bg": {
+     "wiki": "Donald Trump",
+     "query": "Donald Trump",
+     "person": true,
+     "kind": "photo"
+    },
+    "beats": [
+     {
+      "say": "Alle Figuren auf unserem Globus sind jetzt neu gebaut.",
+      "stage": 0,
+      "ort": {
+       "land": "CN"
+      },
+      "wichtig": "neu",
+      "animation": [
+       {
+        "art": "route",
+        "von": "CN",
+        "nach": "NL",
+        "fahrzeug": "schiff",
+        "ueber": "asien-europa",
+        "anzahl": 4
+       }
+      ]
+     },
+     {
+      "say": "Transportflugzeuge bringen Kisten mit Waffen über den Atlantik in die Ukraine.",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "wichtig": "waffen",
+      "animation": [
+       {
+        "art": "route",
+        "von": "US",
+        "nach": "UA",
+        "fahrzeug": "waffen",
+        "fakt": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "source": "Beispiel, keine Nachricht · Karte: Grafik",
+    "beats": [
+     {
+      "say": "Raketen und Drohnen schlagen ein, hier in Teheran und in Maschhad.",
+      "stage": 0,
+      "ort": {
+       "land": "IR"
+      },
+      "wichtig": "raketen drohnen",
+      "einschlaege": [
+       {
+        "text": "Teheran",
+        "lon": 51.4,
+        "lat": 35.7,
+        "von": [
+         34.8,
+         31.5
+        ],
+        "art": "rakete",
+        "seite": "links",
+        "fakt": 1
+       },
+       {
+        "text": "Maschhad",
+        "lon": 59.6,
+        "lat": 36.3,
+        "von": [
+         34.8,
+         31.5
+        ],
+        "art": "drohne",
+        "seite": "oben",
+        "fakt": 1
+       }
+      ]
+     },
+     {
+      "say": "Die Luftabwehr fängt sie ab, unter einer leuchtenden Kuppel über dem Land.",
+      "stage": 0,
+      "ort": {
+       "land": "IL"
+      },
+      "wichtig": "luftabwehr",
+      "animation": [
+       {
+        "art": "luftabwehr",
+        "ort": [
+         34.9,
+         32.1
+        ],
+        "fakt": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "source": "Beispiel, keine Nachricht · Karte: Grafik",
+    "beats": [
+     {
+      "say": "Rücken Truppen vor, rollen Panzer auf einem breiten Pfeil über die Grenze.",
+      "stage": 0,
+      "ort": {
+       "land": "UA"
+      },
+      "wichtig": "panzer",
+      "animation": [
+       {
+        "art": "vormarsch",
+        "von": [
+         39.8,
+         50.6
+        ],
+        "nach": [
+         35.8,
+         48.3
+        ],
+        "fahrzeug": "panzer",
+        "fakt": 1
+       }
+      ]
+     },
+     {
+      "say": "Bei einer Seeblockade riegeln Kriegsschiffe die ganze Insel von außen ab.",
+      "stage": 0,
+      "ort": {
+       "land": "TW"
+      },
+      "wichtig": "seeblockade",
+      "animation": [
+       {
+        "art": "blockade",
+        "linie": [
+         [
+          119,
+          24.8
+         ],
+         [
+          118.9,
+          22.8
+         ],
+         [
+          120.3,
+          21.2
+         ],
+         [
+          122.3,
+          22
+         ],
+         [
+          122.8,
+          24.6
+         ]
+        ],
+        "fakt": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "source": "Beispiel, keine Nachricht · Karte: Grafik",
+    "beats": [
+     {
+      "say": "Bei einem Cyberangriff legen Hacker ein ganzes Land lahm.",
+      "stage": 0,
+      "ort": {
+       "land": "DE"
+      },
+      "wichtig": "cyberangriff",
+      "animation": [
+       {
+        "art": "cyber",
+        "land": "DE",
+        "von": [
+         60,
+         58
+        ],
+        "fakt": 1
+       }
+      ]
+     },
+     {
+      "say": "Bei Protesten gehen Tausende Menschen in Paris auf die Straße.",
+      "stage": 0,
+      "ort": {
+       "land": "FR"
+      },
+      "wichtig": "paris",
+      "animation": [
+       {
+        "art": "protest",
+        "ort": [
+         2.3,
+         48.9
+        ],
+        "text": "Paris",
+        "fakt": 1
+       }
+      ]
+     },
+     {
+      "say": "Und bei einer Wahl fliegen die Stimmzettel in die große Urne.",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "wichtig": "wahl",
+      "animation": [
+       {
+        "art": "wahl",
+        "land": "US"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "source": "Beispiel, keine Nachricht · Karte: Grafik",
+    "beats": [
+     {
+      "say": "Hier wird eine Pipeline gestoppt, und es fließt kein Gas mehr.",
+      "stage": 0,
+      "ort": {
+       "land": "DE"
+      },
+      "wichtig": "pipeline",
+      "animation": [
+       {
+        "art": "pipeline",
+        "von": [
+         28.7,
+         60.5
+        ],
+        "nach": [
+         13.6,
+         54.1
+        ],
+        "ueber": [
+         [
+          24,
+          59.6
+         ],
+         [
+          20,
+          57.5
+         ],
+         [
+          17,
+          55.5
+         ]
+        ],
+        "stopp": true,
+        "fakt": 1
+       }
+      ]
+     },
+     {
+      "say": "Dadurch steigt der Ölpreis, und der Pfeil schießt nach oben.",
+      "stage": 0,
+      "ort": {
+       "land": "SA"
+      },
+      "wichtig": "ölpreis",
+      "animation": [
+       {
+        "art": "kurs",
+        "ort": [
+         45,
+         24
+        ],
+        "figur": "fass",
+        "richtung": "hoch"
+       }
+      ]
+     },
+     {
+      "say": "Auch ein Wirbelsturm zieht sichtbar über das Meer auf Florida zu.",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "wichtig": "wirbelsturm",
+      "animation": [
+       {
+        "art": "katastrophe",
+        "typ": "sturm",
+        "ort": [
+         -84.5,
+         26
+        ],
+        "radius": 6,
+        "text": "Florida",
+        "fakt": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "source": "Beispiel, keine Nachricht · Karte: Grafik",
+    "beats": [
+     {
+      "say": "Und wenn die Waffen endlich schweigen, wird die Front grün und eine Taube fliegt.",
+      "stage": 0,
+      "ort": {
+       "land": "UA"
+      },
+      "wichtig": "grün",
+      "animation": [
+       {
+        "art": "waffenruhe",
+        "linie": [
+         [
+          37.9,
+          50
+         ],
+         [
+          37.6,
+          48.9
+         ],
+         [
+          37.9,
+          48
+         ],
+         [
+          36.5,
+          47.4
+         ],
+         [
+          34,
+          46.9
+         ]
+        ],
+        "fakt": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "source": "",
+    "text": "Welche Animation gefällt dir am besten?",
+    "lines": [
+     "Testvideo, keine Nachricht",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Welche Animation gefällt dir am besten?",
+      "stage": 0,
+      "ort": {
+       "land": "DE"
+      },
+      "wichtig": "animation",
+      "animation": [
+       {
+        "art": "buendnis",
+        "laender": [
+         "DE",
+         "FR",
+         "PL",
+         "GB",
+         "IT"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

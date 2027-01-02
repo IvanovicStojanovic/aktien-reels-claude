@@ -1,0 +1,33 @@
+<!doctype html><script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+<script type="module">
+import * as T from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { MODELLE } from './modelle.js';
+import { EFFEKTE } from './effekte.js';
+const R = new T.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+R.outputColorSpace = T.SRGBColorSpace; R.toneMapping = T.NeutralToneMapping; R.toneMappingExposure = .86; R.shadowMap.enabled = true; R.shadowMap.type = T.PCFShadowMap; R.setClearColor(0, 0);
+const umgebung = new T.PMREMGenerator(R).fromScene(new RoomEnvironment(), .04).texture;
+const WINKEL = 50 * Math.PI / 180;   // Blick von schräg oben
+window.namen = () => [...Object.keys(MODELLE.drehbar), ...Object.keys(MODELLE.fest), ...Object.keys(EFFEKTE)];
+window.zeichne = n => {
+  if (EFFEKTE[n]) return EFFEKTE[n](R, T);
+  const dreh = n in MODELLE.drehbar, bilder = dreh ? 24 : 1, px = dreh ? 240 : 420, spalten = dreh ? 6 : 1;
+  const s = new T.Scene(); s.environment = umgebung; s.environmentIntensity = .42;
+  const g = new T.Group(); (MODELLE.drehbar[n] || MODELLE.fest[n])(g); s.add(g);
+  const k = new T.Box3().setFromObject(g), m = k.getCenter(new T.Vector3()); g.children.forEach(c => c.position.sub(m));
+  let r = 0; const v = new T.Vector3();
+  g.updateMatrixWorld(true); g.traverse(o => { if (!o.isMesh) return; const p = o.geometry.attributes.position; for (let i = 0; i < p.count; i += 3) r = Math.max(r, v.fromBufferAttribute(p, i).applyMatrix4(o.matrixWorld).length()); }); r *= dreh ? 1.02 : .98;
+  const sonne = new T.DirectionalLight('#fff4e0', 3.1); sonne.position.set(-3, 6, 3.4).multiplyScalar(r); sonne.castShadow = true; Object.assign(sonne.shadow.camera, { left: -r, right: r, top: r, bottom: -r, near: .1, far: 20 * r }); sonne.shadow.mapSize.set(2048, 2048); sonne.shadow.bias = -.0008; sonne.shadow.normalBias = .01 * r; s.add(sonne);
+  const kante = new T.DirectionalLight('#8fc2ff', 1.5); kante.position.set(4, 2.5, -5); s.add(kante);
+  const c = new T.OrthographicCamera(-r, r, r, -r, .1, 50 * r); c.position.set(0, Math.sin(WINKEL), Math.cos(WINKEL)).multiplyScalar(12 * r); c.lookAt(0, 0, 0);
+  R.setSize(px * 2, px * 2);
+  const o = document.createElement('canvas'); o.width = px * spalten; o.height = px * Math.ceil(bilder / spalten); const x = o.getContext('2d'); x.imageSmoothingQuality = 'high';
+  for (let i = 0; i < bilder; i++) {
+    const w = i / bilder * 2 * Math.PI;   // gewünschter Winkel im Bild, im Uhrzeigersinn ab rechts
+    g.rotation.y = dreh ? -Math.atan2(Math.sin(w) / Math.sin(WINKEL), Math.cos(w)) : -.45;
+    R.render(s, c); x.drawImage(R.domElement, (i % spalten) * px, Math.floor(i / spalten) * px, px, px);
+  }
+  return o.toDataURL('image/webp', .9);
+};
+window.bereit = true;
+</script>

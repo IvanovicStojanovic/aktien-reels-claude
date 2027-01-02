@@ -417,7 +417,9 @@ def run(item):
         errors.append("Caption länger als 2200 Zeichen")
     if cap.count("#") > 10:
         warns.append("mehr als 10 Hashtags")
-    if item.get("titelbild"):
+    if not item.get("titelbild"):
+        warns.append("Feld titelbild fehlt: das Titelbild nimmt dann den Text der ersten Szene")
+    else:
         import titelbild
         variante = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8")).get("titelbild", "aus")
         warns += titelbild.pruefen(item["titelbild"], variante)

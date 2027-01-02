@@ -639,5 +639,25 @@
    "revolutionsgarden",
    "hormus"
   ]
+ },
+ {
+  "company": "Israel und Irans Atomanlage Natans",
+  "date": "2027-01-02",
+  "ts": "2027-01-02T13:55:05+00:00",
+  "id": "2027-01-02-natans-atomanlage",
+  "status": "gepostet",
+  "urgency": "EIL",
+  "media_id": "18139474495671369",
+  "bereich": "news",
+  "tokens": [
+   "iranisch",
+   "angriff",
+   "israel",
+   "urananrei",
+   "sanlag",
+   "atomanlag",
+   "natan",
+   "isfaha"
+  ]
  }
 ]
