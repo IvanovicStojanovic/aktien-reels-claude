@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-02 12:15 UTC",
+ "stand": "2027-01-02 12:18 UTC",
  "aufgabe": "EIL",
  "sendeplatz": {
   "datum": "2027-01-02",
@@ -12,7 +12,7 @@
  "heute_produziert": 3,
  "feeds_ok": 47,
  "feeds_fehler": 0,
- "meldungen": 1993,
+ "meldungen": 1992,
  "trends": {
   "google": [
    "gzsz",
@@ -42,6 +42,134 @@
  "kandidaten": [
   {
    "bereich": "news",
+   "thema": "Eilmeldung: Iran meldet auch Angriffe auf Atomanlagen Natans und Isfahan",
+   "kategorie": "Geopolitik",
+   "score": 21.5,
+   "urgency": "EIL",
+   "sources": 9,
+   "trend": [
+    "X-Trend: Iran"
+   ],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "kleinteilig": false,
+   "tokens": [
+    "angriff",
+    "meldet",
+    "iran",
+    "tote",
+    "iran-krie",
+    "natan",
+    "atomanlag",
+    "isfaha"
+   ],
+   "stichworte": [
+    "Angriffen",
+    "meldet",
+    "Iran",
+    "Tote",
+    "Iran-Krieg",
+    "Natans"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Irankrieg: Iran meldet Angriff auf Urananreicherungsanlage Natans",
+     "p": "zeit.de",
+     "h": 0.0,
+     "u": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live"
+    },
+    {
+     "t": "Eilmeldung: Iran meldet auch Angriffe auf Atomanlagen Natans und Isfahan",
+     "p": "News.de",
+     "h": 0.1
+    },
+    {
+     "t": "Krieg: Iran meldet auch Angriffe auf Atomanlagen Natans und Isfahan",
+     "p": "zeit.de",
+     "h": 0.2,
+     "u": "https://www.zeit.de/news/2027-01/02/iran-meldet-auch-angriffe-auf-atomanlagen-natans-und-isfahan"
+    },
+    {
+     "t": "Krieg: Iran meldet auch Angriffe auf Atomanlagen Natans und Isfahan",
+     "p": "zeit.de",
+     "h": 0.2,
+     "u": "https://www.zeit.de/news/2027-01/02/israel-angriff-auf-iranische-urananreicherungsanlage-laeuft"
+    },
+    {
+     "t": "Iran-Krieg: Iran meldet fast hundert Tote nach Angriffen",
+     "p": "zeit.de",
+     "h": 0.2,
+     "u": "https://www.zeit.de/news/2027-01/02/berichte-explosionen-in-maschhad-und-teheran"
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Iran: Bundesregierung ruft Kriegsparteien nach Angriffen zu Verhandlungen auf",
+   "kategorie": "Geopolitik",
+   "score": 18.1,
+   "urgency": "EIL",
+   "sources": 7,
+   "trend": [
+    "X-Trend: Iran"
+   ],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "kleinteilig": false,
+   "tokens": [
+    "gierung",
+    "bundesreg",
+    "iran",
+    "angriff",
+    "dlung",
+    "verhandlu",
+    "besorgt",
+    "ruft"
+   ],
+   "stichworte": [
+    "Bundesregierung",
+    "Iran",
+    "Angriffen",
+    "Verhandlungen"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt",
+     "p": "tagesschau.de",
+     "h": 0.4,
+     "u": "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html"
+    },
+    {
+     "t": "Iran: Bundesregierung ruft Kriegsparteien nach Angriffen zu Verhandlungen auf",
+     "p": "spiegel.de",
+     "h": 0.5,
+     "u": "https://www.spiegel.de/politik/deutschland/iran-bundesregierung-ruft-kriegsparteien-nach-angriffen-zu-verhandlungen-auf-a-fc2c25ba-d7fd-4ae6-a611-7bb4ab8fb2bb#ref=rss"
+    },
+    {
+     "t": "Nach neuen Angriffen: Bundesregierung fordert Verhandlungen zwischen USA und Iran",
+     "p": "upday News",
+     "h": 0.9
+    },
+    {
+     "t": "„Illegal, völlig irrsinnig“ – Heftige Kritik an Trumps Angriffen, Bundesregierung besorgt",
+     "p": "WELT",
+     "h": 1.1
+    },
+    {
+     "t": "USA und Israel greifen Iran an: Bundesregierung ruft zu Verhandlungen auf",
+     "p": "Ruhr Nachrichten",
+     "h": 2.1
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
    "thema": "ROUNDUP: Iran bestätigt erneuten Angriff auf Atomanlage Fordo Von dpa-AFX",
    "kategorie": "Geopolitik",
    "score": 16.8,
@@ -54,20 +182,20 @@
    "kleinteilig": false,
    "tokens": [
     "angriff",
+    "iran",
+    "erneut",
     "atomanlag",
     "fordo",
-    "erneut",
-    "iran",
     "bestätigt",
     "roundup",
     "dpa-afx"
    ],
    "stichworte": [
     "Angriff",
+    "Iran",
+    "erneuten",
     "Atomanlage",
     "Fordo",
-    "erneuten",
-    "Iran",
     "bestätigt"
    ],
    "keywords": [],
@@ -77,11 +205,6 @@
      "t": "Angriff auf die Atomanlage Fordo",
      "p": "weltexpress",
      "h": 0.4
-    },
-    {
-     "t": "Angriff auf Atomanlage Fordo: Unter Felsgestein verborgene Anreicherungsanlage getroffen",
-     "p": "재경일보",
-     "h": 1.0
     },
     {
      "t": "ROUNDUP: Iran bestätigt erneuten Angriff auf Atomanlage Fordo - 02.01.27 - News",
@@ -96,7 +219,12 @@
     {
      "t": "Iran bestätigt erneuten Angriff auf Atomanlage Fordo",
      "p": "boerse.de",
-     "h": 2.4
+     "h": 2.5
+    },
+    {
+     "t": "Iran bestätigt erneuten Angriff auf Atomanlage Fordo Von dpa-AFX",
+     "p": "Investing.com Deutsch",
+     "h": 2.5
     }
    ],
    "gross": true,
@@ -141,7 +269,7 @@
     {
      "t": "Innenpolitik im Berliner Koalitionsvertrag Videoüberwachung, Gefährder, Bandenkriminelle – darauf haben sich Linke, Grüne und SPD geeinigt",
      "p": "Der Tagesspiegel",
-     "h": 1.7
+     "h": 1.8
     },
     {
      "t": "Grünen-Fraktionschefin Dröge: „Dieses Gestümper“ im Kanzleramt – das Land hat das echt nicht verdient",
@@ -151,13 +279,76 @@
     {
      "t": "„Hat das Land echt nicht verdient“: Grünen-Fraktionschefin Dröge wirft Kanzler Merz Gestümper vor",
      "p": "Berliner Zeitung",
-     "h": 2.8
+     "h": 2.9
     },
     {
      "t": "Deutschland Liveblog: Grünen-Fraktionsvorsitzende wirft Merz „Gestümper“ vor",
      "p": "faz.net",
-     "h": 4.7,
+     "h": 4.8,
      "u": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-gruenen-fraktionsvorsitzende-droege-wirft-merz-gestuemper-im-kanzleramt-vor-faz-110093143.html"
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": false
+  },
+  {
+   "bereich": "news",
+   "thema": "Neue Phase im Iran-Krieg - Oberster Führer im Visier",
+   "kategorie": "Geopolitik",
+   "score": 16.8,
+   "urgency": "HEUTE",
+   "sources": 6,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "kleinteilig": false,
+   "tokens": [
+    "führ",
+    "oberst",
+    "visi",
+    "iran-krie",
+    "phase",
+    "krieg",
+    "iran",
+    "mitternac"
+   ],
+   "stichworte": [
+    "Führer",
+    "Oberster",
+    "Visier",
+    "Iran-Krieg",
+    "Phase",
+    "Krieg"
+   ],
+   "keywords": [
+    "justiz"
+   ],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Neue Phase im Iran-Krieg - Oberster Führer im Visier",
+     "p": "Handelsblatt",
+     "h": 1.7
+    },
+    {
+     "t": "Iran-Krieg: Neue Phase im Iran-Krieg - Oberster Führer im Visier",
+     "p": "WirtschaftsWoche",
+     "h": 1.7
+    },
+    {
+     "t": "Neue Phase im Iran-Krieg - Oberster Führer im Visier",
+     "p": "Saarbrücker Zeitung",
+     "h": 1.8
+    },
+    {
+     "t": "Neue Phase im Iran-Krieg - Oberster Führer im Visier",
+     "p": "Westdeutsche Zeitung",
+     "h": 1.8
+    },
+    {
+     "t": "Krieg mit Iran: Wieder ist der Oberste Führer im Visier",
+     "p": "faz.net",
+     "h": 2.4,
+     "u": "https://www.faz.net/aktuell/politik/ausland/khamenei-getoetet-was-die-usa-und-israel-in-iran-erreichen-wollen-accg-201820563.html"
     }
    ],
    "gross": true,
@@ -174,11 +365,11 @@
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
    "kleinteilig": false,
    "tokens": [
-    "abinett",
     "sicherhei",
+    "abinett",
     "beruft",
-    "bundesreg",
     "gierung",
+    "bundesreg",
     "merz",
     "iran-angr",
     "iran-krie"
@@ -210,12 +401,12 @@
     {
      "t": "Eskalation im Nahen Osten: Merz beruft Sicherheitskabinett ein",
      "p": "Euronews.com",
-     "h": 2.9
+     "h": 3.0
     },
     {
      "t": "Bundesregierung beruft Sicherheitskabinett ein – wann Kanzler Merz informiert wurde",
      "p": "shz",
-     "h": 2.9
+     "h": 3.0
     }
    ],
    "gross": true,
@@ -239,7 +430,7 @@
     "ende",
     "ukraine-k",
     "direkt",
-    "nalarm"
+    "raketenal"
    ],
    "stichworte": [
     "Neujahrs-Waffenruhe",
@@ -255,91 +446,27 @@
     {
      "t": "Erster Luftalarm nach Neujahrs-Waffenruhe in der Ukraine",
      "p": "boerse.de",
-     "h": 2.4
+     "h": 2.5
     },
     {
      "t": "Ukraine: Luftalarm nach Ende der Neujahrs-Waffenruhe",
      "p": "ZDFheute",
-     "h": 6.0
+     "h": 6.1
     },
     {
      "t": "Ukraine: Luftalarm direkt nach Ende der Neujahrs-Waffenruhe",
      "p": "upday News",
-     "h": 7.3
+     "h": 7.4
     },
     {
      "t": "Ukraine-Krieg: Erster Luftalarm nach Neujahrs-Waffenruhe in der Ukraine",
      "p": "Der Tagesspiegel",
-     "h": 7.4
+     "h": 7.5
     },
     {
      "t": "Erster Luftalarm nach Neujahrs-Waffenruhe in der Ukraine",
      "p": "Der Patriot",
-     "h": 7.4
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Iran-Krieg: Iran meldet fast hundert Tote nach Angriffen",
-   "kategorie": "Geopolitik",
-   "score": 16.2,
-   "urgency": "HEUTE",
-   "sources": 5,
-   "trend": [
-    "X-Trend: Iran"
-   ],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
-   "kleinteilig": false,
-   "tokens": [
-    "iran",
-    "angriff",
-    "meldet",
-    "tote",
-    "iran-krie",
-    "hundert",
-    "isfaha",
-    "eilmeldun"
-   ],
-   "stichworte": [
-    "Iran",
-    "Angriffen",
-    "meldet",
-    "Tote",
-    "Iran-Krieg",
-    "hundert"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Eilmeldung: Iran meldet auch Angriffe auf Atomanlagen Natans und Isfahan",
-     "p": "News.de",
-     "h": 0.1
-    },
-    {
-     "t": "Iran-Krieg: Iran meldet fast hundert Tote nach Angriffen",
-     "p": "zeit.de",
-     "h": 0.2,
-     "u": "https://www.zeit.de/news/2027-01/02/berichte-explosionen-in-maschhad-und-teheran"
-    },
-    {
-     "t": "Iran-Krieg: Iran meldet fast hundert Tote nach Angriffen",
-     "p": "DIE ZEIT",
-     "h": 0.2
-    },
-    {
-     "t": "Irankrieg: Iran meldet Angriff auf Urananreicherungsanlage Natans",
-     "p": "zeit.de",
-     "h": 0.2,
-     "u": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live"
-    },
-    {
-     "t": "USA und Israel greifen Iran an: Iran meldet fast hundert Tote nach Angriffen",
-     "p": "Ruhr Nachrichten",
-     "h": 0.5
+     "h": 7.5
     }
    ],
    "gross": true,
@@ -358,18 +485,18 @@
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "spritprei",
     "tankrabat",
+    "spritprei",
     "rtung",
     "erwartung",
     "sdeckel",
     "statt",
-    "dämpft",
-    "koalitio"
+    "koalitio",
+    "dämpft"
    ],
    "stichworte": [
-    "Spritpreisdeckel",
     "Tankrabatt",
+    "Spritpreisdeckel",
     "Erwartungen",
     "statt"
    ],
@@ -407,128 +534,6 @@
    ],
    "gross": true,
    "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Tödlicher Angriff in der Silvesternacht in Nürnberg – vier Jugendliche festgenommen",
-   "kategorie": "Allgemein",
-   "score": 15.5,
-   "urgency": "HEUTE",
-   "sources": 9,
-   "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
-   "kleinteilig": false,
-   "tokens": [
-    "enomm",
-    "festgenom",
-    "ndlich",
-    "nürnberg",
-    "jugendlic",
-    "vier",
-    "silvester",
-    "mann"
-   ],
-   "stichworte": [
-    "festgenommen",
-    "Nürnberg",
-    "Jugendliche",
-    "vier"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Nürnberg: Jugendliche nach tödlichem Silvesterstreit festgenommen",
-     "p": "spiegel.de",
-     "h": 0.3,
-     "u": "https://www.spiegel.de/panorama/justiz/nuernberg-jugendliche-nach-toedlichem-silvesterstreit-festgenommen-a-626c2a2f-d408-4403-b6c7-35e4381cda70#ref=rss"
-    },
-    {
-     "t": "Nürnberg: Mann stirbt nach Schlag in Silvesternacht – Verdächtige festgenommen - Bayern - SZ.de",
-     "p": "SZ.de",
-     "h": 0.3
-    },
-    {
-     "t": "Nürnberg: Mann stirbt nach Schlag in Silvesternacht – Verdächtige festgenommen - Bayern - SZ.de",
-     "p": "SZ.de",
-     "h": 0.3
-    },
-    {
-     "t": "Mann (48) in Bayern an Silvester hirntot geprügelt – vier Jugendliche festgenommen",
-     "p": "Rosenheim24",
-     "h": 0.3
-    },
-    {
-     "t": "Mann (48) stirbt nach Silvester-Streit – vier Teenager vorläufig festgenommen",
-     "p": "RTL.de",
-     "h": 1.0
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Iran: Bundesregierung ruft Kriegsparteien nach Angriffen zu Verhandlungen auf",
-   "kategorie": "Geopolitik",
-   "score": 15.5,
-   "urgency": "HEUTE",
-   "sources": 5,
-   "trend": [
-    "X-Trend: Iran"
-   ],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
-   "kleinteilig": false,
-   "tokens": [
-    "angriff",
-    "bundesreg",
-    "gierung",
-    "iran",
-    "besorgt",
-    "verhandlu",
-    "dlung",
-    "kriegspar"
-   ],
-   "stichworte": [
-    "Angriffen",
-    "Bundesregierung",
-    "Iran",
-    "besorgt",
-    "Verhandlungen"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt",
-     "p": "tagesschau.de",
-     "h": 0.3,
-     "u": "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html"
-    },
-    {
-     "t": "Iran: Bundesregierung ruft Kriegsparteien nach Angriffen zu Verhandlungen auf",
-     "p": "spiegel.de",
-     "h": 0.5,
-     "u": "https://www.spiegel.de/politik/deutschland/iran-bundesregierung-ruft-kriegsparteien-nach-angriffen-zu-verhandlungen-auf-a-fc2c25ba-d7fd-4ae6-a611-7bb4ab8fb2bb#ref=rss"
-    },
-    {
-     "t": "Nach neuen Angriffen: Bundesregierung fordert Verhandlungen zwischen USA und Iran",
-     "p": "upday News",
-     "h": 0.8
-    },
-    {
-     "t": "„Illegal, völlig irrsinnig“ – Heftige Kritik an Trumps Angriffen, Bundesregierung besorgt",
-     "p": "WELT",
-     "h": 1.0
-    },
-    {
-     "t": "Bundesregierung \"sehr besorgt\" über neue Angriffe auf den Iran",
-     "p": "Presse Augsburg",
-     "h": 2.1
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
   }
  ],
  "eil_pruefen": [
@@ -542,33 +547,33 @@
     "bomb",
     "mutt",
     "aller",
-    "eskalatio"
+    "nahost"
    ],
    "seit": "2027-01-02T09:24+00:00",
    "titel": [
     "Neue Eskalation in Nahost: USA und Israel greifen Iran an (ZDFheute, 11:50 UTC)",
     "Eskalation in Nahost: Merz berät mit Sicherheitskabinett – geht auch um den Schutz deutscher Bürger (RP Online, 11:46 UTC)",
+    "USA und Israel greifen Iran an: Iran meldet fast hundert Tote nach Angriffen (Ruhr Nachrichten, 11:45 UTC)",
     "Iran: USA und Israel greifen mit Raketen und »Mutter aller Bomben« an (spiegel.de, 11:14 UTC)",
     "»Mutter aller Bomben«: So greifen die USA und Israel Iran an (Spiegel, 11:14 UTC)",
     "US-Angriff auf Iran: Das ist Trumps „Mutter aller Bomben“ (BILD, 10:53 UTC)",
     "USA und Israel greifen Iran an: Konflikt weitet sich in der Region aus (Ruhr Nachrichten, 10:50 UTC)",
-    "Krieg mit Iran: USA und Israel greifen Ziele in Iran an (faz.net, 10:38 UTC)",
-    "Iran-Krieg: USA und Israel greifen Chamenei in Maschhad an (AD HOC NEWS, 10:33 UTC)"
+    "Krieg mit Iran: USA und Israel greifen Ziele in Iran an (faz.net, 10:38 UTC)"
    ]
   },
   {
-   "redaktionen": 11,
+   "redaktionen": 10,
    "tokens": [
-    "angriff",
     "iran",
+    "angriff",
     "israel",
     "usa",
     "trump",
     "sieg",
-    "gegenschl",
-    "chläg"
+    "chläg",
+    "gegenschl"
    ],
-   "seit": "2027-01-02T09:16+00:00",
+   "seit": "2027-01-02T09:29+00:00",
    "titel": [
     "Angriffe auf den Iran: Wieder bombardiert Trump den Iran. Warum gerade jetzt? (zeit.de, 12:00 UTC)",
     "Trump will den „Sieg“ – Iran schlägt mit Angriffen gegen Golf-Staaten und Israel zurück (Freie Presse, 11:49 UTC)",
@@ -583,11 +588,11 @@
   {
    "redaktionen": 9,
    "tokens": [
-    "enomm",
     "festgenom",
-    "ndlich",
-    "nürnberg",
+    "enomm",
     "jugendlic",
+    "nürnberg",
+    "ndlich",
     "vier",
     "silvester",
     "mann"
@@ -605,13 +610,36 @@
    ]
   },
   {
+   "redaktionen": 7,
+   "tokens": [
+    "gierung",
+    "bundesreg",
+    "iran",
+    "angriff",
+    "dlung",
+    "verhandlu",
+    "besorgt",
+    "ruft"
+   ],
+   "seit": "2027-01-02T10:02+00:00",
+   "titel": [
+    "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt (tagesschau.de, 11:56 UTC)",
+    "Iran: Bundesregierung ruft Kriegsparteien nach Angriffen zu Verhandlungen auf (spiegel.de, 11:46 UTC)",
+    "Nach neuen Angriffen: Bundesregierung fordert Verhandlungen zwischen USA und Iran (upday News, 11:24 UTC)",
+    "„Illegal, völlig irrsinnig“ – Heftige Kritik an Trumps Angriffen, Bundesregierung besorgt (WELT, 11:14 UTC)",
+    "USA und Israel greifen Iran an: Bundesregierung ruft zu Verhandlungen auf (Ruhr Nachrichten, 10:12 UTC)",
+    "Bundesregierung \"sehr besorgt\" über neue Angriffe auf den Iran (Presse Augsburg, 10:10 UTC)",
+    "Iran-Krieg: Iran-Krieg: Bundesregierung ruft zu Verhandlungen auf (DIE ZEIT, 10:02 UTC)"
+   ]
+  },
+  {
    "redaktionen": 6,
    "tokens": [
     "angriff",
+    "iran",
+    "erneut",
     "atomanlag",
     "fordo",
-    "erneut",
-    "iran",
     "bestätigt",
     "roundup",
     "dpa-afx"
@@ -619,7 +647,6 @@
    "seit": "2027-01-02T09:20+00:00",
    "titel": [
     "Angriff auf die Atomanlage Fordo (weltexpress, 11:51 UTC)",
-    "Angriff auf Atomanlage Fordo: Unter Felsgestein verborgene Anreicherungsanlage getroffen (재경일보, 11:15 UTC)",
     "ROUNDUP: Iran bestätigt erneuten Angriff auf Atomanlage Fordo - 02.01.27 - News (Ariva, 10:05 UTC)",
     "ROUNDUP: Iran bestätigt erneuten Angriff auf Atomanlage Fordo Von dpa-AFX (Investing.com Deutsch, 10:05 UTC)",
     "Iran bestätigt erneuten Angriff auf Atomanlage Fordo (boerse.de, 09:48 UTC)",
@@ -629,48 +656,27 @@
    ]
   },
   {
-   "redaktionen": 6,
-   "tokens": [
-    "sanlag",
-    "israel",
-    "angriff",
-    "iranisch",
-    "urananrei",
-    "läuft",
-    "iran"
-   ],
-   "seit": "2027-01-02T11:34+00:00",
-   "titel": [
-    "Israel: Angriff auf iranische Urananreicherungsanlage läuft (Vodafone live, 11:36 UTC)",
-    "Israel: Angriff auf iranische Urananreicherungsanlage läuft (Ludwigsburger Kreiszeitung, 11:36 UTC)",
-    "Angriffe gegen Iran: Israel: Angriff auf iranische Urananreicherungsanlage läuft (Der Tagesspiegel, 11:34 UTC)",
-    "Angriffe gegen Iran: Israel: Angriff auf iranische Urananreicherungsanlage läuft (DIE ZEIT, 11:34 UTC)",
-    "Israel: Angriff auf iranische Urananreicherungsanlage läuft (Radio Mülheim, 11:34 UTC)",
-    "Israel: Angriff auf iranische Urananreicherungsanlage läuft (Der Patriot, 11:34 UTC)"
-   ]
-  },
-  {
    "redaktionen": 5,
    "tokens": [
-    "iran",
     "angriff",
     "meldet",
+    "iran",
     "tote",
     "iran-krie",
-    "hundert",
-    "isfaha",
-    "eilmeldun"
+    "natan",
+    "atomanlag",
+    "isfaha"
    ],
    "seit": "2027-01-02T09:56+00:00",
    "titel": [
+    "Irankrieg: Iran meldet Angriff auf Urananreicherungsanlage Natans (zeit.de, 12:15 UTC)",
     "Eilmeldung: Iran meldet auch Angriffe auf Atomanlagen Natans und Isfahan (News.de, 12:10 UTC)",
+    "Krieg: Iran meldet auch Angriffe auf Atomanlagen Natans und Isfahan (zeit.de, 12:08 UTC)",
+    "Krieg: Iran meldet auch Angriffe auf Atomanlagen Natans und Isfahan (zeit.de, 12:07 UTC)",
     "Iran-Krieg: Iran meldet fast hundert Tote nach Angriffen (zeit.de, 12:05 UTC)",
     "Iran-Krieg: Iran meldet fast hundert Tote nach Angriffen (DIE ZEIT, 12:05 UTC)",
-    "Irankrieg: Iran meldet Angriff auf Urananreicherungsanlage Natans (zeit.de, 12:05 UTC)",
-    "USA und Israel greifen Iran an: Iran meldet fast hundert Tote nach Angriffen (Ruhr Nachrichten, 11:45 UTC)",
     "Iran meldet 97 Tote: Explosionen in Teheran, Maschhad und Isfahan (n-tv.de, 11:42 UTC)",
-    "Eilmeldung: Iran meldet fast hundert Tote nach Angriffen (News.de, 11:41 UTC)",
-    "Iran-Krieg: Kuwait meldet nach iranischen Angriffen Tote und Verletzte (News.de, 11:13 UTC)"
+    "Eilmeldung: Iran meldet fast hundert Tote nach Angriffen (News.de, 11:41 UTC)"
    ]
   }
  ]
