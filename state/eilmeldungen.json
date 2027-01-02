@@ -73,5 +73,35 @@
    "atomanlag",
    "isfaha"
   ]
+ },
+ {
+  "ts": "2027-01-02T12:39:29+00:00",
+  "status": "geprueft",
+  "ereignis": "Angriff auf Atomanlage Natans: nächste Welle im selben Krieg; Chamenei-Tod weiter umstritten (Iran dementiert)",
+  "tokens": [
+   "iranisch",
+   "angriff",
+   "israel",
+   "urananrei",
+   "sanlag",
+   "atomanlag",
+   "läuft",
+   "natan"
+  ]
+ },
+ {
+  "ts": "2027-01-02T12:39:29+00:00",
+  "status": "geprueft",
+  "ereignis": "Ukraine: befristete Neujahrs-Waffenruhe planmäßig in der Nacht ausgelaufen, keine Wendung",
+  "tokens": [
+   "waffenruh",
+   "angriff",
+   "erneut",
+   "ukrain",
+   "krieg",
+   "beendet",
+   "nimmt",
+   "moskau"
+  ]
  }
 ]
