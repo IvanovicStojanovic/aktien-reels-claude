@@ -3,7 +3,7 @@
 
   python3 engine/wache.py                      NICHTS oder die Vorschläge samt allem, was dazu schon lief
   python3 engine/wache.py melden "Ereignis" --tokens iran angriff israel     Ereignis vormerken, bevor ein Reel gestartet wird
-  python3 engine/wache.py geprueft "Ereignis" --tokens ...                   kein neues Ereignis, einige Stunden nicht mehr zeigen
+  python3 engine/wache.py geprueft "Grund" --alle                            nichts Neues dabei, 3 Stunden nicht mehr zeigen
 
 Pro Ereignis entsteht höchstens ein Reel: Was schon gemeldet oder geprüft ist (state/eilmeldungen.json), erscheint erst
 wieder, wenn die Sperrzeit vorbei ist. Über eine echte Wendung zum selben Thema entscheidet Claude anhand der Titel.
@@ -73,9 +73,16 @@ if __name__ == "__main__":
     for name in ("melden", "geprueft"):
         p = sub.add_parser(name)
         p.add_argument("ereignis")
-        p.add_argument("--tokens", nargs="+", required=True)
+        p.add_argument("--tokens", nargs="+", default=[])
+        p.add_argument("--alle", action="store_true", help="alle gerade angezeigten Vorschläge")
     a = ap.parse_args()
     jetzt = datetime.now(timezone.utc)
     if not a.cmd:
         sys.exit(zeigen(jetzt))
+    if a.alle:
+        liste = load_json(os.path.join(ROOT, "state", "candidates.json"), {}).get("eil_pruefen", [])
+        for k in vorschlaege(liste, load_json(MERKER, []), jetzt):
+            merken("geprueft", a.ereignis, k["tokens"], jetzt)
+    if not a.tokens:
+        sys.exit(0 if a.alle else "Bitte --tokens oder --alle angeben")
     merken({"melden": "gemeldet"}.get(a.cmd, a.cmd), a.ereignis, a.tokens, jetzt)
