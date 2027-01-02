@@ -20,7 +20,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 import globus as g
-from globus import ASSETS, H, W, ease, einfuegen, feder, klemm, schatten, schrift, umbruch, weich
+from globus import ASSETS, EFFEKT, H, W, ease, einfuegen, feder, klemm, schatten, schrift, umbruch, weich
 from regie import Bild, nachweis, nur_wort
 from weltlage import ableiten
 
@@ -28,6 +28,7 @@ NACHT, TIEF = (7, 12, 32), (12, 24, 66)
 BLAU, HELL = (44, 104, 255), (126, 174, 255)
 PAPIER, TINTE = (246, 242, 233), (14, 18, 34)
 FAHRT = .62
+STRICH = round(7 * EFFEKT)    # halbe Breite der blauen Kante bei der Kamerafahrt
 RICHTUNG = ((1, 0), (0, 1), (1, 0), (0, -1))
 RAND = 60
 
@@ -202,8 +203,8 @@ class Grund:
     def zeichnen(self, u, p, ox):
         d, licht, tab = raster()
         q = filmbild(self.grau, u)
-        z = W / 405 * ((1.0 + .06 * p) if self.film else (1.02 + .20 * p))
-        mx = (self.B * z - W) / 2 - ox * .35 + self.richtung * (20 if self.film else 80) * (p - .5)
+        z = W / 405 * ((1.0 + .06 * p) if self.film else (1.02 + .20 * EFFEKT * p))
+        mx = (self.B * z - W) / 2 - ox * .35 + self.richtung * (20 if self.film else 80) * EFFEKT * (p - .5)
         my = (self.HO * z - H) * (.5 if self.film else .5 - .3 * (p - .5))
         g1 = cv2.warpAffine(q, np.float32([[z, 0, -mx], [0, z, -my]]), (W, H), flags=cv2.INTER_LINEAR,
                             borderMode=cv2.BORDER_REFLECT).astype(np.float32) / 255
@@ -213,12 +214,12 @@ class Grund:
         a = cv2.LUT(cv2.cvtColor(ton.astype(np.uint8), cv2.COLOR_GRAY2RGB), tab)
         # Wort und Spalten liegen als Licht obenauf
         ho, br = self.wort.shape[:2]
-        x = int((W - br) / 2 + self.richtung * 46 * (u - 1.5) + ox * .6)
+        x = int((W - br) / 2 + self.richtung * 46 * EFFEKT * (u - 1.5) + ox * .6)
         x0, x1 = max(0, x), min(W, x + br)
         if x1 > x0:
             y = 330
             a[y:y + ho, x0:x1] = cv2.add(a[y:y + ho, x0:x1], self.wort[:, x0 - x:x1 - x])
-        j = int((u + 1) * 26) % 396    # reicht für 15 Sekunden, so lang ist kein Satz
+        j = int((u + 1) * 26 * EFFEKT) % 396    # reicht für 15 Sekunden, so lang ist kein Satz
         a[1230:] = cv2.add(a[1230:], self.spalten[j:j + H - 1230])
         return a
 
@@ -256,6 +257,9 @@ class Ausgabe:
             self._seite(s, sc, q, bild, vorn, film, vorn is letztes and n > 0, n)
             letztes = vorn if vorn is bild else letztes or bild
             self.s.append(s)
+        if EFFEKT <= .5:  # abgeschwächt: Ton nur, wenn eine neue Szene beginnt
+            weg = {b["von"] for a, b in zip(self.s, self.s[1:]) if a["szene"] == b["szene"]}
+            self.sfx = [x for x in self.sfx if x[0] not in weg]
 
     # ---- Seite aufbauen
     def _seite(self, s, sc, q, foto, bild, film, gleich, n):
@@ -346,6 +350,14 @@ class Ausgabe:
     def bild(self, t):
         i = max(j for j, s in enumerate(self.s) if j == 0 or s["von"] - FAHRT * .5 <= t)
         s = self.s[i]
+        if i and EFFEKT <= .5 and self.s[i - 1]["szene"] == s["szene"] and not getattr(self, "wechsel", ""):
+            # abgeschwächt: in einer Szene nur weich überblenden, fertig vor dem ersten neuen Wort
+            q = weich((t - s["von"] + FAHRT * .5) / .28)
+            a = self._seite_zeichnen(s, t, 0, 0)
+            if q < 1:
+                a = cv2.addWeighted(self._seite_zeichnen(self.s[i - 1], t, 0, 0), 1 - q, a, q, 0)
+            self._kopf(a, s, t)
+            return a
         q = weich((t - s["von"] + FAHRT * .5) / FAHRT) if i else 1.0
         if q >= 1:
             a = self._seite_zeichnen(s, t, 0, 0)
@@ -358,15 +370,15 @@ class Ausgabe:
             if dx:
                 x = int(W * (1 - q))
                 a[:, x:] = b[:, x:]
-                cv2.rectangle(a, (x - 7, 0), (x + 7, H), BLAU, -1)
+                cv2.rectangle(a, (x - STRICH, 0), (x + STRICH, H), BLAU, -1)
             else:
                 y = int(H * (1 - q)) if dy > 0 else int(H * q)
                 if dy > 0:
                     a[y:] = b[y:]
                 else:
                     a[:y] = b[:y]
-                cv2.rectangle(a, (0, y - 7), (W, y + 7), BLAU, -1)
-            n = 1 + 2 * int(17 * math.sin(math.pi * q))
+                cv2.rectangle(a, (0, y - STRICH), (W, y + STRICH), BLAU, -1)
+            n = 1 + 2 * int(17 * EFFEKT * math.sin(math.pi * q))
             if n > 1:
                 a = cv2.blur(a, (n, 1) if dx else (1, n))
         self._kopf(a, s, t)
@@ -380,7 +392,7 @@ class Ausgabe:
             v = t - o["von"]
             if v <= 0:
                 continue
-            im, kx, drehen, al = o["im"], 1.0, o["rot"], 1.0
+            im, kx, drehen, al = o["im"], 1.0, o["rot"] * (.2 + .8 * EFFEKT), 1.0
             if o["film"] is not None:  # Bild des Films in den Rahmen legen (60 Schattenrand, 20 Papierrand)
                 f = filmbild(o["film"], u)
                 im = im.copy()
@@ -388,19 +400,19 @@ class Ausgabe:
             x, y = o["x"] + ox * o["t"], o["y"] + oy * o["t"]
             if o["wie"] == "druck":
                 e = ease(v / .42)
-                y += (1 - e) * 260
-                drehen += (1 - e) * (10 if k % 2 else -10)
-                kx = 1 + .035 * p * o["t"]
+                y += (1 - e) * 260 * EFFEKT ** 2
+                drehen += (1 - e) * (10 if k % 2 else -10) * EFFEKT ** 2
+                kx = 1 + .035 * EFFEKT * p * o["t"]
                 al = klemm(v / .1)
             elif o["wie"] == "stempel":
                 e = ease(v / .2)
-                kx, al = 1.45 - .45 * e + .02 * p, klemm(v / .07)
+                kx, al = 1 + .45 * EFFEKT * (1 - e) + .02 * p, klemm(v / .07)
             else:  # wisch: von links freilegen
                 e = ease(v / .32)
                 b = max(1, int(im.shape[1] * e))
                 x -= (im.shape[1] - b) / 2
                 im = im[:, :b]
-            drehen += .5 * math.sin(t * .9 + k)
+            drehen += .5 * EFFEKT ** 2 * math.sin(t * .9 + k)
             self._setzen(a, im, x, y, drehen, kx, al)
         for block in s["block"]:
             if not block["von"] - .06 <= t < block["bis"]:
@@ -412,9 +424,9 @@ class Ausgabe:
                 e = ease(v / .2)
                 im = wo["im"]
                 if wo["fest"]:
-                    self._setzen(a, im, wo["x"] + im.shape[1] / 2 + ox, wo["y"] + im.shape[0] / 2 + oy, wo["rot"], 1.25 - .25 * e, klemm(v / .06))
+                    self._setzen(a, im, wo["x"] + im.shape[1] / 2 + ox, wo["y"] + im.shape[0] / 2 + oy, wo["rot"], 1 + .25 * EFFEKT * (1 - e), klemm(v / .06))
                 else:
-                    einfuegen(a, im, wo["x"] + ox, wo["y"] + oy + (1 - e) * 34, e)
+                    einfuegen(a, im, wo["x"] + ox, wo["y"] + oy + (1 - e) * 34 * EFFEKT, e)
         if s["art"] == "frage":
             ende = min(max(x["von"] for b in s["block"] for x in b["w"]) + .4, self.total - 1.5)
             v = t - ende

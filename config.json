@@ -5,6 +5,10 @@
  "stil_je_reihe": {"welt": "geo"},
  "_stil_je_reihe": "geo = Kartenflug für Geopolitik (engine/weltlage.py; Ivan, 25.12.2026). Klappt er nicht, folgt automatisch v5.",
  "_stil": "blau = Zeitungsseite in Blau mit laufenden Videos (engine/ausgabe.py; Ivan, 25.12.2026), klappt er nicht, folgt automatisch v5. Zurück: v5 = schnelle Schnitte, große Fotos, Farbe je Reihe (Ivan, 25.12.2026), v4 = Globus als Bühne, v3 = Fotos bildfüllend, v2 = Tafeln.",
+ "effekte": {
+  "staerke": 0.5,
+  "_hinweis": "Wie stark sich Bilder, Übergänge und Schrift bewegen (Ivan, 31.12.2026: ein bisschen runterregeln). 1 = wie bis Ende 2026, 0 = fast ruhig. Gilt für blau, geo und pinnwand."
+ },
  "plan": {
   "aktiv": true,
   "_hinweis": "Sendeplan (Ivan, 22.12.2026). Vorliebe, kein Zwang: Ohne gutes Thema für die Reihe gewinnt das stärkste andere. Siehe engine/plan.py.",
