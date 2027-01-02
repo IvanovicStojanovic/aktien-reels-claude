@@ -601,26 +601,6 @@
   ]
  },
  {
-  "company": "Trump und Irans oberster Führer",
-  "date": "2027-01-02",
-  "ts": "2027-01-02T04:33:25+00:00",
-  "id": "2027-01-02-trump-chamenei",
-  "status": "entwurf",
-  "urgency": "HEUTE",
-  "media_id": null,
-  "bereich": "news",
-  "tokens": [
-   "trump",
-   "chamenei",
-   "iran",
-   "führer",
-   "getötet",
-   "mojtaba",
-   "revolutionsgarden",
-   "hormus"
-  ]
- },
- {
   "company": "Trump und Kanadas Autos",
   "date": "2027-01-02",
   "ts": "2027-01-02T06:07:48+00:00",
@@ -638,6 +618,26 @@
    "usa",
    "kanadisch",
    "donald"
+  ]
+ },
+ {
+  "company": "Trump und Irans oberster Führer",
+  "date": "2027-01-02",
+  "ts": "2027-01-02T06:19:57+00:00",
+  "id": "2027-01-02-trump-chamenei",
+  "status": "entwurf",
+  "urgency": "EIL",
+  "media_id": null,
+  "bereich": "news",
+  "tokens": [
+   "trump",
+   "chamenei",
+   "iran",
+   "führer",
+   "getötet",
+   "mojtaba",
+   "revolutionsgarden",
+   "hormus"
   ]
  }
 ]
