@@ -51,7 +51,8 @@ GitHub Actions: privat 2.000 Minuten im Monat gratis. Der Scout alle 30 Minuten 
   optional `foto` je Satz), `v4` = Globus als Bühne (`engine/globus.py`, Karten und Flaggen in `assets/globus/`),
   `v3` = Fotos bildfüllend, `v2` = Tafeln. Kann ein Stil eine Szene nicht zeigen, wird automatisch der nächstältere genommen.
   Töne und Musik bewusst ohne Rauschen (kein Wischen, Klicken, Zischen).
-- **Titelbild** (`config.json` → `titelbild`, `engine/titelbild.py`): eigenes Bild statt Standbild aus dem Video, beschrieben im
+- **Titelbild** (`config.json` → `titelbild`, `engine/titelbild.py`): `K` = Kanal-Vorlage für jedes Reel
+  (`engine/kanalbild.py`: Kanalname, Schlagzeile, Globus mit dem Land in Rot, kein Foto), `S` = nur Schrift, `A` bis `C` = mit Foto. Beschrieben im
   Auftrag unter `titelbild`. Instagram holt es beim Posten aus `drafts/`; lehnt es das Bild ab, gilt das Standbild. `aus` schaltet es ab.
 - **Layout-Prüfung** läuft im Prüfer (`check.py`) und einzeln mit `python3 engine/render.py spec.json --lint`.
   Texte, die nicht passen, werden schon vor dem Rendern gemeldet (zum Beispiel mehr als etwa 18 Wörter pro Beat).

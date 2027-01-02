@@ -1,6 +1,6 @@
 {
- "titelbild": "A",
- "_titelbild": "Eigenes Titelbild (engine/titelbild.py, Ivan wählte A am 22.12.2026): A = Reihe groß, B = Zahl oder Name groß, C = Foto füllt alles, aus = Standbild aus dem Video.",
+ "titelbild": "K",
+ "_titelbild": "Eigenes Titelbild (engine/titelbild.py): K = Kanal-Vorlage ohne Foto, Schlagzeile über dem Globus, Land des Themas rot (Ivan, 02.01.2027: einheitlich statt immer desselben Fotos), S = wie K, nur Schrift, A = Reihe groß, B = Zahl oder Name groß, C = Foto füllt alles, aus = Standbild aus dem Video.",
  "stil": "blau",
  "stil_je_reihe": {"welt": "geo"},
  "_stil_je_reihe": "geo = Kartenflug für Geopolitik (engine/weltlage.py; Ivan, 25.12.2026). Klappt er nicht, folgt automatisch v5.",
