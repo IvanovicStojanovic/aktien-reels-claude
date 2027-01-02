@@ -368,6 +368,10 @@ def run(item):
         errors += quellen_lint(item) + muster_lint(item)
     if item["id"][:10] >= (cfg.get("muster") or {}).get("folgen_ab", "9999"):
         errors += folgen_lint(item)
+    import neugier
+    if "experiment" in item and not item["experiment"] and item.get("urgency") != "EIL" and not item.get("experiment_aus") \
+            and item["id"][:10] >= neugier.cfg()["ab"] and neugier.faellig(neugier.cfg(), item["id"]):
+        warns.append("Neugier: Ein Experiment ist fällig, im Auftrag steht aber null (python3 engine/neugier.py vorschlag)")
     beats = [b for sc in scenes for b in sc.get("beats", [])]
     est = sum(len(b.get("say", "").split()) for b in beats) / WPS + 0.25 * len(beats)
     limit = item["spec"].get("max_seconds", 70)

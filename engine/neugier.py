@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Neugier: bewusst andere Stile ausprobieren und auswerten, was davon besser ankommt.
 
-40 % der Reels sind ein Experiment (Ivan, 29.12.2026), und man muss es sehen: Look, Animation oder Format.
+40 % der Reels sind ein Experiment (Ivan, 29.12.2026), und man muss es sehen. Seit dem 02.01.2027 steht der Globus-Stil
+fest, Look und Animation pausieren deshalb in config.json, variiert wird die Erzählweise. Eilmeldungen zählen nicht mit.
 Es gilt eine feste Quote über die geposteten Reels, kein Zufall. Pro Experiment ist genau EINE Sache anders.
 
   python3 engine/neugier.py vorschlag [--id <reel-id>]   -> JSON fuer den Gehirn-Lauf
@@ -75,6 +76,7 @@ def stand(c, ohne=""):
     import glob
     items = [load_json(f, {}) for f in glob.glob(os.path.join(ROOT, "done", "*.json"))
              if os.path.basename(f)[:10] >= c["ab"] and os.path.basename(f) != ohne + ".json"]
+    items = [i for i in items if i.get("urgency") != "EIL"]
     sichtbar = [i for i in items if (c["dimensionen"].get(gemacht(i).get("dimension")) or {}).get("sichtbar")]
     return len(items), len(sichtbar)
 
@@ -115,7 +117,7 @@ def vorschlag(reel_id):
         out["hinweis"] = "Kein Experiment: Standard nach state/lessons.md umsetzen."
         return out
     out["hinweis"] = ("Experiment: NUR diese eine Sache anders machen, alles andere wie Standard. Fakten- und "
-                      "Qualitätsregeln und das Erfolgsmuster gelten unverändert. Feld 'experiment' in den Auftrag übernehmen.")
+                      "Qualitätsregeln und das Erfolgsmuster gelten unverändert. Feld 'experiment' in den Auftrag übernehmen. Bei einer Eilmeldung stattdessen null.")
     if c["dimensionen"][out["experiment"]["dimension"]].get("technik"):
         out["hinweis"] += (" Look und Animation setzt der Code um. Je Satz die Felder wie im Stil blau angeben "
                            "(foto, film, schild, zahl, wichtig), auch in der Reihe welt.")
@@ -125,13 +127,14 @@ def vorschlag(reel_id):
 def umsetzen(item, stil):
     """(Stil, Seitenwechsel) fürs Rendern. Trägt ein fälliges Experiment nach, wenn es im Auftrag fehlt."""
     c = cfg()
-    if not item.get("experiment") and not item.get("experiment_aus") and not item.get("stil") and item["id"][:10] >= c["ab"] and faellig(c, item["id"]):
+    if not item.get("experiment") and not item.get("experiment_aus") and not item.get("stil") and item.get("urgency") != "EIL" and item["id"][:10] >= c["ab"] and faellig(c, item["id"]):
         exp = waehle(c, item["id"], nur_technik=True)
         if exp:
             item["experiment"] = dict(exp, vom_programm=True)
     exp = item.get("experiment") or {}
-    technik = (c["dimensionen"].get(exp.get("dimension")) or {}).get("technik") or {}
-    if exp.get("variante") not in technik:
+    spec = c["dimensionen"].get(exp.get("dimension")) or {}
+    technik = spec.get("technik") or {}
+    if spec.get("pausiert") or exp.get("variante") not in technik:
         return stil, ""
     t = technik[exp["variante"]]
     return t["stil"], t.get("wechsel", "")

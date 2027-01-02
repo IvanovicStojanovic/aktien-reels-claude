@@ -607,15 +607,16 @@
  ],
  "_agenturen_hinweis": "Für Fakten mit kind 'ereignis': mindestens 2 verschiedene dieser Redaktionen ersetzen die Primärquelle.",
  "neugier": {
-  "_hinweis": "Anteil der Reels, die bewusst etwas Neues probieren. Pro Experiment nur eine Sache ändern. 40 % fest, sichtbar in Look, Animation oder Format (Ivan, 29.12.2026). technik = setzt engine/produce.py selbst um. Siehe engine/neugier.py und state/experimente.md.",
+  "_hinweis": "Anteil der Reels, die bewusst etwas Neues probieren. Pro Experiment nur eine Sache ändern. 40 % fest, sichtbar (Ivan, 29.12.2026), seit 02.01.2027 nur innerhalb des festen Globus-Stils, also in der Erzählweise. Eilmeldungen zählen nicht mit. technik = setzt engine/produce.py selbst um. Siehe engine/neugier.py und state/experimente.md.",
   "anteil_start": 0.4,
   "anteil_min": 0.4,
-  "ab": "2026-12-30",
+  "ab": "2027-01-03",
   "posts_bis_min": 40,
   "min_posts_pro_variante": 3,
   "dimensionen": {
    "look": {
     "name": "Look",
+    "pausiert": "seit 02.01.2027: Ivan hat den aufwendigen Globus-Stil festgelegt (Flugbahnen, Einschläge). Variiert wird nur noch innerhalb davon",
     "sichtbar": true,
     "standard": "normal",
     "varianten": {
@@ -628,6 +629,7 @@
    },
    "animation": {
     "name": "Animation",
+    "pausiert": "seit 02.01.2027: Ivan hat den aufwendigen Globus-Stil festgelegt (Flugbahnen, Einschläge). Variiert wird nur noch innerhalb davon",
     "sichtbar": true,
     "standard": "normal",
     "varianten": {
@@ -645,7 +647,10 @@
      "bericht": "Nachricht der Reihe nach erzählt",
      "quiz": "Nach dem Hook lässt das Reel raten: ein eigener Satz fragt nach der überraschendsten Zahl oder Antwort (\"Was glaubst du, wie viele dafür sind?\"), der nächste Satz löst auf, die Antwort groß im Bild (Feld zahl, wenn es eine Zahl ist). Danach kurz einordnen. Nicht bei Krieg oder Opfern, dann stattdessen drei_punkte nehmen und im Feld experiment eintragen",
      "drei_punkte": "Nach dem Hook genau drei Punkte, gesprochen mit Erstens, Zweitens, Drittens (jeweils im Feld wichtig). Der überraschendste kommt zuletzt und wird vorher angekündigt",
-     "duell": "Zwei bekannte Namen im Wechsel: Seite A sagt, Seite B kontert, wieder A, wieder B. Jeder Satz mit Foto und schild der Person, die gerade dran ist. Schlussfrage: Wer hat recht? Beide Seiten gleich lang und nur mit belegten Aussagen"
+     "duell": "Zwei bekannte Namen im Wechsel: Seite A sagt, Seite B kontert, wieder A, wieder B. Jeder Satz mit Foto und schild der Person, die gerade dran ist. Schlussfrage: Wer hat recht? Beide Seiten gleich lang und nur mit belegten Aussagen",
+     "zeitleiste": "Stunde für Stunde: Nach dem Hook läuft das Geschehen in der Reihenfolge ab, in der es passiert ist, jeder Satz beginnt mit der Zeit (\"Am Abend ...\", \"Zwei Stunden später ...\"), der Globus fliegt von Ort zu Ort mit. Nur belegte Zeiten",
+     "ein_ort": "Ein einziger Ort erklärt alles: Die Kamera fliegt an einen Punkt (Meerenge, Insel, Fabrik, Hauptstadt) und bleibt dort, von dort gehen Pfeile und Routen in die Länder, die betroffen sind. Schluss: warum dieser Ort für Deutschland zählt, nur wenn ein Fakt es trägt",
+     "drei_laender": "Dieselbe Nachricht aus der Sicht von drei Ländern: je ein bis zwei Sätze, was sie dort bedeutet oder wie die Regierung reagiert, der Globus fliegt von Land zu Land. Nur belegte Reaktionen"
     }
    },
    "hook": {
