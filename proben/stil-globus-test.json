@@ -1,0 +1,302 @@
+{
+ "_hinweis": "Testvideo für den Globus-Stil, postet nichts",
+ "stil": "geo",
+ "id": "globus-test",
+ "company": "Stiltest",
+ "bereich": "news",
+ "reihe": "welt",
+ "urgency": "HEUTE",
+ "gespraech": "Stiltest",
+ "caption": "Testvideo, wird nicht gepostet.",
+ "facts": [
+  {
+   "kind": "einordnung",
+   "text": "Explosionen wurden in Teheran, Maschhad, Täbris und Bandar Abbas gemeldet.",
+   "sources": [
+    {
+     "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+     "tier": "B"
+    },
+    {
+     "url": "https://handelsblatt.com/politik/international/nahost-konflikt-usa-und-israel-greifen-iran-erneut-an-vergeltungsangriffe-gestartet/100136895.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/internationales/dpa-krieg-in-nahost-eskaliert-israel-und-usa-greifen-iran-mit-raketen-und-drohnen-an-16474367.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Deutschland liefert der Ukraine Waffen.",
+   "sources": [
+    {
+     "url": "https://www.bundesregierung.de/",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesschau.de/",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Test",
+  "hinweis": "",
+  "max_seconds": 60,
+  "probe": "TESTVIDEO · KEINE NACHRICHT",
+  "scenes": [
+   {
+    "type": "hook",
+    "source": "Testvideo, keine Nachricht",
+    "beats": [
+     {
+      "say": "Auf unserem Globus ist ab jetzt alles in Bewegung.",
+      "stage": 0,
+      "ort": {
+       "land": "EU"
+      },
+      "wichtig": "bewegung",
+      "animation": [
+       {
+        "art": "route",
+        "von": "US",
+        "nach": "DE",
+        "fahrzeug": "flugzeug"
+       },
+       {
+        "art": "route",
+        "von": "BR",
+        "nach": "DE",
+        "fahrzeug": "flugzeug"
+       }
+      ]
+     },
+     {
+      "say": "Schiffe fahren aus China bis nach Europa.",
+      "stage": 0,
+      "ort": {
+       "land": "CN"
+      },
+      "wichtig": "schiffe",
+      "animation": [
+       {
+        "art": "route",
+        "von": "CN",
+        "nach": "NL",
+        "fahrzeug": "schiff",
+        "ueber": "asien-europa",
+        "anzahl": 4
+       }
+      ]
+     }
+    ],
+    "text": "Alles in Bewegung",
+    "titel": "Test",
+    "kicker": "Was die Welt bewegt",
+    "bg": {
+     "wiki": "Donald Trump",
+     "query": "Donald Trump",
+     "person": true,
+     "kind": "photo"
+    }
+   },
+   {
+    "type": "media",
+    "source": "Karte: Grafik",
+    "beats": [
+     {
+      "say": "Waffenlieferungen reisen sichtbar über den Globus, hier von Deutschland in die Ukraine.",
+      "stage": 0,
+      "ort": {
+       "land": "UA"
+      },
+      "wichtig": "waffenlieferungen",
+      "animation": [
+       {
+        "art": "route",
+        "von": "DE",
+        "nach": "UA",
+        "fahrzeug": "waffen",
+        "anzahl": 3,
+        "fakt": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "source": "Quellen: ABC News, Handelsblatt · Flugbahnen: Grafik",
+    "beats": [
+     {
+      "say": "Raketen und Drohnen fliegen bis zum Einschlag, hier zu den Explosionen in Teheran, in Maschhad und in Täbris.",
+      "stage": 0,
+      "ort": {
+       "land": "IR"
+      },
+      "wichtig": "raketen drohnen",
+      "einschlaege": [
+       {
+        "text": "Teheran",
+        "lon": 51.4,
+        "lat": 35.7,
+        "art": "rakete",
+        "seite": "rechts",
+        "fakt": 1
+       },
+       {
+        "text": "Maschhad",
+        "lon": 59.6,
+        "lat": 36.3,
+        "art": "drohne",
+        "seite": "oben",
+        "fakt": 1
+       },
+       {
+        "text": "Täbris",
+        "lon": 46.3,
+        "lat": 38.1,
+        "art": "rakete",
+        "seite": "oben",
+        "fakt": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "source": "Beispiel, keine Nachricht · Karte: Grafik",
+    "beats": [
+     {
+      "say": "Ist eine Meerenge gesperrt, bleiben die Tanker stehen.",
+      "stage": 0,
+      "ort": {
+       "land": "IR"
+      },
+      "wichtig": "gesperrt",
+      "animation": [
+       {
+        "art": "route",
+        "von": "IR",
+        "nach": "IN",
+        "fahrzeug": "tanker",
+        "ueber": "hormus",
+        "stopp": true,
+        "fakt": 1
+       }
+      ]
+     },
+     {
+      "say": "Und bei neuen Zöllen wächst eine Mauer um das Land.",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "wichtig": "mauer",
+      "animation": [
+       {
+        "art": "mauer",
+        "land": "US"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "source": "Beispiel, keine Nachricht · Karte: Grafik",
+    "beats": [
+     {
+      "say": "Bei einem Gipfel in Genf fliegen die Flaggen zum Treffpunkt.",
+      "stage": 0,
+      "ort": {
+       "land": "CH"
+      },
+      "wichtig": "gipfel",
+      "animation": [
+       {
+        "art": "gipfel",
+        "ort": [
+         6.1,
+         46.2
+        ],
+        "laender": [
+         "US",
+         "CN",
+         "DE",
+         "UA"
+        ],
+        "text": "Genf"
+       }
+      ]
+     },
+     {
+      "say": "Und bei besonderen Momenten kommt ein echtes Bild dazu.",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "wichtig": "echtes bild",
+      "foto": {
+       "wiki": "Donald Trump",
+       "query": "Donald Trump",
+       "person": true,
+       "kind": "photo"
+      },
+      "schild": {
+       "text": "Donald Trump",
+       "sub": "US-Präsident",
+       "land": "US"
+      },
+      "animation": [
+       {
+        "art": "route",
+        "von": "DE",
+        "nach": [
+         -77,
+         38.9
+        ],
+        "fahrzeug": "flugzeug",
+        "anzahl": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "source": "",
+    "beats": [
+     {
+      "say": "Wie gefällt dir der neue Stil?",
+      "stage": 0,
+      "ort": {
+       "land": "DE"
+      },
+      "wichtig": "gefällt",
+      "animation": [
+       {
+        "art": "welle",
+        "von": "DE",
+        "nach": [
+         "US",
+         "CN",
+         "BR"
+        ]
+       }
+      ]
+     }
+    ],
+    "text": "Wie gefällt dir der neue Stil?",
+    "lines": [
+     "Testvideo, keine Nachricht",
+     "Mit KI erstellt."
+    ]
+   }
+  ]
+ }
+}
