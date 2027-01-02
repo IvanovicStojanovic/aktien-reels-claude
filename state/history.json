@@ -659,5 +659,43 @@
    "natan",
    "isfaha"
   ]
+ },
+ {
+  "company": "Iran schlägt zurück",
+  "date": "2027-01-02",
+  "ts": "2027-01-02T18:16:30+00:00",
+  "id": "2027-01-02-iran-gegenschlag",
+  "status": "gepostet",
+  "urgency": "HEUTE",
+  "media_id": "18139617076681886",
+  "bereich": "news",
+  "tokens": [
+   "iran",
+   "golf",
+   "gegenangriff",
+   "saudi",
+   "katar",
+   "kuwait",
+   "dubai"
+  ]
+ },
+ {
+  "company": "Trump erklärt Irans obersten Führer für tot",
+  "date": "2027-01-02",
+  "ts": "2027-01-02T18:41:32+00:00",
+  "id": "2027-01-02-trump-chamenei-tot",
+  "status": "gepostet",
+  "urgency": "EIL",
+  "media_id": "18124688444517220",
+  "bereich": "news",
+  "tokens": [
+   "trump",
+   "chamenei",
+   "iran",
+   "führer",
+   "tot",
+   "generäle",
+   "maschhad"
+  ]
  }
 ]

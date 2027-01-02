@@ -335,7 +335,9 @@
       "say": "Über Kuwait und Dubai fallen Trümmer vom Himmel.",
       "stage": 0,
       "ort": {
-       "land": "AE"
+       "land": "IR",
+       "lon": 50.0,
+       "lat": 25.5
       },
       "wichtig": "trümmer",
       "einschlaege": [
@@ -381,9 +383,21 @@
       "say": "Aber warum trifft es diese Länder?",
       "stage": 0,
       "ort": {
-       "land": "SA"
+       "land": "IR"
       },
-      "wichtig": "länder"
+      "wichtig": "länder",
+      "nur_karte": true,
+      "animation": [
+       {
+        "art": "welle",
+        "von": "IR",
+        "nach": [
+         "SA",
+         "KW",
+         "AE"
+        ]
+       }
+      ]
      },
      {
       "say": "Der Iran sagt, er ziele dort auf das amerikanische Militär.",
@@ -695,5 +709,56 @@
   "nicht_pruefbar": [],
   "agent": "unabhaengig"
  },
- "faktencheck_erste_runde": "nicht ok (Bedingung der Drohung, Grund für den Hafenstopp, Aussage der Revolutionsgarden), behoben, zweite Runde ok"
+ "faktencheck_erste_runde": "nicht ok (Bedingung der Drohung, Grund für den Hafenstopp, Aussage der Revolutionsgarden), behoben, zweite Runde ok",
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 1: Satz 1 Foto -> ok"
+ ],
+ "stimme": "Google",
+ "stil_benutzt": "geo",
+ "cover_ms": 4710,
+ "titelbild_tag": "",
+ "titelbild_datei": "drafts/2027-01-02-iran-gegenschlag_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Sehr schnell gesprochen: 'Aber warum trifft es diese Länder?…' (4.1 Wörter/s); 'Und das Auswärtige Amt warnt jetzt auch …' (3.7 Wörter/s); 'Und wie lange geht das noch?…' (4.6 Wörter/s)"
+  ],
+  "werte": {
+   "dauer": 48.5,
+   "groesse_mb": 57.7,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.9,
+   "spitze_dbfs": -4.2,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 3.35
+  }
+ },
+ "render": {
+  "run_id": "53334579417",
+  "artifact": "reels-85",
+  "ts": "2027-01-02T17:57:46+00:00"
+ },
+ "sichtkontrolle": {
+  "ok": true,
+  "probleme": [],
+  "durch": "claude",
+  "ts": "2027-01-02T17:59:52+00:00"
+ },
+ "gepostet": {
+  "media_id": "18139617076681886",
+  "ts": "2027-01-02T18:16:30+00:00",
+  "permalink": "https://www.instagram.com/reel/Dhs_5PriYZn/",
+  "timestamp": "2027-01-02T18:16:22+0000",
+  "erster_kommentar_fehler": "400: This API call does not support the requested response format (Code 20/1772107) Dein Instagram-Kommentar wurde nicht gepostet."
+ }
 }
