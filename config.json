@@ -7,11 +7,11 @@
  "_stil": "blau = Zeitungsseite in Blau mit laufenden Videos (engine/ausgabe.py; Ivan, 25.12.2026), klappt er nicht, folgt automatisch v5. Zurück: v5 = schnelle Schnitte, große Fotos, Farbe je Reihe (Ivan, 25.12.2026), v4 = Globus als Bühne, v3 = Fotos bildfüllend, v2 = Tafeln.",
  "plan": {
   "aktiv": true,
-  "_hinweis": "Sendeplan (Ivan, 22.12.2026). Vorliebe, kein Zwang: Ohne gutes Thema für die Reihe gewinnt das stärkste andere. Siehe engine/plan.py.",
+  "_hinweis": "Sendeplan. Fokus Geopolitik (Ivan, 02.01.2027): jeder Platz gehört der Reihe welt, mindestens 2 Reels am Tag. Die anderen Reihen sind nur noch Ersatz. Siehe engine/plan.py und state/lessons.md.",
   "mittag_ab": 12,
   "ende_ab": 20,
-  "morgen": {"Mo": "erklaert", "Di": "welt", "Mi": "erklaert", "Do": "welt", "Fr": "erklaert", "Sa": "welt", "So": "erklaert"},
-  "nachmittag": {"Mo": "marken", "Di": "geld", "Mi": "marken", "Do": "geld", "Fr": "marken", "Sa": "kurios", "So": "woche"},
+  "morgen": {"Mo": "welt", "Di": "welt", "Mi": "welt", "Do": "welt", "Fr": "welt", "Sa": "welt", "So": "welt"},
+  "nachmittag": {"Mo": "welt", "Di": "welt", "Mi": "welt", "Do": "welt", "Fr": "welt", "Sa": "welt", "So": "welt"},
   "reihen": {
    "erklaert": {
     "name": "Kurz erklärt",
@@ -21,7 +21,7 @@
    },
    "welt": {
     "name": "Was die Welt bewegt",
-    "anleitung": "Geopolitik (Ivan, 22.12.2026): In den ersten Sekunden sagen, was passiert ist, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit Namen (wer sagt was), Medien nur in der Quellenzeile, jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Kriegsthemen sind erlaubt (Ivan, 31.12.2026): nur bestätigte Angaben, keine Opfer zeigen, keine drastischen Details.",
+    "anleitung": "Geopolitik, Schwerpunkt des Kanals (Ivan, 02.01.2027): Das Video spiegelt das Weltgeschehen. In den ersten Sekunden sagen, was gerade passiert ist, auf der Karte zeigen, wo, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit Namen (wer sagt was), Medien nur in der Quellenzeile, jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Kriegsthemen sind erlaubt (Ivan, 31.12.2026): nur bestätigte Angaben, keine Opfer zeigen, keine drastischen Details.",
     "kategorien": ["Geopolitik"]
    },
    "marken": {

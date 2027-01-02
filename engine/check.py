@@ -233,21 +233,26 @@ def quellen_lint(item):
 
 
 def muster_lint(item):
-    """Erfolgsmuster (state/lessons.md): bekannte Person im ersten Bild und im ersten Satz. Ausnahme EIL."""
+    """Erfolgsmuster (state/lessons.md): bekannte Person im ersten Bild und im ersten Satz. Ausnahme EIL.
+    In der Reihe welt darf statt der Person das Land stehen (Feld ort), in dem es passiert."""
     if item.get("urgency") == "EIL":
         return []
     m = item.get("muster")
+    if isinstance(m, dict) and item.get("reihe") == "welt" and not m.get("person") and str(m.get("ort") or "").strip():
+        m, nur_ort = dict(m, person=m["ort"]), True
+    else:
+        nur_ort = False
     if not isinstance(m, dict) or not all(str(m.get(k) or "").strip() for k in ("person", "thema", "reaktion")):
         return ['Muster: Feld muster fehlt oder ist unvollständig: {"person": "Donald Trump", "thema": "worum es geht", '
                 '"reaktion": "wer wie reagiert oder was kippt"}']
     errs = []
     hook = next((s for s in item["spec"].get("scenes", []) if s.get("type") == "hook"), {})
     satz = ((hook.get("beats") or [{}])[0]).get("say", "")
-    name = str(m["person"]).split()[-1]
+    name = str(m["person"]) if nur_ort else str(m["person"]).split()[-1]
     if not re.search(rf"\b{re.escape(name)}s?\b", satz):
         errs.append(f"Muster: '{name}' muss im ersten gesprochenen Satz vorkommen")
     bg = hook.get("bg") or {}
-    if not bg.get("person") or name.lower() not in " ".join(str(bg.get(k) or "") for k in ("wiki", "query", "commons")).lower():
+    if not nur_ort and (not bg.get("person") or name.lower() not in " ".join(str(bg.get(k) or "") for k in ("wiki", "query", "commons")).lower()):
         errs.append(f'Muster: Das erste Bild muss {m["person"]} zeigen (Hook bg mit "wiki" und "person": true)')
     return errs
 
