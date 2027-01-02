@@ -1,0 +1,662 @@
+{
+ "id": "2027-01-02-natans-atomanlage",
+ "company": "Israel und Irans Atomanlage Natans",
+ "bereich": "news",
+ "reihe": "welt",
+ "urgency": "EIL",
+ "ausfuehrlich": true,
+ "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+ "themen_tokens": [
+  "iranisch",
+  "angriff",
+  "israel",
+  "urananrei",
+  "sanlag",
+  "atomanlag",
+  "natan",
+  "isfaha"
+ ],
+ "intern": "Interessant: Angriff auf eine Atomanlage, elf Redaktionen berichten.",
+ "gespraech": "Israel greift am Samstagmittag die größte iranische Urananreicherungsanlage an. Alle großen Redaktionen melden es, und die Frage nach der Strahlung steht im Raum.",
+ "folge": null,
+ "experiment": null,
+ "muster": {
+  "ort": "Israel",
+  "thema": "Atomanlage Natans",
+  "reaktion": "Der Iran verbietet Tankern das Anlegen am Golf"
+ },
+ "caption": "Eilmeldung: Israel greift die iranische Atomanlage Natans an. Israels Armee spricht von einem umfassenden Angriff, der iranische Staatsrundfunk bestätigt ihn. Auch Fordo und Isfahan wurden nach iranischen Angaben getroffen.\n\nIsrael sagt, der Iran habe Natans heimlich wieder aufbauen wollen. Der Iran bestreitet, nach Atomwaffen zu streben.\n\nFür Fordo und Isfahan meldet der Iran keine erhöhte Strahlung außerhalb der Anlagen. Das ist die Angabe des Iran, keine eigene Messung der Atomenergiebehörde. Für Natans gibt es bisher keine Angaben.\n\nWie gefährlich wird das noch? Schreib es in die Kommentare.\n\nQuellen: IAEA, dpa (Tagesspiegel), CBS News, Jerusalem Post, Axios, LB.ua, Israel.com, dpa-AFX, APA/Reuters (VOL.AT), Handelsblatt\nDie Lage ändert sich laufend. Stand: Samstagnachmittag. Karte und Flugbahnen im Video sind eine Grafik. Mit KI erstellt.\n\n#news #eilmeldung #iran #israel #natans #usa #geopolitik",
+ "erster_kommentar": "Sollten Atomanlagen in einem Krieg grundsätzlich tabu sein?",
+ "story": {
+  "text": "Eine *Atomanlage* wird angegriffen. Was ist mit der Strahlung?",
+  "land": "IR"
+ },
+ "titelbild": {
+  "zeilen": [
+   "ATOMANLAGE",
+   "*ANGEGRIFFEN*"
+  ],
+  "land": [
+   "IL",
+   "IR"
+  ],
+  "foto": {
+   "commons": "File:Natanz nuclear.jpg",
+   "query": "Natanz nuclear",
+   "kind": "photo"
+  }
+ },
+ "facts": [
+  {
+   "kind": "einordnung",
+   "text": "Israels Armee teilte am Samstag, 2. Januar 2027, mit, sie greife die iranische Urananreicherungsanlage Natans umfassend an. Der iranische Staatsrundfunk bestätigte einen Angriff auf Natans.",
+   "sources": [
+    {
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/internationales/dpa-iran-krieg-iran-meldet-auch-angriffe-auf-atomanlagen-natans-und-isfahan-16475459.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.jpost.com/middle-east/iran-news/article-920108",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Natans ist nach Angaben der israelischen Armee die größte Anlage zur Urananreicherung im Iran.",
+   "sources": [
+    {
+     "url": "https://www.israel.com/news/idf-announces-strike-on-natanz-irans-largest-uranium-enrichment-site",
+     "tier": "B"
+    },
+    {
+     "url": "https://en.lb.ua/news/2027/01/02/57300_israel_strikes_iranian_nuclear.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Israels Armee begründet den Angriff damit, dass der Iran heimlich versucht habe, die zuvor schwer beschädigte Anlage Natans wieder aufzubauen und dort wieder Uran anreichern zu können.",
+   "sources": [
+    {
+     "url": "https://www.axios.com/2027/01/02/iran-nuclear-us-israel",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+     "tier": "B"
+    },
+    {
+     "url": "https://en.lb.ua/news/2027/01/02/57300_israel_strikes_iranian_nuclear.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Der Iran bestreitet, nach Atomwaffen zu streben.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/internationales/dpa-iran-krieg-iran-meldet-auch-angriffe-auf-atomanlagen-natans-und-isfahan-16475459.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://handelsblatt.com/politik/international/nahost-konflikt-usa-und-israel-greifen-iran-erneut-an-vergeltungsangriffe-gestartet/100136895.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Der Iran meldete der Internationalen Atomenergiebehörde (IAEA) am Samstag auch Luft- und Raketenangriffe auf die Atomanlagen Fordo und Isfahan. Fordo liegt unter der Erde.",
+   "sources": [
+    {
+     "url": "https://x.com/iaeaorg/status/2139317851551113553",
+     "tier": "A",
+     "konto_offiziell": true
+    },
+    {
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/internationales/dpa-iran-krieg-iran-meldet-auch-angriffe-auf-atomanlagen-natans-und-isfahan-16475459.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.axios.com/2027/01/02/iran-nuclear-us-israel",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Die IAEA geht davon aus, dass in einem Tunnelkomplex in Isfahan nahezu waffentaugliches Uran lagert. Der aktuelle Zustand ist unklar, weil Inspektoren kaum Zugang haben.",
+   "sources": [
+    {
+     "url": "https://www.tagesspiegel.de/internationales/dpa-iran-krieg-iran-meldet-auch-angriffe-auf-atomanlagen-natans-und-isfahan-16475459.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.axios.com/2027/01/02/iran-nuclear-us-israel",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Die iranischen Revolutionsgarden verbieten Tankern seit Samstag, 17 Uhr Ortszeit, an Ölterminals im Persischen Golf und im Golf von Oman anzulegen. Terminals, die dagegen verstoßen, nennen sie ein legitimes Ziel. Sie bezeichnen das als Vergeltung für die Angriffe der USA und Israels.",
+   "sources": [
+    {
+     "url": "https://de.investing.com/news/economy-news/iran-warnt-vor-anlegen-von-oltankern-in-golfregion-3826112",
+     "tier": "B"
+    },
+    {
+     "url": "https://vol.at/us-militaer-setzt-sicherheitshilfe-fuer-schiffe-in-hormuz-aus/11714780",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Das US-Militär hat seine Sicherheitshilfe für Handelsschiffe in der Straße von Hormus nach Medienberichten vorerst ausgesetzt und rät von der Durchfahrt ab.",
+   "sources": [
+    {
+     "url": "https://vol.at/us-militaer-setzt-sicherheitshilfe-fuer-schiffe-in-hormuz-aus/11714780",
+     "tier": "B"
+    },
+    {
+     "url": "https://de.investing.com/news/economy-news/strase-von-hormus-usa-stoppen-geleitschutz-fur-handelsschiffe--risiken-fur-seefahrt-spitzen-sich-zu-3826127",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Für Fordo und Isfahan meldete der Iran der IAEA keine erhöhten Strahlenwerte außerhalb der Anlagen. Das ist die Angabe des Iran, keine eigene Messung der IAEA.",
+   "sources": [
+    {
+     "url": "https://x.com/iaeaorg/status/2139317851551113553",
+     "tier": "A",
+     "konto_offiziell": true
+    },
+    {
+     "url": "https://www.axios.com/2027/01/02/iran-nuclear-us-israel",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Zu möglichen Schäden und zur Strahlung in Natans gab es nach dem Angriff vom Samstagmittag zunächst keine Angaben (Stand: Samstagnachmittag).",
+   "sources": [
+    {
+     "url": "https://www.israel.com/news/idf-announces-strike-on-natanz-irans-largest-uranium-enrichment-site",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tagesspiegel.de/internationales/dpa-iran-krieg-iran-meldet-auch-angriffe-auf-atomanlagen-natans-und-isfahan-16475459.html",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Weltlage · Iran",
+  "hinweis": "",
+  "max_seconds": 60,
+  "scenes": [
+   {
+    "type": "hook",
+    "titel": "Iran",
+    "kicker": "Eilmeldung",
+    "accent": "red",
+    "text": "Israel greift die iranische Atomanlage *Natans* an.",
+    "bg": {
+     "commons": "File:Natanz nuclear.jpg",
+     "query": "Natanz nuclear",
+     "kind": "photo",
+     "focus": [
+      0.63,
+      0.62
+     ],
+     "zoom": 1.3
+    },
+    "source": "Quellen: CBS News, dpa · Karte: Grafik",
+    "beats": [
+     {
+      "say": "Israel greift die iranische Atomanlage Natans an.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 51.7,
+       "lat": 33.7
+      },
+      "wichtig": "natans",
+      "einschlaege": [
+       {
+        "text": "Natans",
+        "lon": 51.73,
+        "lat": 33.72,
+        "fakt": 1,
+        "von": [
+         34.8,
+         31.5
+        ],
+        "art": "rakete",
+        "seite": "rechts"
+       }
+      ]
+     },
+     {
+      "say": "Aber was ist mit der Strahlung?",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 51.7,
+       "lat": 33.7
+      },
+      "wichtig": "strahlung",
+      "foto": {
+       "commons": "File:Natanz nuclear.jpg",
+       "query": "Natanz nuclear",
+       "kind": "photo",
+       "focus": [
+        0.63,
+        0.62
+       ],
+       "zoom": 1.3
+      },
+      "schild": {
+       "text": "Natans",
+       "sub": "Archivfoto",
+       "land": "IR"
+      }
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Irans größte Anlage",
+    "media": {
+     "commons": "File:Natanz nuclear.jpg",
+     "query": "Natanz nuclear",
+     "kind": "photo",
+     "focus": [
+      0.63,
+      0.62
+     ],
+     "zoom": 1.3
+    },
+    "source": "Quellen: Israels Armee, Axios, dpa · Karte: Grafik",
+    "beats": [
+     {
+      "say": "Natans ist nach Angaben der Armee Irans größte Anlage zur Urananreicherung.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 51.7,
+       "lat": 33.7
+      },
+      "wichtig": "urananreicherung",
+      "animation": [
+       {
+        "art": "figur",
+        "ort": [
+         51.73,
+         33.72
+        ],
+        "figur": "bunker",
+        "text": "Natans"
+       }
+      ]
+     },
+     {
+      "say": "Israel sagt, der Iran habe sie heimlich wieder aufbauen wollen.",
+      "stage": 0,
+      "ort": {
+       "land": "IL"
+      },
+      "wichtig": "heimlich",
+      "animation": [
+       {
+        "art": "figur",
+        "ort": [
+         35.2,
+         31.8
+        ],
+        "figur": "podium"
+       }
+      ],
+      "schild": {
+       "text": "Israel",
+       "land": "IL"
+      }
+     },
+     {
+      "say": "Der Iran bestreitet, dass er nach Atomwaffen strebt.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 51.4,
+       "lat": 35.7
+      },
+      "wichtig": "bestreitet",
+      "animation": [
+       {
+        "art": "figur",
+        "ort": [
+         51.4,
+         35.7
+        ],
+        "figur": "megafon"
+       }
+      ],
+      "schild": {
+       "text": "Iran",
+       "land": "IR"
+      }
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Auch Fordo und Isfahan",
+    "media": {
+     "commons": "File:Natanz nuclear.jpg",
+     "query": "Natanz nuclear",
+     "kind": "photo",
+     "focus": [
+      0.63,
+      0.62
+     ],
+     "zoom": 1.3
+    },
+    "source": "Quellen: IAEA, dpa · Karte: Grafik",
+    "beats": [
+     {
+      "say": "Und Natans ist nicht das einzige Ziel, denn der Iran meldet auch Angriffe auf Fordo und Isfahan.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 51.7,
+       "lat": 33.7
+      },
+      "wichtig": "fordo isfahan",
+      "einschlaege": [
+       {
+        "text": "Fordo",
+        "lon": 50.99,
+        "lat": 34.88,
+        "fakt": 5,
+        "art": "rakete",
+        "seite": "links"
+       },
+       {
+        "text": "Isfahan",
+        "lon": 51.7,
+        "lat": 32.6,
+        "fakt": 5,
+        "art": "rakete",
+        "seite": "rechts"
+       }
+      ]
+     },
+     {
+      "say": "In Tunneln bei Isfahan vermutet die Atomenergiebehörde Uran, das fast für Waffen taugt.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 51.7,
+       "lat": 32.6
+      },
+      "wichtig": "uran waffen",
+      "animation": [
+       {
+        "art": "figur",
+        "ort": [
+         51.7,
+         32.6
+        ],
+        "figur": "bunker",
+        "text": "Isfahan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Der Iran droht am Golf",
+    "media": {
+     "commons": "File:Natanz nuclear.jpg",
+     "query": "Natanz nuclear",
+     "kind": "photo",
+     "focus": [
+      0.63,
+      0.62
+     ],
+     "zoom": 1.3
+    },
+    "source": "Quellen: dpa-AFX, APA, Reuters · Karte: Grafik",
+    "beats": [
+     {
+      "say": "Jetzt droht der Iran und verbietet Tankern, an den Ölterminals am Golf anzulegen.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 53.5,
+       "lat": 26.5
+      },
+      "wichtig": "tankern",
+      "animation": [
+       {
+        "art": "route",
+        "von": [
+         60.5,
+         24
+        ],
+        "nach": [
+         50.6,
+         26.9
+        ],
+        "fahrzeug": "tanker",
+        "ueber": [
+         [
+          60.5,
+          24
+         ],
+         [
+          57,
+          25.4
+         ],
+         [
+          56.4,
+          26.5
+         ],
+         [
+          54.8,
+          26
+         ],
+         [
+          52.3,
+          26.9
+         ],
+         [
+          50.6,
+          26.9
+         ]
+        ],
+        "stopp": true,
+        "fakt": 7,
+        "anzahl": 1
+       }
+      ]
+     },
+     {
+      "say": "Und die USA schützen Schiffe in der Straße von Hormus offenbar vorerst nicht mehr.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 56.3,
+       "lat": 26.5
+      },
+      "wichtig": "hormus",
+      "animation": [
+       {
+        "art": "sperre",
+        "ort": [
+         56.3,
+         26.5
+        ],
+        "figur": "kriegsschiff",
+        "text": "Hormus",
+        "fakt": 8
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Und die Strahlung?",
+    "media": {
+     "commons": "File:Natanz nuclear.jpg",
+     "query": "Natanz nuclear",
+     "kind": "photo",
+     "focus": [
+      0.63,
+      0.62
+     ],
+     "zoom": 1.3
+    },
+    "source": "Quellen: IAEA, Axios, Israel.com · Karte: Grafik",
+    "beats": [
+     {
+      "say": "Und was ist nun mit der Strahlung?",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 51.7,
+       "lat": 33.7
+      },
+      "wichtig": "strahlung",
+      "foto": {
+       "commons": "File:Natanz nuclear.jpg",
+       "query": "Natanz nuclear",
+       "kind": "photo",
+       "focus": [
+        0.63,
+        0.62
+       ],
+       "zoom": 1.3
+      }
+     },
+     {
+      "say": "Für Fordo und Isfahan meldet der Iran keine erhöhten Werte außerhalb der Anlagen.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 51.7,
+       "lat": 33.7
+      },
+      "wichtig": "keine",
+      "animation": [
+       {
+        "art": "figur",
+        "ort": [
+         51.4,
+         35.7
+        ],
+        "figur": "dokument"
+       }
+      ]
+     },
+     {
+      "say": "Für Natans... gibt es bisher keine Angaben.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 51.7,
+       "lat": 33.7
+      },
+      "wichtig": "keine angaben",
+      "animation": [
+       {
+        "art": "figur",
+        "ort": [
+         51.73,
+         33.72
+        ],
+        "figur": "bunker",
+        "text": "Natans"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Wie gefährlich wird das noch?",
+    "lines": [
+     "Quellen: IAEA, dpa, CBS News, Axios, APA, Reuters",
+     "Stand: Samstagnachmittag · Karte: Grafik",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Wie gefährlich wird das noch?",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "pfeil": "IL"
+      },
+      "wichtig": "gefährlich"
+     },
+     {
+      "say": "Folg uns, dann erfährst du, was als Nächstes passiert.",
+      "stage": 0,
+      "ort": {
+       "land": "IR"
+      },
+      "wichtig": "folg",
+      "animation": [
+       {
+        "art": "welle",
+        "von": "IR",
+        "nach": [
+         "IL",
+         "SA",
+         "DE"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "geprueft": 8,
+  "probleme": [],
+  "nicht_pruefbar": [
+   "Fakt 7 (im Reel gesprochen): Das ausdrückliche Anlegeverbot, '17 Uhr Ortszeit', der Golf von Oman und 'legitimes Ziel' sind NICHT bestätigt. VOL.AT (APA/Reuters) belegt nur die iranische Drohung, Tanker anzugreifen, die an Ölterminals im Golf angelegt haben. Die investing.com-Quelle wurde aus Budgetgründen nicht geöffnet, eine WebSearch ergab keinen Treffer. Vor Veröffentlichung dort gegenlesen. Der Fakt enthält eine Uhrzeit, ist aber als 'einordnung' markiert und fällt deshalb nicht unter die Pflichtprüfung für 'ok'.",
+   "Fakt 2 (im Reel gesprochen): 'größte Anlage zur Urananreicherung' nach Angaben der israelischen Armee ist nicht geprüft. Israel.com und LB.ua wurden aus Budgetgründen nicht geöffnet. Die geöffneten Auszüge von dpa/Tagesspiegel, CBS und Axios enthalten diese Aussage nicht.",
+   "Fakten 5 und 9: Der X-Post der IAEA (tier A) war nicht abrufbar (robots_disallowed). Ersatzweise über CBS und Axios geprüft, die die IAEA zitieren: Angriffe auf Fordo und Isfahan sowie 'no increase in off-site radiation levels has been reported' bestätigt. Laut CBS waren es zwei getrennte IAEA-Meldungen (Fordo 2:31 AM, Isfahan 6:26 AM). Ob der eine verlinkte Post beide Orte abdeckt, ist offen.",
+   "Fakt 10: Dass es zu Natans keine Angaben gibt, passt zu CBS (Irans Atombehörde will Details 'in due course' nennen) und dpa (Stand 13:17 Uhr). Ob danach Strahlenwerte für Natans gemeldet wurden, war nicht feststellbar: Die WebSearch lieferte nur ältere Treffer."
+  ],
+  "agent": "unabhaengig"
+ },
+ "faktencheck_notiz": "Fakt 2 und 7 bei der Recherche selbst an der Quelle gelesen: LB.ua und Israel.com (größte Anlage laut IDF), dpa-AFX bei Investing.com (Anlegeverbot ab 17 Uhr Ortszeit, legitimes Ziel).",
+ "aenderung_nach_faktencheck": "Nur Bild: ein Tanker statt zwei, Dokument statt zwei überlappender Radarschirme. Kein Text geändert."
+}

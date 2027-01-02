@@ -137,9 +137,9 @@ def titelbild_bauen(item, spec, out):
     """Eigenes Titelbild (engine/titelbild.py) nach out/, wenn eingeschaltet und im Auftrag beschrieben."""
     variante = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8")).get("titelbild", "aus")
     tb = item.get("titelbild")
-    if variante in ("K", "S"):
+    if variante == "K":
         import titelbild
-        titelbild.kanal(item, os.path.join(out, "reel_titelbild.jpg"), variante)
+        titelbild.kanal(item, os.path.join(out, "reel_titelbild.jpg"))
         item["titelbild_tag"] = ""
         item["titelbild_datei"] = f"drafts/{item['id']}_titelbild.jpg"
         return

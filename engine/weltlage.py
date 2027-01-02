@@ -13,18 +13,24 @@ Zusätzliche Felder je Satz (beats), alle freiwillig (sonst gelten cards, media,
   "zahl":    "98 %"
   "einschlaege": [{"text": "Teheran", "lon": 51.4, "lat": 35.7, "von": [34.8, 31.5], "art": "rakete", "seite": "rechts"}]
              Grafik: Rakete oder Drohne fliegt zum Ort und schlägt ein, wenn der Name gesprochen wird. "art": "rakete",
-             "drohne" oder "abfang" (Blitz in der Luft, kein Einschlag; bei Drohnen "abfang": true). Ohne "von" kommt sie aus dem All (Startort
-             unbekannt). Nur Orte nehmen, die ein Fakt als getroffen oder angegriffen belegt.
+             "ballistisch", "drohne", "explosion" (ohne Flugkörper: Anschlag, Unglück) oder "abfang" (Blitz in der Luft, kein Einschlag; bei Drohnen "abfang": true). Ohne "von" kommt sie aus dem All (Startort
+             unbekannt). Nur Orte nehmen, die ein Fakt als getroffen oder angegriffen belegt, mit "fakt": <Nummer>.
+  "animation": [{"art": "route", ...}]   Schiffe, Lieferungen, Zollmauern, Gipfel und mehr: engine/animation.py
 """
 import functools
+import json
 import math
+import os
 import re
 
 import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
+import animation
+import figuren
 import globus as g
+import satellit
 from globus import H, W, WEISS, ease, einfuegen, feder, klemm, lage, lonlat, schatten, schrift, v3, weich, zwischen
 from regie import Bild, kleintext, nachweis, setze, wort
 
@@ -36,11 +42,17 @@ TEXT_Y = 330
 
 class Weltlage:
     def __init__(self, spec, beats, total, audio=None):
-        self.total, self.sfx, self.welt = total, [(0.0, "tief")], g.Welt()
-        self.welt.stufen = [abendlicht(t) for t in self.welt.stufen]
+        self.total, self.sfx, self.welt = total, [(0.0, "tief")], None
+        self.echt = globus_art() != "dunkel"
+        if self.echt:
+            self.welt = satellit.Welt()
+        else:
+            self.welt = g.Welt()
+            self.welt.stufen = [abendlicht(t) for t in self.welt.stufen]
         zeiten = g.wortzeiten(beats, audio)
         quellen = [(sc, q) for sc in spec["scenes"] for q in ableiten(sc)]
         self.titel = spec["scenes"][0].get("titel") or "Weltlage"
+        self.probe = str(spec.get("probe") or "")   # dauerhaft sichtbarer Hinweis bei Testvideos
         self.b, ort = [], None
         for i, (b, w, (sc, q)) in enumerate(zip(beats, zeiten, quellen)):
             o = g.Buehne._ort(q.get("ort") or sc.get("ort")) or ort or {"land": "EU", "pfeil": None, "punkt": None}
@@ -60,10 +72,18 @@ class Weltlage:
             e["lines"] = sc.get("lines") if e["frage"] else None
             e["treffer"] = self._treffer(q.get("einschlaege"), b, w, e["bis"])
             self.sfx += [(x["t"], "tief") for x in e["treffer"]]
+            e["tempo"] = min(1.8, max(1, 3.0 / max(.5, b["dur"])))   # kurze Sätze: Animation läuft schneller, damit sie ganz zu sehen ist
+            e["anim"] = [dict(x, _dauer=b["dur"] * e["tempo"]) for x in q.get("animation") or [] if not animation.pruefen(x)]
+            if e["anim"] and any(x["art"] in ("mauer", "sperre") or x.get("stopp") for x in e["anim"]):
+                self.sfx.append((b["start"] + (1.2 if i == 0 else .9), "tief"))
+            self.sfx += [(b["start"] + (1.0 if i == 0 else .3) + v / e["tempo"], "tief") for x in e["anim"] for v in animation.szenen.stoesse(x)]
+            # Kein Satz ohne Bewegung: Ohne eigene Animation läuft Licht um die Grenze des Landes.
+            e["ruhig"] = [] if e["anim"] or e["treffer"] or o["pfeil"] or o["punkt"] else [{"art": "grenze", "land": o["land"]}]
             self.b.append(e)
             if i:
                 self.sfx.append((e["von"] + .25, "plopp"))
         self.sz = [{"_ort": e["ort"]} for e in self.b]  # für globus.bilder: Flaggen vorab laden
+        self.sz += [{"_ort": {"land": c, "pfeil": None}} for e in self.b for x in e["anim"] for c in animation.laender(x)]
         self._kamera()
         self.grenzen = [np.asarray(r, np.float64)[::1] for land in g.laender() for r in g.ringe(land)]
         self.grenzen = [(v3_viele(r), v3(*r.mean(0))) for r in self.grenzen if len(r) > 8]
@@ -77,7 +97,8 @@ class Weltlage:
             t = next((z for z, wo in w if name and wo.lower().strip(".,;:!?") == name[0]), None)
             if t is None:
                 t = b["start"] + 1.2 + (min(bis, b["start"] + b["dur"]) - b["start"] - 1.6) * i / max(1, n)
-            aus.append(dict(x, t=max(t + .15, b["start"] + .9)))
+            t = max(t + .15, b["start"] + .9)
+            aus.append(dict(x, t=t, flug=0 if x.get("art") == "explosion" else max(.8, min(FLUGZEIT.get(x.get("art", "rakete"), 1.5), t - b["start"] + .1))))
         return aus
 
     # ---- Kamera
@@ -86,7 +107,9 @@ class Weltlage:
         for i, e in enumerate(self.b):
             o = e["ort"]
             lon, lat, gr = lage(o["land"])
-            if o["pfeil"]:
+            if e["anim"]:   # alles, was sich bewegt, ist im Bild; ein Foto steht dann klein darunter
+                z = animation.einstellung(e["anim"], 640, 1020 if e["foto"] or e["objekt"] else 1340)
+            elif o["pfeil"]:
                 c = lage(o["pfeil"])
                 A, B = v3(lon, lat), v3(c[0], c[1])
                 weite = math.degrees(math.acos(max(-1.0, min(1.0, float(A @ B)))))
@@ -101,9 +124,9 @@ class Weltlage:
                     lon, lat, d = (lon + 2 * o["punkt"][0]) / 3, (lat + 2 * o["punkt"][1]) / 3, d * .8
                 z = (lon, lat, d, 42 - 18 * min(1, d), 1190 if e["objekt"] else 640 if e["foto"] else 960)
             s = 1 if i % 2 else -1
-            weg = s * (2 if e["objekt"] else 5) * z[2]
-            self.k.append((e["von"] - (FLUG * .45 if i else 0), (z[0] - weg / 2, *z[1:]),
-                           (z[0] + weg / 2, z[1] + 1.5 * z[2], z[2] * .86, z[3] + 5, z[4])))
+            weg = s * (2 if e["objekt"] or e["anim"] else 5) * z[2]
+            self.k.append((e["von"] - (FLUG * (.28 if self.b[i - 1]["anim"] or self.b[i - 1]["treffer"] else .45) if i else 0), (z[0] - weg / 2, *z[1:]),
+                           (z[0] + weg / 2, z[1] + (.3 if e["anim"] else 1.5) * z[2], z[2] * (.95 if e["anim"] else .86), z[3] + 5, z[4])))
 
     def kamera(self, t):
         i = max(j for j, k in enumerate(self.k) if j == 0 or k[0] <= t)
@@ -128,7 +151,9 @@ class Weltlage:
             hoch = math.sin(math.pi * s)
             z = [lon, lat, math.exp(math.log(v[2]) * (1 - s) + math.log(z[2]) * s) * (1 + min(1.6, w) * .6 * hoch),
                  (v[3] * (1 - s) + z[3] * s) * (1 - .4 * min(1, w) * hoch), v[4] * (1 - s) + z[4] * s]
-        return g.Kamera(z[0], z[1], min(z[2], 3.2), z[3], z[4])
+        K = (satellit.Kamera if self.echt else g.Kamera)(z[0], z[1], min(z[2], 3.2), z[3], z[4])
+        K.zug = t * .35
+        return K
 
     # ---- Bild
     def bild(self, t):
@@ -137,12 +162,12 @@ class Weltlage:
         for j, e in enumerate(self.b):
             ab, ende = (.5 if j == 0 else e["von"] - .15), e["bis"] - .05
             al = klemm((t - ab) / .35) * (1 - klemm((t - ende) / .3))
-            for land in (e["ort"]["land"], e["ort"]["pfeil"]):
+            for land in (e["ort"]["land"], e["ort"]["pfeil"], *(c for x in e["anim"] for c in animation.laender(x))):
                 if land and al > 0:
                     self.welt.flagge(land)
                     fl[land] = max(fl.get(land, 0), al)
         a = K.bild(self.welt, sorted(fl.items(), key=lambda x: x[0] != "EU"))
-        a = self._linien(a, K)
+        a = animation.satelliten(self._linien(a, K), K, t)
         if t < 1.5:
             a = self._titel(a, K, t)
         for j in (i - 1, i):
@@ -153,13 +178,15 @@ class Weltlage:
             if rest < -.3:
                 continue
             o = e["ort"]
-            if o["pfeil"] and rest > 0 and not e["treffer"]:
+            if o["pfeil"] and rest > 0 and not e["treffer"] and not e["anim"]:
                 a = strahl(a, K, lage(o["land"])[:2], lage(o["pfeil"])[:2], u - .35, FARBE)
             ziel = o["punkt"] or lage(o["land"])[:2]
             if e["treffer"] and rest > -.25:
                 a = einschlagen(a, K, e["treffer"], t, klemm((rest + .25) / .3))
-            elif rest > 0 and not o["pfeil"] and (j or u > .6):
+            elif rest > 0 and not o["pfeil"] and not e["anim"] and (j or u > .6):
                 a = ring(a, K, ziel, u - .2, lage(o["land"])[2])
+            if e["anim"] or e["ruhig"]:
+                a = animation.zeichnen(a, K, e["anim"] or e["ruhig"], (u - (.3 if j else 1.0)) * e["tempo"], klemm((rest + .25) / .3), t)
             if e["objekt"]:
                 e["objekt"].zeichne(a, K, u - (.15 if j else 1.35), rest, self.k[j][1][2])
         for j in (i - 1, i):
@@ -176,7 +203,7 @@ class Weltlage:
         x, y, _ = K.punkt(*ziel)
         x, y = min(max(x, -200), W + 200), min(max(y, 300), 1500)
         if e["foto"]:
-            e["foto"].zeichne(a, (x, y), k, max(0, t - e["von"]))
+            e["foto"].zeichne(a, (x, y), k, max(0, t - e["von"]), klein=bool(e["anim"]))
         if e["schild"]:
             unten = 1500 if e["foto"] else 1420
             beschriften(a, e["schild"], 70, unten, u - .2, klemm((rest - (.35 if e["objekt"] else 0)) / .2))
@@ -248,6 +275,9 @@ class Weltlage:
                     if p > 0:
                         setze(a, wort(w, z, FARBE if hell else WEISS, None, 4), x, TEXT_Y + n * z * 1.12 + (1 - ease(p)) * 16, z, 1, ease(p))
                     x += f.getlength(w) + sp
+        if self.probe:
+            f = schrift(40, 850, 100)
+            setze(a, wort(self.probe, 40, (255, 214, 10), None, 4, 850, 100), (W - f.getlength(self.probe)) / 2, 190, 40, 1, 1)
         q = list(e["lines"] or ([e["quelle"]] if e["quelle"] else [])) + ([e["nachweis"]] if e["nachweis"] else [])
         if q:
             im = kleintext(tuple(q), (226, 231, 242))
@@ -271,7 +301,7 @@ def ableiten(sc):
                 q.pop(feld, None)
         if q.get("foto") and q["foto"].get("wiki") and "person" not in q["foto"]:
             q["foto"] = dict(q["foto"], person=q["foto"]["wiki"] in " ".join(c.get("big", "") for c in sc.get("cards") or []))
-        if not q.get("foto") and not q.get("objekt") and not q.get("zahl") and not q.get("einschlaege") and not q.get("nur_karte"):
+        if not q.get("foto") and not q.get("objekt") and not q.get("zahl") and not q.get("einschlaege") and not q.get("animation") and not q.get("nur_karte"):
             if wert and i == 0:
                 q["zahl"] = str(wert)
             elif karten:
@@ -286,6 +316,11 @@ def ableiten(sc):
             {w.strip(".,;:!?").lower() for w in b["say"].split() if any(z.isdigit() for z in w)}
         aus.append(q)
     return aus
+
+
+def globus_art():
+    with open(os.path.join(g.HERE, "..", "config.json"), encoding="utf-8") as f:
+        return json.load(f).get("globus", "realistisch")
 
 
 def abendlicht(t):
@@ -381,86 +416,82 @@ def strahl(a, K, p, q, u, farbe):
     return leuchten(a, punkte, (255, 240, 220))
 
 
-FLUGZEIT = {"rakete": .85, "abfang": .85, "drohne": 1.5}
+FLUGZEIT = {"rakete": 1.5, "ballistisch": 1.5, "abfang": 1.5, "drohne": 2.6, "explosion": 0.0}   # Sekunden in der Luft, kürzer, wenn der Ort früh im Satz kommt
 
 
 def einschlagen(a, K, treffer, t, al):
-    """Stilisierte Raketen und Drohnen mit Leuchtspur, am Ziel Blitz, Druckwelle und ein glühender Punkt mit Ortsnamen."""
+    """Raketen und Drohnen mit Leuchtspur; am Ziel Blitz, Druckwelle und Explosion, danach Feuer und Rauch am Ort."""
     spur, blitz = np.zeros((H // 2, W // 2), np.uint8), np.zeros((H // 2, W // 2), np.uint8)
-    koepfe, namen = [], []
+    koepfe, namen, feuer = [], [], []
+    gr = max(170, min(250, 275 - 50 * K.d)) * (1 if len(treffer) < 4 else .82)
     for n, x in enumerate(treffer):
         ziel, art = (float(x["lon"]), float(x["lat"])), x.get("art", "rakete")
         ab = art == "abfang" or bool(x.get("abfang"))
-        dauer, luft = FLUGZEIT.get(art, .85), .07 * min(1, K.d) if ab else 0
+        dauer, luft = x["flug"], .07 * min(1, K.d) if ab else 0
         u = t - x["t"]
         if u < -dauer:
             continue
-        B = v3(*ziel)
-        if x.get("von"):
-            A = v3(*x["von"])
-            bogen = min(.14, math.acos(max(-1.0, min(1.0, float(A @ B)))) * (.10 if art == "drohne" else .30))
-        else:  # Startort unbekannt: schräg von oben
-            A, bogen = v3(ziel[0] - 5 + 2 * (n % 3), ziel[1] + 5), 0
+        if dauer > 0:
+            B = v3(*ziel)
+            if x.get("von"):
+                A = v3(*x["von"])
+                bogen = min(.2 if art == "ballistisch" else .14, math.acos(max(-1.0, min(1.0, float(A @ B)))) * {"drohne": .10, "ballistisch": .5}.get(art, .30))
+            else:  # Startort unbekannt: schräg von oben
+                A, bogen = v3(ziel[0] - 5 + 2 * (n % 3), ziel[1] + 5), 0
 
-        def ort(p):
-            hoch = bogen * math.sin(math.pi * p) if x.get("von") else .22 * (1 - p)
-            return K.punkt(*lonlat(zwischen(A, B, p)), hoch + luft * p)
-        p = klemm(1 + u / dauer)
-        ende = klemm(1 - u / .9) if u > 0 else 1   # Spur verglüht nach dem Einschlag
-        if ende > 0:
-            L = [ort(max(0, p - .55) + min(p, .55) * k / 24) for k in range(25)]
-            for k in range(24):
-                if L[k][2] and L[k + 1][2]:
-                    cv2.line(spur, *[tuple(np.int32(np.clip(np.array(q[:2]) * 4, -20000, 20000)).tolist()) for q in L[k:k + 2]],
-                             int(230 * (k + 1) / 24 * ende * al), 2 + k // 7, cv2.LINE_AA, 3)
-        if u < 0:
-            h, v = ort(p), ort(max(0, p - .04))
-            if h[2]:
-                koepfe.append((h[:2], math.atan2(h[1] - v[1], h[0] - v[0]), art))
-            continue
+            def ort(p):
+                hoch = bogen * math.sin(math.pi * p) if x.get("von") else .22 * (1 - p)
+                return K.punkt(*lonlat(zwischen(A, B, p)), hoch + luft * p)
+            p = klemm(1 + u / dauer)
+            ende = klemm(1 - u / .9) if u > 0 else 1   # Spur verglüht nach dem Einschlag
+            if ende > 0:
+                L = [ort(max(0, p - .55) + min(p, .55) * k / 24) for k in range(25)]
+                for k in range(24):
+                    if L[k][2] and L[k + 1][2]:
+                        cv2.line(spur, *[tuple(np.int32(np.clip(np.array(q[:2]) * 4, -20000, 20000)).tolist()) for q in L[k:k + 2]],
+                                 int(230 * (k + 1) / 24 * ende * al), 2 + k // 6, cv2.LINE_AA, 3)
+            if u < 0:
+                h, v = ort(p), ort(max(0, p - .04))
+                if h[2]:
+                    b = K.punkt(*lonlat(zwischen(A, B, p)))
+                    koepfe.append((h[:2], math.degrees(math.atan2(h[1] - v[1], h[0] - v[0])), "rakete" if art == "abfang" else art, b[:2], klemm((u + dauer) / .15)))
+                    cv2.circle(blitz, tuple(np.int32(np.array(v[:2]) * 4).tolist()), int((7 + 2 * math.sin(t * 50)) * 8), int(235 * al), -1, cv2.LINE_AA, 3)
+                    if ab and p > .5:   # Abfangrakete steigt vom Boden entgegen
+                        z, e, q = np.array(K.punkt(*ziel)[:2]), np.array(K.punkt(*ziel, luft)[:2]), (p - .5) * 2
+                        s0 = z + (110, 60)
+                        koepfe.append((s0 + (e - s0) * q, math.degrees(math.atan2(*(e - s0)[::-1])), "abfangrakete", s0 + (z - s0) * q, 1))
+                continue
         q = K.punkt(*ziel, luft)
         if not q[2]:
             continue
         m = tuple(np.int32(np.array(q[:2]) * 4).tolist())
-        hell = math.exp(-u * 4.5)
-        cv2.circle(blitz, m, int((16 + 50 * ease(u / .25)) * 8 * (.4 + .6 * hell)), int(255 * hell * al), -1, cv2.LINE_AA, 3)
-        if ab:
-            for k in range(8):   # Funken statt Druckwelle: in der Luft abgefangen oder explodiert
-                w, r0, r1 = k * math.pi / 4 + .3, 30 + 90 * ease(u / .5), 50 + 130 * ease(u / .5)
-                pk = [tuple(np.int32((np.array(q[:2]) / 2 + r / 2 * np.array([math.cos(w), math.sin(w)])) * 8).tolist()) for r in (r0, r1)]
-                cv2.line(blitz, *pk, int(255 * klemm(1 - u / .7) * al), 2, cv2.LINE_AA, 3)
-        else:
+        hell = math.exp(-u * 7)
+        cv2.circle(blitz, m, int((24 + 90 * ease(u / .15)) * 8 * hell), int(255 * hell * al), -1, cv2.LINE_AA, 3)
+        if not ab:
             a = ring(a, K, ziel, u * 1.3, 4.5)
         boden = K.punkt(*ziel)   # Name und Punkt stehen am Ort auf der Karte, nicht beim Blitz in der Luft
-        m = tuple(np.int32(np.array(boden[:2]) * 4).tolist())
-        if not ab or x.get("text"):
-            cv2.circle(blitz, m, int((7 + 1.5 * math.sin(t * 6 + n)) * 8), int(235 * al), -1, cv2.LINE_AA, 3)
+        if ab and x.get("text"):
+            cv2.circle(blitz, tuple(np.int32(np.array(boden[:2]) * 4).tolist()), int((7 + 1.5 * math.sin(t * 6 + n)) * 8), int(235 * al), -1, cv2.LINE_AA, 3)
+        feuer.append((q[:2], u, ab, n))
         namen.append((x, boden, u))
-    a = leuchten(leuchten(a, spur, (255, 150, 70)), blitz, (255, 176, 96))
-    for (x, y), w, art in koepfe:
-        einfuegen(a, flugkoerper(art, round(math.degrees(w) / 3) * 3), x - 95, y - 95, al)
+    a = leuchten(leuchten(a, spur, (255, 150, 70)), blitz, (255, 190, 120))
+    for q, u, ab, n in sorted(feuer, key=lambda f: f[0][1]):
+        if ab:
+            figuren.effekt(a, "luftexplosion", q, gr * 1.25, u / 1.3, al, n % 2 == 1)
+            continue
+        rest = klemm((u - .9) / .7) * al
+        figuren.rauch(a, (q[0], q[1] - 6), gr * 1.5, u, rest * .92, n)
+        figuren.feuer(a, q, gr * .42, u, rest, n)
+        figuren.effekt(a, "explosion", q, gr * 1.75, u / 1.7, al, n % 2 == 1)
+    for q, w, art, b, k in koepfe:
+        figuren.setze(a, art, q, gr * .72 * figuren.GROESSE.get(art, 1) / .8, w, al * k, (b[0], b[1]))
     for x, q, u in namen:
         if x.get("text"):
             f = schrift(48, 850, 100)
-            dx = -30 - f.getlength(x["text"]) if x.get("seite") == "links" else 30
+            dx = -44 - f.getlength(x["text"]) if x.get("seite") == "links" else 44
             px = min(max(q[0] + dx, 30), W - 30 - f.getlength(x["text"]))
-            setze(a, wort(x["text"], 48, WEISS, None, 4, 850, 100), px, q[1] + (-34 if x.get("seite") == "oben" else 16), 48, 1, ease(u / .25) * al)
+            setze(a, wort(x["text"], 48, WEISS, None, 4, 850, 100), px, q[1] + (-34 if x.get("seite") == "oben" else 22), 48, 1, ease(u / .25) * al)
     return a
-
-
-@functools.lru_cache(256)
-def flugkoerper(art, grad):
-    """Einfaches Sinnbild, Nase in Flugrichtung: schlanke Rakete oder Drohne mit Deltaflügeln."""
-    im = Image.new("RGBA", (480, 480))
-    d = ImageDraw.Draw(im)
-    if art == "drohne":
-        d.polygon([(360, 240), (150, 110), (175, 240), (150, 370)], fill=(232, 236, 244, 255), outline=(40, 46, 60, 255), width=8)
-        d.ellipse((150, 222, 345, 258), fill=(168, 178, 196, 255))
-    else:
-        d.polygon([(150, 240), (95, 190), (150, 214), (150, 266), (95, 290)], fill=(206, 60, 48, 255))
-        d.polygon([(140, 214), (330, 214), (392, 240), (330, 266), (140, 266)], fill=(240, 243, 250, 255), outline=(40, 46, 60, 255), width=7)
-        d.polygon([(330, 214), (392, 240), (330, 266)], fill=(206, 60, 48, 255))
-    return np.asarray(im.rotate(-grad, Image.BICUBIC).resize((190, 190), Image.LANCZOS))
 
 
 def beschriften(a, s, x, y, u, al):
@@ -506,13 +537,17 @@ class Karte:
         ImageDraw.Draw(sch).rounded_rectangle((60, 78, self.B + 60, self.H + 78), 40, fill=(0, 0, 0, 170))
         self.schatten = np.asarray(sch.filter(ImageFilter.GaussianBlur(24)))
 
-    def zeichne(self, a, ort, k, u):
+    def zeichne(self, a, ort, k, u, klein=False):
         p = min(1, u / 5)
         s = 1 / 1.12 + .10 * p
         h, w = self.im.shape[:2]
         M = np.float32([[s, 0, self.B / 2 - w * s / 2 - 14 * p], [0, s, self.H / 2 - h * s / 2]])
         f = np.dstack([cv2.warpAffine(self.im, M, (self.B, self.H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE), self.maske])
-        x, y, gr = ort[0] + (W / 2 - ort[0]) * k, ort[1] + (1420 - self.H / 2 - ort[1]) * k, .06 + .94 * k
+        voll, zx, zy = 1, W / 2, 1420 - self.H / 2
+        if klein:   # rechts unten, damit die Animation darüber frei bleibt
+            voll = .54 if self.H > self.B else .6
+            zx, zy = W - 50 - self.B * voll / 2, 1450 - self.H * voll / 2
+        x, y, gr = ort[0] + (zx - ort[0]) * k, ort[1] + (zy - ort[1]) * k, (.06 + .94 * k) * voll
         for im, dy in ((self.schatten, 0), (f, 0)):
             if gr < .995:
                 im = cv2.resize(im, None, fx=gr, fy=gr, interpolation=cv2.INTER_AREA)

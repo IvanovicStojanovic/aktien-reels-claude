@@ -17,6 +17,7 @@ import re
 import sys
 from urllib.parse import urlparse
 
+import animation_regeln
 from media import filmvorrat
 
 # Gilt immer: keine Anlageberatung, keine Versprechen
@@ -83,6 +84,7 @@ def visible_texts(item):
             schild = b.get("schild") if isinstance(b.get("schild"), dict) else {}
             texts += [(where, str(x)) for x in (schild.get("text"), schild.get("sub"), b.get("zahl")) if x]
             texts += [(where, str(x["text"])) for x in b.get("einschlaege") or [] if isinstance(x, dict) and x.get("text")]
+            texts += [(where, t) for x in b.get("animation") or [] if isinstance(x, dict) for t in animation_regeln.texte(x)]
         texts += [(where, ln) for ln in sc.get("lines", []) if not ln.lower().startswith("quellen")]
         if isinstance(sc.get("media"), dict) and isinstance(sc["media"].get("label"), str):
             texts.append((where, sc["media"]["label"]))
@@ -161,6 +163,7 @@ def _screen_texts(sc):
     out += [p.get("text", "") for p in sc.get("pills", [])]
     out += [str(b["zahl"]) for b in sc.get("beats") or [] if b.get("zahl")]
     out += [str(x.get("text") or "") for b in sc.get("beats") or [] for x in b.get("einschlaege") or [] if isinstance(x, dict)]
+    out += [t for b in sc.get("beats") or [] for x in b.get("animation") or [] if isinstance(x, dict) for t in animation_regeln.texte(x)]
     for c in sc.get("cards", []):
         out += [c.get("big", ""), c.get("small", "")]
     for r in sc.get("rows", []):
@@ -357,6 +360,10 @@ def run(item):
 
     errors += match_lint(item["spec"])
     errors += media_lint(item)
+    if item["id"][:10] >= (cfg.get("animationen") or {}).get("ab", "9999"):
+        e_, w_ = animation_regeln.lint(item, cfg["animationen"])
+        errors += e_
+        warns += w_
 
     scenes = item["spec"].get("scenes", [])
     for i, sc in enumerate(scenes, 1):
