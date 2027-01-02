@@ -1,1424 +1,555 @@
 [
 {
-"name": "v0",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnitan"
-},
-"laut": "i",
-"nur_pruefen": 1
-},
-{
-"name": "v1",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈniːtan"
-},
-"laut": "iː",
-"nur_pruefen": 1
-},
-{
-"name": "v2",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnɪtan"
-},
-"laut": "ɪ",
-"nur_pruefen": 1
-},
-{
-"name": "v3",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnutan"
-},
-"laut": "u",
-"nur_pruefen": 1
-},
-{
-"name": "v4",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnuːtan"
-},
-"laut": "uː",
-"nur_pruefen": 1
-},
-{
-"name": "v5",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnʊtan"
-},
-"laut": "ʊ",
-"nur_pruefen": 1
-},
-{
-"name": "v6",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnɔtan"
-},
-"laut": "ɔ",
-"nur_pruefen": 1
-},
-{
-"name": "v7",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnɔːtan"
-},
-"laut": "ɔː",
-"nur_pruefen": 1
-},
-{
-"name": "v8",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnɑtan"
-},
-"laut": "ɑ",
-"nur_pruefen": 1
-},
-{
-"name": "v9",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnɑːtan"
-},
-"laut": "ɑː",
-"nur_pruefen": 1
-},
-{
-"name": "v10",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnætan"
-},
-"laut": "æ",
-"nur_pruefen": 1
-},
-{
-"name": "v11",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnɒtan"
-},
-"laut": "ɒ",
-"nur_pruefen": 1
-},
-{
-"name": "v12",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnɒːtan"
-},
-"laut": "ɒː",
-"nur_pruefen": 1
-},
-{
-"name": "v13",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnɨtan"
-},
-"laut": "ɨ",
-"nur_pruefen": 1
-},
-{
-"name": "v14",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnɯtan"
-},
-"laut": "ɯ",
-"nur_pruefen": 1
-},
-{
-"name": "v15",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnøtan"
-},
-"laut": "ø",
-"nur_pruefen": 1
-},
-{
-"name": "v16",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnøːtan"
-},
-"laut": "øː",
-"nur_pruefen": 1
-},
-{
-"name": "v17",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnotan"
-},
-"laut": "o",
-"nur_pruefen": 1
-},
-{
-"name": "v18",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnoːtan"
-},
-"laut": "oː",
-"nur_pruefen": 1
-},
-{
-"name": "v19",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnetan"
-},
-"laut": "e",
-"nur_pruefen": 1
-},
-{
-"name": "v20",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈneːtan"
-},
-"laut": "eː",
-"nur_pruefen": 1
-},
-{
-"name": "v21",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnɛːtan"
-},
-"laut": "ɛː",
-"nur_pruefen": 1
-},
-{
-"name": "v22",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnətan"
-},
-"laut": "ə",
-"nur_pruefen": 1
-},
-{
-"name": "v23",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnytan"
-},
-"laut": "y",
-"nur_pruefen": 1
-},
-{
-"name": "v24",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnyːtan"
-},
-"laut": "yː",
-"nur_pruefen": 1
-},
-{
-"name": "v25",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaɪtan"
-},
-"laut": "aɪ",
-"nur_pruefen": 1
-},
-{
-"name": "v26",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaʊtan"
-},
-"laut": "aʊ",
-"nur_pruefen": 1
-},
-{
-"name": "v27",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnɔɪtan"
-},
-"laut": "ɔɪ",
-"nur_pruefen": 1
-},
-{
-"name": "v28",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈneɪtan"
-},
-"laut": "eɪ",
-"nur_pruefen": 1
-},
-{
-"name": "v29",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnɛɪtan"
-},
-"laut": "ɛɪ",
-"nur_pruefen": 1
-},
-{
-"name": "v30",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnoʊtan"
-},
-"laut": "oʊ",
-"nur_pruefen": 1
-},
-{
-"name": "v31",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈniutan"
-},
-"laut": "iu",
-"nur_pruefen": 1
-},
-{
-"name": "v32",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈniʊtan"
-},
-"laut": "iʊ",
-"nur_pruefen": 1
-},
-{
-"name": "v33",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnɪʊtan"
-},
-"laut": "ɪʊ",
-"nur_pruefen": 1
-},
-{
-"name": "v34",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈniːʊtan"
-},
-"laut": "iːʊ",
-"nur_pruefen": 1
-},
-{
-"name": "v35",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈniatan"
-},
-"laut": "ia",
-"nur_pruefen": 1
-},
-{
-"name": "v36",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈneitan"
-},
-"laut": "ei",
-"nur_pruefen": 1
-},
-{
-"name": "v37",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnuɪtan"
-},
-"laut": "uɪ",
-"nur_pruefen": 1
-},
-{
-"name": "v38",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnuːɪtan"
-},
-"laut": "uːɪ",
-"nur_pruefen": 1
-},
-{
-"name": "v39",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaitan"
-},
-"laut": "ai",
-"nur_pruefen": 1
-},
-{
-"name": "v40",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnautan"
-},
-"laut": "au",
-"nur_pruefen": 1
-},
-{
-"name": "v41",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnɐtan"
-},
-"laut": "ɐ",
-"nur_pruefen": 1
-},
-{
-"name": "v42",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnɔ̃tan"
-},
-"laut": "ɔ̃",
-"nur_pruefen": 1
-},
-{
-"name": "v43",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnɛ̃tan"
-},
-"laut": "ɛ̃",
-"nur_pruefen": 1
-},
-{
-"name": "v44",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnɛ̃ːtan"
-},
-"laut": "ɛ̃ː",
-"nur_pruefen": 1
-},
-{
-"name": "v45",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaːtan"
-},
-"laut": "aː",
-"nur_pruefen": 1
-},
-{
-"name": "c0",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnapa"
-},
-"laut": "p",
-"nur_pruefen": 1
-},
-{
-"name": "c1",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaba"
-},
-"laut": "b",
-"nur_pruefen": 1
-},
-{
-"name": "c2",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnata"
-},
-"laut": "t",
-"nur_pruefen": 1
-},
-{
-"name": "c3",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnada"
-},
-"laut": "d",
-"nur_pruefen": 1
-},
-{
-"name": "c4",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaka"
-},
-"laut": "k",
-"nur_pruefen": 1
-},
-{
-"name": "c5",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaga"
-},
-"laut": "g",
-"nur_pruefen": 1
-},
-{
-"name": "c6",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaɡa"
-},
-"laut": "ɡ",
-"nur_pruefen": 1
-},
-{
-"name": "c7",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnara"
-},
-"laut": "r",
-"nur_pruefen": 1
-},
-{
-"name": "c8",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaɾa"
-},
-"laut": "ɾ",
-"nur_pruefen": 1
-},
-{
-"name": "c9",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaʁa"
-},
-"laut": "ʁ",
-"nur_pruefen": 1
-},
-{
-"name": "c10",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaχa"
-},
-"laut": "χ",
-"nur_pruefen": 1
-},
-{
-"name": "c11",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaxa"
-},
-"laut": "x",
-"nur_pruefen": 1
-},
-{
-"name": "c12",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaɣa"
-},
-"laut": "ɣ",
-"nur_pruefen": 1
-},
-{
-"name": "c13",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaqa"
-},
-"laut": "q",
-"nur_pruefen": 1
-},
-{
-"name": "c14",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaha"
-},
-"laut": "h",
-"nur_pruefen": 1
-},
-{
-"name": "c15",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaɦa"
-},
-"laut": "ɦ",
-"nur_pruefen": 1
-},
-{
-"name": "c16",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaħa"
-},
-"laut": "ħ",
-"nur_pruefen": 1
-},
-{
-"name": "c17",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaʔa"
-},
-"laut": "ʔ",
-"nur_pruefen": 1
-},
-{
-"name": "c18",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaʕa"
-},
-"laut": "ʕ",
-"nur_pruefen": 1
-},
-{
-"name": "c19",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaʤa"
-},
-"laut": "ʤ",
-"nur_pruefen": 1
-},
-{
-"name": "c20",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnadʒa"
-},
-"laut": "dʒ",
-"nur_pruefen": 1
-},
-{
-"name": "c21",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaʧa"
-},
-"laut": "ʧ",
-"nur_pruefen": 1
-},
-{
-"name": "c22",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnatʃa"
-},
-"laut": "tʃ",
-"nur_pruefen": 1
-},
-{
-"name": "c23",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaʦa"
-},
-"laut": "ʦ",
-"nur_pruefen": 1
-},
-{
-"name": "c24",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnatsa"
-},
-"laut": "ts",
-"nur_pruefen": 1
-},
-{
-"name": "c25",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaʂa"
-},
-"laut": "ʂ",
-"nur_pruefen": 1
-},
-{
-"name": "c26",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaɕa"
-},
-"laut": "ɕ",
-"nur_pruefen": 1
-},
-{
-"name": "c27",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnatɕa"
-},
-"laut": "tɕ",
-"nur_pruefen": 1
-},
-{
-"name": "c28",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaʐa"
-},
-"laut": "ʐ",
-"nur_pruefen": 1
-},
-{
-"name": "c29",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaʒa"
-},
-"laut": "ʒ",
-"nur_pruefen": 1
-},
-{
-"name": "c30",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaza"
-},
-"laut": "z",
-"nur_pruefen": 1
-},
-{
-"name": "c31",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnasa"
-},
-"laut": "s",
-"nur_pruefen": 1
-},
-{
-"name": "c32",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaʃa"
-},
-"laut": "ʃ",
-"nur_pruefen": 1
-},
-{
-"name": "c33",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaθa"
-},
-"laut": "θ",
-"nur_pruefen": 1
-},
-{
-"name": "c34",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaða"
-},
-"laut": "ð",
-"nur_pruefen": 1
-},
-{
-"name": "c35",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnawa"
-},
-"laut": "w",
-"nur_pruefen": 1
-},
-{
-"name": "c36",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnava"
-},
-"laut": "v",
-"nur_pruefen": 1
-},
-{
-"name": "c37",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaja"
-},
-"laut": "j",
-"nur_pruefen": 1
-},
-{
-"name": "c38",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaŋa"
-},
-"laut": "ŋ",
-"nur_pruefen": 1
+"name": "00_vorher",
+"text": "Es geht um Natans, und um Maschhad, und um Täbris, und um Bandar Abbas.",
+"ipa": {}
 },
 {
-"name": "c39",
-"text": "Das ist Natans.",
+"name": "00_nachher",
+"text": "Es geht um Natans, und um Maschhad, und um Täbris, und um Bandar Abbas.",
 "ipa": {
-"Natans": "ˈnaɲa"
+"Natans": "naˈtanz",
+"Maschhad": "maʃˈhad",
+"Täbris": "tabˈriːz",
+"Bandar Abbas": "banˈdar aˈbɔs"
+}
 },
-"laut": "ɲ",
-"nur_pruefen": 1
-},
 {
-"name": "c40",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnanja"
+"name": "01_vorher",
+"text": "Es geht um Isfahan, und um Fordo, und um Teheran, und um Ghom.",
+"ipa": {}
 },
-"laut": "nj",
-"nur_pruefen": 1
-},
 {
-"name": "c41",
-"text": "Das ist Natans.",
+"name": "01_nachher",
+"text": "Es geht um Isfahan, und um Fordo, und um Teheran, und um Ghom.",
 "ipa": {
-"Natans": "ˈnaʎa"
-},
-"laut": "ʎ",
-"nur_pruefen": 1
+"Isfahan": "esfaˈhɔn",
+"Fordo": "forˈdo",
+"Teheran": "tehˈrɔn",
+"Ghom": "ʁom"
+}
 },
 {
-"name": "c42",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnala"
+"name": "02_vorher",
+"text": "Es geht um Schiras, und um Buschehr, und um Karadsch, und um Ahvaz.",
+"ipa": {}
 },
-"laut": "l",
-"nur_pruefen": 1
-},
 {
-"name": "c43",
-"text": "Das ist Natans.",
+"name": "02_nachher",
+"text": "Es geht um Schiras, und um Buschehr, und um Karadsch, und um Ahvaz.",
 "ipa": {
-"Natans": "ˈnaɫa"
-},
-"laut": "ɫ",
-"nur_pruefen": 1
+"Schiras": "ʃiːˈrɔz",
+"Buschehr": "buˈʃehr",
+"Karadsch": "kaˈraʤ",
+"Ahvaz": "ahˈvɔz"
+}
 },
 {
-"name": "c44",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnaça"
-},
-"laut": "ç",
-"nur_pruefen": 1
+"name": "03_vorher",
+"text": "Es geht um Kermanschah, und um Yazd, und um Abadan, und um Keschm.",
+"ipa": {}
 },
 {
-"name": "c45",
-"text": "Das ist Natans.",
+"name": "03_nachher",
+"text": "Es geht um Kermanschah, und um Yazd, und um Abadan, und um Keschm.",
 "ipa": {
-"Natans": "ˈnafa"
+"Kermanschah": "kermɔnˈʃɔ",
+"Yazd": "jazd",
+"Abadan": "ɔbɔˈdɔn",
+"Keschm": "ʁeʃm"
+}
 },
-"laut": "f",
-"nur_pruefen": 1
-},
 {
-"name": "c46",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈnarʲa"
+"name": "04_vorher",
+"text": "Es geht um Charg, und um Arak, und um Parchin, und um Chomeini.",
+"ipa": {}
 },
-"laut": "rʲ",
-"nur_pruefen": 1
-},
 {
-"name": "c47",
-"text": "Das ist Natans.",
+"name": "04_nachher",
+"text": "Es geht um Charg, und um Arak, und um Parchin, und um Chomeini.",
 "ipa": {
-"Natans": "ˈnatʰa"
+"Charg": "xɔrɡ",
+"Arak": "aˈrɔk",
+"Parchin": "pɔrˈʧiːn",
+"Chomeini": "xomeɪˈniː"
+}
 },
-"laut": "tʰ",
-"nur_pruefen": 1
-},
 {
-"name": "d0",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "na.ˈpan"
+"name": "05_vorher",
+"text": "Es geht um Chamenei, und um Modschtaba, und um Peseschkian, und um Araghtschi.",
+"ipa": {}
 },
-"laut": "ˈp",
-"nur_pruefen": 1
-},
 {
-"name": "d1",
-"text": "Das ist Natans.",
+"name": "05_nachher",
+"text": "Es geht um Chamenei, und um Modschtaba, und um Peseschkian, und um Araghtschi.",
 "ipa": {
-"Natans": "na.ˈban"
-},
-"laut": "ˈb",
-"nur_pruefen": 1
+"Chamenei": "xɔmeneˈiː",
+"Modschtaba": "moʤtaˈbɔ",
+"Peseschkian": "pezeʃkiːˈjɔn",
+"Araghtschi": "arɔˈʁʧiː"
+}
 },
 {
-"name": "d2",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "na.ˈtan"
-},
-"laut": "ˈt",
-"nur_pruefen": 1
+"name": "06_vorher",
+"text": "Es geht um Ghalibaf, und um Laridschani, und um Raisi, und um Pasdaran.",
+"ipa": {}
 },
 {
-"name": "d3",
-"text": "Das ist Natans.",
+"name": "06_nachher",
+"text": "Es geht um Ghalibaf, und um Laridschani, und um Raisi, und um Pasdaran.",
 "ipa": {
-"Natans": "na.ˈdan"
+"Ghalibaf": "ʁɔliːˈbɔf",
+"Laridschani": "lɔriːʤɔˈniː",
+"Raisi": "raiːˈsiː",
+"Pasdaran": "pɔsdɔˈrɔn"
+}
 },
-"laut": "ˈd",
-"nur_pruefen": 1
-},
 {
-"name": "d4",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "na.ˈkan"
-},
-"laut": "ˈk",
-"nur_pruefen": 1
+"name": "07_vorher",
+"text": "Es geht um Charkiw, und um Cherson, und um Saporischschja, und um Dnipro.",
+"ipa": {}
 },
 {
-"name": "d5",
-"text": "Das ist Natans.",
+"name": "07_nachher",
+"text": "Es geht um Charkiw, und um Cherson, und um Saporischschja, und um Dnipro.",
 "ipa": {
-"Natans": "na.ˈgan"
+"Charkiw": "ˈxarkiːʊ",
+"Cherson": "xerˈsɔn",
+"Saporischschja": "zapoˈriːʒa",
+"Dnipro": "dniːˈprɔ"
+}
 },
-"laut": "ˈg",
-"nur_pruefen": 1
-},
 {
-"name": "d6",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "na.ˈɡan"
+"name": "08_vorher",
+"text": "Es geht um Lwiw, und um Mykolajiw, und um Pokrowsk, und um Kramatorsk.",
+"ipa": {}
 },
-"laut": "ˈɡ",
-"nur_pruefen": 1
-},
 {
-"name": "d7",
-"text": "Das ist Natans.",
+"name": "08_nachher",
+"text": "Es geht um Lwiw, und um Mykolajiw, und um Pokrowsk, und um Kramatorsk.",
 "ipa": {
-"Natans": "na.ˈran"
-},
-"laut": "ˈr",
-"nur_pruefen": 1
+"Lwiw": "ˈlviːʊ",
+"Mykolajiw": "mɪkoˈlaɪiːʊ",
+"Pokrowsk": "poˈkroʊsk",
+"Kramatorsk": "kramaˈtɔrsk"
+}
 },
 {
-"name": "d8",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "na.ˈɾan"
+"name": "09_vorher",
+"text": "Es geht um Bachmut, und um Awdijiwka, und um Mariupol, und um Donezk.",
+"ipa": {}
 },
-"laut": "ˈɾ",
-"nur_pruefen": 1
-},
 {
-"name": "d9",
-"text": "Das ist Natans.",
+"name": "09_nachher",
+"text": "Es geht um Bachmut, und um Awdijiwka, und um Mariupol, und um Donezk.",
 "ipa": {
-"Natans": "na.ˈʁan"
-},
-"laut": "ˈʁ",
-"nur_pruefen": 1
+"Bachmut": "baxˈmut",
+"Awdijiwka": "aʊˈdiːjiːʊka",
+"Mariupol": "mariːˈupɔl",
+"Donezk": "doˈnɛtsk"
+}
 },
 {
-"name": "d10",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "na.ˈχan"
-},
-"laut": "ˈχ",
-"nur_pruefen": 1
+"name": "10_vorher",
+"text": "Es geht um Luhansk, und um Sumy, und um Tschernihiw, und um Poltawa.",
+"ipa": {}
 },
 {
-"name": "d11",
-"text": "Das ist Natans.",
+"name": "10_nachher",
+"text": "Es geht um Luhansk, und um Sumy, und um Tschernihiw, und um Poltawa.",
 "ipa": {
-"Natans": "na.ˈxan"
+"Luhansk": "luˈhansk",
+"Sumy": "ˈsumɪ",
+"Tschernihiw": "ʧerˈniːhiːʊ",
+"Poltawa": "pɔlˈtawa"
+}
 },
-"laut": "ˈx",
-"nur_pruefen": 1
-},
 {
-"name": "d12",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "na.ˈɣan"
+"name": "11_vorher",
+"text": "Es geht um Winnyzja, und um Krywyj Rih, und um Butscha, und um Kupjansk.",
+"ipa": {}
 },
-"laut": "ˈɣ",
-"nur_pruefen": 1
-},
 {
-"name": "d13",
-"text": "Das ist Natans.",
+"name": "11_nachher",
+"text": "Es geht um Winnyzja, und um Krywyj Rih, und um Butscha, und um Kupjansk.",
 "ipa": {
-"Natans": "na.ˈqan"
+"Winnyzja": "ˈwiːnɪtsja",
+"Krywyj Rih": "krɪˈwɪj ˈriːx",
+"Butscha": "ˈbuʧa",
+"Kupjansk": "ˈkupjansk"
+}
 },
-"laut": "ˈq",
-"nur_pruefen": 1
-},
 {
-"name": "d14",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "na.ˈhan"
+"name": "12_vorher",
+"text": "Es geht um Slowjansk, und um Kostjantyniwka, und um Selenskyj, und um Jermak.",
+"ipa": {}
 },
-"laut": "ˈh",
-"nur_pruefen": 1
-},
 {
-"name": "d15",
-"text": "Das ist Natans.",
+"name": "12_nachher",
+"text": "Es geht um Slowjansk, und um Kostjantyniwka, und um Selenskyj, und um Jermak.",
 "ipa": {
-"Natans": "na.ˈɦan"
-},
-"laut": "ˈɦ",
-"nur_pruefen": 1
+"Slowjansk": "sloˈvjansk",
+"Kostjantyniwka": "kostjanˈtɪniːʊka",
+"Selenskyj": "zeˈlɛnskɪj",
+"Jermak": "jerˈmak"
+}
 },
 {
-"name": "d16",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "na.ˈħan"
-},
-"laut": "ˈħ",
-"nur_pruefen": 1
+"name": "13_vorher",
+"text": "Es geht um Swyrydenko, und um Sybiha, und um Umjerow, und um Syrskyj.",
+"ipa": {}
 },
 {
-"name": "d17",
-"text": "Das ist Natans.",
+"name": "13_nachher",
+"text": "Es geht um Swyrydenko, und um Sybiha, und um Umjerow, und um Syrskyj.",
 "ipa": {
-"Natans": "na.ˈʔan"
+"Swyrydenko": "swɪrɪˈdɛnko",
+"Sybiha": "sɪˈbiːha",
+"Umjerow": "uˈmjɛroʊ",
+"Syrskyj": "ˈsɪrskɪj"
+}
 },
-"laut": "ˈʔ",
-"nur_pruefen": 1
-},
 {
-"name": "d18",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "na.ˈʕan"
-},
-"laut": "ˈʕ",
-"nur_pruefen": 1
+"name": "14_vorher",
+"text": "Es geht um Lawrow, und um Peskow, und um Belgorod, und um Woronesch.",
+"ipa": {}
 },
 {
-"name": "d19",
-"text": "Das ist Natans.",
+"name": "14_nachher",
+"text": "Es geht um Lawrow, und um Peskow, und um Belgorod, und um Woronesch.",
 "ipa": {
-"Natans": "na.ˈʤan"
+"Lawrow": "laˈvrof",
+"Peskow": "pɪˈskof",
+"Belgorod": "ˈbjelɡorot",
+"Woronesch": "vaˈronɪʃ"
+}
 },
-"laut": "ˈʤ",
-"nur_pruefen": 1
-},
 {
-"name": "d20",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "na.ˈdʒan"
+"name": "15_vorher",
+"text": "Es geht um Brjansk, und um Noworossijsk, und um Sotschi, und um Medwedew.",
+"ipa": {}
 },
-"laut": "ˈdʒ",
-"nur_pruefen": 1
-},
 {
-"name": "d21",
-"text": "Das ist Natans.",
+"name": "15_nachher",
+"text": "Es geht um Brjansk, und um Noworossijsk, und um Sotschi, und um Medwedew.",
 "ipa": {
-"Natans": "na.ˈʧan"
-},
-"laut": "ˈʧ",
-"nur_pruefen": 1
+"Brjansk": "brjansk",
+"Noworossijsk": "novoraˈsiːsk",
+"Sotschi": "ˈsoʧɪ",
+"Medwedew": "mɪdˈvjedɪf"
+}
 },
 {
-"name": "d22",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "na.ˈtʃan"
+"name": "16_vorher",
+"text": "Es geht um Belousow, und um Xi Jinping, und um Shenzhen, und um Guangzhou.",
+"ipa": {}
 },
-"laut": "ˈtʃ",
-"nur_pruefen": 1
-},
 {
-"name": "d23",
-"text": "Das ist Natans.",
+"name": "16_nachher",
+"text": "Es geht um Belousow, und um Xi Jinping, und um Shenzhen, und um Guangzhou.",
 "ipa": {
-"Natans": "na.ˈʦan"
-},
-"laut": "ˈʦ",
-"nur_pruefen": 1
+"Belousow": "bɪlaˈusof",
+"Xi Jinping": "ʃiː ʤɪnˈpɪŋ",
+"Shenzhen": "ʃɛnˈʤɛn",
+"Guangzhou": "ɡwaŋˈʤoʊ"
+}
 },
 {
-"name": "d24",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "na.ˈtsan"
-},
-"laut": "ˈts",
-"nur_pruefen": 1
+"name": "17_vorher",
+"text": "Es geht um Chongqing, und um Chengdu, und um Wuhan, und um Hangzhou.",
+"ipa": {}
 },
 {
-"name": "d25",
-"text": "Das ist Natans.",
+"name": "17_nachher",
+"text": "Es geht um Chongqing, und um Chengdu, und um Wuhan, und um Hangzhou.",
 "ipa": {
-"Natans": "na.ˈʂan"
+"Chongqing": "ʧʊŋˈʧɪŋ",
+"Chengdu": "ʧɛŋˈdu",
+"Wuhan": "uˈhan",
+"Hangzhou": "haŋˈʤoʊ"
+}
 },
-"laut": "ˈʂ",
-"nur_pruefen": 1
-},
 {
-"name": "d26",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "na.ˈɕan"
+"name": "18_vorher",
+"text": "Es geht um Nanjing, und um Tianjin, und um Xiamen, und um Fujian.",
+"ipa": {}
 },
-"laut": "ˈɕ",
-"nur_pruefen": 1
-},
 {
-"name": "d27",
-"text": "Das ist Natans.",
+"name": "18_nachher",
+"text": "Es geht um Nanjing, und um Tianjin, und um Xiamen, und um Fujian.",
 "ipa": {
-"Natans": "na.ˈtɕan"
+"Nanjing": "nanˈʤɪŋ",
+"Tianjin": "tjɛnˈʤiːn",
+"Xiamen": "ʃjaˈmɛn",
+"Fujian": "fuˈʤjɛn"
+}
 },
-"laut": "ˈtɕ",
-"nur_pruefen": 1
-},
 {
-"name": "d28",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "na.ˈʐan"
+"name": "19_vorher",
+"text": "Es geht um Xinjiang, und um Qingdao, und um Li Qiang, und um Wang Yi.",
+"ipa": {}
 },
-"laut": "ˈʐ",
-"nur_pruefen": 1
-},
 {
-"name": "d29",
-"text": "Das ist Natans.",
+"name": "19_nachher",
+"text": "Es geht um Xinjiang, und um Qingdao, und um Li Qiang, und um Wang Yi.",
 "ipa": {
-"Natans": "na.ˈʒan"
-},
-"laut": "ˈʒ",
-"nur_pruefen": 1
+"Xinjiang": "ʃɪnˈʤjaŋ",
+"Qingdao": "ʧɪŋˈdaʊ",
+"Li Qiang": "liː ˈʧjaŋ",
+"Wang Yi": "waŋ ˈiː"
+}
 },
 {
-"name": "d30",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "na.ˈzan"
-},
-"laut": "ˈz",
-"nur_pruefen": 1
+"name": "20_vorher",
+"text": "Es geht um Huawei, und um Xiaomi, und um Kaohsiung, und um Lai Ching-te.",
+"ipa": {}
 },
 {
-"name": "d31",
-"text": "Das ist Natans.",
+"name": "20_nachher",
+"text": "Es geht um Huawei, und um Xiaomi, und um Kaohsiung, und um Lai Ching-te.",
 "ipa": {
-"Natans": "na.ˈsan"
+"Huawei": "hwaˈweɪ",
+"Xiaomi": "ʃjaʊˈmiː",
+"Kaohsiung": "ɡaʊˈʃjʊŋ",
+"Lai Ching-te": "laɪ ʧɪŋˈdɛ"
+}
 },
-"laut": "ˈs",
-"nur_pruefen": 1
-},
 {
-"name": "d32",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "na.ˈʃan"
-},
-"laut": "ˈʃ",
-"nur_pruefen": 1
+"name": "21_vorher",
+"text": "Es geht um Be’er Scheva, und um Netanja, und um Aschkelon, und um Aschdod.",
+"ipa": {}
 },
 {
-"name": "d33",
-"text": "Das ist Natans.",
+"name": "21_nachher",
+"text": "Es geht um Be’er Scheva, und um Netanja, und um Aschkelon, und um Aschdod.",
 "ipa": {
-"Natans": "na.ˈθan"
+"Be’er Scheva": "beˈeʁ ˈʃɛva",
+"Netanja": "nɛˈtanja",
+"Aschkelon": "aʃkeˈlɔn",
+"Aschdod": "aʃˈdod"
+}
 },
-"laut": "ˈθ",
-"nur_pruefen": 1
-},
 {
-"name": "d34",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "na.ˈðan"
+"name": "22_vorher",
+"text": "Es geht um Eilat, und um Haifa, und um Dimona, und um Sderot.",
+"ipa": {}
 },
-"laut": "ˈð",
-"nur_pruefen": 1
-},
 {
-"name": "d35",
-"text": "Das ist Natans.",
+"name": "22_nachher",
+"text": "Es geht um Eilat, und um Haifa, und um Dimona, und um Sderot.",
 "ipa": {
-"Natans": "na.ˈwan"
-},
-"laut": "ˈw",
-"nur_pruefen": 1
+"Eilat": "eɪˈlat",
+"Haifa": "ˈχaɪfa",
+"Dimona": "diːˈmɔna",
+"Sderot": "sdeˈʁɔt"
+}
 },
 {
-"name": "d36",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "na.ˈvan"
+"name": "23_vorher",
+"text": "Es geht um Tel Aviv, und um Netanjahu, und um Eisenkot, und um Lapid.",
+"ipa": {}
 },
-"laut": "ˈv",
-"nur_pruefen": 1
-},
 {
-"name": "d37",
-"text": "Das ist Natans.",
+"name": "23_nachher",
+"text": "Es geht um Tel Aviv, und um Netanjahu, und um Eisenkot, und um Lapid.",
 "ipa": {
-"Natans": "na.ˈjan"
-},
-"laut": "ˈj",
-"nur_pruefen": 1
+"Tel Aviv": "tɛl aˈviːv",
+"Netanjahu": "netanˈjahu",
+"Eisenkot": "ˈaɪzenkot",
+"Lapid": "laˈpiːd"
+}
 },
 {
-"name": "d38",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "na.ˈŋan"
-},
-"laut": "ˈŋ",
-"nur_pruefen": 1
+"name": "24_vorher",
+"text": "Es geht um Smotrich, und um Ben-Gvir, und um Rafah, und um Chan Yunis.",
+"ipa": {}
 },
 {
-"name": "d39",
-"text": "Das ist Natans.",
+"name": "24_nachher",
+"text": "Es geht um Smotrich, und um Ben-Gvir, und um Rafah, und um Chan Yunis.",
 "ipa": {
-"Natans": "na.ˈɲan"
+"Smotrich": "ˈsmotʁiːʧ",
+"Ben-Gvir": "bɛn ˈɡviːʁ",
+"Rafah": "ˈrafax",
+"Chan Yunis": "xaːn ˈjunɪs"
+}
 },
-"laut": "ˈɲ",
-"nur_pruefen": 1
-},
 {
-"name": "d40",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "na.ˈnjan"
+"name": "25_vorher",
+"text": "Es geht um Dschenin, und um Ramallah, und um Homs, und um Sanaa.",
+"ipa": {}
 },
-"laut": "ˈnj",
-"nur_pruefen": 1
-},
 {
-"name": "d41",
-"text": "Das ist Natans.",
+"name": "25_nachher",
+"text": "Es geht um Dschenin, und um Ramallah, und um Homs, und um Sanaa.",
 "ipa": {
-"Natans": "na.ˈʎan"
+"Dschenin": "ʤɪˈniːn",
+"Ramallah": "raːmˈala",
+"Homs": "hɔms",
+"Sanaa": "sanˈaː"
+}
 },
-"laut": "ˈʎ",
-"nur_pruefen": 1
-},
 {
-"name": "d42",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "na.ˈlan"
+"name": "26_vorher",
+"text": "Es geht um Hudaida, und um Riad, und um Dschidda, und um Doha.",
+"ipa": {}
 },
-"laut": "ˈl",
-"nur_pruefen": 1
-},
 {
-"name": "d43",
-"text": "Das ist Natans.",
+"name": "26_nachher",
+"text": "Es geht um Hudaida, und um Riad, und um Dschidda, und um Doha.",
 "ipa": {
-"Natans": "na.ˈɫan"
-},
-"laut": "ˈɫ",
-"nur_pruefen": 1
+"Hudaida": "huˈdaɪda",
+"Riad": "riːˈjaːd",
+"Dschidda": "ˈʤɪda",
+"Doha": "ˈdoha"
+}
 },
 {
-"name": "d44",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "na.ˈçan"
-},
-"laut": "ˈç",
-"nur_pruefen": 1
+"name": "27_vorher",
+"text": "Es geht um Hisbollah, und um Hamas, und um Huthi, und um al-Scharaa.",
+"ipa": {}
 },
 {
-"name": "d45",
-"text": "Das ist Natans.",
+"name": "27_nachher",
+"text": "Es geht um Hisbollah, und um Hamas, und um Huthi, und um al-Scharaa.",
 "ipa": {
-"Natans": "na.ˈfan"
+"Hisbollah": "hɪzbuˈlaː",
+"Hamas": "haˈmaːs",
+"Huthi": "ˈhuθiː",
+"al-Scharaa": "aʃ ˈʃara"
+}
 },
-"laut": "ˈf",
-"nur_pruefen": 1
-},
 {
-"name": "d46",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "na.ˈrʲan"
-},
-"laut": "ˈrʲ",
-"nur_pruefen": 1
+"name": "28_vorher",
+"text": "Es geht um Nasrallah, und um Erdoğan, und um Hakan Fidan, und um Diyarbakır.",
+"ipa": {}
 },
 {
-"name": "d47",
-"text": "Das ist Natans.",
+"name": "28_nachher",
+"text": "Es geht um Nasrallah, und um Erdoğan, und um Hakan Fidan, und um Diyarbakır.",
 "ipa": {
-"Natans": "na.ˈtʰan"
+"Nasrallah": "nasraˈlaː",
+"Erdoğan": "ˈɛrdoan",
+"Hakan Fidan": "haˈkan fiːˈdan",
+"Diyarbakır": "diːˈjarbakʊr"
+}
 },
-"laut": "ˈtʰ",
-"nur_pruefen": 1
-},
 {
-"name": "w0",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈxaʁkiu"
+"name": "29_vorher",
+"text": "Es geht um Gaziantep, und um Incirlik, und um Imamoğlu, und um Łódź.",
+"ipa": {}
 },
-"laut": "ˈxaʁkiu",
-"nur_pruefen": 1
-},
 {
-"name": "w1",
-"text": "Das ist Natans.",
+"name": "29_nachher",
+"text": "Es geht um Gaziantep, und um Incirlik, und um Imamoğlu, und um Łódź.",
 "ipa": {
-"Natans": "ˈxaʁkiːʊ"
-},
-"laut": "ˈxaʁkiːʊ",
-"nur_pruefen": 1
+"Gaziantep": "ɡaːziːˈantɛp",
+"Incirlik": "ɪnʤiːrˈliːk",
+"Imamoğlu": "iːˈmaːmolu",
+"Łódź": "ˈwuʧ"
+}
 },
 {
-"name": "w2",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈxaʁkɪʊ"
+"name": "30_vorher",
+"text": "Es geht um Rzeszów, und um Nawrocki, und um Sikorski, und um Orbán.",
+"ipa": {}
 },
-"laut": "ˈxaʁkɪʊ",
-"nur_pruefen": 1
-},
 {
-"name": "w3",
-"text": "Das ist Natans.",
+"name": "30_nachher",
+"text": "Es geht um Rzeszów, und um Nawrocki, und um Sikorski, und um Orbán.",
 "ipa": {
-"Natans": "ˈxaʁ.ki.u"
-},
-"laut": "ˈxaʁ.ki.u",
-"nur_pruefen": 1
+"Rzeszów": "ˈʒɛʃuf",
+"Nawrocki": "naˈvrɔtskiː",
+"Sikorski": "ʃiːˈkɔrskiː",
+"Orbán": "ˈorbaːn"
+}
 },
 {
-"name": "w4",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈxaʁkɪf"
-},
-"laut": "ˈxaʁkɪf",
-"nur_pruefen": 1
+"name": "31_vorher",
+"text": "Es geht um Magyar, und um Debrecen, und um Vučić, und um Babiš.",
+"ipa": {}
 },
 {
-"name": "w5",
-"text": "Das ist Natans.",
+"name": "31_nachher",
+"text": "Es geht um Magyar, und um Debrecen, und um Vučić, und um Babiš.",
 "ipa": {
-"Natans": "ʃənˈʤən"
+"Magyar": "ˈmɔdjɔr",
+"Debrecen": "ˈdɛbrɛtsɛn",
+"Vučić": "ˈvuʧiːʧ",
+"Babiš": "ˈbabɪʃ"
+}
 },
-"laut": "ʃənˈʤən",
-"nur_pruefen": 1
-},
 {
-"name": "w6",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ʃɛnˈʤɛn"
+"name": "32_vorher",
+"text": "Es geht um Fico, und um Bardella, und um Lecornu, und um Mélenchon.",
+"ipa": {}
 },
-"laut": "ʃɛnˈʤɛn",
-"nur_pruefen": 1
-},
 {
-"name": "w7",
-"text": "Das ist Natans.",
+"name": "32_nachher",
+"text": "Es geht um Fico, und um Bardella, und um Lecornu, und um Mélenchon.",
 "ipa": {
-"Natans": "ʃənˈdʒən"
+"Fico": "ˈfiːtsɔ",
+"Bardella": "baʁdɛˈla",
+"Lecornu": "lɛkɔʁˈny",
+"Mélenchon": "melaŋˈʃɔŋ"
+}
 },
-"laut": "ʃənˈdʒən",
-"nur_pruefen": 1
-},
 {
-"name": "w8",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ʃənˈʧən"
+"name": "33_vorher",
+"text": "Es geht um Sánchez, und um Starmer, und um Rutte, und um Pjöngjang.",
+"ipa": {}
 },
-"laut": "ʃənˈʧən",
-"nur_pruefen": 1
-},
 {
-"name": "w9",
-"text": "Das ist Natans.",
+"name": "33_nachher",
+"text": "Es geht um Sánchez, und um Starmer, und um Rutte, und um Pjöngjang.",
 "ipa": {
-"Natans": "ʃiː ʤiːnˈpɪŋ"
-},
-"laut": "ʃiː ʤiːnˈpɪŋ",
-"nur_pruefen": 1
+"Sánchez": "ˈsanʧeθ",
+"Starmer": "ˈstaːmə",
+"Rutte": "ˈrʏtə",
+"Pjöngjang": "pjɔŋˈjaŋ"
+}
 },
 {
-"name": "w10",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ʃiː ʤɪnˈpɪŋ"
-},
-"laut": "ʃiː ʤɪnˈpɪŋ",
-"nur_pruefen": 1
+"name": "34_vorher",
+"text": "Es geht um Lee Jae-myung, und um Kim Jong-un, und um Takaichi, und um Maduro.",
+"ipa": {}
 },
 {
-"name": "w11",
-"text": "Das ist Natans.",
+"name": "34_nachher",
+"text": "Es geht um Lee Jae-myung, und um Kim Jong-un, und um Takaichi, und um Maduro.",
 "ipa": {
-"Natans": "ʃiː ˈʤɪn.pɪŋ"
+"Lee Jae-myung": "iː ʧɛˈmjɔŋ",
+"Kim Jong-un": "kiːm ʧɔŋˈʊn",
+"Takaichi": "takaˈiːʧiː",
+"Maduro": "maˈduro"
+}
 },
-"laut": "ʃiː ˈʤɪn.pɪŋ",
-"nur_pruefen": 1
-},
 {
-"name": "w12",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ʧɛʁ"
-},
-"laut": "ʧɛʁ",
-"nur_pruefen": 1
+"name": "35_vorher",
+"text": "Es geht um Díaz-Canel, und um Guantánamo, und um Milei, und um Machado.",
+"ipa": {}
 },
 {
-"name": "w13",
-"text": "Das ist Natans.",
+"name": "35_nachher",
+"text": "Es geht um Díaz-Canel, und um Guantánamo, und um Milei, und um Machado.",
 "ipa": {
-"Natans": "kjiu"
+"Díaz-Canel": "ˈdiː.as kaˈnel",
+"Guantánamo": "ɡwanˈtanamo",
+"Milei": "miːˈleɪ",
+"Machado": "maˈʧaðo"
+}
 },
-"laut": "kjiu",
-"nur_pruefen": 1
-},
 {
-"name": "w14",
-"text": "Das ist Natans.",
-"ipa": {
-"Natans": "ˈlviu"
+"name": "36_vorher",
+"text": "Es geht um Ciudad Juárez, und um São Paulo.",
+"ipa": {}
 },
-"laut": "ˈlviu",
-"nur_pruefen": 1
-},
 {
-"name": "w15",
-"text": "Das ist Natans.",
+"name": "36_nachher",
+"text": "Es geht um Ciudad Juárez, und um São Paulo.",
 "ipa": {
-"Natans": "ˈlviːʊ"
-},
-"laut": "ˈlviːʊ",
-"nur_pruefen": 1
+"Ciudad Juárez": "sjuˈðað ˈxwares",
+"São Paulo": "ˈsaʊ ˈpaʊlu"
+}
 }
 ]

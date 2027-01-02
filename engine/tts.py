@@ -14,8 +14,12 @@ import subprocess
 import sys
 import wave
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import aussprache  # noqa: E402
+
 SR = 24000
 STIMME = ""  # welche Stimme das letzte Reel wirklich gesprochen hat (ElevenLabs, Google, Piper)
+NAMEN_EXTRA = {}  # Aussprache nur fuer dieses Reel, aus spec["aussprache"] {"Name": "IPA"}
 GAP = 0.18  # Pause nach jedem Satz in Sekunden
 
 
@@ -103,7 +107,8 @@ class Piper:
 
     def say(self, text, path):
         with wave.open(path, "wb") as wf:
-            self.voice.synthesize_wav(sprechtext(text), wf, syn_config=self.cfg)
+            t = aussprache.ersetzen(sprechtext(text), lambda ipa, stimme: f"[[{stimme}]]", NAMEN_EXTRA)
+            self.voice.synthesize_wav(t, wf, syn_config=self.cfg)
 
 
 class Chatterbox:
@@ -146,18 +151,39 @@ class Azure:
 
 
 def chirp_input(text, ipa=None):
-    """Eingabe fuer Chirp 3 HD: kurze Pause nach einer Frage, wenn danach noch etwas kommt
-    (die Frage klingt dann fragender), und eigene Aussprache aus assets/aussprache_ipa.json."""
+    """Eingabe fuer Chirp 3 HD: kurze Pause nach einer Frage, wenn danach noch etwas kommt (die Frage klingt dann
+    fragender), dazu eigene Aussprache: Namen wie in der Landessprache (engine/aussprache.py) und
+    assets/aussprache_ipa.json. ipa {Wort: IPA} ersetzt beides (nur fuer Proben)."""
     markup = re.sub(r"\?\s+(?=\S)", "? [pause short] ", text) if os.environ.get("GOOGLE_FRAGEPAUSE", "1") == "1" else text
     inp = {"markup": markup} if "[pause" in markup else {"text": markup}
-    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "aussprache_ipa.json")
-    if ipa is not None or os.path.exists(path):
-        d = ipa if ipa is not None else {k: v for k, v in json.load(open(path, encoding="utf-8")).items() if not k.startswith("_")}
-        hits = [{"phrase": k, "phonetic_encoding": "PHONETIC_ENCODING_IPA", "pronunciation": v}
-                for k, v in d.items() if re.search(r"(?<!\w)" + re.escape(k) + r"(?!\w)", markup)]
-        if hits:
-            inp["custom_pronunciations"] = {"pronunciations": hits}
+    d = ipa
+    if d is None:
+        path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "aussprache_ipa.json")
+        d = {wort: stimme for _, _, wort, _, stimme in aussprache.treffer(markup, NAMEN_EXTRA)}
+        if os.path.exists(path):
+            d.update((k, v) for k, v in json.load(open(path, encoding="utf-8")).items() if not k.startswith("_"))
+    hits = [{"phrase": k, "phonetic_encoding": "PHONETIC_ENCODING_IPA", "pronunciation": v}
+            for k, v in d.items() if re.search(r"(?<!\w)" + re.escape(k) + r"(?!\w)", markup)]
+    if hits:
+        inp["custom_pronunciations"] = {"pronunciations": hits}
     return inp
+
+
+def ohne_abgelehnte(inp, meldung):
+    """Google lehnt den ganzen Satz ab, wenn es eine Lautschrift nicht versteht. Nimmt die genannten Namen heraus
+    (sonst alle), damit das Reel mit derselben Stimme weiterlaeuft. False, wenn es nicht daran lag."""
+    m = re.search(r"pronunciation phrases are invalid: (.*?)\. Please", meldung, re.S)
+    liste = (inp.get("custom_pronunciations") or {}).get("pronunciations")
+    if not m or not liste:
+        return False
+    namen = {n.strip() for n in m.group(1).split(",")}
+    rest = [h for h in liste if h["phrase"] not in namen]
+    print(f"Warnung: Lautschrift abgelehnt, spreche ohne sie: {m.group(1)}", flush=True)
+    if rest and len(rest) < len(liste):
+        inp["custom_pronunciations"]["pronunciations"] = rest
+    else:
+        inp.pop("custom_pronunciations")
+    return True
 
 
 class Google:
@@ -190,23 +216,27 @@ class Google:
             body = {"input": chirp_input(sprechtext(text), self.ipa),
                     "voice": {"languageCode": "-".join(self.voice.split("-")[:2]), "name": self.voice},
                     "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": SR, "speakingRate": self.rate}}
-        req = urllib.request.Request("https://texttospeech.googleapis.com/v1/text:synthesize",
-                                     data=json.dumps(body).encode(),
-                                     headers={"X-Goog-Api-Key": self.key, "Content-Type": "application/json"})
         import time
-        for attempt in range(3):
+        versuch = 0
+        while True:
+            req = urllib.request.Request("https://texttospeech.googleapis.com/v1/text:synthesize",
+                                         data=json.dumps(body).encode(),
+                                         headers={"X-Goog-Api-Key": self.key, "Content-Type": "application/json"})
             try:
                 with urllib.request.urlopen(req, timeout=60) as r:
                     audio = base64.b64decode(json.loads(r.read())["audioContent"])
                 break
             except urllib.error.HTTPError as e:
-                msg = f"Google TTS {e.code}: {e.read().decode(errors='replace')[:300]}"
-                if e.code < 500 and e.code != 429 or attempt == 2:
-                    raise RuntimeError(msg) from None
+                meldung = e.read().decode(errors="replace")
+                if e.code == 400 and self.ipa is None and ohne_abgelehnte(body["input"], meldung):
+                    continue
+                if e.code < 500 and e.code != 429 or versuch == 2:
+                    raise RuntimeError(f"Google TTS {e.code}: {meldung[:300]}") from None
             except (urllib.error.URLError, TimeoutError, OSError) as e:
-                if attempt == 2:
+                if versuch == 2:
                     raise RuntimeError(f"Google TTS nicht erreichbar: {e}") from None
-            time.sleep(3 * (attempt + 1))
+            versuch += 1
+            time.sleep(3 * versuch)
         # Kein De-Esser: damit lispelte die Stimme (Ivan 22.12.). Optionaler Filter nur per GOOGLE_FILTER.
         filt = os.environ.get("GOOGLE_FILTER", "")
         if not filt:
@@ -270,6 +300,8 @@ class ElevenLabs:
 
     def _dialog(self, texts, mp3):
         import base64
+        # v4 liest Lautschrift zwischen Schraegstrichen direkt, hier in den Lauten der Landessprache
+        texts = [aussprache.ersetzen(t, lambda ipa, stimme: f"/{ipa}/", NAMEN_EXTRA) for t in texts]
         body = {"inputs": [{"text": t, "voice_id": self._id()} for t in texts], "model_id": self.model,
                 "language_code": "de", "settings": {"stability": self.stability}}
         r = self._req("POST", "/v1/text-to-dialogue/with-timestamps?output_format=mp3_44100_128", body)
@@ -373,7 +405,8 @@ def make_engine(name, voice="de_DE-thorsten-high", voices_dir="voices", ref=None
 def synth(spec, out_dir, engine):
     """Gibt (Pfad zu voice.wav, Pfad zu durations.json) zurueck.
     Hat die Stimme einen Ersatz (fallback) und schlaegt sie fehl, wird alles mit dem Ersatz neu gesprochen."""
-    global STIMME
+    global STIMME, NAMEN_EXTRA
+    NAMEN_EXTRA = spec.get("aussprache") or {}
     fallback = getattr(engine, "fallback", None)
     STIMME = type(engine).__name__
     if fallback is None:
