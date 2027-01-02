@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01 20:59 UTC",
+ "stand": "2027-01-02 04:21 UTC",
  "aufgabe": "HEUTE",
  "sendeplatz": {
   "datum": "2027-01-02",
@@ -9,245 +9,188 @@
   "name": "Was die Welt bewegt",
   "anleitung": "Geopolitik (Ivan, 22.12.2026): In den ersten Sekunden sagen, was passiert ist, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit 'laut ...', jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Kriegsthemen sind erlaubt (Ivan, 31.12.2026): nur bestätigte Angaben, keine Opfer zeigen, keine drastischen Details."
  },
- "heute_produziert": 3,
+ "heute_produziert": 1,
  "feeds_ok": 44,
  "feeds_fehler": 0,
- "meldungen": 1911,
+ "meldungen": 1896,
  "trends": {
   "google": [
-   "cameron diaz",
-   "kreuzfahrt ins glück heute",
-   "blackhawks – bruins",
-   "iphone sicherheitslücke",
-   "holnapi időjárás",
-   "ashton kutcher",
-   "darts weltrangliste",
-   "weather tomorrow",
-   "stromausfall aktuell",
-   "lausen-grünau"
+   "dubai iran",
+   "saeed jalili",
+   "bucks – 76ers",
+   "rockets – mavericks",
+   "سعید جلیلی",
+   "اژه ای",
+   "pistons – magic",
+   "aaron taylor-johnson",
+   "cnn live",
+   "lawine"
   ],
   "x": [
    "Happy New Year",
    "Frohes",
-   "Jahr 2027",
-   "#Traumschiff",
+   "Iran",
+   "Israel",
+   "rutsch",
+   "IRGC",
    "Silvester",
+   "MOAB",
    "Happy 2027",
-   "#Tatort",
-   "Feuerwerk",
-   "#jkvsp7",
-   "Böllerverbot"
+   "Feuerwerk"
   ]
  },
  "kandidaten": [
   {
    "bereich": "news",
-   "thema": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+   "thema": "Ukraine-Krieg: Mindestens sechs Tote trotz Silvesterwaffenruhe",
    "kategorie": "Geopolitik",
-   "score": 19.0,
-   "urgency": "HEUTE",
-   "sources": 13,
-   "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
-   "kleinteilig": false,
-   "tokens": [
-    "sechs",
-    "tote",
-    "kiew",
-    "meldet",
-    "waffenruh",
-    "trotz",
-    "russisch",
-    "zivilist"
-   ],
-   "stichworte": [
-    "sechs",
-    "Tote",
-    "Kiew",
-    "meldet",
-    "Waffenruhe",
-    "trotz"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Ukraine-Krieg: Mindestens sechs Tote trotz Silvesterwaffenruhe",
-     "p": "spiegel.de",
-     "h": 2.3,
-     "u": "https://www.spiegel.de/ausland/ukraine-krieg-mindestens-sechs-tote-trotz-silvesterwaffenruhe-a-c37793bb-ecd6-4c32-a588-b45df14fc9df#ref=rss"
-    },
-    {
-     "t": "Russische Angriffe töten laut Kiew sechs Menschen in der Ukraine während der Neujahrswaffenruhe",
-     "p": "Nacionale",
-     "h": 3.0
-    },
-    {
-     "t": "Trotz Silvester-Waffenruhe: Ukraine meldet Tote bei russischen Angriffen",
-     "p": "ZDFheute",
-     "h": 3.8
-    },
-    {
-     "t": "Feuerpause in der Ukraine: Mindestens sechs Tote trotz Waffenruhe über Neujahr",
-     "p": "DIE ZEIT",
-     "h": 6.8
-    },
-    {
-     "t": "Neujahrs-Waffenruhe: Kiew meldet mindestens sechs tote Zivilisten",
-     "p": "www.dukagjini.com",
-     "h": 8.3
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Was ist bei CDUplus passiert? CDU nimmt Mitgliederportal nach mutmaßlichem Angriff vom Netz",
-   "kategorie": "Politik Deutschland",
-   "score": 16.6,
-   "urgency": "HEUTE",
+   "score": 13.1,
+   "urgency": "WOCHE",
    "sources": 7,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
    "kleinteilig": false,
    "tokens": [
-    "angriff",
-    "cdu",
-    "mitgliede",
-    "mutmaßlic",
-    "ßlichem",
-    "cduplu",
-    "hackerang",
-    "netz"
-   ],
-   "stichworte": [
-    "Angriff",
-    "CDU",
-    "Mitgliedernetz",
-    "mutmaßlichem",
-    "CDUplus"
-   ],
-   "keywords": [
-    "rueckruf_streik_hack"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Was ist bei CDUplus passiert? CDU nimmt Mitgliederportal nach mutmaßlichem Angriff vom Netz",
-     "p": "Nacionale",
-     "h": 3.3
-    },
-    {
-     "t": "Was ist bei CDUplus passiert? CDU nimmt Mitgliederportal nach mutmaßlichem Angriff vom Netz",
-     "p": "Nacionale",
-     "h": 3.3
-    },
-    {
-     "t": "CDUplus nach mutmaßlichem Hackerangriff abgeschaltet",
-     "p": "KarloBag.eu",
-     "h": 3.7
-    },
-    {
-     "t": "CDU: Mitgliedernetz nach mutmaßlichem Hackerangriff abgeschaltet",
-     "p": "spiegel.de",
-     "h": 6.7,
-     "u": "https://www.spiegel.de/politik/deutschland/cdu-mitgliedernetz-nach-mutmasslichem-hackerangriff-abgeschaltet-a-6def5df6-e042-423f-91aa-0c1ca1596b47#ref=rss"
-    },
-    {
-     "t": "CDU meldet Hackerangriff auf \"Mitgliedernetz\"",
-     "p": "dw.com",
-     "h": 6.9,
-     "u": "https://www.dw.com/de/cdu-meldet-hackerangriff-auf-mitgliedernetz/a-80331726?maca=de-rss-de-all-1119-rdf"
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Israel-Gaza-Krieg: Mindestens 14 Tote nach Angriffen Israels in Gaza",
-   "kategorie": "Geopolitik",
-   "score": 11.2,
-   "urgency": "WOCHE",
-   "sources": 4,
-   "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
-   "kleinteilig": false,
-   "tokens": [
-    "angriff",
-    "gaza",
     "tote",
-    "israel",
-    "kreis",
-    "nahost",
-    "israel-ga",
-    "mindesten"
+    "trotz",
+    "sechs",
+    "silvester",
+    "ukraine-k",
+    "mindesten",
+    "meldet",
+    "ukrain"
    ],
    "stichworte": [
-    "Angriffen",
-    "Gaza",
     "Tote",
-    "Israels",
-    "Kreise",
-    "Nahost"
+    "trotz",
+    "sechs",
+    "Silvester-Waffenruhe",
+    "Ukraine-Krieg",
+    "Mindestens"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Israel-Gaza-Krieg: Mindestens 14 Tote nach Angriffen Israels in Gaza",
+     "t": "Brüchige Silvester-Waffenruhe im Ukraine-Krieg beendet",
+     "p": "Yahoo Nachrichten",
+     "h": 7.0
+    },
+    {
+     "t": "Ukraine-Krieg: Mindestens sechs Tote trotz Silvesterwaffenruhe",
      "p": "spiegel.de",
-     "h": 0.6,
-     "u": "https://www.spiegel.de/ausland/israel-gaza-krieg-mindestens-14-tote-nach-angriffen-israels-in-gaza-a-8716be9a-9c9c-4846-abc0-ac8f3f36e4e0#ref=rss"
+     "h": 9.7,
+     "u": "https://www.spiegel.de/ausland/ukraine-krieg-mindestens-sechs-tote-trotz-silvesterwaffenruhe-a-c37793bb-ecd6-4c32-a588-b45df14fc9df#ref=rss"
     },
     {
-     "t": "Kreise: Viele Tote bei neuen Angriffen Israels in Gaza",
-     "p": "Onetz",
-     "h": 2.4
+     "t": "Trotz Silvester-Waffenruhe: Ukraine meldet Tote bei russischen Angriffen",
+     "p": "ZDFheute",
+     "h": 11.2
     },
     {
-     "t": "Nahost: Kreise: Viele Tote bei neuen Angriffen Israels in Gaza",
-     "p": "zeit.de",
-     "h": 2.4,
-     "u": "https://www.zeit.de/news/2027-01/01/bericht-viele-tote-bei-neuen-angriffen-israels-in-gaza"
+     "t": "Feuerpause in der Ukraine: Mindestens sechs Tote trotz Waffenruhe über Neujahr",
+     "p": "DIE ZEIT",
+     "h": 14.1
     },
     {
-     "t": "Krieg in Nahost: Viele Tote bei israelischen Angriffen in Gaza – trotz Waffenruhe",
-     "p": "sueddeutsche.de",
-     "h": 6.2,
-     "u": "https://www.sueddeutsche.de/politik/liveblog-nahost-gaza-tote-israel-luftangriffe-hamas-li.3600447"
+     "t": "Neujahrs-Waffenruhe: Kiew meldet mindestens sechs tote Zivilisten",
+     "p": "www.dukagjini.com",
+     "h": 15.7
     }
    ],
-   "gross": false,
+   "gross": true,
    "passt_zur_reihe": true
   },
   {
    "bereich": "news",
-   "thema": "Die Außenminister von fünf Ländern besuchen den Iran; Trump lehnt die Möglichkeit eines Militärschlags ab.",
+   "thema": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
    "kategorie": "Geopolitik",
-   "score": 10.9,
+   "score": 11.8,
    "urgency": "WOCHE",
-   "sources": 3,
+   "sources": 6,
    "trend": [],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
    "kleinteilig": false,
    "tokens": [
-    "fünf",
-    "außenmini",
-    "inist",
-    "trump",
-    "iran",
-    "lehnt",
-    "ichkeit",
-    "möglichke"
+    "sechs",
+    "kiew",
+    "tote",
+    "waffenruh",
+    "russisch",
+    "meldet",
+    "zivilist",
+    "angriff"
    ],
    "stichworte": [
+    "sechs",
+    "Kiew",
+    "tote",
+    "Waffenruhe",
+    "russischen",
+    "meldet"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Russische Angriffe töten laut Kiew sechs Menschen in der Ukraine während der Neujahrswaffenruhe",
+     "p": "Nacionale",
+     "h": 10.4
+    },
+    {
+     "t": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+     "p": "tagesschau.de",
+     "h": 16.1,
+     "u": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html"
+    },
+    {
+     "t": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+     "p": "tagesschau.de",
+     "h": 16.1,
+     "u": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html"
+    },
+    {
+     "t": "Ukraine-Waffenruhe: Kiew meldet sechs getötete Zivilisten",
+     "p": "AD HOC NEWS",
+     "h": 17.2
+    },
+    {
+     "t": "Ukraine-Waffenruhe: Kiew meldet sechs tote Zivilisten über Silvester",
+     "p": "AD HOC NEWS",
+     "h": 17.4
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Der Iran hat die Außenminister von fünf Ländern zu Gesprächen über die regionale Sicherheit eingeladen.",
+   "kategorie": "Geopolitik",
+   "score": 15.9,
+   "urgency": "HEUTE",
+   "sources": 3,
+   "trend": [
+    "X-Trend: Iran"
+   ],
+   "heikel": null,
+   "kleinteilig": false,
+   "tokens": [
+    "inist",
+    "außenmini",
     "fünf",
+    "iran",
+    "länd",
+    "gespräch",
+    "trump",
+    "sicherhei"
+   ],
+   "stichworte": [
     "Außenminister",
-    "Trump",
+    "fünf",
     "Iran",
-    "lehnt"
+    "Ländern",
+    "Gesprächen"
    ],
    "keywords": [
     "justiz"
@@ -255,19 +198,29 @@
    "neue_entwicklung": false,
    "headlines": [
     {
+     "t": "Der Iran hat die Außenminister von fünf Ländern zu Gesprächen über die regionale Sicherheit eingeladen.",
+     "p": "Vietnam.vn",
+     "h": 2.0
+    },
+    {
+     "t": "Die Außenminister von fünf Ländern treffen im Iran zu Gesprächen ein, um die festgefahrene Situation zu lösen.",
+     "p": "Vietnam.vn",
+     "h": 3.2
+    },
+    {
      "t": "Die Außenminister von fünf Ländern besuchen den Iran; Trump lehnt die Möglichkeit eines Militärschlags ab.",
      "p": "Vietnam.vn",
-     "h": 9.2
+     "h": 16.5
     },
     {
      "t": "Fünf Außenminister planen Vermittlungsreise nach Teheran",
      "p": "Israel Heute",
-     "h": 14.6
+     "h": 22.0
     },
     {
      "t": "Trump hält sich weitere Luftschläge gegen Iran offen… Außenminister aus fünf Nahost-Staaten reisen am 3. nach Iran",
      "p": "재경일보",
-     "h": 15.3
+     "h": 22.7
     }
    ],
    "gross": false,
@@ -275,61 +228,58 @@
   },
   {
    "bereich": "news",
-   "thema": "Kuba: US-Geheimdienste sehen chinesische Hilfe beim Bau von Drohnen",
+   "thema": "Kolumbien: Mindestens 29 Tote bei Armeeangriff auf bewaffnete Gruppe",
    "kategorie": "Geopolitik",
-   "score": 10.7,
+   "score": 11.9,
    "urgency": "WOCHE",
    "sources": 3,
-   "trend": [],
+   "trend": [
+    "X-Trend: Israel"
+   ],
    "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
    "kleinteilig": false,
    "tokens": [
-    "us-geheim",
-    "kuba",
-    "drohnenka",
-    "ausgebaut",
-    "zität",
-    "hilfe",
-    "beim",
-    "esisch"
+    "angriff",
+    "tote",
+    "gaza",
+    "israel",
+    "mindesten",
+    "armeeangr",
+    "grupp",
+    "kolumbi"
    ],
    "stichworte": [
-    "US-Geheimdiensten",
-    "Kuba",
-    "Drohnenkapazitäten",
-    "ausgebaut",
-    "Hilfe"
+    "Angriffen",
+    "Tote",
+    "Gaza",
+    "Israels",
+    "Mindestens",
+    "Armeeangriff"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Kuba: US-Geheimdienste sehen chinesische Hilfe beim Bau von Drohnen",
+     "t": "Kolumbien: Mindestens 29 Tote bei Armeeangriff auf bewaffnete Gruppe",
      "p": "spiegel.de",
-     "h": 0.9,
-     "u": "https://www.spiegel.de/ausland/kuba-us-geheimdienste-sehen-chinesische-hilfe-beim-bau-von-drohnen-a-b6f8ea2c-453a-4798-a05e-3f22ef9948b4#ref=rss"
+     "h": 3.9,
+     "u": "https://www.spiegel.de/ausland/kolumbien-mindestens-29-tote-bei-armeeangriff-auf-bewaffnete-gruppe-a-545fd5bc-bdc7-4387-b0c1-25b7df4ca5d0#ref=rss"
     },
     {
-     "t": "Kuba: Kuba soll laut US-Geheimdiensten Drohnenkapazitäten ausgebaut haben",
-     "p": "zeit.de",
-     "h": 1.8,
-     "u": "https://www.zeit.de/politik/ausland/2027-01/kuba-drohnen-militaer-usa-geheimdienste"
+     "t": "Israel-Gaza-Krieg: Mindestens 14 Tote nach Angriffen Israels in Gaza",
+     "p": "spiegel.de",
+     "h": 7.9,
+     "u": "https://www.spiegel.de/ausland/israel-gaza-krieg-mindestens-14-tote-nach-angriffen-israels-in-gaza-a-8716be9a-9c9c-4846-abc0-ac8f3f36e4e0#ref=rss"
     },
     {
-     "t": "Kuba: Kuba soll laut US-Geheimdiensten Drohnenkapazitäten ausgebaut haben",
-     "p": "DIE ZEIT",
-     "h": 1.8
+     "t": "Bericht: Viele Tote bei neuen Angriffen Israels in Gaza",
+     "p": "Aachener Zeitung",
+     "h": 19.5
     },
     {
-     "t": "Kuba: Kuba soll laut US-Geheimdiensten Drohnenkapazitäten ausgebaut haben",
-     "p": "DIE ZEIT",
-     "h": 1.8
-    },
-    {
-     "t": "USA unter Trump: US-Geheimdienste: Kuba hat Drohnenkapazitäten ausgebaut",
-     "p": "faz.net",
-     "h": 2.4,
-     "u": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-us-geheimdienste-kuba-hat-drohnenkapazitaeten-ausgebaut-faz-19444916.html"
+     "t": "Nahost: Kreise: Viele Tote bei neuen Angriffen Israels in Gaza",
+     "p": "Allgäuer Zeitung",
+     "h": 19.6
     }
    ],
    "gross": false,
@@ -337,182 +287,221 @@
   },
   {
    "bereich": "news",
-   "thema": "Neues Gesetz: Trump verbietet Import chinesischer Autos in die USA",
+   "thema": "Neue Gesetze und Regeln in Europa - Gesetz für \"rauchfreie Generation\" in Großbritannien in Kraft getreten",
    "kategorie": "Geopolitik",
-   "score": 10.7,
-   "urgency": "WOCHE",
-   "sources": 3,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "autos",
-    "chinesisc",
-    "trump",
-    "esisch",
-    "gesetz",
-    "verbietet",
-    "import",
-    "sisch"
-   ],
-   "stichworte": [
-    "Autos",
-    "chinesische",
-    "Trump",
-    "Gesetz",
-    "verbietet"
-   ],
-   "keywords": [
-    "politik"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Neues Gesetz: Trump verbietet Import chinesischer Autos in die USA",
-     "p": "faz.net",
-     "h": 6.5,
-     "u": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/donald-trump-unterzeichnet-gesetz-chinesische-autos-bis-2042-verboten-accg-201819381.html"
-    },
-    {
-     "t": "Donald Trump unterzeichnet Gesetz: Chinesische Autos bis 2042 verboten",
-     "p": "FAZ",
-     "h": 6.5
-    },
-    {
-     "t": "Trump verhängt neue Zölle und verbietet chinesische Autos",
-     "p": "Oberösterreichische Nachrichten",
-     "h": 7.0
-    },
-    {
-     "t": "Trump setzt Importverbot für chinesische Autos in Kraft",
-     "p": "tagesschau.de",
-     "h": 35.3,
-     "u": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html"
-    }
-   ],
-   "gross": false,
-   "passt_zur_reihe": true
-  },
-  {
-   "bereich": "news",
-   "thema": "Interne Plattform - Missbräuchliche Nutzung? CDU schaltet Portal nach immer gleicher Kritik an Merz vorerst ab",
-   "kategorie": "Politik Deutschland",
-   "score": 15.8,
-   "urgency": "HEUTE",
-   "sources": 5,
-   "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
-   "kleinteilig": false,
-   "tokens": [
-    "cdu",
-    "portal",
-    "merz",
-    "schaltet",
-    "plattform",
-    "intern",
-    "chlich",
-    "kritik"
-   ],
-   "stichworte": [
-    "CDU",
-    "Portal",
-    "Merz",
-    "schaltet",
-    "Plattform",
-    "Interne"
-   ],
-   "keywords": [
-    "rueckruf_streik_hack"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Interne Plattform - Missbräuchliche Nutzung? CDU schaltet Portal nach immer gleicher Kritik an Merz vorerst ab",
-     "p": "Deutschlandfunk",
-     "h": 1.1
-    },
-    {
-     "t": "Interne Plattform - Missbräuchliche Nutzung? CDU schaltet Portal nach immer gleicher Kritik an Merz vorerst ab",
-     "p": "Deutschlandfunk",
-     "h": 1.1
-    },
-    {
-     "t": "Interne Plattform - Missbräuchliche Nutzung? CDU schaltet Portal nach immer gleicher Kritik an Merz vorerst ab",
-     "p": "Deutschlandfunk",
-     "h": 1.1
-    },
-    {
-     "t": "Plattform „CDU plus“ offenbar gehackt und mit Merz-Kritik übersät",
-     "p": "Schwarzwälder Bote",
-     "h": 6.4
-    },
-    {
-     "t": "Deutschland Liveblog: CDU geht von Cyberangriff auf internes Portal aus",
-     "p": "faz.net",
-     "h": 7.4,
-     "u": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-internes-cdu-portal-offline-partei-geht-von-angriff-aus-faz-110093143.html"
-    }
-   ],
-   "gross": false,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Vierschanzentournee: Windchaos beim Neujahrsspringen, Wellinger setzt Hoffnungszeichen",
-   "kategorie": "Wirtschaft",
-   "score": 12.9,
+   "score": 10.9,
    "urgency": "WOCHE",
    "sources": 4,
    "trend": [],
    "heikel": null,
    "kleinteilig": false,
    "tokens": [
-    "beim",
-    "pring",
-    "neujahrss",
-    "welling",
-    "tourne",
-    "hoffnungs",
-    "vierschan",
-    "zeich"
+    "generatio",
+    "großbrita",
+    "tanni",
+    "kraft",
+    "getret",
+    "rauchfrei",
+    "führt",
+    "zweitägig"
    ],
    "stichworte": [
-    "beim",
-    "Neujahrsspringen",
-    "Wellinger",
-    "Hoffnungszeichen"
+    "Generation",
+    "Großbritannien",
+    "Kraft",
+    "getreten",
+    "rauchfreie"
    ],
-   "keywords": [
-    "zahlen"
-   ],
+   "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "Vierschanzentournee: Windchaos beim Neujahrsspringen, Wellinger setzt Hoffnungszeichen",
-     "p": "spiegel.de",
-     "h": 2.6,
-     "u": "https://www.spiegel.de/sport/wintersport/skispringen-windchaos-beim-neujahrsspringen-wellinger-setzt-hoffnungszeichen-a-d126dc23-03dc-43b0-be23-abde1c807dc4#ref=rss"
+     "t": "Zweitägige Waffenruhe im Ukraine-Krieg in Kraft getreten",
+     "p": "VOL.AT",
+     "h": 5.3
     },
     {
-     "t": "„Mich freut das unheimlich für ihn“ – Wellinger beim Neujahrsspringen mit Lichtblick",
-     "p": "WELT",
-     "h": 3.6
+     "t": "Neue Gesetze und Regeln in Europa - Gesetz für \"rauchfreie Generation\" in Großbritannien in Kraft getreten",
+     "p": "Deutschlandfunk",
+     "h": 5.5
     },
     {
-     "t": "Vierschanzentournee: Hoffnungsschimmer der DSV-Adler beim Windlotto in Garmisch",
-     "p": "sportschau.de",
-     "h": 4.1,
-     "u": "https://www.sportschau.de/wintersport/skispringen/hoffnungsschimmer-der-dsv-adler-beim-windlotto-in-garmisch,vierschanzentournee-weltcup-garmisch-partenkirchen-maenner-100.html"
-    },
-    {
-     "t": "Neujahrsspringen abgebrochen: Wellinger überrascht im Kampf gegen Wind, Außenseiter gewinnt",
+     "t": "Für \"rauchfreie Generation\": Großbritannien führt neues Tabak-Verkaufsverbot ein",
      "p": "n-tv.de",
-     "h": 4.7,
-     "u": "https://www.n-tv.de/sport/Wintersport/Wellinger-ueberrascht-im-Kampf-gegen-Wind-Aussenseiter-gewinnt-id31694120.html"
+     "h": 14.8,
+     "u": "https://www.n-tv.de/wirtschaft/Grossbritannien-fuehrt-neues-Tabak-Verkaufsverbot-ein-id31693869.html"
+    },
+    {
+     "t": "Business-Ticker: Großbritannien führt Generationen-Verkaufsverbot für Tabakwaren ein",
+     "p": "faz.net",
+     "h": 16.3,
+     "u": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-grossbritannien-fuehrt-generationen-verkaufsverbot-fuer-tabakwaren-ein-faz-200452404.html"
     }
    ],
    "gross": false,
-   "passt_zur_reihe": false
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Neue Angriffe im Gazastreifen trotz geltender Waffenruhe",
+   "kategorie": "Geopolitik",
+   "score": 10.9,
+   "urgency": "WOCHE",
+   "sources": 3,
+   "trend": [
+    "X-Trend: Israel"
+   ],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "kleinteilig": false,
+   "tokens": [
+    "treif",
+    "trotz",
+    "gazastrei",
+    "waffenruh",
+    "angriff",
+    "israel",
+    "geltend",
+    "eisenkot"
+   ],
+   "stichworte": [
+    "trotz",
+    "Gazastreifen",
+    "Waffenruhe",
+    "Angriffe",
+    "Israel"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Neue Angriffe im Gazastreifen trotz geltender Waffenruhe",
+     "p": "Dosya Haber",
+     "h": 11.6
+    },
+    {
+     "t": "Kein Kurswechsel unter Eisenkot: Israel tötet trotz Waffenruhe etliche Menschen im Gazastreifen",
+     "p": "n-tv.de",
+     "h": 11.8
+    },
+    {
+     "t": "Nahost-Konflikt: Israels Angriffe im Gazastreifen gehen trotz Waffenruhe weiter",
+     "p": "TAG24",
+     "h": 19.3
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Iran-Krieg: Trump ordnet nach Angriffen auf Kuba neue Offensive an",
+   "kategorie": "Geopolitik",
+   "score": 10.7,
+   "urgency": "WOCHE",
+   "sources": 3,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "kleinteilig": false,
+   "tokens": [
+    "angriff",
+    "kuba",
+    "trump",
+    "ordnet",
+    "offensiv",
+    "iran-krie",
+    "wegzug",
+    "castro-fa"
+   ],
+   "stichworte": [
+    "Angriff",
+    "Kuba",
+    "Trump",
+    "ordnet",
+    "Offensive",
+    "Iran-Krieg"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Iran-Krieg: Trump ordnet nach Angriffen auf Kuba neue Offensive an",
+     "p": "AD HOC NEWS",
+     "h": 0.2
+    },
+    {
+     "t": "US-Militärangriff auf Kuba: Trump rechnet nach Angriff mit Wegzug der Castro-Familie aus Kuba",
+     "p": "DIE ZEIT",
+     "h": 19.0
+    },
+    {
+     "t": "Angriff auf Kuba: Trump findet immer einen Schuldigen, er selbst ist es nie",
+     "p": "faz.net",
+     "h": 19.4,
+     "u": "https://www.faz.net/aktuell/politik/usa-unter-trump/kommentar-wer-glaubt-trump-noch-seine-geschichten-201813702.html"
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Ukraine-Krieg: Neujahrs-Waffenruhe endet - beide Parteien verstießen gegen Abmachungen",
+   "kategorie": "Geopolitik",
+   "score": 10.5,
+   "urgency": "WOCHE",
+   "sources": 5,
+   "trend": [],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "kleinteilig": false,
+   "tokens": [
+    "ukraine-k",
+    "endet",
+    "neujahrs-",
+    "ukrain",
+    "abmachung",
+    "verstieß",
+    "chung",
+    "beide"
+   ],
+   "stichworte": [
+    "Ukraine-Krieg",
+    "endet",
+    "Neujahrs-Waffenruhe",
+    "Ukraine",
+    "Abmachungen",
+    "verstießen"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "Ukraine-Krieg: Neujahrs-Waffenruhe endet - beide Parteien verstießen gegen Abmachungen",
+     "p": "TAG24",
+     "h": 7.2
+    },
+    {
+     "t": "Neujahrs-Waffenruhe in der Ukraine endet",
+     "p": "Nau.ch",
+     "h": 7.2
+    },
+    {
+     "t": "Ukraine-Krieg: Neujahrs-Waffenruhe in der Ukraine endet",
+     "p": "News.de",
+     "h": 7.3
+    },
+    {
+     "t": "Ukraine-Krieg - Waffenruhe zum Jahreswechsel endet am Abend",
+     "p": "Deutschlandfunk",
+     "h": 10.8
+    },
+    {
+     "t": "Ukraine-Krieg aktuell: Neujahrs-Waffenruhe wankt nach Drohnenangriffen und Vorwürfen",
+     "p": "Merkur.de",
+     "h": 22.3
+    }
+   ],
+   "gross": false,
+   "passt_zur_reihe": true
   }
  ]
 }
