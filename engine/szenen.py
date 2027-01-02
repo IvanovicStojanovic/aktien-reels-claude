@@ -199,6 +199,36 @@ def text(a, x, p, u, al, dy=150, ab=.5, z=48):
         an.name(a, x["text"], (p[0], p[1] + dy), al * ease((u - ab) / .25), "mitte", z)
 
 
+def auseinander(K, liste):
+    """Zwei Figuren an nahen Orten rücken zur Seite, damit keine die andere oder deren Namen verdeckt."""
+    for x in liste:
+        x["_schub"] = 0.0
+    paar = [x for x in liste if x["art"] in ("figur", "atom") and x.get("modus") != "test"]
+    if len(paar) == 2:
+        (p, _), (q, _) = (eins(K, v3(*mitte(x), 1.0005)) for x in paar)
+        fehlt = 330 - abs(p[0] - q[0])
+        if fehlt > 0 and abs(p[1] - q[1]) < 330:
+            links = 1 if p[0] <= q[0] else -1
+            paar[0]["_schub"], paar[1]["_schub"] = -links * fehlt / 2, links * fehlt / 2
+
+
+def versetzt(p, x):
+    """Platz der Figur; ist sie verschoben, zeigt eine Linie auf den wirklichen Ort."""
+    if not x.get("_schub"):
+        return p
+    q = p + (x["_schub"], 0)
+    x["_linie"] = np.linspace(p, q, 5)
+    return q
+
+
+def hinweis(a, x, al):
+    """Punkt am wirklichen Ort und Linie zur verschobenen Figur."""
+    if x.get("_schub"):
+        band(a, x["_linie"], np.ones(5, bool), (255, 196, 60), 6, al)
+        cv2.circle(a, tuple(np.int32(x["_linie"][0]).tolist()), 12, (20, 22, 30), -1, cv2.LINE_AA)
+        cv2.circle(a, tuple(np.int32(x["_linie"][0]).tolist()), 8, (255, 196, 60), -1, cv2.LINE_AA)
+
+
 def steht(a, name, p, px, v, al=1.0, t=0.0):
     """Figur wächst federnd aus dem Ort; der Fuß bleibt am Ort."""
     if v <= 0:
@@ -829,7 +859,7 @@ def atom(a, L, K, x, u, al, t):
     p, da = eins(K, v3(*o, 1.0005))
     if not da:
         return None
-    px = gross(K)
+    p, px = versetzt(p, x), gross(K) * (.8 if x.get("_schub") else 1)
     if modus == "test":
         v = u - .5
         for i in range(3):
@@ -841,6 +871,7 @@ def atom(a, L, K, x, u, al, t):
         wellen(L, K, o, 2.6, u, al, GELB, 3, 2.1, 5)
 
     def danach(a):
+        hinweis(a, x, al)
         if modus == "test":
             v = u - .5
             steht(a, "bunker", p, px * 1.3, u, al)
@@ -1069,9 +1100,11 @@ def figur(a, L, K, x, u, al, t):
     if not da:
         return None
     wellen(L, K, o, 3, u, al * .8, WARM, 2, 2)
-    px = gross(K) * (1.65 if n == 1 else 1.05)
+    p = versetzt(p, x)
+    px = gross(K) * (1.25 if x.get("_schub") else 1.65 if n == 1 else 1.05)
 
     def danach(a):
+        hinweis(a, x, al)
         for i in range(n):
             q = p + ((i - (n - 1) / 2) * px * .9, 0)
             if x["figur"] == "hammer" and u > .6:   # schlägt auf
