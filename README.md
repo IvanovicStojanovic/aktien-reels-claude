@@ -49,7 +49,7 @@ GitHub Actions: privat 2.000 Minuten im Monat gratis. Der Scout alle 30 Minuten 
   `anleitungen/stil-geopolitik.md`). `check.py` verlangt genug Animationen und Belege für alles Militärische (`animationen`). Ausnahmen: `stil_je_reihe`.
 - **Weitere Stile**: `blau` = Zeitungsseite in Blau, freie Videos laufen im Hintergrund und im Fotorahmen (`engine/ausgabe.py`,
   Feld `film` je Satz); klappt er nicht, folgt `v5`. `v5` = Regie mit kurzen Einstellungen, großen Fotos und Farbe je Reihe (`engine/regie.py`,
-  optional `foto` je Satz), `v4` = Globus als Bühne (`engine/globus.py`, Karten und Flaggen in `assets/globus/`),
+  optional `foto` je Satz), `v4` = Globus als Bühne (`engine/globus.py`, Karten und Flaggen in `assets/globus/`, 3D-Figuren in `assets/figuren/`),
   `v3` = Fotos bildfüllend, `v2` = Tafeln. Kann ein Stil eine Szene nicht zeigen, wird automatisch der nächstältere genommen.
   Töne und Musik bewusst ohne Rauschen (kein Wischen, Klicken, Zischen).
 - **Titelbild** (`config.json` → `titelbild`, `engine/titelbild.py`): eigenes Bild statt Standbild aus dem Video, beschrieben im
