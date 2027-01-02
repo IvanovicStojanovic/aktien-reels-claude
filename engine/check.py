@@ -260,6 +260,32 @@ def muster_lint(item):
     return errs
 
 
+def auflage_lint(item):
+    """Zweite Auflage (Feld auflage_von): nur einmal je Original, neuer Einstieg, normales Reel (Ivan, 02.01.2027)."""
+    von = item.get("auflage_von")
+    if not von:
+        return []
+    from plan import auflagen
+    try:
+        with open(os.path.join(ROOT, "done", os.path.basename(str(von)) + ".json"), encoding="utf-8") as f:
+            original = json.load(f)
+    except (OSError, ValueError):
+        return [f"Zweite Auflage: Original '{von}' gibt es nicht in done/"]
+    errs = []
+    if original.get("auflage_von"):
+        errs.append("Zweite Auflage: Das Original ist selbst schon eine zweite Auflage")
+    if von in auflagen(ohne=item["id"]):
+        errs.append(f"Zweite Auflage: Zu '{von}' gibt es schon eine")
+    if item.get("urgency") == "EIL":
+        errs.append("Zweite Auflage: zählt als normales Reel, urgency HEUTE statt EIL")
+
+    def einstieg(i):
+        return ((i["spec"].get("scenes") or [{}])[0].get("beats") or [{}])[0].get("say", "").strip().lower()
+    if einstieg(item) == einstieg(original):
+        errs.append("Zweite Auflage: Der erste Satz muss anders sein als im Original")
+    return errs
+
+
 def folgen_lint(item):
     """Letzter gesprochener Satz lädt zum Folgen ein, davor steht die Schlussfrage (Ivan, 29.12.2026)."""
     beats = [b.get("say", "") for sc in item["spec"].get("scenes", [])[-1:] for b in sc.get("beats") or []]
@@ -376,6 +402,7 @@ def run(item):
         errors += sprech_lint(item["spec"])
     else:
         warns += sprech_lint(item["spec"])
+    errors += auflage_lint(item)
     if item["id"][:10] >= (cfg.get("muster") or {}).get("ab", "9999"):
         errors += quellen_lint(item) + muster_lint(item)
     if item["id"][:10] >= (cfg.get("muster") or {}).get("folgen_ab", "9999"):

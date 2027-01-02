@@ -2,7 +2,7 @@
 """Lern-Kreislauf, Teil 1: Zahlen der eigenen Reels holen (Workflow "Lernen", kostet keine Tokens).
 
 Fuer jeden geposteten Auftrag (done/*.json) werden die Zahlen zweimal festgehalten:
-nach 24 Stunden ("h24") und nach 7 Tagen ("d7"). Dazu einmal pro Tag die Followerzahl.
+nach 6 Stunden ("h6", früher Hinweis für die zweite Auflage), 24 Stunden ("h24") und 7 Tagen ("d7"). Dazu einmal pro Tag die Followerzahl.
 Ergebnis: state/tracker.json (vollstaendig) und state/tracker.csv (zum Anschauen).
 
 Braucht die Berechtigung instagram_manage_insights.
@@ -26,7 +26,8 @@ TRACKER = os.path.join(ROOT, "state", "tracker.json")
 FOLLOWER = os.path.join(ROOT, "state", "follower.json")
 METRICS = ["views", "reach", "likes", "comments", "saved", "shares", "total_interactions",
            "ig_reels_avg_watch_time", "ig_reels_video_view_total_time"]
-STAGES = (("h24", timedelta(hours=24)), ("d7", timedelta(days=7)))
+STAGES = (("h6", timedelta(hours=6)), ("h24", timedelta(hours=24)), ("d7", timedelta(days=7)))
+STUFE = {"h6": "6 Stunden", "h24": "24 Stunden", "d7": "7 Tagen"}
 WOCHENTAGE = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
 
 
@@ -136,6 +137,8 @@ def main():
             for stage, after in STAGES:
                 if p.get(stage) or age < after:
                     continue
+                if stage == "h6" and age >= timedelta(hours=24):
+                    continue  # zu spät für den Zwischenstand, h24 reicht
                 m = fetch_metrics(p["media_id"])
                 if m.get("_permalink") and not p.get("permalink"):
                     p["permalink"] = m["_permalink"]
@@ -144,7 +147,7 @@ def main():
                 m["abgerufen"] = now.isoformat(timespec="minutes")
                 p[stage] = m
                 neu += 1
-                note(f"📊 {p['id']} nach {'24 Stunden' if stage == 'h24' else '7 Tagen'}: "
+                note(f"📊 {p['id']} nach {STUFE[stage]}: "
                      f"{m.get('views')} Aufrufe, {m.get('reach')} erreicht, {m.get('saved')} gespeichert, "
                      f"{m.get('shares')} geteilt")
 

@@ -51,6 +51,7 @@ jobs:
         run: |
           mkdir -p proben/stil
           for d in out/UNGEPRUEFT-*; do
+            [ -d "$d" ] || continue  # keine neue Probe in diesem Push
             n=$(basename "$d" | sed 's/^UNGEPRUEFT-//')
             ffmpeg -y -loglevel error -i "$d/reel.mp4" -c:v libx264 -preset slow -crf 24 -c:a copy -movflags +faststart "proben/stil/$n.mp4"
             for b in reel_bogen reel_titelbild; do cp "$d/$b.jpg" "proben/stil/${n}_$b.jpg" 2>/dev/null || true; done
