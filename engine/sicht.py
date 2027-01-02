@@ -41,6 +41,10 @@ def offen():
         print(f"Cover: {cover if os.path.exists(cover) else 'fehlt (Instagram nimmt dann ein beliebiges Bild)'}")
         if item.get("titelbild_datei"):
             print(f"Eigenes Titelbild (wird gepostet): {os.path.join(ROOT, item['titelbild_datei'])}")
+        exp = item.get("experiment") or {}
+        if exp:
+            print(f"Experiment: {exp.get('dimension')} = {exp.get('variante')}, gerendert in Stil {item.get('stil_benutzt')}"
+                  + (" (NICHT umgesetzt, Ersatzstil)" if exp.get("umgesetzt") is False else ""))
         w = item["technik"].get("werte", {})
         print(f"Technik: {w.get('dauer')} s, {w.get('lautheit_lufs')} LUFS, Hinweise: {item['technik'].get('hinweise') or 'keine'}")
         for r in item.get("medien", []):

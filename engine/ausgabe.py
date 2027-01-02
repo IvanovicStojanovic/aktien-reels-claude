@@ -225,6 +225,8 @@ class Grund:
 
 # ----------------------------------------------------------------- Seiten
 class Ausgabe:
+    wechsel = ""    # "" = Kamera fährt zur nächsten Seite, "zoom" und "stapel" sind Varianten zum Ausprobieren
+
     def __init__(self, spec, beats, total, audio=None):
         self.total, self.sfx = total, [(0.0, "tief")]
         self.sz = []
@@ -264,6 +266,7 @@ class Ausgabe:
         name = (q.get("schild") or {}).get("text", "")
         art = "frage" if sc["type"] == "question" else "zahl" if q.get("zahl") else "zitat" if zitat(sc, w) else "foto"
         s["art"] = art
+        s["folgen"] = art == "frage" and any(nur_wort(x) in ("folg", "folgt") for _, x in w)
         gross = [k for k, (_, x) in enumerate(w) if k and x[:1].isupper() and len(nur_wort(x)) > 3]
         k = max(gross or range(len(w)), key=lambda k: len(w[k][1]))
         haupt = w[k][1]
@@ -282,7 +285,9 @@ class Ausgabe:
         def dazu(im, x, y, rot, von, wie, tiefe=1.0):
             im, laufend = im if isinstance(im, tuple) else (im, None)
             o.append({"film": laufend, "im": im, "x": x, "y": y, "rot": rot, "von": von, "wie": wie, "t": tiefe})
-        y0, unten, smax = 1150, 1590, 144
+        # Der Text endet über der Quellenzeile, auch wenn sie mit Bildnachweisen drei und mehr Zeilen hat.
+        tief = 1664 - (s["quelle"].shape[0] if s["quelle"] is not None else 0)
+        y0, unten, smax = 1150, min(1590, tief), 144
         if art == "zahl":
             z = str(q["zahl"])
             gr = 380
@@ -308,11 +313,11 @@ class Ausgabe:
             dazu(anfuehrung(), 190, 600, -4, an + .15, "druck")
             davor = [x for x in w if x[0] < von - .05]
             danach = w[len(davor) + len(text.split()):]
-            s["block"] = bloecke(davor, wichtig, 1310, 1535, 96)
+            s["block"] = bloecke(davor, wichtig, 1310, min(1535, tief), 96)
             if len(danach) > 1:  # nach dem Zitat geht der Satz weiter
                 if s["block"]:
                     s["block"][-1]["bis"] = danach[0][0] - .06
-                s["block"] += bloecke(danach, wichtig, 1310, 1535, 96)
+                s["block"] += bloecke(danach, wichtig, 1310, min(1535, tief), 96)
             if name:
                 dazu(schild(name, unter), 330, 850, 0, an + .3, "wisch", 1.08)
             return
@@ -337,8 +342,12 @@ class Ausgabe:
             im = schild(name, unter)
             dazu(im, 40 + im.shape[1] / 2, 1035, 0, s["von"] + (.25 if n else 0), "wisch", 1.08)
             y0 = 1185
-        # Der erste Satz steht schon im ersten Bild.
-        s["block"] = bloecke([(-1.0, x) for _, x in w] if n == 0 else w, wichtig, y0, unten, smax)
+        s["block"] = bloecke(w, wichtig, y0, unten, smax)
+        if n == 0 and s["block"]:  # Der Anfang des ersten Satzes steht schon im ersten Bild, der Rest kommt mit der Stimme.
+            erster = s["block"][0]
+            erster["von"] = -1.0
+            for wo in erster["w"]:
+                wo["von"] = -1.0
         if n:
             self.sfx.append((s["von"], "plopp"))
 
@@ -349,6 +358,8 @@ class Ausgabe:
         q = weich((t - s["von"] + FAHRT * .5) / FAHRT) if i else 1.0
         if q >= 1:
             a = self._seite_zeichnen(s, t, 0, 0)
+        elif self.wechsel:
+            a = getattr(self, "_" + self.wechsel)(self._seite_zeichnen(self.s[i - 1], t, 0, 0), self._seite_zeichnen(s, t, 0, 0), q, i)
         else:  # Kamera fährt: alte Seite hinaus, neue herein
             v = self.s[i - 1]
             dx, dy = s["x"] - v["x"], s["y"] - v["y"]
@@ -371,6 +382,41 @@ class Ausgabe:
                 a = cv2.blur(a, (n, 1) if dx else (1, n))
         self._kopf(a, s, t)
         return a
+
+    @staticmethod
+    def _zoom(alt, neu, q, i):
+        """Die Kamera stürzt in die alte Seite hinein, dahinter öffnet sich die neue."""
+        def nah(im, k, dreh):
+            M = cv2.getRotationMatrix2D((W / 2, 645), dreh, k)
+            return cv2.warpAffine(im, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+        r = 1 if i % 2 else -1
+        a = nah(alt, 1 + 3.2 * q * q, 9 * q * r)
+        b = nah(neu, .55 + .45 * q, -7 * (1 - q) * r)
+        al = weich((q - .3) / .4)
+        a = cv2.addWeighted(a, 1 - al, b, al, 0)
+        blitz = int(70 * math.exp(-((q - .5) / .12) ** 2))
+        return cv2.add(a, np.full_like(a, 1) * np.array([blitz // 3, blitz // 2, blitz], np.uint8)) if blitz else a
+
+    @staticmethod
+    def _stapel(alt, neu, q, i):
+        """Die neue Seite fällt wie ein Blatt auf den Stapel, die alte rutscht nach hinten."""
+        r = 1 if i % 2 else -1
+        M = cv2.getRotationMatrix2D((W / 2, H / 2), -5 * q * r, 1 - .16 * q)
+        a = cv2.warpAffine(alt, M, (W, H), flags=cv2.INTER_LINEAR, borderValue=TIEF)
+        a = cv2.convertScaleAbs(a, alpha=1 - .6 * q)
+        M = cv2.getRotationMatrix2D((W / 2, H / 2), 16 * (1 - q) * r, 1 + .25 * (1 - q))
+        M[0, 2] += (1 - q) * 500 * r
+        M[1, 2] -= (1 - q) * H * 1.15
+        blatt = neu.copy()
+        rand = int(26 * min(1, (1 - q) * 6))     # Papierrand, der beim Aufliegen verschwindet
+        if rand:
+            cv2.rectangle(blatt, (0, 0), (W - 1, H - 1), PAPIER, rand * 2)
+        maske = cv2.warpAffine(np.full((H, W), 255, np.uint8), M, (W, H), flags=cv2.INTER_LINEAR)
+        dunkel = cv2.GaussianBlur(cv2.warpAffine(maske, np.float32([[1, 0, 0], [0, 1, 40]]), (W, H)), (0, 0), 30)
+        a = cv2.multiply(a, cv2.cvtColor(255 - (dunkel * .6).astype(np.uint8), cv2.COLOR_GRAY2RGB), scale=1 / 255)
+        b = cv2.warpAffine(blatt, M, (W, H), flags=cv2.INTER_LINEAR)
+        m = cv2.cvtColor(maske, cv2.COLOR_GRAY2RGB)
+        return cv2.add(cv2.multiply(a, 255 - m, scale=1 / 255), cv2.multiply(b, m, scale=1 / 255))
 
     def _seite_zeichnen(self, s, t, ox, oy):
         u = t - s["von"]
@@ -419,7 +465,7 @@ class Ausgabe:
             ende = min(max(x["von"] for b in s["block"] for x in b["w"]) + .4, self.total - 1.5)
             v = t - ende
             if v > 0:
-                text = "Schreib es in die Kommentare"
+                text = "+ Jetzt folgen" if s["folgen"] else "Schreib es in die Kommentare"
                 im = eingabe(text[:int(len(text) * klemm((v - .15) / .7))] + ("|" if int(t * 3) % 2 else ""))
                 hoch = s["quelle"].shape[0] if s["quelle"] is not None else 0
                 self._setzen(a, im, W / 2 + ox, 1590 - hoch + oy, 0, .7 + .3 * feder(v / .3), klemm(v / .1))

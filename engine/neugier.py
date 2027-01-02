@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
 """Neugier: bewusst andere Stile ausprobieren und auswerten, was davon besser ankommt.
 
-Ein Anteil der Reels (Einstellung "neugier" in config.json) ist ein Experiment. Pro Experiment
-wird genau EINE Sache anders gemacht (z. B. Hook-Art oder Laenge), alles andere bleibt Standard.
-Der Anteil sinkt mit der Zahl der Posts, geht aber nie unter anteil_min.
+40 % der Reels sind ein Experiment (Ivan, 29.12.2026), und man muss es sehen. Seit dem 02.01.2027 steht der Globus-Stil
+fest, Look und Animation pausieren deshalb in config.json, variiert wird die Erzählweise. Eilmeldungen zählen nicht mit.
+Es gilt eine feste Quote über die geposteten Reels, kein Zufall. Pro Experiment ist genau EINE Sache anders.
 
   python3 engine/neugier.py vorschlag [--id <reel-id>]   -> JSON fuer den Gehirn-Lauf
   python3 engine/neugier.py auswertung                   -> state/experimente.md
 
-Der Gehirn-Lauf schreibt das Ergebnis von "vorschlag" als item["experiment"] in den Auftrag
-(oder null, wenn dieses Reel kein Experiment ist) und setzt die Variante im Skript um.
+Der Gehirn-Lauf schreibt das Ergebnis von "vorschlag" als item["experiment"] in den Auftrag (oder null).
+Look und Animation setzt engine/produce.py selbst um. Fehlt ein fälliges Experiment im Auftrag, ergänzt es
+produce.py (Funktion umsetzen). Ausschalten für ein einzelnes Reel: "experiment_aus": true im Auftrag.
 """
 import hashlib
 import json
@@ -23,7 +24,7 @@ sys.path.insert(0, HERE)
 from historie import load_json  # noqa: E402
 
 STANDARD = {
-    "anteil_start": 0.4, "anteil_min": 0.2, "posts_bis_min": 40, "min_posts_pro_variante": 3,
+    "anteil_start": 0.4, "anteil_min": 0.4, "posts_bis_min": 40, "ab": "2026-12-30", "min_posts_pro_variante": 3,
     "dimensionen": {},
 }
 
@@ -51,12 +52,18 @@ def anteil(c, n):
     return c["anteil_start"] - (c["anteil_start"] - c["anteil_min"]) * n / c["posts_bis_min"]
 
 
+def gemacht(item):
+    """Experiment eines Auftrags, wenn es im Video auch wirklich umgesetzt wurde."""
+    exp = item.get("experiment") or {}
+    return {} if exp.get("umgesetzt") is False else exp
+
+
 def zaehle(c):
     """Wie oft wurde jede Variante schon gepostet (inklusive Standard-Posts als Standardvariante)?"""
     import glob
     cnt = {d: {v: 0 for v in spec["varianten"]} for d, spec in c["dimensionen"].items()}
     for f in glob.glob(os.path.join(ROOT, "done", "*.json")):
-        exp = load_json(f, {}).get("experiment") or {}
+        exp = gemacht(load_json(f, {}))
         for d, spec in c["dimensionen"].items():
             v = exp.get("variante") if exp.get("dimension") == d else spec["standard"]
             if v in cnt[d]:
@@ -64,34 +71,73 @@ def zaehle(c):
     return cnt
 
 
+def stand(c, ohne=""):
+    """(Reels, sichtbare Experimente) seit dem Start der Quote."""
+    import glob
+    items = [load_json(f, {}) for f in glob.glob(os.path.join(ROOT, "done", "*.json"))
+             if os.path.basename(f)[:10] >= c["ab"] and os.path.basename(f) != ohne + ".json"]
+    items = [i for i in items if i.get("urgency") != "EIL"]
+    sichtbar = [i for i in items if (c["dimensionen"].get(gemacht(i).get("dimension")) or {}).get("sichtbar")]
+    return len(items), len(sichtbar)
+
+
 def zufall(key):
     """Reproduzierbarer Wert 0..1 aus der Reel-ID (gleicher Auftrag = gleiche Entscheidung)."""
     return int(hashlib.sha256(key.encode()).hexdigest()[:8], 16) / 0xFFFFFFFF
 
 
-def vorschlag(reel_id):
-    c = cfg()
-    n = gepostet_anzahl()
-    a = anteil(c, n)
-    out = {"anteil": round(a, 2), "posts_bisher": n}
-    if not c["dimensionen"] or zufall("ja:" + reel_id) >= a:
-        out["experiment"] = None
-        out["hinweis"] = "Kein Experiment: Standard nach state/lessons.md umsetzen."
-        return out
-    cnt = zaehle(c)
-    # Am wenigsten getestete Nicht-Standard-Variante zuerst; Gleichstand per Reel-ID aufloesen.
-    kandidaten = []
-    for d, spec in c["dimensionen"].items():
+def waehle(c, reel_id, nur_technik=False):
+    """Nächste Variante: erst alle sichtbaren reihum, bis jede oft genug lief, dann die am wenigsten getestete."""
+    cnt, kandidaten = zaehle(c), []
+    for nr, (d, spec) in enumerate(c["dimensionen"].items()):
+        if spec.get("pausiert") or (nur_technik and not spec.get("technik")):
+            continue
+        dran = sum(n for v, n in cnt[d].items() if v != spec["standard"])
         for v in spec["varianten"]:
             if v != spec["standard"]:
-                kandidaten.append((cnt[d][v], zufall(f"{reel_id}:{d}:{v}"), d, v))
-    _, _, d, v = min(kandidaten)
-    spec = c["dimensionen"][d]
-    out["experiment"] = {"dimension": d, "variante": v, "standard": spec["standard"],
-                         "anleitung": spec["varianten"][v]}
-    out["hinweis"] = ("Experiment: NUR diese eine Sache anders machen, alles andere wie Standard. "
-                      "Fakten- und Qualitätsregeln gelten unverändert. Feld 'experiment' in den Auftrag übernehmen.")
+                neu = spec.get("sichtbar") and cnt[d][v] < c["min_posts_pro_variante"]
+                kandidaten.append((not neu, dran, cnt[d][v], nr, zufall(f"{reel_id}:{d}:{v}"), d, v))
+    if not kandidaten:
+        return None
+    d, v = min(kandidaten)[-2:]
+    return {"dimension": d, "variante": v, "standard": c["dimensionen"][d]["standard"], "anleitung": c["dimensionen"][d]["varianten"][v]}
+
+
+def faellig(c, reel_id=""):
+    n, e = stand(c, reel_id)
+    return e + 1e-9 < anteil(c, gepostet_anzahl()) * (n + 1)
+
+
+def vorschlag(reel_id):
+    c = cfg()
+    n, e = stand(c, reel_id)
+    out = {"anteil": round(anteil(c, gepostet_anzahl()), 2), "seit": c["ab"], "reels": n, "experimente": e}
+    out["experiment"] = waehle(c, reel_id) if faellig(c, reel_id) else None
+    if out["experiment"] is None:
+        out["hinweis"] = "Kein Experiment: Standard nach state/lessons.md umsetzen."
+        return out
+    out["hinweis"] = ("Experiment: NUR diese eine Sache anders machen, alles andere wie Standard. Fakten- und "
+                      "Qualitätsregeln und das Erfolgsmuster gelten unverändert. Feld 'experiment' in den Auftrag übernehmen. Bei einer Eilmeldung stattdessen null.")
+    if c["dimensionen"][out["experiment"]["dimension"]].get("technik"):
+        out["hinweis"] += (" Look und Animation setzt der Code um. Je Satz die Felder wie im Stil blau angeben "
+                           "(foto, film, schild, zahl, wichtig), auch in der Reihe welt.")
     return out
+
+
+def umsetzen(item, stil):
+    """(Stil, Seitenwechsel) fürs Rendern. Trägt ein fälliges Experiment nach, wenn es im Auftrag fehlt."""
+    c = cfg()
+    if not item.get("experiment") and not item.get("experiment_aus") and not item.get("stil") and item.get("urgency") != "EIL" and item["id"][:10] >= c["ab"] and faellig(c, item["id"]):
+        exp = waehle(c, item["id"], nur_technik=True)
+        if exp:
+            item["experiment"] = dict(exp, vom_programm=True)
+    exp = item.get("experiment") or {}
+    spec = c["dimensionen"].get(exp.get("dimension")) or {}
+    technik = spec.get("technik") or {}
+    if spec.get("pausiert") or exp.get("variante") not in technik:
+        return stil, ""
+    t = technik[exp["variante"]]
+    return t["stil"], t.get("wechsel", "")
 
 
 def auswertung():
@@ -100,13 +146,17 @@ def auswertung():
     L = ["# Experimente (Neugier)", "",
          f"Anteil Experimente gerade: {anteil(c, gepostet_anzahl()) * 100:.0f} %. "
          f"Eine Variante gilt erst ab {c['min_posts_pro_variante']} Posts als belegt. "
-         "Verglichen wird der Median nach 24 Stunden.", ""]
+         "Verglichen wird der Median nach 24 Stunden.", "",
+         "Seit {}: {} Reels, davon {} mit sichtbar anderem Look, anderer Animation oder anderem Format.".format(c["ab"], *stand(c)), ""]
     if not rows:
         L += ["Noch keine Posts mit 24-Stunden-Zahlen.", ""]
     for d, spec in c["dimensionen"].items():
+        if spec.get("pausiert"):
+            continue
         gruppen = {}
-        for p in rows:
-            exp = p.get("experiment") or {}
+        # Look, Animation und Format nur mit Reels seit dem Start vergleichen, davor sah der Standard anders aus.
+        for p in (x for x in rows if not spec.get("sichtbar") or str(x.get("id", ""))[:10] >= c["ab"]):
+            exp = gemacht(p)
             v = exp.get("variante") if exp.get("dimension") == d else spec["standard"]
             gruppen.setdefault(v, []).append(p["h24"])
         L += [f"## {spec.get('name', d)}", ""]
