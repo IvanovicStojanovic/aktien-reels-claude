@@ -82,6 +82,7 @@ def visible_texts(item):
         for b in sc.get("beats") or []:
             schild = b.get("schild") if isinstance(b.get("schild"), dict) else {}
             texts += [(where, str(x)) for x in (schild.get("text"), schild.get("sub"), b.get("zahl")) if x]
+            texts += [(where, str(x["text"])) for x in b.get("einschlaege") or [] if isinstance(x, dict) and x.get("text")]
         texts += [(where, ln) for ln in sc.get("lines", []) if not ln.lower().startswith("quellen")]
         if isinstance(sc.get("media"), dict) and isinstance(sc["media"].get("label"), str):
             texts.append((where, sc["media"]["label"]))
@@ -107,6 +108,9 @@ def media_lint(item):
                 errs.append(f"Szene {i}: Satz {j} film braucht vorrat, commons (Dateiname) oder query")
             elif fi and fi.get("vorrat") and fi["vorrat"] not in filmvorrat():
                 errs.append(f"Szene {i}: Satz {j} film: '{fi['vorrat']}' gibt es nicht im Vorrat ({', '.join(filmvorrat())})")
+            for x in b.get("einschlaege") or []:
+                if not (isinstance(x, dict) and isinstance(x.get("lon"), (int, float)) and isinstance(x.get("lat"), (int, float))):
+                    errs.append(f"Szene {i}: Satz {j} einschlaege brauchen lon und lat")
             if b.get("schild") is not None and not (isinstance(b["schild"], dict) and b["schild"].get("text")):
                 errs.append(f"Szene {i}: Satz {j} schild braucht text")
         for key in ("media", "bg"):
@@ -156,6 +160,7 @@ def _screen_texts(sc):
         out.append(sc["media"]["label"])
     out += [p.get("text", "") for p in sc.get("pills", [])]
     out += [str(b["zahl"]) for b in sc.get("beats") or [] if b.get("zahl")]
+    out += [str(x.get("text") or "") for b in sc.get("beats") or [] for x in b.get("einschlaege") or [] if isinstance(x, dict)]
     for c in sc.get("cards", []):
         out += [c.get("big", ""), c.get("small", "")]
     for r in sc.get("rows", []):
@@ -305,6 +310,11 @@ def run(item):
     est = sum(len(b.get("say", "").split()) for b in beats) / WPS + 0.25 * len(beats)
     limit = item["spec"].get("max_seconds", 70)
     lg = cfg.get("laenge") or {}
+    if item.get("ausfuehrlich") and lg.get("ausfuehrlich"):  # große Geopolitik-Themen dürfen länger sein
+        if item.get("reihe") in lg["ausfuehrlich"].get("reihen", []):
+            lg = {**lg, **lg["ausfuehrlich"]}
+        else:
+            errors.append("ausfuehrlich gilt nur für die Reihen " + ", ".join(lg["ausfuehrlich"].get("reihen", [])))
     if lg and item["id"][:10] >= lg.get("ab", ""):
         woerter = sum(len(b.get("say", "").split()) for b in beats)
         if limit > lg["max_sekunden"]:

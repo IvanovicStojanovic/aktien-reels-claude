@@ -56,7 +56,9 @@
   "_hinweis": "Kürzere Reels (Ivan, 22.12.2026). Ziel 25 bis 30 Sekunden. Der Prüfer lehnt längere Aufträge ab (gilt für Aufträge ab dem Datum in 'ab').",
   "ab": "2026-12-23",
   "max_sekunden": 30,
-  "max_woerter": 80
+  "max_woerter": 80,
+  "ausfuehrlich": {"reihen": ["welt"], "max_sekunden": 60, "max_woerter": 160},
+  "_ausfuehrlich": "Große Geopolitik-Themen ausführlich und aufwendig animiert (Ivan, 02.01.2027): nur mit \"ausfuehrlich\": true im Auftrag."
  },
  "faktencheck": "alle",
  "min_score": 10,
@@ -488,7 +490,7 @@
    "HEUTE": 36,
    "WOCHE": 120
   },
-  "_hinweis": "2 Posts pro Tag (Ivan, 21.12.2026). Mindestens 4 Stunden Abstand, Ruhe 22 bis 7 Uhr."
+  "_hinweis": "2 Posts pro Tag (Ivan, 21.12.2026). Mindestens 4 Stunden Abstand, Ruhe 22 bis 7 Uhr. Gilt nicht für Eilmeldungen (urgency EIL): Die gehen sofort raus (Ivan, 02.01.2027)."
  },
  "vergleich_konten": ["finanzfluss", "handelsblatt", "wirtschaftswoche", "managermagazin", "finanztip", "deraktionaer", "aktienmitkopf", "hedgefonds.henning", "madamemoneypenny", "fortunalista", "traderepublic", "scalable.capital", "gruenderszene", "t3n_magazin", "zdfwiso", "tagesschau", "zdfheute", "spiegelmagazin", "zeit", "welt", "faz", "sz", "br24", "nzz", "mrwissen2go", "news_wg", "stern", "rtlaktuell"],
  "_vergleich_hinweis": "Instagram-Nutzernamen großer Finanz-Seiten (Creator- oder Business-Konten) für den Wochenvergleich, ohne @",
