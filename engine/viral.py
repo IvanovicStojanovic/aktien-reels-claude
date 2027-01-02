@@ -21,6 +21,7 @@ import statistics
 import subprocess
 import sys
 import tempfile
+import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
@@ -33,9 +34,9 @@ import graph  # noqa: E402
 from historie import load_json, note, save_json  # noqa: E402
 
 BERLIN = ZoneInfo("Europe/Berlin")
-LIMIT_CODES = (4, 17, 32, 613)
 STANDARD = {"tage": 45, "min_alter_stunden": 24, "min_faktor": 2.5, "min_aufrufe": 20000,
-            "min_reels_je_konto": 5, "min_basis_anteil": 0.05, "min_anteil": 0.005, "max_je_konto": 3, "liste": 30, "max_videos": 40}
+            "min_reels_je_konto": 5, "min_basis_anteil": 0.05, "min_anteil": 0.005, "max_je_konto": 3, "liste": 30, "max_videos": 40,
+            "konten_pro_lauf": 7, "beitraege_je_konto": 25, "pause_sekunden": 20}
 FELDER = ("id,caption,like_count,comments_count,view_count,timestamp,permalink,"
           "media_type,media_product_type,media_url,thumbnail_url")
 
@@ -52,9 +53,25 @@ def erster_satz(text, woerter=14):
     return " ".join(teile[:woerter]) + (" …" if len(teile) > woerter else "")
 
 
-def hole_konto(name):
+def konten_heute(konten, c, now):
+    """Pro Woche nur ein Teil der Konten, reihum. Alle Workflows teilen sich eine App: Viele Abfragen am Stück
+    haben am 22.12.2026 zweimal das Aufruflimit ausgelöst, danach war der Zugang gesperrt."""
+    n = min(c["konten_pro_lauf"], len(konten))
+    start = (now.date().toordinal() // 7) * n
+    return [konten[(start + i) % len(konten)] for i in range(n)]
+
+
+def fruehere(alt, konten, now):
+    """Reels und Konten der letzten vier Wochenläufe aus state/viral.json, damit Liste und Vergleich trotz
+    Rotation auf allen Konten beruhen. Gerade neu gelesene Konten ersetzen ihren alten Stand."""
+    grenze = (now - timedelta(days=27)).isoformat()
+    behalten = {n: k for n, k in alt.get("konten", {}).items() if n not in konten and k.get("gelesen", "") >= grenze}
+    return [r for r in alt.get("gelesen", []) if r["konto"] in behalten], behalten
+
+
+def hole_konto(name, beitraege):
     r = graph.get(graph.user_id(), fields=(
-        f"business_discovery.username({name}){{followers_count,media_count,media.limit(50){{{FELDER}}}}}"))
+        f"business_discovery.username({name}){{followers_count,media_count,media.limit({beitraege}){{{FELDER}}}}}"))
     return r.get("business_discovery", {})
 
 
@@ -291,22 +308,25 @@ def main():
     c = {**STANDARD, **cfg.get("viral", {})}
     now = datetime.now(timezone.utc)
     alle, konten = [], {}
-    for name in cfg.get("vergleich_konten", []):
+    for name in konten_heute(cfg.get("vergleich_konten", []), c, now):
         name = name.strip().lstrip("@")
+        if konten:
+            time.sleep(c["pause_sekunden"])
         try:
-            k = hole_konto(name)
+            k = hole_konto(name, c["beitraege_je_konto"])
         except graph.GraphError as e:
             if graph.token_expired(e):
                 note("❌ Instagram-Token abgelaufen oder ungültig.")
                 return 1
-            if e.code in LIMIT_CODES:  # gilt fuer die ganze App, also auch fuers Posten: sofort aufhoeren
-                note(f"⏸️ Aufruflimit der Instagram-App erreicht, Abbruch nach {len(konten)} Konten. "
+            if graph.limit_erreicht(e):  # gilt fuer die ganze App, also auch fuers Posten: sofort aufhoeren
+                note(f"⏸️ Aufruflimit oder Sperre der Instagram-App, Abbruch nach {len(konten)} Konten. "
                      "state/viral.md bleibt auf dem alten Stand.")
                 return 1
             konten[name] = {"fehler": f"nicht abrufbar ({str(e)[:120]})"}
             continue
         reels, median = reels_mit_faktor(name, k, c, now)
-        konten[name] = {"follower": k.get("followers_count"), "reels": len(reels), "median": median}
+        konten[name] = {"follower": k.get("followers_count"), "reels": len(reels), "median": median,
+                        "gelesen": now.isoformat(timespec="minutes")}
         alle += reels
     if konten and all(k.get("fehler") for k in konten.values()):
         note("❌ Kein Konto abrufbar: " + next(iter(konten.values()))["fehler"])
@@ -314,6 +334,9 @@ def main():
 
     heikel = re.compile(cfg.get("news", {}).get("heikel") or r"(?!)", re.I)
     alle = [r for r in alle if not heikel.search(r["_text"])]
+    alte_reels, alte_konten = fruehere(load_json(os.path.join(ROOT, "state", "viral.json"), {}), konten, now)
+    alle += alte_reels
+    konten.update(alte_konten)
     treffer = auswahl(alle, c)
     stark, schwach = viertel(alle)
     schwach_liste = sorted(schwach, key=lambda x: x["faktor"])[:15]
@@ -322,18 +345,18 @@ def main():
     bilder = list({id(r): r for r in treffer + stark + schwach}.values())
     with ThreadPoolExecutor(4) as ex:
         list(ex.map(titelbild, bilder))
-    mit_video = [r for r in alle if r["_url"]][: c["max_videos"]]
+    mit_video = [r for r in alle if r.get("_url")][: c["max_videos"]]
     for r in mit_video:
         vermesse(r)
-    videos = [r for r in mit_video if r.get("dauer")]
+    videos = [r for r in alle if r.get("dauer")]
     print(f"{sum(1 for r in bilder if r.get('titelbild_woerter') is not None)} von {len(bilder)} Titelbildern gelesen, "
-          f"{len(videos)} von {len(mit_video)} Videos vermessen")
+          f"{sum(1 for r in mit_video if r.get('dauer'))} von {len(mit_video)} Videos vermessen")
 
     vergleich = vergleiche(stark, schwach)
     offen = lambda rs: [{k: v for k, v in r.items() if not k.startswith("_")} for r in rs]  # noqa: E731
     save_json(os.path.join(ROOT, "state", "viral.json"),
               {"stand": now.isoformat(timespec="minutes"), "vergleich": vergleich, "konten": konten,
-               "reels": offen(treffer), "schwach": offen(schwach_liste), "videos": offen(videos)})
+               "reels": offen(treffer), "schwach": offen(schwach_liste), "videos": offen(videos), "gelesen": offen(alle)})
     with open(os.path.join(ROOT, "state", "viral.md"), "w", encoding="utf-8") as f:
         f.write(bericht(treffer, schwach_liste, vergleich, (len(stark), len(schwach)), videos, konten, now))
     note(f"🔥 {len(treffer)} virale Reels aus {sum(1 for k in konten.values() if not k.get('fehler'))} Konten "
