@@ -1,0 +1,527 @@
+{
+ "id": "2027-01-02-trump-chamenei",
+ "company": "Trump und Irans oberster Führer",
+ "bereich": "news",
+ "reihe": "welt",
+ "urgency": "EIL",
+ "ausfuehrlich": true,
+ "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+ "themen_tokens": [
+  "trump",
+  "chamenei",
+  "iran",
+  "führer",
+  "getötet",
+  "mojtaba",
+  "revolutionsgarden",
+  "hormus"
+ ],
+ "intern": "Interessant: neue Wende nach den Angriffen der Nacht, alle Redaktionen berichten.",
+ "gespraech": "Trump hält es für möglich, dass Irans oberster Führer bei den Angriffen der Nacht getötet wurde. Bestätigt ist das nicht, und alle großen Redaktionen rätseln darüber.",
+ "folge": null,
+ "experiment": null,
+ "muster": {
+  "person": "Donald Trump",
+  "thema": "Irans oberster Führer Chamenei",
+  "reaktion": "Eine Bestätigung gibt es nicht, der Iran feuert Raketen"
+ },
+ "caption": "Eilmeldung: Donald Trump sagt, Irans oberster Führer Modschtaba Chamenei könnte bei den Angriffen der Nacht getötet worden sein. Bestätigt ist das bisher nicht. Trump rechnet in ein bis zwei Tagen mit Klarheit.\n\nDer Angriff galt nach seinen Worten einem vermuteten Treffen Chameneis mit dem Chef der Revolutionsgarden. Schon Chameneis Vater Ali wurde Ende Februar bei einem Angriff der USA und Israels getötet.\n\nDas US-Militär hat außerdem die sogenannte Mutter aller Bomben auf eine iranische Insel in der Straße von Hormus geworfen. Saudi-Arabien meldet, es habe Raketen aus dem Iran abgefangen.\n\nWas glaubst du, was passiert jetzt im Iran?\n\nQuellen: ORF, dpa (ad-hoc-news), Al Jazeera, ynet, Times of Israel, Arab News, Kuwait Times\nDie Lage ändert sich laufend. Stand: früher Samstagmorgen. Flugbahnen im Video sind eine Grafik. Mit KI erstellt.\nTitelbild: Foto von Daniel Torok · Public domain · Wikimedia Commons\n\n#news #iran #trump #chamenei #israel #usa #geopolitik",
+ "erster_kommentar": "Glaubst du, dass Trump mit seiner Einschätzung richtig liegt?",
+ "story": {
+  "text": "Was ist mit Irans oberstem *Führer* passiert?",
+  "land": "IR"
+ },
+ "titelbild": {
+  "zeilen": [
+   "TRUMP: CHAMENEI",
+   "VIELLEICHT *TOT*"
+  ],
+  "land": [
+   "US",
+   "IR"
+  ],
+  "person": true,
+  "foto": {
+   "wiki": "Donald Trump",
+   "query": "Donald Trump",
+   "person": true,
+   "kind": "photo"
+  }
+ },
+ "facts": [
+  {
+   "kind": "einordnung",
+   "text": "Trump sagte der New York Times, Irans oberster Führer Modschtaba Chamenei und der Chef der Revolutionsgarden könnten bei einem Angriff getötet worden sein. Die Chance bezifferte er auf 50 zu 50, vielleicht 70 zu 30. Klarheit erwartet er binnen 24 bis 48 Stunden.",
+   "sources": [
+    {
+     "url": "https://orf.at/stories/3452599",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.ad-hoc-news.de/ausland/iran-trump-haelt-tod-von-chamenei-und-wahidi-fuer-moeglich/70717749",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.ynetnews.com/article/by7pikiz7x",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Der Angriff richtete sich laut Trump gegen ein vermutetes Treffen von Modschtaba Chamenei mit dem Chef der Revolutionsgarden.",
+   "sources": [
+    {
+     "url": "https://orf.at/stories/3452599",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.ad-hoc-news.de/ausland/iran-trump-haelt-tod-von-chamenei-und-wahidi-fuer-moeglich/70717749",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Der Tod von Modschtaba Chamenei ist nicht bestätigt, sein Zustand ist unbekannt (Stand: früher Samstagmorgen, 2. Januar 2027).",
+   "sources": [
+    {
+     "url": "https://www.ynetnews.com/article/by7pikiz7x",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.ad-hoc-news.de/ausland/iran-trump-haelt-tod-von-chamenei-und-wahidi-fuer-moeglich/70717749",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Modschtaba Chameneis Vater Ali Chamenei wurde am 28. Februar 2026 bei einem Angriff der USA und Israels getötet. Der Sohn wurde im März oberster Führer und ist seitdem nicht öffentlich aufgetreten.",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.ad-hoc-news.de/ausland/iran-trump-haelt-tod-von-chamenei-und-wahidi-fuer-moeglich/70717749",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Das US-Militär (CENTCOM) bestätigt, dass es eine MOAB, bekannt als Mutter aller Bomben, auf Revolutionsgarden auf einer iranischen Insel in der Straße von Hormus abgeworfen hat.",
+   "sources": [
+    {
+     "url": "https://www.ynetnews.com/article/by7pikiz7x",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.timesofisrael.com/liveblog_entry/us-confirms-it-used-mother-of-all-bombs-to-target-iran-guards-site-in-hormuz/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Saudi-Arabiens Verteidigungsministerium meldet, es habe Raketen abgefangen, die aus dem Iran in Richtung Al-Chardsch südöstlich von Riad abgefeuert wurden.",
+   "sources": [
+    {
+     "url": "https://kuwaittimes.com/article/56542/world/saudi-arabia-intercepts-five-missiles-launched-from-iran/",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-uae-and-kuwait-deal-with-missile-threats-after-us-israel-attack-iran-3018543",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Der Iran hat nach den neuen Angriffen Raketen in Richtung Israel abgefeuert.",
+   "sources": [
+    {
+     "url": "https://www.ynetnews.com/article/by7pikiz7x",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.watson.ch/international/iran/737136941-israel-und-usa-bestaetigen-neue-angriffe-auf-ziele-in-iran",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Weltlage · Iran",
+  "hinweis": "",
+  "max_seconds": 60,
+  "scenes": [
+   {
+    "type": "hook",
+    "titel": "Iran",
+    "kicker": "Eilmeldung",
+    "accent": "red",
+    "text": "Trump sagt, Irans oberster Führer könnte *tot* sein.",
+    "bg": {
+     "wiki": "Donald Trump",
+     "query": "Donald Trump",
+     "person": true,
+     "kind": "photo"
+    },
+    "source": "Quellen: ORF, dpa",
+    "beats": [
+     {
+      "say": "Trump sagt, Irans oberster Führer könnte tot sein.",
+      "stage": 0,
+      "ort": {
+       "land": "IR"
+      },
+      "wichtig": "tot",
+      "foto": {
+       "wiki": "Donald Trump",
+       "query": "Donald Trump",
+       "person": true
+      },
+      "schild": {
+       "text": "Donald Trump",
+       "sub": "US-Präsident",
+       "land": "US"
+      }
+     },
+     {
+      "say": "Bestätigt ist das bisher aber nicht.",
+      "stage": 0,
+      "ort": {
+       "land": "IR"
+      },
+      "wichtig": "nicht",
+      "nur_karte": true
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Ein vermutetes Treffen",
+    "source": "Quellen: ORF, dpa",
+    "media": {
+     "wiki": "Teheran",
+     "query": "Tehran skyline",
+     "kind": "photo"
+    },
+    "beats": [
+     {
+      "say": "Der oberste Führer im Iran heißt Modschtaba Chamenei.",
+      "stage": 0,
+      "ort": {
+       "land": "IR"
+      },
+      "wichtig": "modschtaba chamenei",
+      "foto": {
+       "wiki": "Teheran",
+       "query": "Tehran skyline"
+      },
+      "schild": {
+       "text": "Modschtaba Chamenei",
+       "sub": "Irans oberster Führer",
+       "land": "IR"
+      }
+     },
+     {
+      "say": "Der Angriff galt laut Trump einem vermuteten Treffen mit dem Chef der Revolutionsgarden.",
+      "stage": 0,
+      "ort": {
+       "land": "IR"
+      },
+      "wichtig": "treffen revolutionsgarden",
+      "nur_karte": true
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Wie sicher ist Trump?",
+    "source": "Quellen: ORF, dpa",
+    "media": {
+     "commons": "File:White House north and south sides.jpg",
+     "query": "White House",
+     "kind": "photo"
+    },
+    "beats": [
+     {
+      "say": "Und wie sicher ist sich Trump?",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "wichtig": "sicher",
+      "foto": {
+       "commons": "File:White House north and south sides.jpg",
+       "query": "White House"
+      }
+     },
+     {
+      "say": "Die Chance sei ungefähr halb und halb, vielleicht auch höher.",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "wichtig": "halb",
+      "foto": {
+       "commons": "File:Donald Trump participates in a signing ceremony (2025).jpg",
+       "query": "Donald Trump",
+       "person": true
+      },
+      "schild": {
+       "text": "Donald Trump",
+       "sub": "US-Präsident",
+       "land": "US"
+      }
+     },
+     {
+      "say": "In ein bis zwei Tagen will er Klarheit haben.",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "wichtig": "klarheit",
+      "foto": {
+       "commons": "File:White House north and south sides.jpg",
+       "query": "White House"
+      }
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Schon der Vater",
+    "source": "Quellen: Al Jazeera, dpa",
+    "media": {
+     "wiki": "Teheran",
+     "query": "Tehran skyline",
+     "kind": "photo"
+    },
+    "beats": [
+     {
+      "say": "Schon Chameneis Vater wurde bei einem Angriff der USA und Israels getötet.",
+      "stage": 0,
+      "ort": {
+       "land": "IR"
+      },
+      "wichtig": "vater",
+      "nur_karte": true,
+      "schild": {
+       "text": "Ali Chamenei",
+       "sub": "getötet Ende Februar 2026",
+       "land": "IR"
+      }
+     },
+     {
+      "say": "Danach übernahm der Sohn, und seitdem ist er nicht mehr öffentlich aufgetreten.",
+      "stage": 0,
+      "ort": {
+       "land": "IR"
+      },
+      "wichtig": "öffentlich",
+      "foto": {
+       "wiki": "Teheran",
+       "query": "Tehran skyline"
+      }
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Mutter aller Bomben",
+    "source": "Quellen: ynet, Times of Israel",
+    "media": {
+     "commons": "File:MOAB bomb.jpg",
+     "query": "GBU-43 MOAB bomb",
+     "kind": "photo"
+    },
+    "beats": [
+     {
+      "say": "Und es wird noch heikler.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 56.3,
+       "lat": 26.5
+      },
+      "wichtig": "heikler",
+      "foto": {
+       "commons": "File:Strait of Hormuz and Musandam Peninsula (MODIS 2018-12-10).jpg",
+       "query": "Strait of Hormuz MODIS"
+      },
+      "schild": {
+       "text": "Straße von Hormus"
+      }
+     },
+     {
+      "say": "Auf eine iranische Insel dort warfen die USA die sogenannte Mutter aller Bomben.",
+      "stage": 0,
+      "ort": {
+       "land": "IR",
+       "lon": 56.3,
+       "lat": 26.5
+      },
+      "wichtig": "mutter bomben",
+      "foto": {
+       "commons": "File:MOAB bomb.jpg",
+       "query": "GBU-43 MOAB bomb"
+      }
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Raketen auf Saudi-Arabien",
+    "source": "Quellen: Arab News, Kuwait Times · Flugbahnen: Grafik",
+    "media": {
+     "wiki": "Teheran",
+     "query": "Tehran skyline",
+     "kind": "photo"
+    },
+    "beats": [
+     {
+      "say": "Der Iran feuert Raketen, und zwar nicht nur auf Israel.",
+      "stage": 0,
+      "ort": {
+       "land": "IR"
+      },
+      "wichtig": "raketen",
+      "nur_karte": true
+     },
+     {
+      "say": "Auch Saudi-Arabien meldet, es habe Raketen aus dem Iran abgefangen.",
+      "stage": 0,
+      "ort": {
+       "land": "SA",
+       "lon": 47.3,
+       "lat": 24.6
+      },
+      "wichtig": "abgefangen",
+      "schild": {
+       "text": "Saudi-Arabien",
+       "land": "SA"
+      },
+      "einschlaege": [
+       {
+        "lon": 47.3,
+        "lat": 24.4,
+        "von": [
+         52.0,
+         29.5
+        ],
+        "art": "abfang"
+       },
+       {
+        "lon": 47.9,
+        "lat": 24.1,
+        "von": [
+         53.5,
+         28.8
+        ],
+        "art": "abfang"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Was passiert jetzt im Iran?",
+    "lines": [
+     "Quellen: ORF, dpa, Al Jazeera, ynet, Times of Israel, Arab News, Kuwait Times",
+     "Stand: früher Samstagmorgen",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Was passiert jetzt im Iran?",
+      "stage": 0,
+      "ort": {
+       "land": "IR"
+      },
+      "wichtig": "jetzt"
+     },
+     {
+      "say": "Folg uns, dann bleibst du auf dem neuesten Stand.",
+      "stage": 0,
+      "ort": {
+       "land": "IR"
+      },
+      "wichtig": "folg"
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "probleme": [],
+  "agent": "unabhaengig"
+ },
+ "faktencheck_erste_runde": "nicht ok (Himmelsrichtung Riad, Treffen nicht als vermutet erkennbar, Objekt Teheran irreführend), behoben, danach Nachprüfung ok",
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 6: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 1: Satz 1 Foto -> ok",
+  "Szene 2: Satz 1 Foto -> ok",
+  "Szene 3: Satz 1 Foto -> ok",
+  "Szene 3: Satz 2 Foto -> ok",
+  "Szene 3: Satz 3 Foto -> ok",
+  "Szene 4: Satz 2 Foto -> ok",
+  "Szene 5: Satz 1 Foto -> ok",
+  "Szene 5: Satz 2 Foto -> ok"
+ ],
+ "stimme": "Google",
+ "cover_ms": 4290,
+ "titelbild_tag": "2027-01-02",
+ "titelbild_datei": "drafts/2027-01-02-trump-chamenei_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Sehr schnell gesprochen: 'Und wie sicher ist sich Trump?…' (4.3 Wörter/s); 'Die Chance sei ungefähr halb und halb, v…' (3.7 Wörter/s); 'In ein bis zwei Tagen will er Klarheit h…' (4.0 Wörter/s)"
+  ],
+  "werte": {
+   "dauer": 42.8,
+   "groesse_mb": 54.5,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.6,
+   "spitze_dbfs": -4.3,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 3.26
+  }
+ },
+ "render": {
+  "run_id": "53258656768",
+  "artifact": "reels-81",
+  "ts": "2027-01-02T06:19:57+00:00"
+ },
+ "sichtkontrolle": {
+  "ok": true,
+  "probleme": [],
+  "durch": "claude",
+  "ts": "2027-01-02T06:20:33+00:00"
+ },
+ "gepostet": {
+  "media_id": "18032351231947016",
+  "ts": "2027-01-02T06:29:16+00:00",
+  "permalink": "https://www.instagram.com/reel/Dhru_zVKb_0/",
+  "timestamp": "2027-01-02T06:29:08+0000",
+  "erster_kommentar_fehler": "400: This API call does not support the requested response format (Code 20/1772107) Dein Instagram-Kommentar wurde nicht gepostet."
+ }
+}

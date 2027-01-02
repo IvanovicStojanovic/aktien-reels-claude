@@ -1,17 +1,21 @@
 {
- "titelbild": "A",
- "_titelbild": "Eigenes Titelbild (engine/titelbild.py, Ivan wählte A am 22.12.2026): A = Reihe groß, B = Zahl oder Name groß, C = Foto füllt alles, aus = Standbild aus dem Video.",
- "stil": "blau",
- "stil_je_reihe": {"welt": "geo"},
- "_stil_je_reihe": "geo = Kartenflug für Geopolitik (engine/weltlage.py; Ivan, 25.12.2026). Klappt er nicht, folgt automatisch v5.",
- "_stil": "blau = Zeitungsseite in Blau mit laufenden Videos (engine/ausgabe.py; Ivan, 25.12.2026), klappt er nicht, folgt automatisch v5. Zurück: v5 = schnelle Schnitte, große Fotos, Farbe je Reihe (Ivan, 25.12.2026), v4 = Globus als Bühne, v3 = Fotos bildfüllend, v2 = Tafeln.",
+ "titelbild": "K",
+ "_titelbild": "Eigenes Titelbild (engine/titelbild.py): K = Kanal-Vorlage der Marke, hellblau mit Rot als Akzent, Eilmeldungen dunkelblau, kein Foto (Ivan, 02.01.2027), A = Reihe groß, B = Zahl oder Name groß, C = Foto füllt alles, aus = Standbild aus dem Video.",
+ "stil": "geo",
+ "stil_je_reihe": {},
+ "_stil_je_reihe": "Ausnahmen je Reihe, zum Beispiel {\"marken\": \"blau\"}. Seit 02.01.2027 leer: Alle Reels laufen im Globus-Stil.",
+ "globus": "realistisch",
+ "_globus": "Aussehen der Erde im Stil geo: realistisch = Satellitenfarben, Sonne, Wolken, Nachtseite (engine/satellit.py; Ivan, 02.01.2027), dunkel = bisheriger dunkler Globus.",
+ "animationen": {"ab": "2027-01-03", "min_anteil": 0.5, "min_arten": 2},
+ "_animationen": "Aufwendiger Globus-Stil als Standard (Ivan, 02.01.2027): Mindestens die Hälfte der Sätze zeigt eine Animation, mindestens zwei verschiedene je Reel. Anleitung: anleitungen/stil-geopolitik.md.",
+ "_stil": "geo = Globus mit Animationen (engine/weltlage.py, engine/animation.py), klappt er nicht, folgt automatisch v5. blau = Zeitungsseite in Blau mit laufenden Videos (engine/ausgabe.py; Ivan, 25.12.2026), klappt er nicht, folgt automatisch v5. Zurück: v5 = schnelle Schnitte, große Fotos, Farbe je Reihe (Ivan, 25.12.2026), v4 = Globus als Bühne, v3 = Fotos bildfüllend, v2 = Tafeln.",
  "plan": {
   "aktiv": true,
-  "_hinweis": "Sendeplan (Ivan, 22.12.2026). Vorliebe, kein Zwang: Ohne gutes Thema für die Reihe gewinnt das stärkste andere. Siehe engine/plan.py.",
+  "_hinweis": "Sendeplan. Fokus Geopolitik (Ivan, 02.01.2027): jeder Platz gehört der Reihe welt, mindestens 2 Reels am Tag. Die anderen Reihen sind nur noch Ersatz. Siehe engine/plan.py und state/lessons.md.",
   "mittag_ab": 12,
   "ende_ab": 20,
-  "morgen": {"Mo": "erklaert", "Di": "welt", "Mi": "erklaert", "Do": "welt", "Fr": "erklaert", "Sa": "welt", "So": "erklaert"},
-  "nachmittag": {"Mo": "marken", "Di": "geld", "Mi": "marken", "Do": "geld", "Fr": "marken", "Sa": "kurios", "So": "woche"},
+  "morgen": {"Mo": "welt", "Di": "welt", "Mi": "welt", "Do": "welt", "Fr": "welt", "Sa": "welt", "So": "welt"},
+  "nachmittag": {"Mo": "welt", "Di": "welt", "Mi": "welt", "Do": "welt", "Fr": "welt", "Sa": "welt", "So": "welt"},
   "reihen": {
    "erklaert": {
     "name": "Kurz erklärt",
@@ -21,7 +25,7 @@
    },
    "welt": {
     "name": "Was die Welt bewegt",
-    "anleitung": "Geopolitik (Ivan, 22.12.2026): In den ersten Sekunden sagen, was passiert ist, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit 'laut ...', jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Heikle Themen (Krieg, Opfer) nicht für diesen Platz nehmen, sondern nur in der Abschlussmeldung vorschlagen.",
+    "anleitung": "Geopolitik, Schwerpunkt des Kanals (Ivan, 02.01.2027): Das Video spiegelt das Weltgeschehen. In den ersten Sekunden sagen, was gerade passiert ist, auf der Karte zeigen, wo, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit Namen (wer sagt was), Medien nur in der Quellenzeile, jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Kriegsthemen sind erlaubt (Ivan, 31.12.2026): nur bestätigte Angaben, keine Opfer zeigen, keine drastischen Details.",
     "kategorien": ["Geopolitik"]
    },
    "marken": {
@@ -52,17 +56,24 @@
   "_hinweis": "Was heute passiert ist und was es für dich bedeutet (Ivan, 22.12.2026). Seit 24.12. zählt zuerst, ob viele darüber reden (Feld gespraech). Die Folge ist freiwillig.",
   "ab": "2026-12-23"
  },
+ "muster": {
+  "_hinweis": "Erfolgsmuster und keine Quellen im Sprechtext (Ivan, 28.12.2026). Regeln: state/lessons.md, geprüft von engine/check.py ab dem Datum in 'ab'.",
+  "ab": "2026-12-29",
+  "folgen_ab": "2026-12-30"
+ },
  "laenge": {
   "_hinweis": "Kürzere Reels (Ivan, 22.12.2026). Ziel 25 bis 30 Sekunden. Der Prüfer lehnt längere Aufträge ab (gilt für Aufträge ab dem Datum in 'ab').",
   "ab": "2026-12-23",
   "max_sekunden": 30,
-  "max_woerter": 80
+  "max_woerter": 80,
+  "ausfuehrlich": {"reihen": ["welt"], "max_sekunden": 60, "max_woerter": 160},
+  "_ausfuehrlich": "Große Geopolitik-Themen ausführlich und aufwendig animiert (Ivan, 02.01.2027): nur mit \"ausfuehrlich\": true im Auftrag."
  },
  "faktencheck": "alle",
  "min_score": 10,
  "eil_min_sources": 6,
- "eil_max_pro_woche": 2,
- "_eil": "Eilmeldungen nur in echten Ausnahmen (Ivan, 22.12.2026). Ist das Wochenkontingent voll, laufen sie als HEUTE.",
+ "eil_max_pro_woche": null,
+ "_eil": "Eilmeldungen dürfen immer raus (Ivan, 02.01.2027), kein Wochenkontingent mehr. Nur echte neue Ereignisse, pro Ereignis ein Reel.",
  "wiederholung_fruehestens_stunden": 24,
  "cooldown_days": 14,
  "max_age_hours": 48,
@@ -476,7 +487,9 @@
  },
  "posten": {
   "automatisch": true,
-  "_automatisch": "Reels mit bestandener Technik, Faktencheck und Sichtkontrolle automatisch posten (heikle Themen nie). Zum Ausschalten auf false setzen.",
+  "_automatisch": "Reels mit bestandener Technik, Faktencheck und Sichtkontrolle automatisch posten. Zum Ausschalten auf false setzen.",
+  "heikel_automatisch": true,
+  "_heikel_automatisch": "Auch heikle Themen (Krieg, Gewalt, Justiz) ohne Rückfrage posten (Ivan, 31.12.2026). false = wieder nur per Freigabe.",
   "max_pro_tag": 2,
   "min_abstand_stunden": 4,
   "ruhe_von": 22,
@@ -486,7 +499,7 @@
    "HEUTE": 36,
    "WOCHE": 120
   },
-  "_hinweis": "2 Posts pro Tag (Ivan, 21.12.2026). Mindestens 4 Stunden Abstand, Ruhe 22 bis 7 Uhr."
+  "_hinweis": "2 Posts pro Tag (Ivan, 21.12.2026). Mindestens 4 Stunden Abstand, Ruhe 22 bis 7 Uhr. Gilt nicht für Eilmeldungen (urgency EIL): Die gehen sofort raus (Ivan, 02.01.2027)."
  },
  "vergleich_konten": ["finanzfluss", "handelsblatt", "wirtschaftswoche", "managermagazin", "finanztip", "deraktionaer", "aktienmitkopf", "hedgefonds.henning", "madamemoneypenny", "fortunalista", "traderepublic", "scalable.capital", "gruenderszene", "t3n_magazin", "zdfwiso", "tagesschau", "zdfheute", "spiegelmagazin", "zeit", "welt", "faz", "sz", "br24", "nzz", "mrwissen2go", "news_wg", "stern", "rtlaktuell"],
  "_vergleich_hinweis": "Instagram-Nutzernamen großer Finanz-Seiten (Creator- oder Business-Konten) für den Wochenvergleich, ohne @",
@@ -519,6 +532,12 @@
    "Ölpreis OR Hormus OR OPEC",
    "NATO OR Taiwan OR Außenminister"
   ],
+  "eil_wache": {
+   "_hinweis": "Wache rund um die Uhr (Ivan, 02.01.2027), siehe engine/wache.py: viele Redaktionen in den letzten Stunden und ein Ereigniswort.",
+   "stunden": 3, "min_quellen": 5, "min_treffer": 3,
+   "suche": ["Eilmeldung", "Angriff OR Luftangriffe OR Raketen OR Explosionen", "Waffenruhe OR Einmarsch OR Putsch OR Attentat"],
+   "muster": "eilmeldung|greif(?:t|en)\\b.{0,80}\\ban\\b|angriff|luftschl|rakete|explosion|einmarsch|invasion|kriegserklärung|erklärt.{0,30}krieg|waffenruhe|waffenstillstand|friedensabkommen|putsch|staatsstreich|attentat|anschlag|getötet|\\btot\\b|gestürzt|rücktritt|tritt zurück|festgenommen|notstand|erdbeben|tsunami|blockade"
+  },
   "gnews_rubriken": [
    "WORLD",
    "NATION",
@@ -598,14 +617,55 @@
  ],
  "_agenturen_hinweis": "Für Fakten mit kind 'ereignis': mindestens 2 verschiedene dieser Redaktionen ersetzen die Primärquelle.",
  "neugier": {
-  "_hinweis": "Anteil der Reels, die bewusst etwas Neues probieren. Pro Experiment nur eine Sache ändern. Siehe engine/neugier.py und state/experimente.md.",
+  "_hinweis": "Anteil der Reels, die bewusst etwas Neues probieren. Pro Experiment nur eine Sache ändern. 40 % fest, sichtbar (Ivan, 29.12.2026), seit 02.01.2027 nur innerhalb des festen Globus-Stils, also in der Erzählweise. Eilmeldungen zählen nicht mit. technik = setzt engine/produce.py selbst um. Siehe engine/neugier.py und state/experimente.md.",
   "anteil_start": 0.4,
-  "anteil_min": 0.2,
+  "anteil_min": 0.4,
+  "ab": "2027-01-03",
   "posts_bis_min": 40,
   "min_posts_pro_variante": 3,
   "dimensionen": {
+   "look": {
+    "name": "Look",
+    "pausiert": "seit 02.01.2027: Ivan hat den aufwendigen Globus-Stil festgelegt (Flugbahnen, Einschläge). Variiert wird nur noch innerhalb davon",
+    "sichtbar": true,
+    "standard": "normal",
+    "varianten": {
+     "normal": "Der Stil aus \"stil\" und \"stil_je_reihe\"",
+     "plakat": "Heller Grund, Fotos in Kreis und Karte, sehr große dunkle Schrift, Farbkreis als Übergang",
+     "raum": "Dunkler 3D-Raum, die Kamera fliegt von Bild zu Bild",
+     "schnitt": "Bildfüllende Fotos mit schnellen Schnitten (Stil v5)"
+    },
+    "technik": {"plakat": {"stil": "plakat"}, "raum": {"stil": "raum"}, "schnitt": {"stil": "v5"}}
+   },
+   "animation": {
+    "name": "Animation",
+    "pausiert": "seit 02.01.2027: Ivan hat den aufwendigen Globus-Stil festgelegt (Flugbahnen, Einschläge). Variiert wird nur noch innerhalb davon",
+    "sichtbar": true,
+    "standard": "normal",
+    "varianten": {
+     "normal": "Die Kamera fährt von Seite zu Seite",
+     "zoom": "Die Kamera stürzt in die Seite hinein, dahinter öffnet sich die nächste",
+     "stapel": "Jede neue Seite fällt wie ein Blatt Papier auf den Stapel"
+    },
+    "technik": {"zoom": {"stil": "blau", "wechsel": "zoom"}, "stapel": {"stil": "blau", "wechsel": "stapel"}}
+   },
+   "format": {
+    "name": "Format",
+    "sichtbar": true,
+    "standard": "bericht",
+    "varianten": {
+     "bericht": "Nachricht der Reihe nach erzählt",
+     "quiz": "Nach dem Hook lässt das Reel raten: ein eigener Satz fragt nach der überraschendsten Zahl oder Antwort (\"Was glaubst du, wie viele dafür sind?\"), der nächste Satz löst auf, die Antwort groß im Bild (Feld zahl, wenn es eine Zahl ist). Danach kurz einordnen. Nicht bei Krieg oder Opfern, dann stattdessen drei_punkte nehmen und im Feld experiment eintragen",
+     "drei_punkte": "Nach dem Hook genau drei Punkte, gesprochen mit Erstens, Zweitens, Drittens (jeweils im Feld wichtig). Der überraschendste kommt zuletzt und wird vorher angekündigt",
+     "duell": "Zwei bekannte Namen im Wechsel: Seite A sagt, Seite B kontert, wieder A, wieder B. Jeder Satz mit Foto und schild der Person, die gerade dran ist. Schlussfrage: Wer hat recht? Beide Seiten gleich lang und nur mit belegten Aussagen",
+     "zeitleiste": "Stunde für Stunde: Nach dem Hook läuft das Geschehen in der Reihenfolge ab, in der es passiert ist, jeder Satz beginnt mit der Zeit (\"Am Abend ...\", \"Zwei Stunden später ...\"), der Globus fliegt von Ort zu Ort mit. Nur belegte Zeiten",
+     "ein_ort": "Ein einziger Ort erklärt alles: Die Kamera fliegt an einen Punkt (Meerenge, Insel, Fabrik, Hauptstadt) und bleibt dort, von dort gehen Pfeile und Routen in die Länder, die betroffen sind. Schluss: warum dieser Ort für Deutschland zählt, nur wenn ein Fakt es trägt",
+     "drei_laender": "Dieselbe Nachricht aus der Sicht von drei Ländern: je ein bis zwei Sätze, was sie dort bedeutet oder wie die Regierung reagiert, der Globus fliegt von Land zu Land. Nur belegte Reaktionen"
+    }
+   },
    "hook": {
     "name": "Hook-Art",
+    "pausiert": "seit 28.12.2026: Der Hook folgt fest dem Erfolgsmuster",
     "standard": "frage",
     "varianten": {
      "frage": "Hook als Geschichte oder Frage (\"Puma im Minus. Aber warum?\")",
@@ -625,6 +685,7 @@
    },
    "bildmix": {
     "name": "Bildmaterial",
+    "pausiert": "seit 28.12.2026: Das erste Bild ist fest die bekannte Person",
     "standard": "gemischt",
     "varianten": {
      "gemischt": "Screenshot, Foto, Karte oder Kurs gemischt",

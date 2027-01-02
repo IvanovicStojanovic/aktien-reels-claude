@@ -1,0 +1,433 @@
+{
+ "id": "2026-12-28-trump-taiwan",
+ "company": "Trump und Taiwan",
+ "bereich": "news",
+ "reihe": "welt",
+ "urgency": "HEUTE",
+ "heikel": null,
+ "themen_tokens": [
+  "taiwa",
+  "china",
+  "trump",
+  "teil",
+  "bezeichne",
+  "post",
+  "truth",
+  "social"
+ ],
+ "intern": "Interessant: Streit um den Status Taiwans, viele Redaktionen berichten, Widerspruch aus Taipeh.",
+ "gespraech": "Donald Trump hat Taiwan in einem Post China zugeordnet, Taiwan widerspricht, und Spiegel, Reuters und viele andere Redaktionen berichten seit Montagmorgen darüber.",
+ "folge": {
+  "satz": "Mehr als zwei Drittel der weltweiten Fertigung für modernste Chips standen 2022 laut IW in Taiwan, unverzichtbar etwa für Smartphones.",
+  "fakt": 5
+ },
+ "experiment": null,
+ "caption": "Donald Trump ordnet Taiwan in einem Post China zu: Fast alle Chips würden in China hergestellt, dahinter steht in Klammern „Taiwan!“. Das Außenministerium in Taiwan weist das als falsch zurück. Peking nennt die Taiwan-Frage laut Al Jazeera eine innere Angelegenheit Chinas. Offiziell beziehen die USA laut Nachrichtenagentur CNA keine Position zur Souveränität Taiwans.\n\nSoll sich Europa in diesen Streit einmischen?\n\nQuellen: Reuters, CNA, Al Jazeera, Institut der deutschen Wirtschaft (IW)\nStand: Montagnachmittag. Mit KI erstellt.\nTitelbild: Foto von Daniel Torok · Public domain · Wikimedia Commons\n\n#news #trump #taiwan #china #usa #chips #geopolitik",
+ "erster_kommentar": "Versprecher, Taktik oder Absicht: Wie liest du Trumps Post?",
+ "story": {
+  "text": "Trump schreibt über *Taiwan*. Und dort gibt es Widerspruch.",
+  "land": "TW"
+ },
+ "titelbild": {
+  "zeilen": [
+   "TRUMP ORDNET",
+   "*TAIWAN* CHINA ZU"
+  ],
+  "land": [
+   "TW",
+   "CN"
+  ],
+  "foto": {
+   "kind": "photo",
+   "query": "Donald Trump",
+   "wiki": "Donald Trump",
+   "person": true
+  },
+  "person": true
+ },
+ "facts": [
+  {
+   "kind": "einordnung",
+   "text": "Laut Reuters (28. Dezember 2026) schrieb US-Präsident Donald Trump auf seiner Plattform Truth Social: „Vergessen Sie nicht: Fast alle Chips werden in China hergestellt (Taiwan!)“. Reuters berichtet, Trump habe Taiwan damit als Teil Chinas bezeichnet.",
+   "sources": [
+    {
+     "url": "https://www.onvista.de/news/2026/12-28-trump-sorgt-mit-taiwan-beitrag-fuer-irritationen-kritik-aus-taipeh-0-20-26597487",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/28/trump-calls-taiwan-part-of-china-in-social-media-post",
+     "tier": "B"
+    },
+    {
+     "url": "https://focustaiwan.tw/politics/202612280007",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Reuters und CNA widersprach das Außenministerium Taiwans am Montag (28. Dezember 2026): Es sprach von falschen Äußerungen und erklärte „Taiwan ist Taiwan“.",
+   "sources": [
+    {
+     "url": "https://focustaiwan.tw/politics/202612280007",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.onvista.de/news/2026/12-28-trump-sorgt-mit-taiwan-beitrag-fuer-irritationen-kritik-aus-taipeh-0-20-26597487",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut Al Jazeera sagte Mao Ning, Sprecherin des chinesischen Außenministeriums, die Taiwan-Frage sei eine innere Angelegenheit Chinas. China beansprucht Taiwan für sich.",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.tribuneindia.com/news/china/taiwan-issue-an-internal-matter-china-says-in-response-to-trump",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut der taiwanischen Nachrichtenagentur CNA beziehen die USA offiziell keine Position zur Souveränität Taiwans.",
+   "sources": [
+    {
+     "url": "https://focustaiwan.tw/politics/202612280007",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870227",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "text": "Laut Institut der deutschen Wirtschaft (IW) standen im Jahr 2022 in Taiwan 69 Prozent, also mehr als zwei Drittel, der weltweiten Produktionskapazitäten für die modernsten Logikchips (kleiner als 10 Nanometer). Solche Chips sind laut IW für Smartphones unverzichtbar. Das Bezugsjahr 2022 nennt iwd.de, der Informationsdienst des IW.",
+   "sources": [
+    {
+     "url": "https://www.iwkoeln.de/studien/gero-kunath-friedensgarantie-oder-risiko.html",
+     "tier": "A"
+    },
+    {
+     "url": "https://www.iwd.de/pdf/chipindustrie-schuetzt-taiwan-vor-china-673421/",
+     "tier": "A"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Weltlage · Taiwan",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Was die Welt bewegt",
+    "accent": "red",
+    "text": "Trump ordnet *Taiwan* China zu. Taiwan *widerspricht*.",
+    "bg": {
+     "kind": "photo",
+     "query": "Donald Trump",
+     "wiki": "Donald Trump",
+     "person": true
+    },
+    "source": "Quelle: Reuters",
+    "beats": [
+     {
+      "say": "Trump ordnet Taiwan in einem Post China zu.",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "foto": {
+       "wiki": "Donald Trump",
+       "person": true
+      },
+      "schild": {
+       "text": "Donald Trump",
+       "sub": "US-Präsident",
+       "land": "US"
+      },
+      "wichtig": "china"
+     },
+     {
+      "say": "Taiwan widerspricht sofort.",
+      "stage": 0,
+      "ort": {
+       "land": "TW",
+       "lon": 121.56,
+       "lat": 25.03
+      },
+      "objekt": {
+       "wiki": "Taipei 101",
+       "lon": 121.56,
+       "lat": 25.03,
+       "himmel": true
+      },
+      "schild": {
+       "text": "Taiwan",
+       "sub": "Taipeh",
+       "land": "TW"
+      },
+      "wichtig": "widerspricht"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Fast alle Chips in China hergestellt",
+    "media": {
+     "kind": "photo",
+     "wiki": "Mikroprozessor",
+     "query": "microprocessor"
+    },
+    "source": "Quelle: Reuters",
+    "beats": [
+     {
+      "say": "Fast alle Chips würden in China hergestellt, schreibt er laut Reuters.",
+      "stage": 0,
+      "ort": {
+       "land": "CN"
+      },
+      "objekt": {
+       "wiki": "Mikroprozessor",
+       "groesse": 640
+      },
+      "wichtig": "chips china"
+     },
+     {
+      "say": "Dahinter steht in Klammern... Taiwan.",
+      "stage": 0,
+      "ort": {
+       "land": "TW"
+      },
+      "wichtig": "taiwan"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Taiwan nennt das falsch",
+    "media": {
+     "kind": "photo",
+     "wiki": "Taipei 101",
+     "query": "Taipei 101"
+    },
+    "source": "Quellen: Reuters, Al Jazeera",
+    "beats": [
+     {
+      "say": "Taiwans Außenministerium nennt das laut Reuters falsch.",
+      "stage": 0,
+      "ort": {
+       "land": "TW",
+       "lon": 121.56,
+       "lat": 25.03
+      },
+      "foto": {
+       "wiki": "Taipeh",
+       "query": "Taipei skyline"
+      },
+      "wichtig": "falsch"
+     },
+     {
+      "say": "Für Peking ist es laut Al Jazeera eine innere Angelegenheit.",
+      "stage": 0,
+      "ort": {
+       "land": "CN",
+       "lon": 116.4,
+       "lat": 39.9
+      },
+      "objekt": {
+       "wiki": "Tor des Himmlischen Friedens",
+       "lon": 116.4,
+       "lat": 39.9
+      },
+      "schild": {
+       "text": "China",
+       "sub": "Peking",
+       "land": "CN"
+      },
+      "wichtig": "angelegenheit"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Offiziell keine Position",
+    "media": {
+     "kind": "photo",
+     "commons": "File:United States Capitol west front edit2.jpg"
+    },
+    "source": "Quelle: CNA",
+    "beats": [
+     {
+      "say": "Offiziell beziehen die USA dazu laut CNA keine Position.",
+      "stage": 0,
+      "ort": {
+       "land": "US"
+      },
+      "objekt": {
+       "wiki": "Kapitol (Washington)",
+       "lon": -77,
+       "lat": 38.9,
+       "himmel": true,
+       "ausschnitt": [
+        0.0,
+        0.2,
+        1,
+        0.83
+       ]
+      },
+      "schild": {
+       "text": "USA",
+       "sub": "Washington",
+       "land": "US"
+      },
+      "wichtig": "keine position"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Modernste Chips",
+    "media": {
+     "kind": "photo",
+     "commons": "File:Silicon Wafer 20190210.jpg"
+    },
+    "source": "Quelle: IW, Stand 2022",
+    "beats": [
+     {
+      "say": "Laut Wirtschaftsinstitut IW standen 2022 über zwei Drittel der Fertigung modernster Chips in Taiwan.",
+      "stage": 0,
+      "ort": {
+       "land": "TW"
+      },
+      "foto": {
+       "commons": "File:Silicon Wafer 20190210.jpg"
+      },
+      "wichtig": "zwei drittel"
+     },
+     {
+      "say": "Und für Smartphones sind sie unverzichtbar.",
+      "stage": 0,
+      "ort": {
+       "land": "DE"
+      },
+      "objekt": {
+       "wiki": "Smartphone",
+       "lon": 10.3,
+       "lat": 51.3,
+       "groesse": 640
+      },
+      "wichtig": "unverzichtbar"
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Soll sich Europa in den Streit einmischen?",
+    "lines": [
+     "Quellen: Reuters, CNA, Al Jazeera, IW",
+     "Stand: Montagnachmittag",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Soll sich Europa in den Streit einmischen?",
+      "stage": 0,
+      "ort": {
+       "land": "EU",
+       "lon": 4.38,
+       "lat": 50.84
+      },
+      "objekt": {
+       "commons": "File:Belgique - Bruxelles - Schuman - Berlaymont - 01.jpg",
+       "lon": 4.38,
+       "lat": 50.84,
+       "himmel": true,
+       "ausschnitt": [
+        0.04,
+        0.03,
+        0.96,
+        0.84
+       ]
+      },
+      "wichtig": "europa einmischen"
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "geprueft": 5,
+  "probleme": [
+   "Hinweis, nicht blockierend: Szene 1 Satz 2 'Taiwan widerspricht sofort.' - Fakt 2 belegt nur den Widerspruch am Montag (28.12.2026), nicht die Uhrzeit des Posts oder den Abstand. 'sofort' stand schon in der alten Fassung und wurde vom ersten Prüfer inhaltlich nicht beanstandet. Strenger am Fakt wäre 'Taiwan widerspricht noch am Montag.' oder einfach 'Taiwan widerspricht.'"
+  ],
+  "agent": "unabhaengig",
+  "nachpruefung": "Erster Prüfer (5 Fakten): nicht ok, Zuschreibung 'laut Reuters' bei Taiwans Widerspruch fehlte; Bezugsjahr 2022 nur über iwd.de bestätigt. Behoben, zweiter Prüfer: ok mit obigem Hinweis. Reuters schreibt, Taiwan habe umgehend widersprochen."
+ },
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 1: Satz 1 Foto -> ok",
+  "Szene 1: Satz 2 Objekt -> ok",
+  "Szene 2: Satz 1 Objekt -> ok",
+  "Szene 3: Satz 1 Foto -> ok",
+  "Szene 3: Satz 2 Objekt -> ok",
+  "Szene 4: Satz 1 Objekt -> ok",
+  "Szene 5: Satz 1 Foto -> ok",
+  "Szene 5: Satz 2 Objekt fehlgeschlagen, Bild der Szene bleibt",
+  "Szene 6: Satz 1 Objekt -> ok",
+  "  Commons: kein freies Foto für Smartphone (1 Treffer geprüft)"
+ ],
+ "cover_ms": 3640,
+ "titelbild_tag": "2026-12-28",
+ "titelbild_datei": "drafts/2026-12-28-trump-taiwan_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [],
+  "werte": {
+   "dauer": 29.9,
+   "groesse_mb": 37.1,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.7,
+   "spitze_dbfs": -4.3,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.74
+  }
+ },
+ "render": {
+  "run_id": "52304720829",
+  "artifact": "reels-58",
+  "ts": "2026-12-28T13:32:00+00:00"
+ },
+ "sichtkontrolle": {
+  "ok": true,
+  "probleme": [],
+  "durch": "claude",
+  "ts": "2026-12-28T13:32:54+00:00"
+ },
+ "gepostet": {
+  "media_id": "18158687353548225",
+  "ts": "2026-12-28T13:40:15+00:00",
+  "permalink": "https://www.instagram.com/reel/DhfoV5nqbDP/",
+  "timestamp": "2026-12-28T13:40:07+0000"
+ }
+}

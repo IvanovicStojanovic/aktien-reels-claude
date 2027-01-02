@@ -59,6 +59,7 @@ def news_urls(cfg):
         urls.append(f"https://news.google.com/rss?{loc}")
     urls += [f"https://news.google.com/rss/headlines/section/topic/{r}?{loc}" for r in nc.get("gnews_rubriken", [])]
     urls += [gnews(q, "de", "1d") for q in nc.get("gnews_suche", [])]
+    urls += [gnews(q, "de", "3h") for q in (nc.get("eil_wache") or {}).get("suche", [])]
     return urls
 
 
@@ -325,13 +326,14 @@ def main():
                 merged += a_[k:k + 1] + b_[k:k + 1]
         cands = merged
     # Große Nachrichten zuerst, dann was zur Reihe des nächsten Platzes passt, dann nach Dringlichkeit.
-    # Heikle Themen stehen hinten, weil sie nur mit Freigabe gepostet werden.
+    # Heikle Themen stehen nur hinten, wenn sie eine Freigabe brauchen (posten.heikel_automatisch aus).
+    freigabe = not plan.heikel_automatisch(cfg)
     platz = plan.platz(cfg, now)
     rang = {"EIL": 0, "HEUTE": 1, "WOCHE": 2}
     for c in cands:
         c["gross"] = plan.gross(cfg, c)
         c["passt_zur_reihe"] = bool(platz) and plan.passt(cfg, platz["reihe"], c)
-    cands.sort(key=lambda c: (c["urgency"] != "EIL", bool(c.get("heikel")), not c["gross"],
+    cands.sort(key=lambda c: (c["urgency"] != "EIL", freigabe and bool(c.get("heikel")), not c["gross"],
                               not c["passt_zur_reihe"], rang[c["urgency"]]))
     n = cfg.get("top_n_gesamt", 8)
     if len(cands) > n:  # bis zu 2 große heikle Themen bleiben sichtbar, damit Ivan sie freigeben kann
@@ -356,7 +358,8 @@ def main():
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
     json.dump({"stand": now.strftime("%Y-%m-%d %H:%M UTC"), "aufgabe": task, "sendeplatz": platz, "heute_produziert": done_today,
                "feeds_ok": ok, "feeds_fehler": bad, "meldungen": len(items) + len(news_items),
-               "trends": {"google": [t for t, _ in trends_g[:10]], "x": trends_x[:10]}, "kandidaten": cands},
+               "trends": {"google": [t for t, _ in trends_g[:10]], "x": trends_x[:10]}, "kandidaten": cands,
+               "eil_pruefen": sorted(themen.EIL_PRUEFEN, key=lambda e: -e["redaktionen"])[:6]},
               open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"Aufgabe {task} | {ok} Feeds ok, {bad} Fehler, {len(items) + len(news_items)} Meldungen, "
           f"{len(trends_g)} Google-Trends, {len(trends_x)} X-Trends, {len(cands)} Kandidaten, "

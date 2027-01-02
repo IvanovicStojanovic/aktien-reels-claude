@@ -17,7 +17,7 @@ Von der Meldung bis zum fertigen Video vergeht typischerweise weniger als eine S
 `frische_stunden` (ab wann eine Meldung nicht mehr frisch ist), `max_pro_tag` (Reels pro Tag, EIL zählt nicht), `cooldown_days` (Sperre je Firma nach einem Reel, neue Entwicklungen kommen trotzdem durch), `skip_hours` (Sperre nach Verwerfen), `fueller_ab_stunde` (ab wann ein Lückenfüller erlaubt ist), `nachsuche` (gezielte Nachsuche für die heißesten Firmen).
 
 ### Sendeplan
-Zwei feste Plätze am Tag, eingestellt in `config.json` → `plan`: morgens "Kurz erklärt" oder "Was die Welt bewegt" (Geopolitik, Di, Do, Sa), nachmittags je Wochentag "Marken im Wandel", "Dein Geld", "Kurios, aber wahr" oder "Die Woche in 30 Sekunden". `python3 engine/plan.py` zeigt die Reihe des nächsten Platzes. Der Scout sortiert passende Themen nach oben, erzwingt aber nichts. Eilmeldungen: `eil_max_pro_woche`, `eil_min_sources`, `news.eil_min_quellen`; dieselbe Firma oder dasselbe Thema frühestens nach `wiederholung_fruehestens_stunden`.
+Zwei feste Plätze am Tag, eingestellt in `config.json` → `plan`: morgens "Kurz erklärt" oder "Was die Welt bewegt" (Geopolitik, Di, Do, Sa), nachmittags je Wochentag "Marken im Wandel", "Dein Geld", "Kurios, aber wahr" oder "Die Woche in 30 Sekunden". `python3 engine/plan.py` zeigt die Reihe des nächsten Platzes. Der Scout sortiert passende Themen nach oben, erzwingt aber nichts. Eilmeldungen: Die Wache prüft rund um die Uhr (`engine/wache.py`, `news.eil_wache`), sonst `eil_max_pro_woche` (null = keine Grenze), `eil_min_sources`, `news.eil_min_quellen`; dieselbe Firma oder dasselbe Thema frühestens nach `wiederholung_fruehestens_stunden`.
 
 ## Ordner
 - `engine/` Skripte: `scout.py`, `check.py` (Prüfer), `tts.py` (Stimme), `render.py`, `post_instagram.py`, `produce.py`
@@ -45,13 +45,15 @@ GitHub Actions: privat 2.000 Minuten im Monat gratis. Der Scout alle 30 Minuten 
 - **Renderer v2** (`engine/render.py`): echte Animation (einfahrende Karten, hochzählende Zahlen, Zoom,
   Fortschrittsbalken), Untertitel mit Wort-für-Wort-Hervorhebung, Text passt sich automatisch an,
   leise Musik und Soundeffekte (`--no-music` schaltet sie ab).
-- **Stil je Reihe** (`config.json` → `stil_je_reihe`): Geopolitik (`welt`) läuft im Kartenstil `geo` (`engine/weltlage.py`).
-- **Stil** (`config.json` → `stil`): `blau` = Zeitungsseite in Blau, freie Videos laufen im Hintergrund und im Fotorahmen (`engine/ausgabe.py`,
+- **Standardstil** (`config.json` → `stil`): `geo` = Globus mit Animationen für alle Reihen (`engine/weltlage.py`, `engine/animation.py`, Anleitung
+  `anleitungen/stil-geopolitik.md`). `check.py` verlangt genug Animationen und Belege für alles Militärische (`animationen`). Ausnahmen: `stil_je_reihe`.
+- **Weitere Stile**: `blau` = Zeitungsseite in Blau, freie Videos laufen im Hintergrund und im Fotorahmen (`engine/ausgabe.py`,
   Feld `film` je Satz); klappt er nicht, folgt `v5`. `v5` = Regie mit kurzen Einstellungen, großen Fotos und Farbe je Reihe (`engine/regie.py`,
-  optional `foto` je Satz), `v4` = Globus als Bühne (`engine/globus.py`, Karten und Flaggen in `assets/globus/`),
+  optional `foto` je Satz), `v4` = Globus als Bühne (`engine/globus.py`, Karten und Flaggen in `assets/globus/`, 3D-Figuren in `assets/figuren/`),
   `v3` = Fotos bildfüllend, `v2` = Tafeln. Kann ein Stil eine Szene nicht zeigen, wird automatisch der nächstältere genommen.
   Töne und Musik bewusst ohne Rauschen (kein Wischen, Klicken, Zischen).
-- **Titelbild** (`config.json` → `titelbild`, `engine/titelbild.py`): eigenes Bild statt Standbild aus dem Video, beschrieben im
+- **Titelbild** (`config.json` → `titelbild`, `engine/titelbild.py`): `K` = Kanal-Vorlage für jedes Reel
+  (`engine/kanalbild.py`: Zeichen, Überschrift, Globus mit dem Land in Rot, kein Foto, Eilmeldungen dunkelblau), `A` bis `C` = mit Foto. Beschrieben im
   Auftrag unter `titelbild`. Instagram holt es beim Posten aus `drafts/`; lehnt es das Bild ab, gilt das Standbild. `aus` schaltet es ab.
 - **Layout-Prüfung** läuft im Prüfer (`check.py`) und einzeln mit `python3 engine/render.py spec.json --lint`.
   Texte, die nicht passen, werden schon vor dem Rendern gemeldet (zum Beispiel mehr als etwa 18 Wörter pro Beat).
@@ -68,7 +70,7 @@ GitHub Actions: privat 2.000 Minuten im Monat gratis. Der Scout alle 30 Minuten 
 
 - **Technische Kontrolle** (`engine/selfcheck.py`, automatisch): Format 1080x1920, Länge, Lautheit, lange Pausen im Ton, schwarze Bilder, Sprechtempo. Nicht bestanden → `failed/`.
 - **Sichtkontrolle** (`engine/sicht.py`, Claude): Claude schaut den Bildbogen an (abgeschnittener Text, leere Szenen, Zahlen gleich Skript, Hinweis sichtbar) und trägt `sichtkontrolle` ein.
-- **Posten** (Workflow *Posten*): postet genau das geprüfte Video aus dem Produktionslauf. Automatisch nur mit `AUTO_POST=true` und wenn Technik, Sichtkontrolle und Faktencheck ok sind, das Tageslimit, der Mindestabstand und die Ruhezeit passen (`config.json` → `posten`). Von Hand: Actions → Posten → Run workflow → *Freigeben*. Mit *Trockenlauf* wird nur getestet.
+- **Posten** (Workflow *Posten*): postet genau das geprüfte Video aus dem Produktionslauf. Automatisch nur mit `AUTO_POST=true` und wenn Technik, Sichtkontrolle und Faktencheck ok sind, das Tageslimit, der Mindestabstand und die Ruhezeit passen (`config.json` → `posten`). Das gilt auch für heikle Themen wie Krieg, solange `posten.heikel_automatisch` true ist. Von Hand: Actions → Posten → Run workflow → *Freigeben*. Mit *Trockenlauf* wird nur getestet.
 - **Schutz vor doppelten Uploads:** Jeder Lauf arbeitet mit dem neuesten Stand von `main`. Vor dem Veröffentlichen trägt *Posten* das Reel in `state/sperre.json` ein und speichert das sofort; klappt das nicht, wird nicht gepostet. Ein eingetragenes Reel postet kein Lauf ein zweites Mal, auch nicht per Freigabe. Bleibt unklar, ob ein Reel online ist, kommt der Entwurf nach `failed/`. Nur wenn es sicher nicht online ist: Eintrag löschen und Entwurf zurück nach `drafts/` legen.
 - **Lernen** (Workflow *Lernen*, alle 6 Stunden): holt Aufrufe, Reichweite, Likes, Kommentare, Saves, Shares und Wiedergabezeit nach 24 Stunden und 7 Tagen (`state/tracker.json`, `state/tracker.csv`) und die Followerzahl (`state/follower.json`). Jeden Montag: `state/wochenbericht.md` und eine Zeile in `state/wachstum.md`. Optional Vergleich mit großen Seiten: Nutzernamen in `config.json` → `vergleich_konten`.
 - **Virale Videos** (Workflow *Virale Videos*, sonntags): liest über die offizielle Schnittstelle die Reels der Konten aus `config.json` → `vergleich_konten`, sucht Ausreißer gegenüber dem Üblichen des Kontos und vergleicht starke mit schwachen Reels. Ergebnis: `state/viral.md`. Fremde Bilder und Videos werden nicht gespeichert. Pro Woche nur 7 Konten reihum mit 20 Sekunden Pause (nach der Sperre vom 22.12.2026), nach vier Wochen waren alle dran. Ausgewertet werden immer die letzten vier Läufe zusammen (`state/viral.json`, Feld `gelesen`). Bei Aufruflimit oder Sperre bricht der Lauf sofort ab; das Aufruflimit teilt er sich mit *Posten* und *Lernen*. Einstellungen optional in `config.json` → `viral`. Regeln fürs Skript: `anleitungen/virale-muster.md`.

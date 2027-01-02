@@ -1,0 +1,433 @@
+{
+ "id": "2026-12-31-merz-geduld",
+ "company": "Merz und die Neujahrsansprache",
+ "bereich": "news",
+ "reihe": "erklaert",
+ "urgency": "HEUTE",
+ "heikel": null,
+ "themen_tokens": [
+  "merz",
+  "sprach",
+  "neujahrsa",
+  "zuversich",
+  "geduld",
+  "wirbt",
+  "friedrich",
+  "ruft",
+  "unternehm",
+  "geliefert"
+ ],
+ "intern": "Interessant: Neujahrsansprache des Kanzlers trifft auf ein schlechtes Zeugnis der Arbeitgeber.",
+ "gespraech": "Heute Abend läuft die Neujahrsansprache des Kanzlers im Fernsehen: Merz bittet um Geduld, während neun von zehn Unternehmen mit seiner Regierung unzufrieden sind.",
+ "folge": null,
+ "experiment": null,
+ "muster": {
+  "person": "Friedrich Merz",
+  "thema": "Geduld bei den Reformen",
+  "reaktion": "Arbeitgeber sagen, die Koalition habe nicht geliefert, die Regierung hält dagegen"
+ },
+ "caption": "„Seien wir geduldig, wenn die Demokratie Zeit braucht“: Das sagt Friedrich Merz in seiner Neujahrsansprache, die heute Abend im Fernsehen läuft. Der Text ist vorab bekannt.\n\nDie Arbeitgeber hatten schon am Mittwoch ein anderes Bild gezeichnet. In einer Forsa-Umfrage für ihren Verband BDA sind neun von zehn Unternehmen weniger oder gar nicht zufrieden mit der Bundesregierung. Arbeitgeberpräsident Rainer Dulger sagt, die Koalition habe einmal mehr nicht geliefert.\n\nVize-Regierungssprecher Sebastian Hille hält dagegen: Die Koalition sei produktiv, entscheidungswillig und entscheidungsfähig.\n\nReicht dir das Tempo der Regierung?\n\nQuellen: ZDFheute, dpa, t-online, Handelsblatt, Forsa-Umfrage für die BDA\nStand: Donnerstagmorgen. Mit KI erstellt.\nTitelbild: Foto von European People's Party · CC BY 2.0 · Wikimedia Commons\n\n#news #politik #merz #neujahrsansprache #wirtschaft #bundesregierung #deutschland",
+ "erster_kommentar": "Welche Reform sollte 2027 als erste kommen?",
+ "story": {
+  "text": "Merz bittet um *Geduld*. Hast du noch welche?",
+  "land": "DE"
+ },
+ "titelbild": {
+  "zeilen": [
+   "MERZ BITTET",
+   "UM *GEDULD*"
+  ],
+  "land": [
+   "DE"
+  ],
+  "person": true,
+  "foto": {
+   "wiki": "Friedrich Merz",
+   "query": "Friedrich Merz",
+   "person": true,
+   "commons": "File:Friedrich Merz, EPP Political Assembly, 04-05 May, Munich (cropped).jpg",
+   "kind": "photo"
+  }
+ },
+ "facts": [
+  {
+   "kind": "einordnung",
+   "text": "Bundeskanzler Friedrich Merz (CDU) wirbt in seiner Neujahrsansprache zum Jahreswechsel 2026/2027 bei den Bürgern um Geduld: „Seien wir geduldig, wenn die Demokratie Zeit braucht“. Die Rede wird am Silvesterabend, 31. Dezember 2026, im Fernsehen ausgestrahlt, der Redetext wurde vorab verbreitet.",
+   "sources": [
+    {
+     "url": "https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101598066/merz-in-neujahrsansprache-keine-spaltung-zulassen-.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://web.de/magazine/politik/inland/neujahrsansprache-merz-bittet-buerger-geduld-43100706",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Merz sagt in der Neujahrsansprache: „Unsere Ziele erreichen wir nicht in einem großen Sprung, sondern in vielen kleinen Schritten.“",
+   "sources": [
+    {
+     "url": "https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101598066/merz-in-neujahrsansprache-keine-spaltung-zulassen-.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://web.de/magazine/politik/inland/neujahrsansprache-merz-bittet-buerger-geduld-43100706",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Laut einer Forsa-Umfrage für die Bundesvereinigung der Deutschen Arbeitgeberverbände (BDA), veröffentlicht am Mittwoch, 30. Dezember 2026, sind neun von zehn Unternehmen in Deutschland weniger oder gar nicht zufrieden mit der Bundesregierung. Große Teile der Wirtschaft sind also unzufrieden.",
+   "sources": [
+    {
+     "url": "https://www.t-online.de/finanzen/aktuelles/id_101597040/-nicht-geliefert-unternehmer-unzufrieden-mit-regierung.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.handelsblatt.com/politik/deutschland/umfrage-nicht-geliefert-unternehmer-unzufrieden-mit-regierung/100281021.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.boerse.de/nachrichten/ROUNDUP-2-Nicht-geliefert-Unternehmer-unzufrieden-mit-Regierung/38791172",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Arbeitgeberpräsident Rainer Dulger sagte der dpa (30. Dezember 2026, also vor der Neujahrsansprache): „Die Koalition hat einmal mehr nicht geliefert.“",
+   "sources": [
+    {
+     "url": "https://www.t-online.de/finanzen/aktuelles/id_101597040/-nicht-geliefert-unternehmer-unzufrieden-mit-regierung.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.handelsblatt.com/politik/deutschland/umfrage-nicht-geliefert-unternehmer-unzufrieden-mit-regierung/100281021.html",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "kind": "einordnung",
+   "text": "Der stellvertretende Regierungssprecher Sebastian Hille weist die Kritik der Wirtschaft zurück: „Diese Koalition ist produktiv, sie ist entscheidungswillig und sie ist entscheidungsfähig“.",
+   "sources": [
+    {
+     "url": "https://www.t-online.de/finanzen/aktuelles/id_101597040/-nicht-geliefert-unternehmer-unzufrieden-mit-regierung.html",
+     "tier": "B"
+    },
+    {
+     "url": "https://www.boerse.de/nachrichten/ROUNDUP-2-Nicht-geliefert-Unternehmer-unzufrieden-mit-Regierung/38791172",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "spec": {
+  "tag": "Politik · Regierung",
+  "hinweis": "",
+  "max_seconds": 30,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Kurz erklärt",
+    "accent": "amber",
+    "text": "Merz bittet um *Geduld*. Die Wirtschaft ist *unzufrieden*.",
+    "bg": {
+     "wiki": "Friedrich Merz",
+     "query": "Friedrich Merz",
+     "person": true,
+     "commons": "File:Friedrich Merz, EPP Political Assembly, 04-05 May, Munich (cropped).jpg",
+     "kind": "photo"
+    },
+    "source": "Quellen: ZDFheute, dpa",
+    "beats": [
+     {
+      "say": "Merz bittet die Deutschen um Geduld.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Friedrich Merz",
+       "query": "Friedrich Merz",
+       "person": true,
+       "commons": "File:Friedrich Merz, EPP Political Assembly, 04-05 May, Munich (cropped).jpg"
+      },
+      "film": {
+       "commons": "File:Conversation with Friedrich Merz, Leader of the Opposition, Federal Assembly of Germany - Davos 2025.webm",
+       "ab": 93.6,
+       "person": true
+      },
+      "wichtig": "geduld",
+      "schild": {
+       "text": "Friedrich Merz",
+       "sub": "Bundeskanzler, CDU"
+      }
+     },
+     {
+      "say": "Doch große Teile der Wirtschaft sind unzufrieden.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:1210-10~082 - Pott Duisburg Stahlwerk Hochofenbetrieb Schwelgern (cropped).jpg",
+       "query": "Stahlwerk Duisburg"
+      },
+      "film": {
+       "vorrat": "berlin-hochhaus",
+       "nur": "grund"
+      },
+      "wichtig": "unzufrieden"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "In vielen kleinen Schritten",
+    "media": {
+     "commons": "File:2024-08-21 Event, CDU, Wahlkampf mit Friedrich Merz in Erfurt 2024 STP 3111 by Stepro.jpg",
+     "query": "Friedrich Merz",
+     "person": true,
+     "kind": "photo"
+    },
+    "source": "Quellen: ZDFheute, t-online",
+    "beats": [
+     {
+      "say": "Die Demokratie brauche Zeit, sagt er in seiner Neujahrsansprache.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:2024-08-21 Event, CDU, Wahlkampf mit Friedrich Merz in Erfurt 2024 STP 3111 by Stepro.jpg",
+       "query": "Friedrich Merz",
+       "person": true
+      },
+      "film": {
+       "commons": "File:Conversation with Friedrich Merz, Leader of the Opposition, Federal Assembly of Germany - Davos 2025.webm",
+       "ab": 161,
+       "person": true
+      },
+      "wichtig": "zeit"
+     },
+     {
+      "say": "Die Ziele erreiche man in vielen kleinen Schritten.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Brandenburger Tor abends.jpg",
+       "query": "Brandenburger Tor"
+      },
+      "film": {
+       "vorrat": "berlin-mitte",
+       "nur": "grund"
+      },
+      "wichtig": "kleinen schritten"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "Neun von zehn Unternehmen",
+    "media": {
+     "commons": "File:Wolfsburg, Volkswagenwerk -- 2009 -- 0822.jpg",
+     "query": "Volkswagenwerk Wolfsburg",
+     "kind": "photo"
+    },
+    "source": "Quelle: Forsa-Umfrage für die BDA",
+    "beats": [
+     {
+      "say": "Wie zufrieden sind die Unternehmen?",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Wolfsburg, Volkswagenwerk -- 2009 -- 0822.jpg",
+       "query": "Volkswagenwerk Wolfsburg"
+      },
+      "film": {
+       "vorrat": "berlin-strassen",
+       "nur": "grund"
+      },
+      "wichtig": "unternehmen"
+     },
+     {
+      "say": "Neun von zehn sind mit der Regierung weniger oder gar nicht zufrieden.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Bundeskanzleramt (Berlin)",
+       "query": "Bundeskanzleramt Berlin"
+      },
+      "film": {
+       "vorrat": "berlin-museum",
+       "nur": "grund"
+      },
+      "wichtig": "neun von zehn"
+     }
+    ]
+   },
+   {
+    "type": "media",
+    "text": "„nicht geliefert“",
+    "media": {
+     "commons": "File:Haus der Deutschen Wirtschaft.jpg",
+     "query": "Haus der Deutschen Wirtschaft Berlin",
+     "kind": "photo"
+    },
+    "source": "Quellen: dpa, t-online",
+    "beats": [
+     {
+      "say": "Arbeitgeberpräsident Dulger sagt, die Koalition habe einmal mehr nicht geliefert.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Haus der Deutschen Wirtschaft.jpg",
+       "query": "Haus der Deutschen Wirtschaft Berlin"
+      },
+      "film": {
+       "vorrat": "zeitungsdruck",
+       "nur": "grund"
+      },
+      "wichtig": "nicht geliefert"
+     },
+     {
+      "say": "Ein Regierungssprecher hält dagegen... die Koalition sei produktiv.",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Bundestag Plenarsaal 24.06.2023 2.jpg",
+       "query": "Bundestag Plenarsaal"
+      },
+      "film": {
+       "vorrat": "berlin-fernsehturm",
+       "nur": "grund"
+      },
+      "wichtig": "produktiv"
+     }
+    ]
+   },
+   {
+    "type": "question",
+    "text": "Hast du noch Geduld mit der Regierung?",
+    "bg": {
+     "commons": "File:Berlin Reichstag BW 1.jpg",
+     "query": "Reichstag Berlin",
+     "kind": "photo"
+    },
+    "lines": [
+     "Quellen: ZDFheute, dpa, t-online, Handelsblatt, Forsa/BDA",
+     "Stand: Donnerstagmorgen",
+     "Mit KI erstellt."
+    ],
+    "beats": [
+     {
+      "say": "Hast du noch Geduld mit der Regierung?",
+      "stage": 0,
+      "foto": {
+       "commons": "File:Berlin Reichstag BW 1.jpg",
+       "query": "Reichstag Berlin"
+      },
+      "film": {
+       "vorrat": "berlin-mitte",
+       "nur": "grund"
+      },
+      "wichtig": "geduld"
+     },
+     {
+      "say": "Folg uns, dann verpasst du den Reformstreit nicht.",
+      "stage": 0,
+      "foto": {
+       "wiki": "Friedrich Merz",
+       "query": "Friedrich Merz",
+       "person": true,
+       "commons": "File:Friedrich Merz, EPP Political Assembly, 04-05 May, Munich (cropped).jpg"
+      },
+      "film": {
+       "vorrat": "berlin-strassen",
+       "nur": "grund"
+      },
+      "wichtig": "folg"
+     }
+    ]
+   }
+  ]
+ },
+ "faktencheck": {
+  "ok": true,
+  "geprueft": 5,
+  "probleme": [],
+  "nicht_pruefbar": [],
+  "hinweise": [
+   "Schlusssatz 'Reformstreit' und erster Kommentar 'Welche Reform': Reformen kommen in keinem Eintrag in facts vor. In den Quellen sind sie Thema (Merz bei ZDFheute, Dulgers Kritik am Reformwillen der Koalition bei t-online), daher nicht als Problem gewertet.",
+   "Feld 'gespraech' verkürzt 'weniger oder gar nicht zufrieden' zu 'unzufrieden'. Sprechtext und Caption geben den Wert korrekt wieder.",
+   "Geöffnet: ZDFheute, beide t-online-Artikel, boerse.de (4 WebFetch, keine WebSearch). Handelsblatt und web.de nicht geöffnet; jeder Fakt ist durch mindestens eine geöffnete Quelle belegt, Fakt 4 (Dulger) durch t-online und boerse.de. t-online und boerse.de beruhen beide auf dpa, sind also keine unabhängigen Belege.",
+   "Die Artikel nennen weder Befragtenzahl noch genauen Erhebungszeitraum der Forsa-Umfrage; das Skript behauptet dazu auch nichts."
+  ],
+  "agent": "unabhaengig"
+ },
+ "medien": [
+  "Szene 2: photo -> photo",
+  "Szene 3: photo -> photo",
+  "Szene 4: photo -> photo",
+  "Szene 1: photo -> photo",
+  "Szene 5: photo -> photo",
+  "Szene 1: Satz 1 Foto -> ok",
+  "Szene 1: Satz 2 Foto -> ok",
+  "Szene 2: Satz 1 Foto -> ok",
+  "Szene 2: Satz 2 Foto -> ok",
+  "Szene 3: Satz 1 Foto -> ok",
+  "Szene 3: Satz 2 Foto -> ok",
+  "Szene 4: Satz 1 Foto -> ok",
+  "Szene 4: Satz 2 Foto -> ok",
+  "Szene 5: Satz 1 Foto -> ok",
+  "Szene 5: Satz 2 Foto -> ok",
+  "Szene 1: Satz 1 Film -> ok",
+  "Szene 1: Satz 2 Film -> ok",
+  "Szene 2: Satz 1 Film -> ok",
+  "Szene 2: Satz 2 Film -> ok",
+  "Szene 3: Satz 1 Film -> ok",
+  "Szene 3: Satz 2 Film -> ok",
+  "Szene 4: Satz 1 Film -> ok",
+  "Szene 4: Satz 2 Film -> ok",
+  "Szene 5: Satz 1 Film -> ok",
+  "Szene 5: Satz 2 Film -> ok"
+ ],
+ "stimme": "Google",
+ "cover_ms": 4080,
+ "titelbild_tag": "2026-12-31",
+ "titelbild_datei": "drafts/2026-12-31-merz-geduld_titelbild.jpg",
+ "story_video": true,
+ "technik": {
+  "ok": true,
+  "fehler": [],
+  "hinweise": [
+   "Sehr schnell gesprochen: 'Hast du noch Geduld mit der Regierung?…' (4.3 Wörter/s)"
+  ],
+  "werte": {
+   "dauer": 28.0,
+   "groesse_mb": 35.8,
+   "aufloesung": "1080x1920",
+   "fps": 30.0,
+   "lautheit_lufs": -15.5,
+   "spitze_dbfs": -4.3,
+   "lange_pausen": [],
+   "schwarze_stellen": [],
+   "woerter_pro_sekunde": 2.94
+  }
+ },
+ "render": {
+  "run_id": "52901226762",
+  "artifact": "reels-71",
+  "ts": "2026-12-31T04:30:31+00:00"
+ },
+ "sichtkontrolle": {
+  "ok": true,
+  "probleme": [],
+  "durch": "claude",
+  "ts": "2026-12-31T04:31:34+00:00"
+ },
+ "gepostet": {
+  "media_id": "18348937426278419",
+  "ts": "2026-12-31T06:08:40+00:00",
+  "permalink": "https://www.instagram.com/reel/DhmjC8RqcFi/",
+  "timestamp": "2026-12-31T06:08:31+0000"
+ }
+}

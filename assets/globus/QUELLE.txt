@@ -1,3 +1,4 @@
 erde.jpg: Natural Earth II mit Relief und Gewässern (gemeinfrei, naturalearthdata.com), Farben angepasst.
 flaggen/: flag-icons (MIT-Lizenz, siehe flaggen/LIZENZ.txt), als PNG gespeichert.
 iso.json: Zuordnung der zweistelligen Länderkürzel zu assets/karten/laender.json.
+satellit/: NASA Blue Marble, Black Marble und Wolken (gemeinfrei) aus dem Paket three-globe (MIT-Lizenz), Relief in tag.jpg aus erde.jpg ergänzt.

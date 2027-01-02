@@ -14,12 +14,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
-      TTS_ENGINE: ${{ vars.TTS_ENGINE || 'google' }}
+      TTS_ENGINE: ${{ vars.TTS_ENGINE || (secrets.ELEVENLABS_API_KEY != '' && 'elevenlabs') || 'google' }}
       PIPER_VOICE: ${{ vars.PIPER_VOICE || 'de_DE-thorsten-high' }}
       PIPER_SPEED: ${{ vars.PIPER_SPEED || '1.18' }}
       PIPER_NOISE: ${{ vars.PIPER_NOISE || '0.45' }}
       PIPER_NOISE_W: ${{ vars.PIPER_NOISE_W || '0.55' }}
       GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      ELEVEN_VOICE: ${{ vars.ELEVEN_VOICE || 'Jessica' }}
+      ELEVEN_MODEL: ${{ vars.ELEVEN_MODEL || 'eleven_v4' }}
       GOOGLE_VOICE: ${{ vars.GOOGLE_VOICE || 'de-DE-Chirp3-HD-Charon' }}
       GOOGLE_RATE: ${{ vars.GOOGLE_RATE || '1.0' }}
       GOOGLE_MODEL: ${{ vars.GOOGLE_MODEL || '' }}

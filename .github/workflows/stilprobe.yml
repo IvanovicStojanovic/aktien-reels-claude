@@ -1,5 +1,5 @@
 name: Stilprobe (nur ansehen)
-# Rendert proben/stil-*.json im Globus-Stil v4. Postet nichts; das Ergebnis landet nur im selben Zweig unter proben/stil/.
+# Rendert proben/stil-*.json im Stil aus dem Feld "stil" (sonst v4) mit der Stimme der Reels. Postet nichts; das Ergebnis landet nur im selben Zweig unter proben/stil/.
 on:
   push:
     branches: ["claude/**"]
@@ -11,14 +11,23 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      TTS_ENGINE: piper
+      TTS_ENGINE: ${{ vars.TTS_ENGINE || (secrets.ELEVENLABS_API_KEY != '' && 'elevenlabs') || 'google' }}
+      GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      ELEVEN_VOICE: ${{ vars.ELEVEN_VOICE || 'Jessica' }}
+      ELEVEN_MODEL: ${{ vars.ELEVEN_MODEL || 'eleven_v4' }}
+      GOOGLE_VOICE: ${{ vars.GOOGLE_VOICE || 'de-DE-Chirp3-HD-Charon' }}
+      GOOGLE_RATE: ${{ vars.GOOGLE_RATE || '1.0' }}
+      GOOGLE_AM_STUECK: ${{ vars.GOOGLE_AM_STUECK || 'szene' }}
+      GOOGLE_TAKT: ${{ vars.GOOGLE_TAKT || '1.18' }}
       PIPER_VOICE: ${{ vars.PIPER_VOICE || 'de_DE-thorsten-high' }}
       PIPER_SPEED: ${{ vars.PIPER_SPEED || '1.18' }}
       PIPER_NOISE: ${{ vars.PIPER_NOISE || '0.45' }}
       PIPER_NOISE_W: ${{ vars.PIPER_NOISE_W || '0.55' }}
-      REEL_STIL: v4
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -30,16 +39,25 @@ jobs:
         with:
           path: voices
           key: voice-${{ env.PIPER_VOICE }}
-      - run: for f in proben/stil-*.json; do python engine/vorschau.py "$f"; done
+      - uses: actions/cache/restore@v4
+        with:
+          path: modelle
+          key: freistellen-isnet-1
+      - run: |
+          for f in $(git diff --name-only --diff-filter=AM HEAD~1 -- 'proben/stil-*.json'); do  # nur neue oder geänderte
+            REEL_STIL=$(python -c "import json,sys; print(json.load(open(sys.argv[1])).get('stil') or 'v4')" "$f") python engine/vorschau.py "$f"
+          done
       - name: Ergebnis in denselben Zweig legen
         run: |
           mkdir -p proben/stil
-          for d in out/UNGEPRUEFT-stil-*; do
+          for d in out/UNGEPRUEFT-*; do
             n=$(basename "$d" | sed 's/^UNGEPRUEFT-//')
-            ffmpeg -y -loglevel error -i "$d/reel.mp4" -vf scale=720:1280 -c:v libx264 -preset slow -crf 25 -c:a copy -movflags +faststart "proben/stil/$n.mp4"
+            ffmpeg -y -loglevel error -i "$d/reel.mp4" -c:v libx264 -preset slow -crf 24 -c:a copy -movflags +faststart "proben/stil/$n.mp4"
+            for b in reel_bogen reel_titelbild; do cp "$d/$b.jpg" "proben/stil/${n}_$b.jpg" 2>/dev/null || true; done
           done
           git config user.name "aktien-reels-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add proben/stil
           git commit -q -m "Stilprobe gerendert" || exit 0
+          git checkout -q -- .  # die Vorschau räumt alte Dateien in drafts/ weg, das gehört nicht in den Zweig
           git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME"

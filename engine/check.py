@@ -17,6 +17,7 @@ import re
 import sys
 from urllib.parse import urlparse
 
+import animation_regeln
 from media import filmvorrat
 
 # Gilt immer: keine Anlageberatung, keine Versprechen
@@ -82,6 +83,8 @@ def visible_texts(item):
         for b in sc.get("beats") or []:
             schild = b.get("schild") if isinstance(b.get("schild"), dict) else {}
             texts += [(where, str(x)) for x in (schild.get("text"), schild.get("sub"), b.get("zahl")) if x]
+            texts += [(where, str(x["text"])) for x in b.get("einschlaege") or [] if isinstance(x, dict) and x.get("text")]
+            texts += [(where, t) for x in b.get("animation") or [] if isinstance(x, dict) for t in animation_regeln.texte(x)]
         texts += [(where, ln) for ln in sc.get("lines", []) if not ln.lower().startswith("quellen")]
         if isinstance(sc.get("media"), dict) and isinstance(sc["media"].get("label"), str):
             texts.append((where, sc["media"]["label"]))
@@ -107,6 +110,9 @@ def media_lint(item):
                 errs.append(f"Szene {i}: Satz {j} film braucht vorrat, commons (Dateiname) oder query")
             elif fi and fi.get("vorrat") and fi["vorrat"] not in filmvorrat():
                 errs.append(f"Szene {i}: Satz {j} film: '{fi['vorrat']}' gibt es nicht im Vorrat ({', '.join(filmvorrat())})")
+            for x in b.get("einschlaege") or []:
+                if not (isinstance(x, dict) and isinstance(x.get("lon"), (int, float)) and isinstance(x.get("lat"), (int, float))):
+                    errs.append(f"Szene {i}: Satz {j} einschlaege brauchen lon und lat")
             if b.get("schild") is not None and not (isinstance(b["schild"], dict) and b["schild"].get("text")):
                 errs.append(f"Szene {i}: Satz {j} schild braucht text")
         for key in ("media", "bg"):
@@ -156,6 +162,8 @@ def _screen_texts(sc):
         out.append(sc["media"]["label"])
     out += [p.get("text", "") for p in sc.get("pills", [])]
     out += [str(b["zahl"]) for b in sc.get("beats") or [] if b.get("zahl")]
+    out += [str(x.get("text") or "") for b in sc.get("beats") or [] for x in b.get("einschlaege") or [] if isinstance(x, dict)]
+    out += [t for b in sc.get("beats") or [] for x in b.get("animation") or [] if isinstance(x, dict) for t in animation_regeln.texte(x)]
     for c in sc.get("cards", []):
         out += [c.get("big", ""), c.get("small", "")]
     for r in sc.get("rows", []):
@@ -197,6 +205,69 @@ def sprech_lint(spec):
                 if w and len(w) <= 2 and not s.endswith("?"):
                     errs.append(f"{wo}: Satzfetzen '{s}' ohne Verb klingt abgehackt. Ganzen Satz bilden")
     return errs
+
+
+# Medien und Agenturen gehören in die Quellenzeile im Bild, nicht in den Sprechtext (Ivan, 28.12.2026)
+MEDIEN = re.compile(r"\b(?:dpa(?:-AFX)?|AFP|AP|Reuters|Bloomberg|ZDF(?:heute)?|ARD|Tagesschau|n-tv|ntv|RTL|WDR|NDR|MDR|SWR|"
+                    r"Deutschlandfunk|Deutsche Welle|Tagesspiegels?|Handelsblatts?|FAZ|Süddeutschen?|Rheinischen? Post|"
+                    r"Stuttgarter Nachrichten|Berliner Zeitung|inFranken|CNN|CNBC|NBC|BBC|CNA|Al Jazeera|TechCrunch|"
+                    r"New York Times|Washington Post|Wall Street Journal|Financial Times|Politico|Politbarometers?)\b")
+# Namen, die auch normale Wörter sind, nur nach einer Zuschreibung
+MEDIEN_NACH = re.compile(r"\b(?:laut|berichtet|meldet|schreibt|sagt|sagte)\s+(?:der|dem|die)?\s*"
+                         r"(?:Spiegel|Welt|Bild|Zeit|Stern|Focus|Medien\w*|Berichten)\b", re.I)
+
+
+def quellen_lint(item):
+    """Keine Medien im Sprechtext, höchstens einmal "laut", dafür in jeder Szene eine Quellenzeile im Bild."""
+    errs, laut = [], 0
+    for i, sc in enumerate(item["spec"].get("scenes", []), 1):
+        for j, b in enumerate(sc.get("beats") or [], 1):
+            say = b.get("say", "")
+            laut += len(re.findall(r"\blaut\b", say, re.I))
+            for m in list(MEDIEN.finditer(say)) + list(MEDIEN_NACH.finditer(say)):
+                if m.group().lower() not in str(item.get("company", "")).lower():  # das Medium ist selbst das Thema
+                    errs.append(f"Quelle im Sprechtext: Szene {i} Beat {j}: '{m.group()}' nicht sprechen, "
+                                "sondern in source der Szene schreiben. Unbestätigtes mit 'soll' oder 'offenbar'")
+        if sc.get("type") != "question" and not str(sc.get("source") or "").strip():
+            errs.append(f"Szene {i}: source fehlt. Die Quelle wird nicht gesprochen, also muss sie im Bild stehen")
+    if laut > 1:
+        errs.append(f"Quelle im Sprechtext: {laut}-mal 'laut'. Höchstens einmal, sonst 'sagt', 'schreibt' oder 'fordert' mit Namen")
+    return errs
+
+
+def muster_lint(item):
+    """Erfolgsmuster (state/lessons.md): bekannte Person im ersten Bild und im ersten Satz. Ausnahme EIL.
+    In der Reihe welt darf statt der Person das Land stehen (Feld ort), in dem es passiert."""
+    if item.get("urgency") == "EIL":
+        return []
+    m = item.get("muster")
+    if isinstance(m, dict) and item.get("reihe") == "welt" and not m.get("person") and str(m.get("ort") or "").strip():
+        m, nur_ort = dict(m, person=m["ort"]), True
+    else:
+        nur_ort = False
+    if not isinstance(m, dict) or not all(str(m.get(k) or "").strip() for k in ("person", "thema", "reaktion")):
+        return ['Muster: Feld muster fehlt oder ist unvollständig: {"person": "Donald Trump", "thema": "worum es geht", '
+                '"reaktion": "wer wie reagiert oder was kippt"}']
+    errs = []
+    hook = next((s for s in item["spec"].get("scenes", []) if s.get("type") == "hook"), {})
+    satz = ((hook.get("beats") or [{}])[0]).get("say", "")
+    name = str(m["person"]) if nur_ort else str(m["person"]).split()[-1]
+    if not re.search(rf"\b{re.escape(name)}s?\b", satz):
+        errs.append(f"Muster: '{name}' muss im ersten gesprochenen Satz vorkommen")
+    bg = hook.get("bg") or {}
+    if not nur_ort and (not bg.get("person") or name.lower() not in " ".join(str(bg.get(k) or "") for k in ("wiki", "query", "commons")).lower()):
+        errs.append(f'Muster: Das erste Bild muss {m["person"]} zeigen (Hook bg mit "wiki" und "person": true)')
+    return errs
+
+
+def folgen_lint(item):
+    """Letzter gesprochener Satz lädt zum Folgen ein, davor steht die Schlussfrage (Ivan, 29.12.2026)."""
+    beats = [b.get("say", "") for sc in item["spec"].get("scenes", [])[-1:] for b in sc.get("beats") or []]
+    if not beats or not re.search(r"\bfolgt? uns\b", beats[-1], re.I):
+        return ["Schluss: Der letzte Beat muss zum Folgen einladen, zum Beispiel 'Folg uns, dann erfährst du, wie es weitergeht.'"]
+    if "?" not in " ".join(beats[:-1]):
+        return ["Schluss: Vor dem Folgen-Hinweis fehlt die Schlussfrage als eigener Beat"]
+    return []
 
 
 def run(item):
@@ -289,6 +360,10 @@ def run(item):
 
     errors += match_lint(item["spec"])
     errors += media_lint(item)
+    if item["id"][:10] >= (cfg.get("animationen") or {}).get("ab", "9999"):
+        e_, w_ = animation_regeln.lint(item, cfg["animationen"])
+        errors += e_
+        warns += w_
 
     scenes = item["spec"].get("scenes", [])
     for i, sc in enumerate(scenes, 1):
@@ -301,10 +376,23 @@ def run(item):
         errors += sprech_lint(item["spec"])
     else:
         warns += sprech_lint(item["spec"])
+    if item["id"][:10] >= (cfg.get("muster") or {}).get("ab", "9999"):
+        errors += quellen_lint(item) + muster_lint(item)
+    if item["id"][:10] >= (cfg.get("muster") or {}).get("folgen_ab", "9999"):
+        errors += folgen_lint(item)
+    import neugier
+    if "experiment" in item and not item["experiment"] and item.get("urgency") != "EIL" and not item.get("experiment_aus") \
+            and item["id"][:10] >= neugier.cfg()["ab"] and neugier.faellig(neugier.cfg(), item["id"]):
+        warns.append("Neugier: Ein Experiment ist fällig, im Auftrag steht aber null (python3 engine/neugier.py vorschlag)")
     beats = [b for sc in scenes for b in sc.get("beats", [])]
     est = sum(len(b.get("say", "").split()) for b in beats) / WPS + 0.25 * len(beats)
     limit = item["spec"].get("max_seconds", 70)
     lg = cfg.get("laenge") or {}
+    if item.get("ausfuehrlich") and lg.get("ausfuehrlich"):  # große Geopolitik-Themen dürfen länger sein
+        if item.get("reihe") in lg["ausfuehrlich"].get("reihen", []):
+            lg = {**lg, **lg["ausfuehrlich"]}
+        else:
+            errors.append("ausfuehrlich gilt nur für die Reihen " + ", ".join(lg["ausfuehrlich"].get("reihen", [])))
     if lg and item["id"][:10] >= lg.get("ab", ""):
         woerter = sum(len(b.get("say", "").split()) for b in beats)
         if limit > lg["max_sekunden"]:
@@ -329,7 +417,9 @@ def run(item):
         errors.append("Caption länger als 2200 Zeichen")
     if cap.count("#") > 10:
         warns.append("mehr als 10 Hashtags")
-    if item.get("titelbild"):
+    if not item.get("titelbild"):
+        warns.append("Feld titelbild fehlt: das Titelbild nimmt dann den Text der ersten Szene")
+    else:
         import titelbild
         variante = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8")).get("titelbild", "aus")
         warns += titelbild.pruefen(item["titelbild"], variante)

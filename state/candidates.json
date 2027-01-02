@@ -1,509 +1,238 @@
 {
- "stand": "2026-12-26 13:21 UTC",
- "aufgabe": "HEUTE",
+ "stand": "2027-01-02 16:37 UTC",
+ "aufgabe": "EIL",
  "sendeplatz": {
-  "datum": "2026-12-26",
+  "datum": "2027-01-02",
   "tag": "Sa",
   "platz": "nachmittag",
-  "reihe": "kurios",
-  "name": "Kurios, aber wahr",
-  "anleitung": "Eine überraschende, harmlose Meldung, die man Freunden schickt. Nie auf Kosten von Opfern oder Privatpersonen."
+  "reihe": "welt",
+  "name": "Was die Welt bewegt",
+  "anleitung": "Geopolitik, Schwerpunkt des Kanals (Ivan, 02.01.2027): Das Video spiegelt das Weltgeschehen. In den ersten Sekunden sagen, was gerade passiert ist, auf der Karte zeigen, wo, danach, was es für die Leute hier bedeutet (Preise, Energie, Reisen, Jobs, Sicherheit). Neutral, beide Seiten mit Namen (wer sagt was), Medien nur in der Quellenzeile, jeder Kernfakt aus zwei Redaktionen. Globus mit Flaggen der beteiligten Länder nutzen (Feld ort). Kriegsthemen sind erlaubt (Ivan, 31.12.2026): nur bestätigte Angaben, keine Opfer zeigen, keine drastischen Details."
  },
- "heute_produziert": 2,
- "feeds_ok": 44,
+ "heute_produziert": 4,
+ "feeds_ok": 47,
  "feeds_fehler": 0,
- "meldungen": 1855,
+ "meldungen": 1987,
  "trends": {
   "google": [
-   "der aktionär",
-   "nicolas jackson",
-   "jessica chastain",
-   "fc brügge – charleroi",
-   "emeklilik sistemi",
-   "neapel",
-   "el niño",
-   "taskleiste",
-   "wintersport",
-   "jutta leerdam"
+   "halbfinale darts wm 2027",
+   "roma – frosinone",
+   "rosenheim cops",
+   "stade brest – marseille",
+   "hsv",
+   "agnes reisch",
+   "wilsberg",
+   "mike waltz",
+   "barbara dunst",
+   "vinícius júnior"
   ],
   "x": [
-   "Christmas",
-   "Frohe Weihnachten",
-   "Malediven",
-   "Finnland",
-   "Luftraum",
-   "#HeleneFischerShow",
-   "Snape",
-   "Einreise",
-   "Melnyk",
-   "Jesus"
+   "#Blooming19ForJju",
+   "#담장넘고_스무살주훈의_시작",
+   "GOLDEN YEAR FOR JUHOON",
+   "Mullahs",
+   "Iraner",
+   "Israel",
+   "JJUBIRTHDAY",
+   "Regime",
+   "#biathlon",
+   "Brighton"
   ]
  },
  "kandidaten": [
   {
-   "company": "Edeka",
-   "score": 22.1,
-   "urgency": "HEUTE",
-   "sources": 8,
-   "keywords": [
-    "marke_im_wandel",
-    "rueckruf_streik_hack"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Edeka und Rewe erwischte es hart: Bäcker-Kette machte 59 Filialen dicht",
-     "p": "DerWesten",
-     "h": 0.2
-    },
-    {
-     "t": "Edeka, Rewe & Co.: Diese Supermärkte in Berlin haben am 2. Weihnachtsfeiertag geöffnet",
-     "p": "t-online – Berlin",
-     "h": 7.8
-    },
-    {
-     "t": "Edeka Vahrendorf bei Hamburg am 26. Dezember geöffnet: So funktioniert der Einkauf",
-     "p": "Hamburger Abendblatt",
-     "h": 8.2
-    },
-    {
-     "t": "Fahrerflüchtiger streifte blauen Opel Corsa auf Edeka-Parkplatz",
-     "p": "Tourismusbeitrag-so-nicht",
-     "h": 9.3
-    },
-    {
-     "t": "Rückrufe bei Edeka, Lidl und Co.: Diese Lebensmittel waren 2026 besonders häufig betroffen",
-     "p": "SOL.DE",
-     "h": 13.8
-    }
-   ],
-   "bereich": "finanzen",
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
    "bereich": "news",
-   "thema": "Ukraine und Russland werfen sich gegenseitig Verstöße gegen Waffenruhe über Weihnachten vor",
+   "thema": "Waffenruhe vorbei: Russland startet erneut mit Angriffen in der Ukraine",
    "kategorie": "Geopolitik",
-   "score": 19.0,
-   "urgency": "HEUTE",
-   "sources": 10,
-   "trend": [],
-   "heikel": null,
+   "score": 22.0,
+   "urgency": "EIL",
+   "sources": 12,
+   "trend": [
+    "X-Trend: Angriffe"
+   ],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
    "kleinteilig": false,
    "tokens": [
+    "waffenruh",
     "ukrain",
-    "waffenruh",
-    "russland",
-    "weihnacht",
-    "nseitig",
-    "verstöß",
-    "gegenseit",
-    "werf"
-   ],
-   "stichworte": [
-    "Ukraine",
-    "Waffenruhe",
-    "Russland",
-    "weihnachtliche",
-    "Verstöße"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Ukraine und Russland werfen sich gegenseitig Verstöße gegen Waffenruhe über Weihnachten vor",
-     "p": "IDNFinancials",
-     "h": 0.4
-    },
-    {
-     "t": "Krieg in der Ukraine: Unmittelbar nach Ende der Waffenruhe greift Russland Kiew an",
-     "p": "NZZ",
-     "h": 0.9
-    },
-    {
-     "t": "Russland und die Ukraine haben die Luftangriffe nur 48 Stunden nach der Waffenruhe wieder aufgenommen.",
-     "p": "Vietnam.vn",
-     "h": 4.0
-    },
-    {
-     "t": "(Video) Russland und Ukraine melden Verstöße gegen Waffenruhe",
-     "p": "MDR.de",
-     "h": 7.5
-    },
-    {
-     "t": "Russland setzte seine Angriffe auf die Ukraine auch nach der Waffenruhe fort.",
-     "p": "vreme.com",
-     "h": 7.9
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Spannungen am Golf: Iran meldet Brand auf drittem Öltanker nach Minentreffer östlich von Hormus",
-   "kategorie": "Geopolitik",
-   "score": 17.1,
-   "urgency": "HEUTE",
-   "sources": 8,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "hormu",
-    "straß",
-    "öltank",
-    "iran",
-    "meldet",
-    "spannung",
-    "brand",
-    "östlich"
-   ],
-   "stichworte": [
-    "Hormus",
-    "Straße",
-    "Öltanker",
-    "Iran",
-    "meldet",
-    "Spannungen"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Spannungen am Golf: Iran meldet Brand auf drittem Öltanker nach Minentreffer östlich von Hormus",
-     "p": "Investing.com Deutsch",
-     "h": 2.9
-    },
-    {
-     "t": "Der Iran behauptet, vier Öltanker seien in der Straße von Hormuz auf Minen gelaufen.",
-     "p": "Vietnam.vn",
-     "h": 4.2
-    },
-    {
-     "t": "Spannungen in der Straße von Hormus: Sechs Öltanker angegriffen",
-     "p": "Periskopi",
-     "h": 14.8
-    },
-    {
-     "t": "Iran-Krieg: Iran meldet erneute Explosionen an Tankern",
-     "p": "Stuttgarter Nachrichten",
-     "h": 18.8
-    },
-    {
-     "t": "IRGC: Explosion von 2 Öltankern in der Straße von Hormus",
-     "p": "وكالة سبأ",
-     "h": 20.0
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Nach Wochen am Flughafen München Mutter mit kleiner Tochter offenbar nach Syrien abgeschoben",
-   "kategorie": "Geopolitik",
-   "score": 14.9,
-   "urgency": "HEUTE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Syrien"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "mutt",
-    "tocht",
-    "syri",
-    "offenbar",
-    "münch",
-    "flughaf",
-    "abgeschob",
-    "schob"
-   ],
-   "stichworte": [
-    "Mutter",
-    "Tochter",
-    "Syrien",
-    "offenbar",
-    "München",
-    "Flughafen"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "München: Mutter und Tochter lebten wochenlang im Flughafen – nun wurden sie offenbar nach Syrien zurückgeschickt",
-     "p": "spiegel.de",
-     "h": 1.3,
-     "u": "https://www.spiegel.de/panorama/justiz/muenchen-mutter-und-tochter-lebten-wochenlang-im-flughafen-nun-wurden-sie-offenbar-nach-syrien-zurueckgeschickt-a-fe83d2cc-0234-4881-8a50-fdd542b7c39d#ref=rss"
-    },
-    {
-     "t": "Asyl: Mutter und Tochter offenbar nach Syrien abgeschoben",
-     "p": "DIE ZEIT",
-     "h": 1.3
-    },
-    {
-     "t": "Nach Wochen am Flughafen München Mutter mit kleiner Tochter offenbar nach Syrien abgeschoben",
-     "p": "Der Tagesspiegel",
-     "h": 1.8
-    },
-    {
-     "t": "Geplante Rückführung von Mutter und Tochter: Bundespolizei und Münchner Gericht übergehen Vereinte Nationen",
-     "p": "sueddeutsche.de",
-     "h": 23.3,
-     "u": "https://www.sueddeutsche.de/muenchen/muenchen-flughafen-mutter-tochter-syrien-rueckfuehrung-vereinte-nationen-li.3601203"
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Andrij Melnyk nennt AfD »fünfte Kolonne« Wladimir Putins in Deutschland",
-   "kategorie": "Geopolitik",
-   "score": 13.9,
-   "urgency": "WOCHE",
-   "sources": 4,
-   "trend": [
-    "X-Trend: Melnyk"
-   ],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "putin",
-    "melnyk",
-    "wladimir",
-    "nennt",
-    "kolonn",
-    "deutschla",
-    "schland",
-    "fünft"
-   ],
-   "stichworte": [
-    "Putins",
-    "Melnyk",
-    "Wladimir",
-    "nennt",
-    "Kolonne",
-    "Deutschland"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Wladimir Putin: Russischer Zwischenfall an Nato-Grenze – gezielter Angriff auf Finnland?",
-     "p": "News.de",
-     "h": 5.7
-    },
-    {
-     "t": "Andrij Melnyk nennt AfD »fünfte Kolonne« Wladimir Putins in Deutschland",
-     "p": "spiegel.de",
-     "h": 6.3,
-     "u": "https://www.spiegel.de/politik/deutschland/andrij-melnyk-nennt-afd-fuenfte-kolonne-wladimir-putins-in-deutschland-a-1b985ee3-70ae-4371-8bab-6fadd2eb5ee3#ref=rss"
-    },
-    {
-     "t": "Andrij Melnyk nennt AfD »fünfte Kolonne« Wladimir Putins in Deutschland",
-     "p": "Spiegel",
-     "h": 6.3
-    },
-    {
-     "t": "Andrij Melnyk nennt AfD »fünfte Kolonne« Wladimir Putins in Deutschland",
-     "p": "Spiegel",
-     "h": 6.3
-    },
-    {
-     "t": "Deutschland Liveblog: Melnyk nennt AfD „fünfte Kolonne“ Putins in Deutschland",
-     "p": "faz.net",
-     "h": 7.8,
-     "u": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-melnyk-nennt-afd-fuenfte-kolonne-putins-in-deutschland-faz-110093143.html"
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Weihnachts-Waffenruhe in der Ukraine offiziell beendet",
-   "kategorie": "Geopolitik",
-   "score": 11.8,
-   "urgency": "WOCHE",
-   "sources": 6,
-   "trend": [],
-   "heikel": null,
-   "kleinteilig": false,
-   "tokens": [
-    "ukrain",
-    "beendet",
-    "weihnacht",
-    "offiziell",
-    "ukraine-k"
-   ],
-   "stichworte": [
-    "Ukraine",
-    "beendet",
-    "Weihnachts-Waffenruhe",
-    "offiziell",
-    "Ukraine-Krieg"
-   ],
-   "keywords": [],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Weihnachts-Waffenruhe in der Ukraine beendet",
-     "p": "GMX",
-     "h": 8.4
-    },
-    {
-     "t": "Weihnachts-Waffenruhe in der Ukraine offiziell beendet",
-     "p": "www.dukagjini.com",
-     "h": 15.5
-    },
-    {
-     "t": "Weihnachts-Waffenruhe in der Ukraine beendet",
-     "p": "Wetterauer Zeitung",
-     "h": 15.8
-    },
-    {
-     "t": "Weihnachts-Waffenruhe in der Ukraine beendet",
-     "p": "Soester Anzeiger",
-     "h": 15.8
-    },
-    {
-     "t": "Weihnachts-Waffenruhe in der Ukraine beendet",
-     "p": "Gmünder Tagespost",
-     "h": 15.8
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
-   "kategorie": "Geopolitik",
-   "score": 23.0,
-   "urgency": "HEUTE",
-   "sources": 14,
-   "trend": [
-    "X-Trend: Rakete"
-   ],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "kleinteilig": false,
-   "tokens": [
-    "kiew",
-    "waffenruh",
-    "raket",
-    "russland",
-    "weihnacht",
-    "ende",
-    "russisch",
-    "greift"
-   ],
-   "stichworte": [
-    "Kiew",
-    "Waffenruhe",
-    "Raketen",
-    "Russland",
-    "Weihnachtswaffenruhe",
-    "Ende"
-   ],
-   "keywords": [
-    "kurssprung"
-   ],
-   "neue_entwicklung": false,
-   "headlines": [
-    {
-     "t": "Ukraine-Krieg: Nach Waffenruhe an Weihnachten: Russische Raketen schlagen in Kiew ein",
-     "p": "Schwarzwälder Bote",
-     "h": 0.8
-    },
-    {
-     "t": "Russische Raketen treffen Kiew nach dem Ende der Weihnachtswaffenruhe",
-     "p": "Blick",
-     "h": 1.0
-    },
-    {
-     "t": "Kiew: Russischer Raketenangriff nach Weihnachtswaffenruhe",
-     "p": "ZDFheute",
-     "h": 3.3
-    },
-    {
-     "t": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
-     "p": "tagesschau.de",
-     "h": 4.0,
-     "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html"
-    },
-    {
-     "t": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
-     "p": "tagesschau.de",
-     "h": 4.0,
-     "u": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html"
-    }
-   ],
-   "gross": true,
-   "passt_zur_reihe": false
-  },
-  {
-   "bereich": "news",
-   "thema": "Ukraine – Russischer Angriff auf Kiew nach Ende der Waffenruhe",
-   "kategorie": "Geopolitik",
-   "score": 19.8,
-   "urgency": "HEUTE",
-   "sources": 19,
-   "trend": [],
-   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln, nur Posten per Freigabe",
-   "kleinteilig": false,
-   "tokens": [
-    "waffenruh",
-    "ende",
     "angriff",
-    "kiew",
-    "ukrain",
-    "russisch",
-    "kurz",
-    "osion"
+    "russland",
+    "moskau",
+    "setzt",
+    "fort",
+    "erneut"
    ],
    "stichworte": [
     "Waffenruhe",
-    "Ende",
-    "Angriffe",
-    "Kiew",
     "Ukraine",
-    "Russische"
+    "Angriffe",
+    "Russland",
+    "Moskau",
+    "setzt"
    ],
    "keywords": [],
    "neue_entwicklung": false,
    "headlines": [
     {
-     "t": "«Insgesamt wurde die Waffenruhe eingehalten»: Russisches Militär widerspricht Ukraine",
-     "p": "Watson",
-     "h": 0.8
+     "t": "Waffenruhe vorbei: Russland startet erneut mit Angriffen in der Ukraine",
+     "p": "Kleine Zeitung",
+     "h": 0.6
     },
     {
-     "t": "Ukraine: Russische Angriffe nach Ende der Waffenruhe",
-     "p": "ORF",
-     "h": 0.9
+     "t": "Moskau nimmt Angriffe auf Ukraine nach Waffenruhe auf",
+     "p": "Südtirol News",
+     "h": 1.1
     },
     {
-     "t": "Ukraine: Russische Angriffe nach Ende der Waffenruhe",
-     "p": "ORF ON",
-     "h": 1.0
+     "t": "Moskau setzt Angriffe auf Ukraine nach 48-Stunden-Waffenruhe fort",
+     "p": "Welt Stimme",
+     "h": 2.5
     },
     {
-     "t": "Neue Angriffe in der Ukraine kurz nach Ende der Waffenruhe",
-     "p": "freenet Mail",
+     "t": "Moskau setzt Angriffe auf Ukraine nach 48-Stunden-Waffenruhe fort",
+     "p": "Welt Stimme",
+     "h": 2.5
+    },
+    {
+     "t": "Russland nimmt nach Waffenruhe über Silvester Angriffe auf Ukraine wieder auf",
+     "p": "Yahoo Nachrichten",
+     "h": 3.2
+    }
+   ],
+   "gross": true,
+   "passt_zur_reihe": true
+  },
+  {
+   "bereich": "news",
+   "thema": "Nürnberg: Jugendliche nach tödlichem Silvesterstreit festgenommen",
+   "kategorie": "Allgemein",
+   "score": 14.6,
+   "urgency": "EIL",
+   "sources": 6,
+   "trend": [
+    "X-Trend: Jugendliche"
+   ],
+   "heikel": "Gewalt, Tod, Krieg oder Justiz: strengere Regeln beim Schreiben",
+   "kleinteilig": false,
+   "tokens": [
+    "jugendlic",
+    "ndlich",
+    "silvester",
+    "nürnberg",
+    "rstreit",
+    "festgenom",
+    "enomm",
+    "stirbt"
+   ],
+   "stichworte": [
+    "Jugendliche",
+    "Silvesterstreit",
+    "Nürnberg",
+    "festgenommen"
+   ],
+   "keywords": [],
+   "neue_entwicklung": false,
+   "headlines": [
+    {
+     "t": "48-Jähriger stirbt: Tödlicher Silvesterstreit: Zwei Jugendliche in U-Haft",
+     "p": "zeit.de",
+     "h": 0.1,
+     "u": "https://www.zeit.de/news/2027-01/02/toedlicher-silvesterstreit-jugendliche-festgenommen"
+    },
+    {
+     "t": "Nürnberg: Jugendliche nach tödlichem Silvesterstreit festgenommen",
+     "p": "faz.net",
+     "h": 1.9,
+     "u": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/nuernberg-jugendliche-nach-toedlichem-silvesterstreit-festgenommen-accg-201821175.html"
+    },
+    {
+     "t": "Tödlicher Angriff in der Silvesternacht in Nürnberg – vier Jugendliche festgenommen",
+     "p": "Mittelbayerische Zeitung",
+     "h": 2.5
+    },
+    {
+     "t": "Nürnberg: Mann stirbt in Silvesternacht, Jugendliche unter Verdacht auf Totschlag - Bayern - SZ.de",
+     "p": "SZ.de",
      "h": 2.8
     },
     {
-     "t": "Massive Angriffe auf die Ukraine nach Ende von Waffenruhe",
-     "p": "NÖN.at - Niederösterreichische Nachrichten",
-     "h": 3.8
+     "t": "Nürnberg: Mann stirbt in Silvesternacht, Jugendliche unter Verdacht auf Totschlag - Bayern - SZ.de",
+     "p": "SZ.de",
+     "h": 2.8
     }
    ],
    "gross": true,
    "passt_zur_reihe": false
+  }
+ ],
+ "eil_pruefen": [
+  {
+   "redaktionen": 5,
+   "tokens": [
+    "angriff",
+    "trump",
+    "iran",
+    "sieg",
+    "ändig",
+    "vollständ",
+    "fortsetz",
+    "tehera"
+   ],
+   "seit": "2027-01-02T14:24+00:00",
+   "titel": [
+    "Irankrieg: Trump will Angriffe bis zum »vollständigen Sieg« fortsetzen (zeit.de, 16:23 UTC)",
+    "Angriff auf Iran: Trump will vollständigen Sieg über Teheran (tagesschau.de, 16:16 UTC)",
+    "Angriff auf Iran: Trump will vollständigen Sieg über Teheran (tagesschau.de, 16:16 UTC)",
+    "\"Das sind einfach böse Leute\": Trump rechtfertigt neue US-israelische Angriffe auf Iran (n-tv.de, 15:56 UTC)",
+    "Angriff auf Iran: Trump will Offensive fortsetzen (ZDFheute, 15:52 UTC)",
+    "Nahost-Konflikt: Jetzt live – Trump äußert sich nach Angriffen auf den Iran (Handelsblatt, 14:24 UTC)",
+    "Nahost-Konflikt: Jetzt live – Trump äußert sich nach Angriffen auf den Iran (Handelsblatt, 14:24 UTC)"
+   ]
+  },
+  {
+   "redaktionen": 5,
+   "tokens": [
+    "angriff",
+    "iran",
+    "usa",
+    "israel",
+    "merz",
+    "beruft",
+    "sitzung",
+    "krisensit"
+   ],
+   "seit": "2027-01-02T13:54+00:00",
+   "titel": [
+    "USA kündigen weitere Angriffe auf Iran an (ORF, 16:05 UTC)",
+    "USA und Israel starten Angriffe auf Ziele im Iran (tagesschau.de, 15:20 UTC)",
+    "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels (tagesschau.de, 14:50 UTC)",
+    "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels (tagesschau.de, 14:50 UTC)",
+    "Reaktionen auf Angriff auf Iran: Merz beruft Krisensitzung ein - Berlin vermeidet Kritik an USA und Israel (n-tv.de, 14:49 UTC)",
+    "Reaktionen auf Angriff auf Iran: Merz beruft Krisensitzung ein - Berlin vermeidet Kritik an USA und Israel (n-tv.de, 14:49 UTC)",
+    "Reaktionen auf Angriff auf Iran: Merz beruft Krisensitzung ein - Berlin vermeidet Kritik an USA und Israel (n-tv.de, 14:49 UTC)",
+    "Angriffe auf Iran: Merz telefoniert mit Israels Premier Eisenkot (Presse Augsburg, 14:20 UTC)"
+   ]
+  },
+  {
+   "redaktionen": 5,
+   "tokens": [
+    "israel",
+    "usa",
+    "greif",
+    "iran",
+    "ruft",
+    "meldet",
+    "tote",
+    "raket"
+   ],
+   "seit": "2027-01-02T13:47+00:00",
+   "titel": [
+    "Ronaldo ruft zum Weltfrieden auf, kurz darauf greifen USA und Israel den Iran an (AllFootball, 15:41 UTC)",
+    "USA und Israel greifen Iran an - Luftalarm in Israel (ZDFheute, 14:50 UTC)",
+    "Raketen und Gegenschläge: USA und Israel greifen Iran an (NZZ, 14:19 UTC)",
+    "USA und Israel greifen Iran an – das musst du wissen (Blick, 13:49 UTC)",
+    "USA und Israel greifen Iran an: BTC fällt, Ölpreis auf Hyperliquid schnellt um 10 % nach oben (CoinDesk, 13:47 UTC)"
+   ]
   }
  ]
 }

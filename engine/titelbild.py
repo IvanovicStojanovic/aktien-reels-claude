@@ -10,7 +10,10 @@ Feld im Auftrag (neben "spec"):
     "umriss": [[0.17, 0.25], [0.82, 0.25], ...]        optional: Umriss des Motivs im Foto (0 bis 1)
   }
 Ohne "umriss" wird automatisch freigestellt. Gelingt das nicht sauber oder ist "person": true gesetzt,
-bleibt das Foto unverändert und füllt die Mitte. Schalter: config.json -> "titelbild": "A", "B", "C" oder "aus".
+bleibt das Foto unverändert und füllt die Mitte. Schalter: config.json -> "titelbild": "K", "A", "B", "C" oder "aus".
+
+K = Kanal-Vorlage ohne Foto (engine/kanalbild.py). Gebraucht werden nur "zeilen" (eine Überschrift, Umbruch
+macht die Vorlage) und "land" (das erste Land wird rot). Ohne "titelbild" im Auftrag nimmt sie den Text und den Ort der ersten Szene.
 
   python3 engine/titelbild.py auftrag.json foto.jpg ziel.jpg [--variante B]
 """
@@ -182,6 +185,20 @@ def _breite(teile, s):
 def pruefen(tb, variante="B"):
     """Probleme mit dem Feld "titelbild" (leer = passt)."""
     z = tb.get("zeilen") if isinstance(tb, dict) else None
+    if variante == "K":
+        if not isinstance(z, list) or not all(isinstance(x, str) for x in z) or not " ".join(z).strip("* "):
+            return ["titelbild.zeilen braucht eine Überschrift"]
+        import kanalbild
+        text, p = " ".join(z), []
+        try:
+            kanalbild.setzen(text)
+        except ValueError as e:
+            p.append(f"titelbild.zeilen: {e}")
+        if len(text.split()) > 5:
+            p.append("titelbild.zeilen: besser nur 2 bis 4 Wörter, sonst wird die Schrift klein")
+        if text.isupper():
+            p.append("titelbild.zeilen: normale Schreibweise statt Großbuchstaben")
+        return p
     if not isinstance(z, list) or not 1 <= len(z) <= 2 or not all(isinstance(x, str) and x.strip("* ") for x in z):
         return ["titelbild.zeilen braucht ein oder zwei Zeilen Text"]
     p = []
@@ -194,6 +211,17 @@ def pruefen(tb, variante="B"):
     if tb.get("umriss") is not None and not (isinstance(tb["umriss"], list) and len(tb["umriss"]) >= 3):
         p.append("titelbild.umriss braucht mindestens drei Punkte")
     return p
+
+
+def kanal(item, ziel):
+    """Kanal-Vorlage für jedes Reel, auch wenn der Auftrag kein Feld "titelbild" hat."""
+    import kanalbild
+    tb = item.get("titelbild")
+    if not tb:
+        erste = item["spec"]["scenes"][0]
+        ort = next((b["ort"]["land"] for b in erste.get("beats") or [] if (b.get("ort") or {}).get("land")), None)
+        tb = {"zeilen": [str(erste.get("text") or "").rstrip(". ")], "land": [ort] if ort else []}
+    return kanalbild.bauen(" ".join(tb["zeilen"]), tb.get("land"), ziel, item.get("urgency") == "EIL")
 
 
 def heute():
@@ -248,8 +276,9 @@ def bauen(item, foto, ziel, variante="B", tag=None, ohne=None):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("auftrag")
-    ap.add_argument("foto")
+    ap.add_argument("foto", help="bei K ohne Bedeutung, dann -")
     ap.add_argument("ziel")
-    ap.add_argument("--variante", choices=["A", "B", "C"], default="B")
+    ap.add_argument("--variante", choices=["K", "A", "B", "C"], default="K")
     a = ap.parse_args()
-    print(bauen(json.load(open(a.auftrag, encoding="utf-8")), a.foto, a.ziel, a.variante))
+    auftrag = json.load(open(a.auftrag, encoding="utf-8"))
+    print(kanal(auftrag, a.ziel) if a.variante == "K" else bauen(auftrag, a.foto, a.ziel, a.variante))

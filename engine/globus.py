@@ -146,7 +146,7 @@ class Welt:
         w, h = int((hi - lo) * k), int((lb - la) * k)
         Q = [np.stack([(p[:, 0] - lo) * k * 8, (lb - p[:, 1]) * k * 8], 1).astype(np.int32) for p in P]
         maske, kante = np.zeros((h, w), np.uint8), np.zeros((h, w), np.uint8)
-        dick = max(2, int(max(w, h) / 260))
+        dick = max(2, int(min(max(w, h) / 260, .12 * k)))   # bei großen Ländern höchstens 0,12 Grad, sonst wird die Kante aus der Nähe zum Balken
         for q in Q:
             cv2.fillPoly(maske, [q], 255, cv2.LINE_AA, 3)
             cv2.polylines(kante, [q], True, 255, dick, cv2.LINE_AA, 3)

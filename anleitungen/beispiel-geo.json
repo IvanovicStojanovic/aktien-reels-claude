@@ -29,7 +29,7 @@
      }
     },
     {
-     "say": "Aber China denkt laut Reuters schon über einen Exportstopp nach.",
+     "say": "Aber China denkt offenbar schon über einen Exportstopp nach.",
      "ort": {
       "land": "CN"
      },
@@ -107,7 +107,7 @@
    "type": "media",
    "beats": [
     {
-     "say": "Der Auslöser ist laut Reuters ein US-Gesetz, das den Verkauf von Chips strenger regelt.",
+     "say": "Der Auslöser ist offenbar ein US-Gesetz, das den Verkauf von Chips strenger regelt.",
      "ort": {
       "land": "US"
      },
@@ -123,7 +123,7 @@
      }
     },
     {
-     "say": "Donald Trump hat es laut AP noch nicht unterschrieben.",
+     "say": "Donald Trump hat es noch nicht unterschrieben.",
      "ort": {
       "land": "US"
      },
@@ -191,6 +191,27 @@
       ]
      },
      "wichtig": "abhängig china"
+    },
+    {
+     "say": "Folg uns, dann erfährst du, wie es weitergeht.",
+     "ort": {
+      "land": "EU",
+      "lon": 4.38,
+      "lat": 50.84
+     },
+     "objekt": {
+      "commons": "File:Belgique - Bruxelles - Schuman - Berlaymont - 01.jpg",
+      "lon": 4.38,
+      "lat": 50.84,
+      "himmel": true,
+      "ausschnitt": [
+       0.04,
+       0.03,
+       0.96,
+       0.84
+      ]
+     },
+     "wichtig": "folg"
     }
    ],
    "lines": [

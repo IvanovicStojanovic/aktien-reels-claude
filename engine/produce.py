@@ -19,6 +19,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import check  # noqa: E402
+import neugier  # noqa: E402
 import selfcheck  # noqa: E402
 import tts  # noqa: E402
 from historie import note, remember  # noqa: E402
@@ -92,12 +93,26 @@ def build(item, engine):
     json.dump(item, open(os.path.join(out, "auftrag.json"), "w", encoding="utf-8"), ensure_ascii=False)
     json.dump(spec, open(spec_path, "w", encoding="utf-8"), ensure_ascii=False)
     voice, durs = tts.synth(item["spec"], out, engine)
+    item["stimme"] = tts.STIMME
+    if tts.STIMME != type(engine).__name__:
+        note(f"🎙️ {item['id']}: Ersatzstimme {tts.STIMME} statt {type(engine).__name__}")
     mp4 = os.path.join(out, "reel.mp4")
     cfg = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
-    stil = (cfg.get("stil_je_reihe") or {}).get(item.get("reihe")) or cfg.get("stil", "v2")
+    stil = item.get("stil") or (cfg.get("stil_je_reihe") or {}).get(item.get("reihe")) or cfg.get("stil", "v2")
+    stil, wechsel = neugier.umsetzen(item, stil)
+    stil = os.environ.get("REEL_STIL") or stil
     subprocess.check_call([sys.executable, os.path.join(HERE, "render.py"), spec_path, mp4,
                            "--audio", voice, "--durations", durs, "--workdir", os.path.join(out, "_work"),
-                           "--stil", os.environ.get("REEL_STIL") or stil, "--reihe", item.get("reihe") or ""])
+                           "--stil", stil, "--wechsel", wechsel, "--reihe", item.get("reihe") or ""])
+    benutzt = open(os.path.join(out, "reel_stil.txt"), encoding="utf-8").read().strip()
+    item["stil_benutzt"] = benutzt
+    exp = item.get("experiment")
+    if exp:
+        exp.pop("umgesetzt", None)
+        if benutzt != stil:  # Ersatzstil: zählt nicht als Experiment, das nächste Reel holt es nach
+            exp["umgesetzt"] = False
+        note(f"🧪 {item['id']}: Experiment {exp['dimension']} = {exp['variante']}"
+             + ("" if benutzt == stil else f" hat nicht geklappt, gerendert in {benutzt}"))
     open(os.path.join(out, "caption.txt"), "w", encoding="utf-8").write(item["caption"])
     try:  # Cover: Ende des Hooks, Schlagzeile und Foto voll sichtbar
         tl = json.load(open(os.path.join(out, "reel_zeitplan.json"), encoding="utf-8"))
@@ -122,6 +137,12 @@ def titelbild_bauen(item, spec, out):
     """Eigenes Titelbild (engine/titelbild.py) nach out/, wenn eingeschaltet und im Auftrag beschrieben."""
     variante = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8")).get("titelbild", "aus")
     tb = item.get("titelbild")
+    if variante == "K":
+        import titelbild
+        titelbild.kanal(item, os.path.join(out, "reel_titelbild.jpg"))
+        item["titelbild_tag"] = ""
+        item["titelbild_datei"] = f"drafts/{item['id']}_titelbild.jpg"
+        return
     if variante not in ("A", "B", "C") or not tb:
         return
     import titelbild
