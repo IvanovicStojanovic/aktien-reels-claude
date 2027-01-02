@@ -148,5 +148,20 @@
    "ernacht",
    "rstreit"
   ]
+ },
+ {
+  "ts": "2027-01-02T16:39:08+00:00",
+  "status": "geprueft",
+  "ereignis": "Trump will Angriffe bis zum vollständigen Sieg fortsetzen: Ankündigung, keine Wendung; Iran dementiert Chameneis Tod",
+  "tokens": [
+   "angriff",
+   "trump",
+   "iran",
+   "sieg",
+   "ändig",
+   "vollständ",
+   "fortsetz",
+   "tehera"
+  ]
  }
 ]
