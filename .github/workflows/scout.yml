@@ -1,7 +1,9 @@
 name: Scout
 on:
   schedule:
-    - cron: "*/30 5-20 * * *"   # alle 30 Minuten, 6:00 bis 21:30 Uhr (Winterzeit)
+    # Rund um die Uhr (Ivan, 02.01.2027). GitHub lässt die meisten geplanten Läufe aus (2 bis 3 am Tag kommen an),
+    # deshalb startet die Wache von Claude den Scout zusätzlich selbst.
+    - cron: "13,43 * * * *"
   workflow_dispatch: {}
 permissions:
   contents: write
